@@ -135,7 +135,7 @@ export const sidebar = [
                 collapsed: true,
                 items: ['swords', 'swords/crafting', 'swords/forging', 'swords/mastery', 'swords/relics',
                     'swords/knights-longsword', 'swords/twin-fangs', 'swords/moonlit-nodachi', 'swords/jade-naginata',
-                    'swords/cathedral-greatsword', 'swords/starless-katana'],
+                    'swords/cathedral-greatsword', 'swords/nightwhisper-daggers', 'swords/starless-katana'],
             },
             'guides/beverages',
             'guides/special-items',
