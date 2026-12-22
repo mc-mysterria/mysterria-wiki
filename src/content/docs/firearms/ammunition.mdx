@@ -1,6 +1,6 @@
 ---
 title: "Ammunition"
-description: "Crafting rounds for every gun, special rounds and their catalysts, Beyonder rounds and the Ammo Pouch"
+description: "The five calibers, crafting rounds, special rounds and their catalysts, Beyonder rounds and the Ammo Pouch"
 sidebar:
     label: 🎯 Ammunition
     order: 3
@@ -8,9 +8,27 @@ sidebar:
 
 import { Aside } from '@astrojs/starlight/components';
 
+### Calibers
+
+Guns that take the same cartridge share their rounds, so one stack feeds them all:
+
+| Rounds | Guns |
+|--------|------|
+| **Pistol Rounds** | Klein's Repeater, Steam Chatterbox, Le Mat Carbine (rifled barrel) |
+| **Revolver Rounds** | Deathknell, Winter is Coming |
+| **Rifle Rounds** | Steam-Pressured Rifle, Mondragón Marksman |
+| **Heavy Rounds** | Cannon Gun, Inevitable Gun |
+| **Shotgun Shells** | Mystical Shotgun, Le Mat Carbine (buckshot barrel) |
+
+<Aside>
+**Old rounds.** Rounds made for one gun before the calibers (Klein, Chatterbox, Le Mat, Deathknell, Winter, Cannon,
+Inevitable rounds, Le Mat Buckshot) turn into their caliber by themselves: when you join, open a chest or pick them up.
+Leftover Le Mat cases and cores become pistol and shotgun parts the same way.
+</Aside>
+
 ### Rounds
 
-Every gun fires its own rounds. They come in three kinds:
+Every caliber comes in three kinds:
 
 - **Plain rounds** - crafted from cases, cores and gunpowder.
 - **Special rounds** - plain rounds turned into armor piercing, exorcist, aging and other rounds by a catalyst.
@@ -22,33 +40,24 @@ First the cases and cores, on a crafting table:
 
 | Part | Recipe | Makes |
 |------|--------|-------|
-| Klein cartridge case | 1 Brass | 8 |
-| Klein cartridge core | 4 Iron Nuggets | 8 |
-| Deathknell cartridge case | 1 Brass, 1 Iron Nugget | 6 |
-| Deathknell cartridge core | 6 Iron Nuggets | 6 |
-| Rifle cartridge case | 2 Brass | 6 |
-| Rifle cartridge core | 1 Iron Ingot, 1 Brass | 6 |
-| Shotgun shell case | 1 Paper, 1 Brass | 6 |
-| Shotgun pellets | 3 Iron Nuggets | 6 |
-| Le Mat cartridge case | 1 Brass, 1 Copper Ingot | 8 |
-| Le Mat cartridge core | 2 Iron Nuggets, 1 Copper Ingot | 8 |
-| Le Mat buckshot shell | 1 Paper, 1 Brass, 1 Iron Nugget | 4 |
-| Le Mat buckshot load | 1 Iron Ingot, 2 Iron Nuggets | 4 |
+| Pistol Cartridge Case | 1 Brass | 8 |
+| Pistol Cartridge Core | 4 Iron Nuggets | 8 |
+| Revolver Cartridge Case | 1 Brass, 1 Iron Nugget | 6 |
+| Revolver Cartridge Core | 6 Iron Nuggets | 6 |
+| Rifle Cartridge Case | 2 Brass | 6 |
+| Rifle Cartridge Core | 1 Iron Ingot, 1 Brass | 6 |
+| Shotgun Shell Case | 1 Paper, 1 Brass | 6 |
+| Shotgun Pellets | 3 Iron Nuggets | 6 |
 
 Then the rounds (any arrangement in the grid):
 
 | Rounds | Recipe | Grid | Press |
 |--------|--------|------|-------|
-| Klein Rounds | Klein case + Klein core + 1 Gunpowder | 4 | 6 |
-| Deathknell Rounds | Deathknell case + core + 2 Gunpowder | 3 | 5 |
-| Rifle Rounds | Rifle case + core + 2 Gunpowder | 3 | 5 |
+| Pistol Rounds | Pistol case + pistol core + 2 Gunpowder | 8 | 12 |
+| Revolver Rounds | Revolver case + revolver core + 2 Gunpowder | 3 | 5 |
+| Rifle Rounds | Rifle case + rifle core + 2 Gunpowder | 4 | 6 |
+| Heavy Rounds | Revolver case + revolver core + 3 Gunpowder + 1 Iron Nugget | 2 | 3 |
 | Shotgun Shells | Shell case + pellets + 1 Gunpowder | 4 | 6 |
-| Le Mat Rounds | Le Mat case + core + 1 Gunpowder | 4 | 6 |
-| Le Mat Buckshot | Buckshot shell + load + 2 Gunpowder | 2 | 3 |
-| Chatterbox Rounds | Klein case + Klein core + 2 Gunpowder | 12 | 18 |
-| Winter Rounds | Deathknell case + core + 2 Gunpowder + 1 Fermented Spider Eye | 3 | 5 |
-| Cannon Rounds | Deathknell case + core + 3 Gunpowder + 1 Iron Nugget | 2 | 3 |
-| Inevitable Rounds | Deathknell case + core + 3 Gunpowder + 1 Rotten Flesh | 2 | 3 |
 
 <Aside type="tip">
 **The cartridge press** on the Weaponsmith Table's **Ammunition** page makes the same rounds from the same materials,
@@ -63,7 +72,7 @@ A catalyst turns plain rounds into special rounds:
 - **Weaponsmith Table** (Ammunition page): lay the rounds and the catalyst in the two slots. One catalyst turns up to
   **12** rounds.
 
-Every gun's rounds have all eight special kinds.
+Every caliber has all eight special kinds.
 
 | Special round | Catalyst | Damage | Effect |
 |---------------|----------|--------|--------|

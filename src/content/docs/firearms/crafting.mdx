@@ -1,6 +1,6 @@
 ---
 title: "Getting a Gun"
-description: "The Weaponsmith Table, Gunsmith's Notes, blueprints, forging parts and assembling a gun"
+description: "The Weaponsmith Table, Gunsmith's Notes, blueprints, forging parts, assembling a gun, the gunsmith's handwork and Paragon gunsmiths"
 sidebar:
     label: 🔨 Getting a Gun
     order: 2
@@ -14,6 +14,9 @@ import { Aside } from '@astrojs/starlight/components';
 2. **A blueprint** - drafted from Notes at the table, or found whole now and then.
 3. **The parts** - forged at the table from gunsmith materials, with the blueprint in your inventory.
 4. **The gun** - assembled at the table from its parts. This uses up the blueprint.
+
+Forging, assembling and crafting attachments are done **by hand**, as short skill games at the bench (see
+[Handwork](#handwork) below).
 
 Nothing on this path is random at its core: every qualifying chest gives Notes, so you always know how far you are
 from your next gun.
@@ -32,6 +35,9 @@ import weaponsmithTable from "../../../assets/firearms/weaponsmithtable.png";
 
 **Recipe:** 1 Smithing Table in the middle, 4 Iron Blocks and 4 Redstone Blocks around it.
 
+The table is **two blocks wide**: leave the block to the right of where you place it free. Only one player can work at
+a table at a time.
+
 Right-click a placed table to open it. Its pages:
 
 | Page | What it does |
@@ -39,7 +45,7 @@ Right-click a placed table to open it. Its pages:
 | **Blueprints** | Forge a gun's parts (carry its blueprint) |
 | **Draft** | Turn Gunsmith's Notes into a blueprint; salvage blueprints and spare parts |
 | **Assembly** | Build the gun from its parts |
-| **Workshop** | Fit attachments and a Kill Tally |
+| **Workshop** | Craft attachments and fit a Kill Tally |
 | **Upgrade** | Give the gun a Beyonder grade |
 | **Ammunition** | Press rounds, make special rounds, bind Beyonder rounds |
 | **The Vortex** | (Demigod table only) the ritual that makes the Inevitable Gun |
@@ -62,8 +68,8 @@ Notes come in three tiers. Every qualifying chest or vault holds Notes of its ti
 | Beyonder creatures (15% per kill) | **Notes II**, or **Notes III** from Sequence 4 and stronger |
 | Bounties and the weekly challenge | see [Bounties, Mastery & Rewards](/firearms/progression/) |
 
-On top of the Notes, a chest has a **2.5%** chance of a whole gun blueprint and **2.5%** of an attachment blueprint
-(trial vaults 3% each, ominous vaults twice that). Beyonder creatures sometimes carry an attachment blueprint too.
+On top of the Notes, a chest has a **2.5%** chance of a whole gun blueprint (trial vaults 3%, ominous vaults twice
+that).
 
 `/mwblueprints` shows the Notes you carry and what they draft.
 
@@ -74,23 +80,25 @@ On the **Draft** page, click a blueprint to draft it. It costs Notes of its gun'
 | | Tier I | Tier II | Tier III |
 |---|--------|---------|----------|
 | **Gun blueprint** | 12 Notes I | 20 Notes II | 30 Notes III |
-| **Attachment blueprint** | 4 Notes I | 6 Notes II | 10 Notes III |
+
+Attachments don't need a blueprint any more: they are crafted from materials (see
+[Upgrades & Upkeep](/firearms/upgrades/)).
 
 A **higher-tier Note pays for a lower tier**, and the lowest ones you can use are spent first.
 
 | Tier | Guns |
 |------|------|
 | **I** | Klein's Repeater, Deathknell, Mystical Shotgun |
-| **II** | Steam-Pressured Rifle, Le Mat Carbine, Steam Chatterbox |
-| **III** | Winter is Coming, Cannon Gun (and the Inevitable Gun's attachments) |
+| **II** | Steam-Pressured Rifle, Le Mat Carbine, Steam Chatterbox, Mondragón Marksman |
+| **III** | Winter is Coming, Cannon Gun |
 
-**Salvage.** Lay a blueprint you don't need in the salvage tray: it gives back half its draft cost in Notes. Spare
+**Salvage.** Lay a blueprint you don't need in the salvage tray: it gives back half its draft cost in Notes (old
+attachment blueprints still salvage too: 2 / 3 / 5 Notes of their tier). Spare
 weapon parts go there too and give back half of the materials they took to forge. A window asks you to confirm
 first, with a slider for how many.
 
 <Aside>
-A blueprint is used up by what it makes: a gun blueprint when the gun is assembled, an attachment blueprint when
-the attachment is fitted. Forging parts doesn't use it, so you can forge spares.
+A gun blueprint is used up when the gun is assembled. Forging parts doesn't use it, so you can forge spares.
 </Aside>
 
 ### Gunsmith materials
@@ -107,7 +115,8 @@ Craft these on an ordinary crafting table:
 | **Aether Filament** | 6 Copper Ingots, 2 Glowstone Dust, 1 Phantom Membrane | 2 |
 | **Resonant Core** | 1 Echo Shard, 2 Volatile Essence, 1 Diamond, 1 Aether Filament | 1 |
 | **Cleaning Kit** | 1 White Wool, 1 Gunsmith Oil, 1 Stick | 2 |
-| **Suppressor** | 2 Tempered Steel, 2 White Wool, 1 Coiled Spring | 1 |
+
+The Suppressor is no longer an item: it's a muzzle attachment, crafted at the Workshop.
 
 **Volatile Essence** can't be crafted. It drops from fights:
 
@@ -147,16 +156,58 @@ On the **Blueprints** page, with the gun's blueprint in your inventory, forge it
 | Steam-Pressured Rifle | 5 |
 | Le Mat Carbine | 5 |
 | Steam Chatterbox | 4 |
+| Mondragón Marksman | 4 |
 | Winter is Coming | 3 |
 | Cannon Gun | 3 |
 
 ### Assembling the gun
 
-On the **Assembly** page, with all of a gun's parts and its blueprint in your inventory, build the gun. Winter is Coming
-and the Cannon Gun also take a **Heavy Core**, and they can only be assembled at a **Demigod table**.
+On the **Assembly** page, lay a gun's parts in the frame (the gun takes shape as they fit together) and carry its
+blueprint, then click to assemble it. Winter is Coming and the Cannon Gun also take a **Heavy Core**, and they can
+only be assembled at a **Demigod table**.
+
+**Pathway resonance.** Lay a Beyonder **main ingredient** in the frame with the parts and the gun **resonates** with
+that ingredient's pathway for good (the ingredient is used up). Every few hits (every 3rd to 10th, depending on the
+gun; the gun's lore says) a resonant gun's shot carries a small extra effect of its pathway: never more damage, but
+something that changes the fight, such as a slow, a short blindness, setting the target alight, a burst of speed,
+healing back part of the hit or a round put back in the magazine. Slows and blindness on the same target weaken if
+they come again and again.
 
 The Inevitable Gun is never assembled: it's what a Cannon Gun becomes in the Vortex ritual. See
 [Inevitable Gun](/firearms/inevitable-gun/).
+
+### Handwork
+
+Forging a part, assembling a gun and crafting an attachment are short games at the bench. The materials are taken
+when you start, and how well you do decides the item's **workmanship**: **Standard**, **Fine** or **Masterwork**. It
+shows in the lore and on the gun card, and is **for looks only**: stats never change with it.
+
+| Job | Stages |
+|-----|--------|
+| **Forging a part** | **File to fit** - click to file strokes, the marker sets how hard; bring the gap into the green without going past zero, in as few strokes as you can |
+| **Crafting an attachment** | **Thread it on** - click when the thread on the dial stands upright; a miss cross-threads |
+| **Assembling a gun** | **File to fit**, then **Cycle the action** (click on every beat, leave the rests alone; it speeds up), then **Zero the sights** (aim at the drifting bullseye and fire three test shots) |
+
+A gun's workmanship also counts the workmanship of the parts it was built from.
+
+**Sneak to step away**: your progress is kept, and getting hurt, logging out or a restart keep it too. Right-click
+any Weaponsmith Table to carry on from the stage you were at.
+
+### Paragon gunsmiths
+
+Beyonders of the **Paragon** pathway are the true craftsmen:
+
+- **Craftsman's eye** - their timing windows are 30% wider and their file is steadier.
+- **Masterwork** - only a Paragon can make Masterwork. Anyone else's Masterwork-level work comes out Fine.
+- **Paragon-forged** - a gun a Paragon assembles hits **+4%** harder and reloads **6%** faster, for whoever uses it. A
+  Paragon can make only so many a day: **1** (Sequence 9-8), **2** (7-6), **3** (5-4) or **4** (3 and stronger). Past
+  that their guns are made as usual; the allowance comes back the next day. The gun card shows who forged it.
+- **Runes** - a Paragon of **Sequence 6 or stronger** making a Paragon-forged gun first picks a rune, then engraves it
+  after the last stage: watch the runes light up in order, then click them back. The more you recall, the stronger the
+  rune (half strength at worst). At full strength: **Swiftness** reloads 12% faster, **Steadiness** has 20% less kick and
+  10% less spread, **Endurance** fouls half as fast.
+
+Other players have a reason to commission a Paragon friend: a Paragon-forged gun is a small, real edge.
 
 <Aside type="tip">
 Every gun remembers who forged it and when. `/mwinspect` opens the card of the gun in your hand: its history and how

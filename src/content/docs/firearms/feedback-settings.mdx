@@ -1,6 +1,6 @@
 ---
 title: "Feedback & Settings"
-description: "Combat feedback without the HUD mod: damage numbers, hit markers, the ammo dial, tracers and decals, aiming, inspecting, /mwsettings and what others see of your guns"
+description: "Combat feedback without the HUD mod: damage numbers, hit markers, the gun crosshair, the ammo dial, tracers and decals, aiming, inspecting and refitting, /mwsettings and what others see of your guns"
 sidebar:
     label: 🎛️ Feedback & Settings
     order: 7
@@ -16,6 +16,8 @@ feedback itself, and every part of it can be turned off for yourself with `/mwse
 - **Damage numbers** - each hit floats up from the target. Quick hits on the same target (the Steam Chatterbox, Klein's
   Repeater, shotgun pellets) add up into one number.
 - **Hit markers** - a mark on your crosshair for a hit, a headshot and a kill.
+- **Gun crosshair** - four ticks around your crosshair while you shoot from the hip. They open with your real spread
+  (moving, jumping, the kick of your last shot) and hide while you aim down the sights.
 - **Reload ring** - a ring around the crosshair that fills while the gun reloads.
 - **Ammo dial** - a brass plate at the top of the screen while you hold a gun: its name, its rounds, and a track that
   fills with the magazine. The action bar still shows your ammo too.
@@ -23,20 +25,30 @@ feedback itself, and every part of it can be turned off for yourself with `/mwse
 - **Bullet holes and blood** - holes on the blocks you hit (8 seconds) and blood marks on the mobs you hit (3 seconds).
 - **Mythic ascension** - when a mythic skin reaches its next stage, a flash at the edges of your screen and cracks
   closing in, in the skin's colour (see [Bounties, Mastery & Rewards](/firearms/progression/)).
+- **Screen effects** - the Inevitable Gun's big moments and the Vortex ritual show on your screen.
 
-Numbers, markers, the ring and the dial are shown only to you.
+Numbers, markers, the crosshair, the ring and the dial are shown only to you.
+
+**Combat panel.** On Mysterria the gun's name, its ammo and messages such as "reloading" (and the Steam Chatterbox's
+pressure or the Mondragón's Cadence) appear in a combat panel on your screen instead of the action bar; the ammo dial
+steps aside while the panel is up. Bedrock players keep the action bar.
+
+**Item cards.** Guns, rounds, parts, materials and blueprints show a framed card when you hover over them, with their
+stats and notes in ruled sections.
 
 ### Aiming and inspecting
 
-**Sneak** to aim down the sights of any gun (the Steam-Pressured Rifle looks through its scope instead).
+**Sneak** to aim: down the sights, or through the gun's optic if it has one (the Steam-Pressured Rifle's long scope, or
+a red dot or scope you fitted; see [Upgrades & Upkeep](/firearms/upgrades/)).
 
-**Inspect** your gun to turn it over in your hands. The first time you hold a gun, the action bar tells you its key:
+**Inspect** your gun to turn it over in your hands, and **refit** it to swap its attachments. The first time you hold a
+gun, the action bar tells you its keys:
 
-| Gun | Inspect |
-|-----|---------|
-| Most guns | Swap hands (F) |
-| Le Mat Carbine, Winter is Coming (F switches mode) | Sneak + F |
-| Inevitable Gun (sneak + F is the Plague Cloud) | Sneak + F twice |
+| Gun | Inspect | Refit |
+|-----|---------|-------|
+| Most guns | Swap hands (F) | Sneak + F, or sneak + drop (Q) |
+| Le Mat Carbine, Winter is Coming (F switches mode), Deathknell (F tosses a coin) | Sneak + F | Sneak + Q |
+| Inevitable Gun (sneak + F is the Plague Cloud) | Sneak + F twice | Sneak + Q |
 
 ### Your settings
 
@@ -51,7 +63,11 @@ Numbers, markers, the ring and the dial are shown only to you.
 | Lit bullet tracers | the old dust trail instead of the beam |
 | Bullet holes and blood | no decals |
 | Mythic ascension flash and cracks | no screen effect |
+| Screen effects (the Inevitable Gun, the Vortex ritual) | no screen effects |
+| Gun crosshair (shows the spread) | the vanilla crosshair only |
 | Aim down the sights while sneaking | sneaking doesn't raise the sights |
+
+Set **Your FOV** there too, to the field of view you play at, so the gun crosshair opens the right amount.
 
 Everything starts **on**. Tick what you want and press **Save**.
 
@@ -79,4 +95,4 @@ Things you can't undo ask first, in a Yes / Cancel window:
 
 | On the hips | Across the back |
 |-------------|-----------------|
-| Klein's Repeater, Deathknell, Winter is Coming, Cannon Gun, Inevitable Gun | Steam-Pressured Rifle, Le Mat Carbine, Mystical Shotgun, Steam Chatterbox |
+| Klein's Repeater, Deathknell, Winter is Coming, Cannon Gun, Inevitable Gun | Steam-Pressured Rifle, Le Mat Carbine, Mystical Shotgun, Steam Chatterbox, Mondragón Marksman |

@@ -1,6 +1,6 @@
 ---
 title: "Upgrades & Upkeep"
-description: "Attachments, the Kill Tally, Beyonder grades, cleaning, suppressors and engraving"
+description: "Attachments and refitting, the Kill Tally, Beyonder grades, cleaning and engraving"
 sidebar:
     label: ⚙️ Upgrades & Upkeep
     order: 4
@@ -10,56 +10,130 @@ import { Aside } from '@astrojs/starlight/components';
 
 ### Attachments
 
-Every gun has **three attachments of its own**, each with **three levels**. Fit them on the Weaponsmith Table's
-**Workshop** page: put the gun in, click an attachment.
+Every gun has a few **slots** (muzzle, barrel, action, feed, stock, optic and others), and each slot holds one part at
+a time. With nothing fitted a slot is **Standard**: the gun as it was built.
 
-- **Fitting** an attachment uses up its **attachment blueprint** (draft one from Notes, see
-  [Getting a Gun](/firearms/crafting/)). Raising it to the next level needs no blueprint.
-- A new level replaces the old one. Materials come from your inventory:
+Parts are **sidegrades**: each one is better at something and worse at something else, so none is simply the best.
+Build the gun the way you like to play it.
 
-| | Level 1 | Level 2 | Level 3 |
-|---|---------|---------|---------|
-| Tempered Steel | 6 | 10 | 16 |
-| Precision Gear | 8 | 14 | 20 |
-| Coiled Spring | 4 | 6 | 8 |
-| Gunsmith Oil | 2 | 4 | 6 |
-| Brass | 12 | 20 | 32 |
-| Aether Filament | - | 4 | 8 |
-| Volatile Essence | - | 4 | 8 |
-| Resonant Core | - | - | 2 |
-| Netherite Ingot | - | - | 2 |
+**Crafting a part** happens on the Weaponsmith Table's **Workshop** page: lay the gun in, pick a slot, then a part. You
+thread it on by hand (see [Getting a Gun](/firearms/crafting/#handwork)). No blueprint is needed. Crafting a part
+**unlocks it on that gun** for good and fits it.
 
-**What they do** (level 1 / 2 / 3):
+**Every part costs:** 8 Tempered Steel, 10 Precision Gears, 5 Coiled Springs, 3 Gunsmith Oil, 2 Aether Filament, 2
+Volatile Essence, 16 Brass. The **Suppressor** costs 6 Tempered Steel, 4 Coiled Springs, 2 Gunsmith Oil, 10 Brass and 8
+White Wool instead.
 
-| Gun | Attachment | Effect |
-|-----|------------|--------|
-| Klein's Repeater | Lever Linkage | fires 7 / 13 / 20% faster |
-| | Tube Magazine | +1 / 2 / 3 rounds; reload 5 / 8 / 10% slower |
-| | Rune-Etched Barrel | +4 / 8 / 12% damage, +5 / 10 / 15% range |
-| Deathknell | Tolling Hammer | +5 / 10 / 15% damage; fires 3 / 5 / 7% slower |
-| | Fluted Cylinder | reloads 10 / 20 / 30% faster |
-| | Funeral Sights | spread −15 / 28 / 40%, range +8 / 15 / 22% |
-| Mystical Shotgun | Full Choke | spread −15 / 28 / 40%, range +5 / 10 / 15% |
-| | Extended Tube | +1 / 2 / 3 shells; reload 3 / 5 / 8% slower |
-| | Rune-Sprung Pump | fires 8 / 15 / 22% faster |
-| Steam-Pressured Rifle | Pressure Accelerator | +4 / 8 / 12% damage, fires 5 / 10 / 15% faster |
-| | Precision Bore | range +10 / 20 / 30%, spread −15 / 30 / 45% |
-| | Stripper Clip Guide | reloads 10 / 20 / 30% faster |
-| Le Mat Carbine | Rifled Choke | range +8 / 15 / 22%, spread −15 / 28 / 40% |
-| | Twin-Bore Linkage | reloads 10 / 18 / 25% faster |
-| | Grapeshot Cylinder | +5 / 10 / 15% damage; fires 3 / 5 / 8% slower |
-| Steam Chatterbox | Pressure Regulator | each shot builds 8 / 15 / 22% less pressure, and the gun climbs that much less |
-| | Extended Drum | +5 / 10 / 15 rounds; reload 5 / 10 / 15% slower |
-| | Cooling Jacket | spread −12 / 22 / 32%, range +5 / 10 / 15% |
-| Winter is Coming | Frost Coil | +4 / 8 / 12% damage |
-| | Rime Sights | spread −15 / 28 / 40%, fires 4 / 8 / 12% faster |
-| | Glacial Speed Cylinder | reloads 10 / 18 / 25% faster (+1 round at level 3) |
-| Cannon Gun | Recoil Dampener | recoil −25 / 45 / 65%, fires 3 / 6 / 10% faster |
-| | Ballast Chamber | +5 / 10 / 15% damage, +15 / 30 / 45% knockback; reload 5 / 8 / 10% slower |
-| | Long Bore Extension | range +15 / 30 / 45%, spread −10 / 20 / 30%; fires a little slower |
-| Inevitable Gun | Vortex Rifling | range +10 / 20 / 30%, spread −15 / 28 / 40% |
-| | Ossuary Chamber | +5 / 10 / 15% damage; recoil +10 / 15 / 20% |
-| | Hungering Breech | reloads 10 / 20 / 30% faster, fires 3 / 6 / 9% faster; recoil +5 / 10 / 15% |
+### Refitting
+
+Once a part is unlocked on a gun, swapping between the gun's unlocked parts is **free**, anywhere, in the **Refit**
+screen. Open it with:
+
+- **Sneak + drop (Q)** with the gun in your hand (on guns where F inspects, **sneak + F** works too)
+- `/mwrefit`
+- the **Refit** button on the gun card, or a socket on the [Field Tablet](/firearms/field-tablet/)
+
+Pick a part to compare its stats with what is fitted, then **Fit**. Parts you haven't crafted yet show as locked.
+Taking a part off (back to Standard) keeps it unlocked.
+
+<Aside type="caution">
+No refitting in a fight: the screen won't open for **5 seconds** after you fire, get hurt or start a reload, and
+taking damage while it's open stops the refit. Finish reloading first.
+</Aside>
+
+### What the parts do
+
+The numbers are changes to the gun's own. **Fire rate** + means faster shooting; **reload** − means a quicker reload;
+**spread** is how far shots stray while you move or jump; **kick** is how much a quick follow-up shot strays (see the
+[Overview](/firearms/)); **noise** is how far the shot is heard.
+
+**Muzzles** (every gun but the Cannon Gun and the Inevitable Gun; the Mystical Shotgun takes only the Suppressor):
+
+| Part | Better | Worse |
+|------|--------|-------|
+| **Suppressor** | heard at a quarter of the distance, much quieter, doesn't set off sculk | range −10%, fouls 50% faster |
+| **Compensator** | kick −30%, spread −10% | heard 50% farther, damage −5% |
+
+**Optics** decide how the gun **aims** when you sneak. A red dot or a scope zooms in and slows your walk as it does;
+iron sights don't zoom at all. By day, under the open sky, a **scope catches the sun**: whoever it points at may see a
+glint. Only one zooming optic can be fitted at a time.
+
+| Part | Aims with | Better | Worse | Fits |
+|------|-----------|--------|-------|------|
+| **Reflex Sight** | a red dot, a light zoom; you can still walk | spread −10% | range −10% | Steam Rifle, Le Mat, Chatterbox, Deathknell, Winter, Mondragón |
+| **Marksman Scope** | a reticle, a middle zoom; a slower walk | range +10% | fire rate −4% | Steam Rifle, Le Mat, Chatterbox, Deathknell, Winter, Mondragón |
+| **Long Scope** | a full lens, a big zoom; a crawl | range +25%, spread −15% | fire rate −9% | Le Mat, Chatterbox, Deathknell, Winter, Mondragón |
+| **Iron Sights** | plain sights, no zoom, full speed | fire rate +5% | range −15% | Steam Rifle (its long scope is built in) |
+
+**Each gun's own parts:**
+
+| Gun | Slot | Part | Better | Worse |
+|-----|------|------|--------|-------|
+| **Klein's Repeater** | Barrel | Rune-Etched Barrel | damage +10%, range +10% | fire rate −8% |
+| | Barrel | Snub Barrel | spread −25%, fire rate +5% | range −25% |
+| | Action | Rapid Lever Linkage | fire rate +20% | kick +25% |
+| | Action | Heavy Hammer | damage +12% | fire rate −10% |
+| | Feed | Extended Tube Magazine | +3 rounds | reload +15% |
+| | Feed | Light Fluted Cylinder | reload −25% | −1 round |
+| **Deathknell** | Action | Tolling Hammer | damage +15% | fire rate −10% |
+| | Action | Hair Trigger | fire rate +15% | spread +20% |
+| | Feed | Fluted Cylinder | reload −30% | damage −5% |
+| | Feed | Seventh Chamber | +1 round | reload +15% |
+| | Iron Sights | Funeral Sights | spread −35%, range +15% | fire rate −5% |
+| | Iron Sights | Point-Shooter Bead | kick −20% | range −10% |
+| **Mystical Shotgun** | Muzzle | Full Choke | cone −35%, range +15% | damage −5% |
+| | Muzzle | Spreader Choke | damage +8% | cone +30%, range −20% |
+| | Action | Rune-Sprung Pump | fire rate +25% | kick +20% |
+| | Action | Heavy Slide | kick −25% | fire rate −10% |
+| | Feed | Extended Magazine Tube | +3 shells | reload +10% |
+| | Feed | Widened Loading Port | reload −25% | −1 shell |
+| | Stock | Padded Stock | kick −30% | reload +10% |
+| | Stock | Bandolier Stock | reload −15% | kick +15% |
+| **Steam-Pressured Rifle** | Muzzle | Precision Crown | range +20%, spread −30% | fire rate −8% |
+| | Barrel | Long Barrel | range +25%, damage +8% | spread +15%, reload +10% |
+| | Barrel | Carbine Barrel | fire rate +10%, spread −20% | range −25%, damage −8% |
+| | Boiler | Steam Pressure Accelerator | damage +12%, fire rate +8% | kick +30%, fouls 30% faster |
+| | Boiler | Pressure Governor | kick −30%, spread −15% | damage −6% |
+| | Feed | Stripper-Clip Guide | reload −25% | −1 round |
+| | Feed | Extended Box Magazine | +2 rounds | reload +15% |
+| **Le Mat Carbine** | Muzzle | Rifled Choke | range +20%, spread −30% | fire rate −5% |
+| | Feed | Twin-Bore Linkage | reload −25% | kick +15% |
+| | Feed | Grapeshot Cylinder | damage +15% | fire rate −8% |
+| | Stock | Padded Stock | kick −30% | reload +10% |
+| | Stock | Skeleton Stock | spread −20% | kick +20% |
+| **Steam Chatterbox** | Feed | Extended Drum | +15 rounds | reload +15% |
+| | Feed | Quick-Change Drum | reload −30% | −10 rounds |
+| | Boiler | Pressure Regulator | 22% less pressure per shot and less climb | damage −5% |
+| | Boiler | Overpressure Valve | damage +10% | 25% more pressure per shot and more climb |
+| | Barrel | Cooling Jacket | spread −30%, range +15% | reload +10% |
+| | Barrel | Ventilated Barrel | fouls 40% slower | spread +15% |
+| **Mondragón Marksman** | Action | Quick Escapement | fire rate +18%, and a quicker beat | spread +20% |
+| | Action | Heavy Escapement | damage +10% | fire rate −13%, and a slower beat |
+| | Feed | Charger Guide | reload −25% | −2 rounds |
+| | Feed | Long Box Magazine | +5 rounds | reload +15% |
+| | Stock | Padded Stock | kick −30% | reload +10% |
+| | Stock | Skeleton Stock | spread −20% | kick +20% |
+| **Winter is Coming** | Coil | Frost Coil | damage +12% | reload +10% |
+| | Coil | Rime Coil | fire rate +10% | damage −6% |
+| | Feed | Glacial Speed Cylinder | reload −25% | damage −5% |
+| | Feed | Deep-Freeze Cylinder | +1 round | fire rate −8% |
+| | Iron Sights | Rime Sights | spread −30% | range −10% |
+| **Cannon Gun** | Bore | Long-Bore Extension | range +45%, spread −30% | fire rate −8% |
+| | Bore | Flared Bore | knockback +30% | range −20%, spread +20% |
+| | Ballast | Brass Ballast Chamber | damage +15%, knockback +40% | reload +12% |
+| | Ballast | Light Frame | fire rate +12%, reload −15% | damage −10% |
+| | Brace | Hydraulic Recoil Dampener | recoil −50% | knockback −20% |
+| | Brace | Spiked Brace | knockback +25% | recoil +25% |
+| **Inevitable Gun** | Rifling | Vortex Rifling | range +25%, spread −30% | damage −5% |
+| | Rifling | Grave Rifling | damage +8% | range −15% |
+| | Chamber | Ossuary Chamber | damage +15% | recoil +20% |
+| | Chamber | Hollow Chamber | recoil −30% | damage −8% |
+| | Breech | Hungering Breech | reload −30%, fire rate +8% | recoil +15% |
+| | Breech | Sealed Breech | kick −30%, recoil −15% | reload +15% |
+
+On the Cannon Gun and the Inevitable Gun, **recoil** is how hard the shot shoves a weak shooter back and how likely it
+hurts their wrist; **knockback** is how far the target is thrown. On the Steam Chatterbox a Compensator also tames its
+recoil pattern.
 
 ### Kill Tally
 
@@ -80,7 +154,7 @@ grade does in numbers.
 ### Upkeep: fouling and cleaning
 
 Every shot fouls the gun a little (about 0.35% a shot; the Shotgun, Cannon Gun and Inevitable Gun more, the Steam Chatterbox only 0.05%, special rounds
-×1.5). Rain, water and sand speed it up.
+×1.5). Rain, water and sand speed it up, and so do some attachments (a Suppressor most of all).
 
 | Fouling | What happens |
 |---------|--------------|
@@ -92,12 +166,6 @@ Every shot fouls the gun a little (about 0.35% a shot; the Shotgun, Cannon Gun a
 [Getting a Gun](/firearms/crafting/).
 
 **Dying** fouls the guns you carry by 15% and marks them **battered** until cleaned.
-
-### Suppressor
-
-Click a Suppressor onto a gun in your inventory to fit it. A suppressed gun is heard at a quarter of the distance and
-much quieter, but it fouls 50% faster. A suppressor lasts **150 shots**. It doesn't fit the Cannon Gun or the
-Inevitable Gun.
 
 ### Engraving
 
