@@ -1,0 +1,235 @@
+---
+title: "Getting a Sword"
+description: "The Bladesmith's Table, Bladesmith's Notes and Void Notes, Blueprints, parts, assembly, grades, Paragon smithing, salvage and relics"
+sidebar:
+    label: 🔨 Getting a Sword
+    order: 3
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+### The path to a sword
+
+1. **Bladesmith's Notes** from chests, trial vaults and Beyonder creatures.
+2. **A Blueprint** - drafted from Notes at the Bladesmith's Table.
+3. **The parts** - the Blade, the Guard and the Grip, each forged from materials and one Beyonder ingredient, with the
+   Blueprint in your inventory.
+4. **The weapon** - assembled from the Blueprint and its three parts. This uses up the Blueprint.
+5. **Grades** - raise it one sequence at a time with Beyonder ingredients.
+
+Crafting never fails and never destroys anything. Costs are shown before you confirm.
+
+### The Bladesmith's Table
+
+**Recipe** (crafting table, unlocked in everyone's recipe book):
+
+| | | |
+|---|---|---|
+| | Bricks | |
+| Blast Furnace | Leather | Anvil |
+| Smooth Stone | Smooth Stone | Smooth Stone |
+
+The table is a forge corner **two blocks wide**: the anvil goes where you place it, the hearth on your **left**, so leave
+room there. It can't be pushed or blown up. To pick it up in survival, hit it five times in a row; it drops the table
+item. Only one player can forge at a table at a time.
+
+Right-click the table to open it:
+
+| Part of the menu | What it does |
+|------------------|--------------|
+| **Weapon cards** | Each weapon's page: its Blueprint, Blade, Guard, Grip and Assemble cards |
+| **Grade** (bottom left) | Raise the weapon in your main hand one grade |
+| **Salvage** (bottom right) | Break down the weapon or part in your main hand |
+
+**Sneak + right-click** the table holding a weapon to have it appraised (Paragons only, see below).
+
+**Demigod table.** Right-click a table holding a Beyonder potion of **Sequence 4 or stronger** to raise it to a Demigod
+table. The table drinks the potion and its coals burn violet from then on. A Demigod table serves everyone who uses it.
+It is needed for:
+
+- grades **3 to 0**;
+- the **Starless Katana** and the **Galebound Tachi**: they are listed, drafted, forged and assembled only there;
+- deciphering Torn Codex Pages and relic rituals.
+
+### Bladesmith's Notes
+
+Notes come in three tiers. A chest holds them the first time it's opened:
+
+| Where | Notes |
+|-------|-------|
+| Village chests (houses too), ruined portals, igloos, underwater ruins, shipwrecks, pillager outposts, desert and jungle temples, mineshaft chest minecarts | **1 Notes I** |
+| Strongholds, woodland mansions, buried treasure, dungeons | **1 Notes II** |
+| Ancient cities, End Cities, bastions, Nether fortresses | **1 Notes III** |
+| Trial vaults | **1 Notes II** |
+| Ominous trial vaults | **1 Notes III** |
+| Beyonder creatures you kill (15%) | **1 Notes II**, or **Notes III** from Sequence 4 and stronger |
+
+A Beyonder creature is **certain** to drop Notes on your 10th kill without any, so you never go more than 9 kills dry.
+Creatures from spawners drop none. Brushing suspicious sand or gravel gives no Notes.
+
+### Void Notes
+
+The **Starless Katana** is drafted from **Void Notes**, not ordinary Notes. They come **only from End City treasure
+chests**, for the player who opens the chest:
+
+- **35%** a chest, and **certain** after 3 chests in a row without one, so you never open more than 4 without them.
+- Your dry run is saved on you: relogging doesn't reset or reroll it.
+- **5 Void Notes** draft its Blueprint, at a Demigod table.
+
+Expect about 12 End City chests for the five, 20 at the very worst.
+
+### Drafting a Blueprint
+
+Open a weapon's page and click its **Blueprint** card. It costs Notes of the weapon's tier:
+
+| Tier | Notes | Weapons |
+|------|-------|---------|
+| **I** | 8 Notes I | Knight's Longsword, Twin Fangs |
+| **II** | 14 Notes II | Moonlit Nodachi, Jade Naginata, Nightwhisper Daggers |
+| **III** | 20 Notes III | Cathedral Greatsword, Galebound Tachi (Demigod table) |
+| **Void** | 5 Void Notes | Starless Katana (Demigod table) |
+
+A **higher-tier Note pays for a lower tier**, and the lowest ones you can use are spent first.
+
+A Blueprint is single-use: assembling the weapon uses it up. Forging parts doesn't, so you can forge spares.
+
+### Forging the parts
+
+With the Blueprint in your inventory, click a part's card on the weapon's page:
+
+- **Left-click**: forge it by hand at the anvil, playing the [forging minigames](/swords/forging/).
+- **Right-click**: **work steadily**. No games, a Standard result. Nobody needs good timing or low ping to get a weapon.
+
+Every part takes its materials and **one Beyonder ingredient**:
+
+| Part | Ingredient |
+|------|------------|
+| **Blade** | 1 main ingredient of Sequence 9 or 8. Its pathway sets the weapon's **resonance** |
+| **Guard** | 1 supplementary ingredient of Sequence 9 to 7 |
+| **Grip** | 1 supplementary ingredient of Sequence 9 to 7 |
+
+If you carry several fitting ingredients, a menu lets you choose. A Blade **resonates** with its ingredient's pathway
+only if **you walk that pathway** (a Paragon can forge any pathway's resonance). Otherwise it comes out unresonant. What
+resonance does: [Resonance riders](/swords/combat/#resonance-riders).
+
+**Materials** per part:
+
+| Weapon | Blade | Guard | Grip |
+|--------|-------|-------|------|
+| Knight's Longsword | 12 Iron Ingots, 8 Coal | 3 Iron Ingots, 2 Gold Ingots | 3 Leather, 4 String |
+| Twin Fangs | 14 Iron Ingots, 8 Coal, 8 Redstone | 3 Iron Ingots, 2 Gold Ingots | 4 Leather, 4 String |
+| Moonlit Nodachi | 16 Iron Ingots, 2 Diamonds, 8 Nether Quartz | 4 Gold Ingots, 2 Iron Ingots | 3 Leather, 8 String |
+| Jade Naginata | 10 Iron Ingots, 2 Diamonds, 8 Lapis Lazuli | 4 Gold Ingots, 2 Iron Ingots | 4 Dark Oak Logs, 6 String, 2 Leather |
+| Nightwhisper Daggers | 12 Iron Ingots, 2 Diamonds, 8 Ink Sacs | 4 Iron Ingots, 2 Obsidian | 4 Leather, 6 String |
+| Cathedral Greatsword | 20 Iron Ingots, 4 Diamonds, 4 Blaze Rods | 6 Gold Ingots, 8 Amethyst Shards | 6 Leather, 6 String |
+| Galebound Tachi | 2 Netherite Ingots, 8 Breeze Rods, 4 Diamonds | 4 Gold Ingots, 16 Wind Charges | 4 Phantom Membranes, 6 String |
+| Starless Katana | 3 Netherite Ingots, 6 Echo Shards, 16 Chorus Fruit | 1 Netherite Ingot, 4 Eyes of Ender | 2 Shulker Shells, 4 String |
+
+The Twin Fangs and the Nightwhisper Daggers are one item each, so one set of parts makes the pair.
+
+Parts are ordinary items: **you can trade them**. A Paragon can forge your Blade from your ingredient and hand it back.
+
+<Aside>
+Nothing is lost at the anvil. The materials are taken and the job saved on you before the first game. Sneaking away,
+taking damage, logging out or a restart only replays the game in progress: right-click **any** Bladesmith's Table to
+carry on.
+</Aside>
+
+### Assembly
+
+With the Blueprint and the weapon's Blade, Guard and Grip in your inventory, click **Assemble** on its page. Left-click
+to assemble at the anvil (seat the guard, seat the grip, peen the pommel), right-click to assemble steadily. You get an
+**ungraded** weapon.
+
+### Temper
+
+How well the parts were forged sets the weapon's **temper**: **Standard**, **Fine** or **Masterwork**. Temper is
+**cosmetic**: it's in the lore with your name as the maker's mark, and a Masterwork shines. Every temper hits the same.
+
+The score is 60% the Blade's forging, 15% the Guard's, 15% the Grip's and 10% the assembly. Anything worked steadily
+counts as 0. **Fine** from 60%, **Masterwork** from 85%, and Masterwork only from a **Paragon's** Blade. Anyone else's
+Masterwork-level forge comes out Fine, and the result says why.
+
+How the games work: [Forging Minigames](/swords/forging/).
+
+### Grades
+
+Click **Grade** with the weapon in your main hand. An ungraded weapon is first graded **9**, then one sequence stronger
+at a time, down to **0**. No skipping.
+
+- Each step takes **2 Beyonder ingredients** (main or supplementary, any pathway) **of the new grade's sequence**.
+- Grade **0** also takes a **characteristic** of Sequence 0.
+- Grades **3 to 0** need a **Demigod table**.
+
+Nothing is taken until you click the result. Why grades matter: [Attunement and grades](/swords/combat/#attunement-and-grades).
+
+### Salvage
+
+Hold a weapon or a part and click **Salvage**. You get back **half of its materials**, each rounded down. Its Beyonder
+ingredients, Notes, Blueprint, grades, rune and resonance are not recovered, and neither is its mastery. The screen lists
+what comes back and what is lost before you confirm. There is no undo.
+
+A weapon that was never forged at a table gives nothing back.
+
+### Paragon smithing
+
+**Paragon** is the forging pathway. Anyone can forge full-strength Standard and Fine blades, but a Paragon's hand adds:
+
+| Perk | From | What it does |
+|------|------|--------------|
+| **Craftsman's eye** | Any Paragon | 1.5× wider timing windows, a 25% wider heat band, a 15% slower hammer, and the perfect zone drawn on the blade |
+| **Masterwork** | Any Paragon | Only a Paragon's Blade can reach Masterwork temper |
+| **Paragon-forged** | Any Paragon | The weapon gets **+5% rating** and its art comes back **3 s sooner** (never below 60% of the art's cooldown), for whoever wields it |
+| **Appraisal** | Sequence 7 | Sneak + right-click a table holding a weapon: its forging scores are written into its lore |
+| **Inscriptions** | Sequence 6 | Inscribe a rune into a Blade you forge by hand (below) |
+| **Acting** | Any Paragon | Each Blade you forge **by hand** advances your potion: 0.5% Standard, 1.5% Fine, 3% Masterwork, up to a weekly cap |
+
+**Paragon-forged blades a day.** A Paragon can make only so many a day (server date):
+
+| Paragon | Paragon-forged blades a day |
+|---------|-----------------------------|
+| Sequence 9 to 8 | 1 |
+| Sequence 7 to 6 | 2 |
+| Sequence 5 to 4 | 3 |
+| Sequence 3 or stronger | 4 |
+
+Past that a Paragon still forges, but the Blade isn't Paragon-forged. It comes back the next day.
+
+**Inscriptions.** Before forging a Blade by hand, a Paragon of Sequence 6 or stronger may choose a rune:
+
+| Rune | At full strength |
+|------|------------------|
+| **Thrift** | The art costs 20% less Spirituality |
+| **Swiftness** | The art comes back 1 s sooner (same 60% floor as Paragon-forged) |
+| **Endurance** | The blade wears 50% slower |
+
+The rune adds a fourth game (see [Forging Minigames](/swords/forging/#inscribing-a-rune)). How well you recall the runes
+sets its strength, from **half to full**, so it never comes out empty. It doesn't affect the temper.
+
+**Smith's ledger.** A Paragon's blades forged by hand and their Masterworks are counted. `/swords ledger` shows it.
+Titles go into your maker's mark ("Forged by X, Master Bladesmith"):
+
+| Title | Blades forged by hand | Masterworks |
+|-------|-----------------------|-------------|
+| Journeyman Bladesmith | 10 | 0 |
+| Master Bladesmith | 25 | 3 |
+| Grandmaster Bladesmith | 60 | 15 |
+
+### Ritual-forged relics
+
+Every weapon has a **relic**: a unique version of itself, reforged in a ritual. A relic keeps its grade, rune, resonance
+and maker, takes a new look and a twist on its weapon art, and is announced to the whole server. Anyone who completes
+the ritual gets one.
+
+The rituals are secret, and finding them out is the hunt:
+
+- **Torn Codex Pages** are found in the deepest chests (ancient cities, End Cities, bastions and Nether fortresses) and,
+  rarely, on Beyonder creatures of Sequence 4 or stronger. Pages can be traded.
+- At a **Demigod table**, hold a page in your main hand and the weapon in your off-hand and right-click: the page reveals
+  one line of that weapon's ritual, written into your **Ritual Codex**.
+- Once you know every line, work out what they ask and try the ritual at a Demigod table with the weapon in hand. A
+  failed attempt costs nothing.
+
+<Aside type="caution">
+A relic, like every Mysterria weapon, **always drops when you die**.
+</Aside>

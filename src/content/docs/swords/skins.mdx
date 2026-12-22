@@ -1,0 +1,105 @@
+---
+title: "Skins & Challenges"
+description: "Weapon skins for every sword, their tiers, the challenges that unlock them, mythic ascension and the /swordskin menu"
+sidebar:
+    label: 🎨 Skins
+    order: 5
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+Skins are other looks for the blades. They are **purely cosmetic**: a skin never changes what a weapon does.
+
+### Choosing a skin
+
+Hold the weapon and type `/swordskin`. The menu shows every skin for it, its tier, what the tier adds, and whether you
+own it. Click one you own to put it on; **Its own look** takes it off.
+
+- A skin is **stored on the weapon**, so it travels with it: in your hand, in its scabbard and in your inventory.
+- Whoever holds a skinned weapon **must own that skin**, or the weapon goes back to its own look. Weapons drop on death,
+  so whoever picks yours up sees it plain unless they own the skin too.
+- Skins are unlocked **per player, per weapon type**: unlock it once and it works on every blade of that kind you hold.
+- A skin also wins over a relic's look.
+
+### Every skin
+
+| Weapon | Skin | Tier | How to get it |
+|--------|------|------|---------------|
+| Knight's Longsword | **Hearthguard** | Standard | 250 kills with the weapon |
+| | **Lantern Vigil** | Elite | Given by staff |
+| Twin Fangs | **Ossuary Pair** | Standard | 25 player kills with the weapon |
+| | **Serpent Pair** | Premium | Given by staff |
+| Moonlit Nodachi | **Mossbank** | Standard | 300 kills with the weapon |
+| | **Crimson Lotus** | Premium | Given by staff |
+| Jade Naginata | **Bamboo Grove** | Standard | 60 Beyonder kills with the weapon |
+| | **Thunder Crane** | Premium | Given by staff |
+| Cathedral Greatsword | **Ironclad** | Standard | 60 kills with a combo finisher |
+| | **Ashen Colossus** | Elite | Given by staff |
+| Nightwhisper Daggers | **Cutpurse** | Standard | 50 kills with the weapon's art |
+| | **Eclipse Fangs** | Premium | Given by staff |
+| Starless Katana | **Leviathan's Wake** | Mythic | Given by staff |
+| Galebound Tachi | **Stormcaller** | Elite | Given by staff |
+
+Skins given by staff are handed out for events and the like; they have no challenge.
+
+### Challenges
+
+The Standard skins unlock themselves once you finish their challenge. `/swordskin challenges` lists them with your
+progress, and you're told along the way and when one unlocks.
+
+| Challenge | What counts |
+|-----------|-------------|
+| **Kills** | Players, hostile mobs and Beyonder creatures |
+| **Player kills** | Players |
+| **Beyonder kills** | Beyonder players and Beyonder creatures |
+| **Finisher kills** | Kills where the killing blow was a combo finisher (step 3) |
+| **Art kills** | Kills where the killing blow was the weapon's art |
+
+- The kill goes to the weapon that hit the victim last, if that was within **5 seconds** of the death. A foe who bleeds
+  out or falls after your shove still counts.
+- Mobs from **monster spawners** (mob farms) never count. Trial spawners do.
+- Killing the **same player** counts once every **10 minutes**, so friends can't trade kills for skins.
+
+### What each tier adds
+
+Each tier has everything of the tiers below it:
+
+| Tier | Adds |
+|------|------|
+| **Standard** | The look and its own slash colour |
+| **Premium** | Signature animations, its own kill sound, hits sparking in its colours; an azure tooltip card |
+| **Elite** | Light runs up the blade when you draw it; a mark where your kills fall, seen by everyone; an animated amethyst card |
+| **Mythic** | **Ascension** (below), the weapon's arts in its colours, a greater mark where foes fall; an animated gold card |
+
+**Signature animations** (Premium and up) are an idle pose the wielder slips into now and then while at ease out of
+combat, sometimes their own inspect, and a **flourish** after a killing blow (unless you strike again first). The skin
+menu lists which a skin has.
+
+| Skin | At ease | Kill flourish |
+|------|---------|---------------|
+| Lantern Vigil | Planted point-down, hands on the pommel, head bowed | A salute |
+| Serpent Pair | Each blade spun at the side in turn | Both spun at once |
+| Ashen Colossus | Shouldered, looking about | Driven into the ground |
+| Crimson Lotus | A lowered guard, point just off the ground | Blood shaken off the blade |
+| Thunder Crane | Stood upright like a sentry, leant on | Butt stamped, stood upright |
+| Eclipse Fangs | Flipped about the fingers | Both flipped |
+| Leviathan's Wake | Drawn up across the body like a rising wave | Swept up and crashed down |
+| Stormcaller | Shouldered | Blood shaken off the blade |
+
+### Mythic ascension
+
+A Mythic skin **ascends with a kill streak in one life** (players, hostile mobs and Beyonder creatures killed with that
+weapon):
+
+| Stage | Kills this life | What changes |
+|-------|-----------------|--------------|
+| **II** | 3 | The blade grows new parts; an aura around your weapon hand |
+| **III** | 7 | More parts; the aura around your whole body, and your ascension is announced to players nearby |
+
+Everyone sees it, and the weapon's lore shows its stage. **Dying** resets the streak of every weapon you carried, and so
+does changing the skin.
+
+<Aside>
+Leviathan's Wake, the Starless Katana's mythic skin: at stage II the deep's light floods the spine and pearls ring the
+guard; at stage III a halo of sea-water wraps the blade. Its kills leave a surge of sea-water spiralling up.
+</Aside>

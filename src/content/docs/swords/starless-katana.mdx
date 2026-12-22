@@ -1,0 +1,131 @@
+---
+title: "Starless Katana"
+description: "The Starless Katana: the most powerful blade, forged from Void Notes, that corrupts, tethers and severs its foes"
+sidebar:
+    label: 🌌 Starless Katana
+    order: 16
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+### Overview
+
+A blade cut from the night sky, and the most powerful weapon on Mysterria. Every hit stacks **void corruption** on its
+target. Build it up, then **sever** them: a fully corrupted, badly wounded foe dies outright, past every revive and every
+totem. Or throw **Event Horizon** to drag a whole group together and leave them open to your allies.
+
+It's also the hardest blade to make: its blueprint is drafted only from **Void Notes**, and every step of its forging
+needs a Demigod table.
+
+### Statistics
+
+| | |
+|---|---|
+| **Tier** | Void (the hardest to make) |
+| **Archetype** | Void Katana |
+| **Hands** | One (shield, totem or a second weapon allowed) |
+| **Swings** | 1.9 a second |
+| **Damage per swing** | 1.2× the Longsword |
+| **Reach** | 3.2 blocks, 3.4 on the spin |
+| **Weapon arts** | Severance and Event Horizon (F switches between them) |
+
+### Combo
+
+| Step | Move | Damage | Width | Reach |
+|------|------|--------|-------|-------|
+| 1 | Slash | 0.9× | 100° | 3.2 |
+| 2 | Slash | 0.9× | 100° | 3.2 |
+| 3 | Full spin | 1.2×, and 50% to up to 4 others | 360° | 3.4 |
+
+The spin turns all the way round, hitting your target and up to four more enemies around you for half the damage.
+
+### Void corruption
+
+- Every hit that lands adds **one corruption** to its target, including the spin's hits on bystanders. A target holds up
+  to **5**, and it all fades **8 seconds** after the last one. Stars circle the target, one per stack.
+- About three seconds of steady hits fill it.
+- A corrupted player sees the count on their action bar.
+- A target becomes **severable** at **5 corruption and 25% health or less**. It then wears a cracked violet halo, and you
+  hear a bell and see "✦ _name_ can be severed ✦". A severable player is warned to get away or heal.
+
+### Severance
+
+| | |
+|---|---|
+| **Wind-up** | 0.7 s |
+| **Target** | A severable enemy in a 60° cone, up to 6 blocks away |
+| **Effect** | The target dies, past every revive ability and Totem of Undying |
+| **If it escapes** | 16 damage instead |
+| **Cooldown** | 24 s |
+| **Cost** | 16 s of Spirituality regeneration |
+
+- Severance only starts on a target that can be severed right now, so it's never wasted. If nothing can be, it tells
+  you why (not enough corruption, too much health, too strong).
+- The victim is warned during the wind-up to break line of sight or heal. If they get out of reach or heal above 25%
+  before it lands, they take 16 damage instead.
+- Every use spends the target's corruption.
+- It can't sever bosses, the Warden or the Elder Guardian, anything with more than 300 health, or a Beyonder more than
+  one Sequence stronger than you.
+
+### Event Horizon
+
+| | |
+|---|---|
+| **Wind-up** | 0.5 s |
+| **Shape** | A beacon flies up to 24 blocks ahead and anchors on the first body or block it hits |
+| **Effect** | For 2 s it drags every enemy within 6 blocks towards it |
+| **Damage** | 10 to each enemy it catches, once |
+| **Exposed** | Each caught enemy takes 15% more damage from everyone for 6 s |
+| **Cooldown** | 20 s |
+| **Cost** | 14 s of Spirituality regeneration |
+
+Each enemy caught also gains one corruption. The pull gets weaker on enemies pulled again soon after.
+
+### Switching arts
+
+Press **F** to switch the katana's art between Severance and Event Horizon; sneak + right-click (or sneak + F) uses the
+one selected. Your choice is remembered. Each art keeps its own cooldown, and the 3 s pause between any two arts still
+applies.
+
+### How it plays
+
+**Strengths:** a one-handed blade that swings fast and hard, with the only true execution on Mysterria: Severance
+ignores revives and totems. Event Horizon sets up both your own kills and your team's.
+
+**Weaknesses:** Severance needs a full stack of corruption on a badly wounded target, and its warnings give the victim
+a chance to run or heal. And the blade takes weeks to make.
+
+### Getting it
+
+1. **Collect 5 Void Notes.** They come only from **End City** treasure chests, for the player who opens the chest. Bad
+   luck doesn't last: a run of empty chests guarantees a Note soon after. Expect three or four End Cities.
+2. **Find a Demigod table.** The Starless Katana is listed, forged and assembled only at a Bladesmith's Table raised to
+   a Demigod table. One raised table serves everyone.
+3. **Draft and forge.** 5 Void Notes draft its blueprint, then forge its parts:
+
+| Part | Materials | Beyonder ingredient |
+|------|-----------|---------------------|
+| **Blade** | 3 Netherite Ingots, 6 Echo Shards, 16 Chorus Fruit | 1 main ingredient, Sequence 9-8 |
+| **Guard** | 1 Netherite Ingot, 4 Eyes of Ender | 1 supplementary ingredient, Sequence 9-7 |
+| **Grip** | 2 Shulker Shells, 4 String | 1 supplementary ingredient, Sequence 9-7 |
+
+Assemble the three parts with the blueprint at the Demigod table. See [Crafting](/swords/crafting/).
+
+### Resonance and runes
+
+The Blade's main ingredient can give its arts a **resonance**, and a Paragon can inscribe a **rune** into a blade they
+forge. See [Crafting](/swords/crafting/).
+
+### Relic
+
+The Starless Katana has a ritual-forged relic form. Its ritual is a riddle for you to solve: the hunt starts with Torn
+Codex Pages, deciphered at a Demigod table.
+
+### Skins
+
+**Leviathan's Wake**, a mythic skin that ascends as you keep killing. See [Skins](/swords/skins/).
+
+<Aside type="tip">
+Open with Event Horizon on a group, then switch back with F: the pull gives every enemy a stack and makes them take
+more damage, and the spin's hits stack corruption on everyone around you. Watch for the bell.
+</Aside>

@@ -166,6 +166,19 @@ export default defineConfig({
                     autogenerate: {directory: 'firearms'},
                 },
                 {
+                    label: 'Swords',
+                    translations: {
+                        uk: 'Мечі',
+                        ro: 'Săbii',
+                        de: 'Schwerter',
+                        es: 'Espadas',
+                        fr: 'Épées',
+                        'zh-TW': '刀劍',
+                        'zh-CN': '刀剑',
+                    },
+                    autogenerate: {directory: 'swords'},
+                },
+                {
                     label: 'Misc',
                     translations: {
                         uk: 'Інше',

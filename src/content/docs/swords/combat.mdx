@@ -1,0 +1,223 @@
+---
+title: "Sword Combat"
+description: "Combos, weapon arts, attunement and grades, mastery, dual-wield, resonance riders and how blades fare against Beyonders"
+sidebar:
+    label: 🗡️ Combat
+    order: 2
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+Anyone can swing a Mysterria blade. Beyonders also get its **weapon art**, paid for with Spirituality. The blades
+carry you between ability casts: they are not meant to replace your pathway.
+
+### Controls
+
+| Key | What it does |
+|-----|--------------|
+| **Left-click** | Swing: the next step of the combo |
+| **Sneak + right-click** | The weapon art of the blade in your main hand |
+| **Sneak + swap hands (F)** | The weapon art too (with a second weapon in your off-hand: *its* art) |
+| **Right-click** | With a weapon in your off-hand: an off-hand strike |
+| **F** | Never moves a blade to your off-hand. The Starless Katana switches its art with it, the Galebound Tachi steps with it |
+
+<Aside type="tip">
+Sneak + F always reaches the server. If your right-click at the air sometimes does nothing (some clients drop it),
+use sneak + F for your art.
+</Aside>
+
+### Swings land with the blade
+
+A click starts the swing, and the hit lands when the blade does in the animation, a few ticks later. It hits the enemy
+**inside the swing's arc** that is closest to its middle, wherever your cursor was when you clicked. An enemy who steps
+into the blade before it lands is hit; one who steps out is missed.
+
+- One swing hits one target. Vanilla's sweeping edge is off for these blades. The only area damage from swings is what a
+  weapon is built for: the Greatsword's cleave, the Moonlit Nodachi's sweeps, the Starless Katana's spin.
+- Side cuts have wide arcs, overhead and thrusting finishers narrow ones.
+- Jump crits don't apply. Neither does charging your attack: every swing hits for its full value.
+
+### Combos
+
+Every blade has a **three-step combo**. The steps add up to the same damage as three plain swings: the first two hit a
+little lighter and the **finisher** (step 3) a lot harder.
+
+- A step has to finish before the next one starts. Clicking during a swing does nothing, so timing beats spamming.
+- After a step ends you have **0.8 seconds** to swing again. Wait longer and the combo starts over at step 1. That only
+  costs you the finisher, nothing else.
+- There are **no random crits or procs**. Finishers are visible and earned.
+
+| Weapon | Swings a second | Combo (step damage) | Reach | Hands |
+|--------|-----------------|---------------------|-------|-------|
+| [Knight's Longsword](/swords/longsword/) | 1.6 | 0.9 / 0.9 / 1.2 | 3.2 | One |
+| [Twin Fangs](/swords/twin-fangs/) | 2.0 | 0.85 / 0.8 / 1.0 + brand | 3.2 | Two |
+| [Moonlit Nodachi](/swords/nodachi/) | 1.2 | 0.85 / 0.85 / 1.3 | 3.2 / 3.2 / 4.6 | Two |
+| [Jade Naginata](/swords/naginata/) | 1.4 | 0.9 / 0.9 / 1.2 | 4.2 / 4.2 / 4.6 | Two |
+| [Cathedral Greatsword](/swords/greatsword/) | 0.8 | 0.9 / 0.9 / 1.2 + cleave | 3.2 | Two |
+| [Nightwhisper Daggers](/swords/nightwhisper-daggers/) | 2.4 | 0.9 / 0.9 / 1.2 | 2.6 / 2.6 / 2.8 | Two |
+| [Starless Katana](/swords/starless-katana/) | 1.9 | 0.9 / 0.9 / 1.2 | 3.2 / 3.2 / 3.4 | One |
+| [Galebound Tachi](/swords/galebound-tachi/) | 1.8 | 0.85 / 0.85 / 1.3 | 3.0 / 3.0 / 4.0 | One |
+
+Slow weapons hit harder per swing, so every blade deals about the same damage over time. They differ in how they deal
+it. Reach is in blocks.
+
+**Two-handed weapons** refuse to swing or use their art while *anything* is in your off-hand: no shield, no totem, no
+torch. Nothing is moved for you; empty the off-hand yourself. A two-hander can't be the off-hand weapon of a pair either.
+
+### Weapon arts
+
+Each weapon has its own art (some have two). An art winds up for a moment, with a sound and a tell on the ground, then
+goes off.
+
+| Art | Weapon | Per target | Wind-up | Cooldown | Cost |
+|-----|--------|------------|---------|----------|------|
+| **Weapon Art** | Knight's Longsword | 20 | 0.6 s | 12 s | 10 s |
+| **Severing Line** | Twin Fangs | 16 | 0.7 s | 20 s | 14 s |
+| **Moonreap** | Moonlit Nodachi | 12, the wave 9 | 0.7 s | 16 s | 14 s |
+| **Ashigarai** | Jade Naginata | 14 | 0.6 s | 15 s | 12 s |
+| **Shatter** | Cathedral Greatsword | 16 | 0.8 s | 18 s | 14 s |
+| **Shadow Leap** | Nightwhisper Daggers | 12 (or a finishing blow) | 0.5 s | 14 s | 12 s |
+| **Severance** | Starless Katana | an execution (16 if the target escapes) | 0.7 s | 24 s | 16 s |
+| **Event Horizon** | Starless Katana | 10 | 0.5 s | 20 s | 14 s |
+| **Cyclone** | Galebound Tachi | 8, then Falling Gale 3 × 6 | 0.4 s | 16 s | 14 s |
+| **Tailwind Step** (F) | Galebound Tachi | 6 | none | 8 s per enemy | 3 s |
+
+**Per target** is roughly the percent of an equal Beyonder's health the art takes, before armour and sequence. What each
+art does is on its weapon's page.
+
+**Cost** is counted in seconds of your own natural Spirituality regeneration, so an art feels the same at every
+sequence: a 10-second art costs what you regenerate in 10 seconds.
+
+- **Mortals can't use arts.** The blade still works as a blade.
+- Arts can't start while mounted or gliding.
+- You pay only when the art goes off. Letting go of the weapon or dying during the wind-up costs nothing.
+- **Each weapon type keeps its own cooldown**, saved on you, so relogging or swapping weapons doesn't reset it.
+- After **any** art, no other art can start for **3 seconds**, so swapping blades can't chain arts back to back.
+
+### Attunement and grades
+
+A blade's **rating** is its only real power stat. It depends on the weapon's **Beyonder grade** and on you:
+
+| State | When | Rating |
+|-------|------|--------|
+| **Unattuned** | Ungraded weapons, mortal wielders, or a wielder too weak for the grade | 1.10 |
+| **Attuned** | You are at most **2 sequences weaker** than the weapon's grade | 1.30 |
+| **Demigod** | Attuned, and the weapon is grade 3 or stronger | 1.45 |
+| **Top** | Attuned, and the weapon is grade 0 | 1.55 |
+
+A rating of 1.0 is about a Sharpness V netherite sword. An attuned blade kills an equal Beyonder in about **14 swings
+at Sequence 9, 15 at Sequence 5 and 18 at Sequence 1**, about a quarter fewer than that sword. A weapon graded 7 is
+attuned for anyone of Sequence 9 or stronger; a weapon graded 3 needs Sequence 5 or stronger.
+
+Grades don't add raw power on top of your sequence: your sequence already makes your swings harder (see below). How to
+grade a weapon is on [Getting a Sword](/swords/crafting/). An unattuned blade always says so: it's never a hidden
+penalty.
+
+### How blades fare against Beyonders
+
+- **Swings are physical hits.** Your sequence's power scales them the same way it scales any melee hit, and the
+  target's armour applies. A stronger Beyonder hits harder with the same blade; a weaker one still matters.
+- **Arts** go through the same damage rules as abilities: your sequence scales them, armour doesn't apply, and the PvP
+  caps on a single hit hold.
+- **Who you may hurt** follows the same rules for swings and arts as for abilities: no damage where you couldn't use an
+  ability on that player.
+- Crowd control from arts (knock-ups, pulls, slows) asks the same rules before moving or slowing a player.
+
+<Aside type="caution">
+**Every Mysterria weapon drops when you die**, even where a death rule would let you keep your items. Only deaths that
+keep the whole inventory (duels, the Nightmare, keep-inventory worlds) keep it. Its mastery goes with it.
+</Aside>
+
+### Brands, marks and other stacks
+
+Some blades build something on their targets. The details are on their pages:
+
+| Weapon | What builds | Payoff |
+|--------|-------------|--------|
+| Twin Fangs | Step 2 **brands** the target for 2 s | Step 3 on the branded target detonates it for 35% more |
+| Nightwhisper Daggers | Each hit **marks** (2 from behind), up to 5 | A fully marked target at 12% health or less takes a finishing blow |
+| Starless Katana | Each hit adds **void corruption**, up to 5 | Severance executes a fully corrupted target at 25% health or less |
+| Galebound Tachi | Each full combo adds **Wind**, 2 needed | Cyclone; moving in a fight fills the Gale Mantle |
+
+Stacks, charges and open windows **belong to you, not the blade in hand**: putting a weapon away keeps them, and each
+runs out on its own timer. Only death and logging out clear them. Victims always get a warning when they can be
+executed or finished.
+
+### Dual-wield
+
+Hold one Mysterria weapon in each hand. Only one-handed blades (the Knight's Longsword, the Starless Katana and the
+Galebound Tachi) can pair up. Put the second one in your off-hand through the inventory: F won't do it.
+
+| | Main hand | Off-hand |
+|---|-----------|----------|
+| **Everyone** | 75% damage | **Right-click**: 45% damage, every 0.8 s, 3 blocks reach |
+| **Twilight Giants with Dual Wielding** | full damage | the Giant's own Dual Wielding strikes |
+
+Together it comes to about **10% more** than one weapon, paid for by forging two blades and giving up a shield or totem.
+
+Each hand brings its own art: **sneak + right-click** for the main hand, **sneak + F** for the off-hand. Each has its
+own cooldown, both draw on the same Spirituality, and the 3-second lockout between arts still applies.
+
+### Resonance riders
+
+A blade forged from a pathway's main ingredient **resonates** with that pathway, and its weapon art gets that pathway's
+**rider**. Riders change how the art behaves; **they never add damage**. The weapon's lore says what its rider does.
+
+| Pathway | Rider on the art |
+|---------|------------------|
+| Fool | Slowness I on targets for 2 s |
+| Error | Refunds 15% of the Spirituality on its first hit |
+| Door | You step 2 blocks back half a second after it |
+| Visionary | Weakness I on targets for 3 s |
+| Sun | Sets targets alight for 2 s |
+| Tyrant | Knocks targets back |
+| White Tower | Glowing on targets for 5 s |
+| Hanged Man | Wither I on targets for 2 s |
+| Darkness | Blindness on targets for 1 s |
+| Death | Heals you 10% of the damage |
+| Twilight Giant | Resistance I on you for 2 s |
+| Demoness | Poison I on targets for 3 s |
+| Priest | Speed I on you for 3 s |
+| Mother | Regeneration I on you for 3 s |
+| Moon | Slowness I on targets for 2 s, Night Vision on you for 10 s |
+| Abyss | Hunger I and Weakness I on targets for 3 s |
+| Chained | Slowness II on targets for 1.5 s |
+| Black Emperor | Mining Fatigue I on targets for 3 s |
+| Justiciar | Targets can't sprint for 2 s |
+| Hermit | Refunds 10% of the Spirituality on its first hit |
+| Paragon | The art is back 1 s sooner |
+| Wheel of Fortune | 20% chance the art's cooldown halves (the odds rise with each miss) |
+
+The outer pathways have no rider: blades forged from their ingredients come out **unresonant**.
+
+**Diminishing returns.** Crowd control (slows, blindness, no sprinting, knockback, and the knock-ups and pulls of the
+arts themselves) weakens on the same target: full strength, then half, then a quarter, then the target is immune until
+18 seconds pass without any.
+
+### Weapon mastery
+
+A blade earns **mastery XP** in real fights: about 1 XP for each 1% of a foe's health it takes off, so killing an equal
+foe is worth about 100. Mastery lives on the weapon. A traded blade keeps it; a lost or salvaged one loses it.
+
+| Source | XP |
+|--------|----|
+| Mobs and Beyonder creatures | ×1, at most **2,000 a day** per player (all your blades together) |
+| Wild Beyonders | ×2, no daily limit |
+| Players | ×3, no daily limit; the same player killed again the same day is worth 100 / 50 / 25 / 10% |
+
+| Tier | XP | Damage | Art cooldown | Art cost | Combo window |
+|------|----|--------|--------------|----------|--------------|
+| **I** | 1,000 | - | -3% | - | - |
+| **II** | 3,000 | - | -5% | -5% | - |
+| **III** | 7,000 | +2% | -5% | -5% | +0.1 s |
+| **IV** | 15,000 | +3% | -8% | -10% | +0.1 s |
+| **V** | 30,000 | +5% | -12% | -15% | +0.15 s |
+
+Bonuses are totals, not added up across tiers. On mobs alone a blade reaches tier I in a day and tier V in about two
+weeks; fighting Beyonders and players is faster. The lore shows the tier and progress, and you're told when it goes up.
+
+### What you see
+
+While you hold a blade, a **combat panel** shows your combo step, your art's cooldown and cost, and anything running
+(Wind, a recast, a leap chain, the foe you can sever or finish). You're warned once when a blade falls below 10% of its
+durability. Turning the panel off and the other display settings are on [Settings & Commands](/swords/settings/).

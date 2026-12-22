@@ -1,0 +1,102 @@
+---
+title: "Swords Overview"
+description: "Mysterria's melee weapons: the eight blades, how to use them, and how sword combat works"
+sidebar:
+    label: ⚔️ Overview
+    order: 1
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+### What are Mysterria's swords?
+
+Mysterria has eight melee weapons, from the Knight's Longsword to the Starless Katana. Each one swings in its own
+three-step combo, carries its own **weapon art**, and is drawn and swung with a full body animation that everyone around
+you sees. You forge them yourself at a **Bladesmith's Table**.
+
+Anyone can swing a blade, mortals included. Weapon arts cost Spirituality, so only Beyonders can use them. A blade is
+meant to carry you between your pathway's abilities, not to replace them.
+
+### Where to start
+
+1. **Craft a Bladesmith's Table** - your forge for everything sword-related. See [Crafting](/swords/crafting/).
+2. **Collect Bladesmith's Notes** - village chests, ruined portals, shipwrecks, temples and mineshafts hold tier I Notes.
+   Notes draft a blueprint.
+3. **Forge the Blade, Guard and Grip**, then assemble the weapon at the table.
+
+<Aside type="tip">
+Start with a **tier I blade** (the Knight's Longsword or the Twin Fangs): its blueprint costs the fewest Notes and its
+parts need only iron, coal, gold, leather and string.
+</Aside>
+
+### Controls
+
+| Action | Key |
+|--------|-----|
+| **Swing** (and continue the combo) | Left-click |
+| **Weapon art** | Sneak + right-click, or sneak + swap hands (F) |
+| **Off-hand strike** (two weapons) | Right-click |
+| **Off-hand weapon's art** (two weapons) | Sneak + swap hands (F) |
+| **Switch art** (Starless Katana) | Swap hands (F) |
+| **Tailwind Step** (Galebound Tachi) | Swap hands (F) |
+| **Falling Gale** (Galebound Tachi) | Right-click right after Cyclone hits |
+
+Swap hands (F) never moves a Mysterria weapon into your off-hand. To hold a second weapon there, put it in the off-hand
+slot from your inventory.
+
+Sneak + F works even where a right-click into the air gets lost, so it's the safer key for arts. On **Bedrock**, tap
+sneak twice quickly in place of F.
+
+### The eight blades
+
+| Weapon | Archetype | Tier | Hands | Swings / s | Reach | Weapon art | How you get it |
+|--------|-----------|------|-------|-----------|-------|------------|----------------|
+| [Knight's Longsword](/swords/longsword/) | Longsword | I | One | 1.6 | 3.2 | Weapon Art | Blueprint |
+| [Twin Fangs](/swords/twin-fangs/) | Twin Blades | I | Two | 2.0 | 3.2 | Severing Line | Blueprint |
+| [Moonlit Nodachi](/swords/nodachi/) | Nodachi | II | Two | 1.2 | 3.2-4.6 | Moonreap | Blueprint |
+| [Jade Naginata](/swords/naginata/) | Naginata | II | Two | 1.4 | 4.2-4.6 | Ashigarai | Blueprint |
+| [Nightwhisper Daggers](/swords/nightwhisper-daggers/) | Daggers | II | Two | 2.4 | 2.6-2.8 | Shadow Leap | Blueprint |
+| [Cathedral Greatsword](/swords/greatsword/) | Greatsword | III | Two | 0.8 | 3.2 | Shatter | Blueprint |
+| [Galebound Tachi](/swords/galebound-tachi/) | Gale Tachi | III | One | 1.8 | 3.0-4.0 | Cyclone, Falling Gale, Tailwind Step | Blueprint, Demigod table |
+| [Starless Katana](/swords/starless-katana/) | Void Katana | Void | One | 1.9 | 3.2-3.4 | Severance, Event Horizon | Void Notes, Demigod table |
+
+Reach is in blocks. The tier sets what a blade's blueprint and parts cost, not how hard it hits.
+
+<Aside>
+**Damage evens out.** Every blade except the Starless Katana is tuned to about the same damage per second; a slow blade
+hits harder, a fast one lighter. The Jade Naginata gives up about 8% of it for its reach. The Starless Katana, the
+hardest blade to make, swings faster and harder than the rest.
+</Aside>
+
+### How sword combat works
+
+**The blade lands, not the click.** A click starts a swing, and the hit lands when the blade does in the animation, on
+the enemy inside the swing's arc closest to its middle. An enemy who steps into the blade is hit; one who steps out
+isn't.
+
+**Combos.** Every blade has a fixed three-step chain that ends in a finisher. Clicking while a step is still playing
+does nothing, so keep a rhythm rather than spamming. Wait about 0.8 s after a step and the chain starts over. There are
+no random crits: the finisher is your big hit.
+
+**Weapon arts.** Each art has a short wind-up that others can see coming, a cooldown and a Spirituality cost. After any
+art, no other art can start for 3 s, even from another weapon.
+
+**Two-handed blades.** With a two-handed blade in your main hand, anything in your off-hand (a shield, a totem, a torch)
+stops it from swinging or using its art. Empty your off-hand.
+
+**Two weapons at once.** Two one-handed blades, one in each hand: the main hand hits for 75%, and right-click strikes
+with the off-hand for 45% about every 0.8 s. Together they hit about 10% harder than one weapon, at the price of
+crafting two and giving up a shield.
+
+**Grades and attunement.** A blade is graded to a Sequence with Beyonder ingredients. It hits hardest while you are
+within two Sequences of its grade. See [Combat](/swords/combat/).
+
+**Every blade drops on death**, even where you'd normally keep your inventory.
+
+### What's next
+
+- [Combat](/swords/combat/) - combos, arts, dual-wield, grades, attunement and mastery in depth
+- [Crafting](/swords/crafting/) - the Bladesmith's Table, Notes, blueprints, forging and assembly
+- [Forging Minigames](/swords/forging/) - how to play the heat, hammer, bind, quench and inscribe games
+- [Skins](/swords/skins/) - other looks for your blades and how to unlock them
+- [Settings](/swords/settings/) - what you can adjust for yourself

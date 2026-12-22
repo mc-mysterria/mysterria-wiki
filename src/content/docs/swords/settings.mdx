@@ -1,0 +1,95 @@
+---
+title: "Settings & Commands"
+description: "Sword commands, the combat panel, scabbards, weapon rigs and what you can turn off, shader packs and Bedrock"
+sidebar:
+    label: 🎛️ Settings & Commands
+    order: 6
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+The blades need **no client mod**. Everything, from the animated body to the combat panel, is drawn by the server
+through the resource pack.
+
+### Commands
+
+| Command | What it does |
+|---------|--------------|
+| `/swords hud` | Turns your combat panel off or back on |
+| `/swords rigs` | Shows how many other players' weapon rigs you see |
+| `/swords rigs <number>` | Lowers that number for you (for a weaker PC) |
+| `/swords rigs off` | Back to the server's limit |
+| `/swords shaders` | Shader-pack mode on or off (below) |
+| `/swords ledger` | A Paragon's smith's ledger: blades forged by hand, Masterworks, titles |
+| `/swordskin` | The skin menu for the weapon in your hand (see [Skins](/swords/skins/)) |
+| `/swordskin challenges` | Your skin challenges and progress |
+
+Every setting is kept on you, so it survives relogs.
+
+### The combat panel
+
+While you hold a blade, a small panel sits in your view:
+
+- your **combo step**;
+- your **art**, with a cooldown bar or "ready", its Spirituality cost and its key (**RMB**, **Shift+F** for the off-hand
+  weapon's art, **F** for the Starless Katana's switch and the Galebound Tachi's step);
+- anything running: Wind and the Gale Mantle, a Falling Gale window, a recast, a leap chain, a foe you can sever
+  (**✦ SEVER**) or finish (**☠ FINISH**);
+- short notices, such as why an art was refused or that your blade is wearing out.
+
+`/swords hud` turns it off. Your combat status then goes to the **action bar** instead, shared with your other
+Beyonder status.
+
+### What you and others see
+
+**Weapon rigs.** Holding a blade, your body is drawn as an animated model: a ready stance, each swing with a step into
+the blow, the arts. Others see it, and so do you, in first person and in F5.
+
+- **Draw and sheathe.** Taking a blade in hand plays its draw; letting go plays its sheathe.
+- **Scabbards.** A blade you carry but aren't holding (the last one you held) hangs in its scabbard on your body, over
+  your normal model with its armour and cape. You don't see it in first person. It comes off while gliding, swimming,
+  riding or sleeping.
+- **Hit-stop.** When a swing lands, your body all but stops for a split second (longer on a finisher), so the blow is
+  felt.
+- **Moods.** Below 35% health you breathe hard behind a sagging guard. 30 seconds after your last fight the guard comes
+  down and loosens; any blow, strike or draw brings it straight back up.
+- **Idle inspect.** Stand still with a blade drawn, touching no keys, and after 8 seconds you look it over: a katana's
+  back run along the fingers, a greatsword rested on the shoulder, the daggers flipped. Any input ends it.
+- **Kill sounds.** A killing blow plays the weapon's own sound where the victim falls, and a quiet bell only you hear.
+- **Screen effects.** A punch on your screen when you hit, and an art's charge and release.
+- **Tooltip cards.** Weapons, parts, Notes, Blueprints and Codex Pages have framed tooltips coloured by what they are.
+
+**How many rigs you see.** Your game draws at most **16** other players' weapon rigs at once, the nearest first, within
+**48 blocks**. Past that, players show as their normal model. Each rig costs your PC a little frame time, so if fights
+feel slow, lower your own limit with `/swords rigs 8` (or any number).
+
+### Shader packs
+
+With a shader pack (Iris, OptiFine) the resource pack can't hide the inside of your own rig's head from your camera, so
+it may get in the way in first person. Turn on **shader-pack mode** with `/swords shaders`: your own rig's head isn't
+drawn for you, and in F5 your head shows in its place. If you join with a modded client, you're asked once in chat with
+a link that turns it on.
+
+### Bedrock players
+
+Bedrock players can use every blade: the same combat, combos and arts. They see everyone's normal player model and
+plain weapon models, without the rig animations. Bedrock has no swap-hands key, so **sneak twice quickly** instead:
+that's the art (or the Starless Katana's switch and the Galebound Tachi's step, which are plain F).
+
+<Aside>
+Staff can switch a weapon off for a while if something is wrong with it. A disabled weapon can't swing, use its art, or
+be crafted or graded, and tells you so when you try. Nothing happens to the items themselves.
+</Aside>
+
+### Staff commands
+
+For reference; these need staff permissions.
+
+| Command | What it does |
+|---------|--------------|
+| `/swords give <weapon> [grade] [player]` | Gives a weapon |
+| `/swords table` | Gives a Bladesmith's Table |
+| `/swords notes [tier\|void] [amount]` | Gives Notes or Void Notes |
+| `/swords disable <weapon> [reason]`, `/swords enable <weapon>`, `/swords disabled` | The per-weapon off switch |
+| `/swords info`, `/swords reload`, `/swords debug`, `/swords stats [reset]` | Inspecting and tuning |
+| `/swordskin unlock\|lock <player> <weapon\|*> <skin\|*>`, `/swordskin list <player>` | Handing out skins |

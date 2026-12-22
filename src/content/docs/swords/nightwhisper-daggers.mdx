@@ -1,0 +1,104 @@
+---
+title: "Nightwhisper Daggers"
+description: "The Nightwhisper Daggers: a tier II assassin's pair that marks targets, backstabs and lands finishing blows"
+sidebar:
+    label: 🌑 Nightwhisper Daggers
+    order: 15
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+### Overview
+
+An assassin's pair of black-steel daggers, carried as one item. The fastest swings and the shortest reach of any blade.
+Every hit marks its target for death, a hit from behind marks it twice, and a fully marked target that's low enough
+takes a finishing blow. Shadow Leap carries you behind your next victim.
+
+### Statistics
+
+| | |
+|---|---|
+| **Tier** | II |
+| **Archetype** | Daggers |
+| **Hands** | Two (keep your off-hand empty) |
+| **Swings** | 2.4 a second |
+| **Damage per swing** | 0.67× the Longsword |
+| **Reach** | 2.6 blocks, 2.8 on the finisher |
+| **Weapon art** | Shadow Leap |
+
+### Combo
+
+| Step | Move | Damage | Width | Reach |
+|------|------|--------|-------|-------|
+| 1 | Quick cut | 0.9× | 70° | 2.6 |
+| 2 | Quick cut | 0.9× | 70° | 2.6 |
+| 3 | Finisher | 1.2× | 90° | 2.8 |
+
+### Marked for Death
+
+- Every hit that lands adds **one mark** to its target, a hit **from behind** adds **two**. A target holds up to
+  **5 marks**, and they all fade **8 seconds** after the last one.
+- You see grey pips over each target you've marked. A marked player is told on their action bar.
+- **Finishing blow:** any hit on a target with **5 marks** at or below **12% health** is lethal.
+- A finishing blow is ordinary damage, not an execution: revive abilities and a Totem of Undying can still save the
+  target.
+- It doesn't work on bosses (more than 300 health) or on Beyonders more than one Sequence stronger than you.
+
+"Behind" means within about 70° either side of straight behind the target's back.
+
+### Shadow Leap
+
+| | |
+|---|---|
+| **Wind-up** | 0.5 s; a shadow circle at the target and a line to it |
+| **Target** | The most wounded marked enemy within 10 blocks, in a 70° cone ahead |
+| **Effect** | You land behind it, then a finishing blow if it can take one, otherwise a backstab |
+| **Damage** | 12 (the backstab adds two marks) |
+| **Cooldown** | 14 s |
+| **Cost** | 12 s of Spirituality regeneration |
+
+Shadow Leap only starts on a marked enemy, and the target is warned it's coming. If there's no room behind the target,
+you land in front.
+
+**Reset:** if the target dies within **1 second** of your landing, Shadow Leap is ready again at once, up to **2 times
+in a row**. A chain of leaps ends 10 seconds after its last reset.
+
+### How it plays
+
+**Strengths:** the best blade for finishing off wounded enemies, and Shadow Leap gets you to them. In a team fight one
+assassin can clean up two or three low enemies in quick succession.
+
+**Weaknesses:** the shortest reach of any blade, and small hits lose the most to heavy armour. Your marks and the
+leap's wind-up warn your victims. Two-handed, so no shield or totem.
+
+### Getting it
+
+Draft its blueprint for **14 Notes II** (Notes III work too), then forge its parts at a Bladesmith's Table:
+
+| Part | Materials | Beyonder ingredient |
+|------|-----------|---------------------|
+| **Blade** | 12 Iron Ingots, 2 Diamonds, 8 Ink Sacs | 1 main ingredient, Sequence 9-8 |
+| **Guard** | 4 Iron Ingots, 2 Obsidian | 1 supplementary ingredient, Sequence 9-7 |
+| **Grip** | 4 Leather, 6 String | 1 supplementary ingredient, Sequence 9-7 |
+
+Both daggers are one item, so you need one set of parts. Assemble them with the blueprint. See
+[Crafting](/swords/crafting/).
+
+### Resonance and runes
+
+The Blade's main ingredient can give Shadow Leap a **resonance**, and a Paragon can inscribe a **rune** into a blade
+they forge. See [Crafting](/swords/crafting/).
+
+### Relic
+
+The Nightwhisper Daggers have a ritual-forged relic form. Its ritual is a riddle for you to solve: the hunt starts with
+Torn Codex Pages, deciphered at a Demigod table.
+
+### Skins
+
+**Cutpurse** (50 kills with Shadow Leap) and **Eclipse Fangs** (premium). See [Skins](/swords/skins/).
+
+<Aside type="tip">
+Mark several enemies while your team fights, then leap: Shadow Leap always picks the most wounded marked target in
+front of you, and a kill within a second gives you the next leap for free.
+</Aside>
