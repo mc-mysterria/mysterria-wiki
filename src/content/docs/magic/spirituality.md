@@ -5,11 +5,11 @@ description: "The bars on your screen on Mysterria: health and spirituality at e
 
 Every spell costs spirituality. The blue spirals on the right above your hotbar show how much you have, with the number beside them. When it runs low, stand still and meditate, and in a little over two minutes it is full again. [Rest and Meditation](/magic/rest-and-meditation/) explains how.
 
-Being low doesn't hurt you. What hurts is casting a spell you can't pay for, and there is a section about that below.
+Being low doesn't hurt you, but casting a spell you can't pay for does.
 
 ## What the bars mean
 
-On the left above your hotbar are your hearts, with your exact health as a number. At the top left is a bar called **Sanity**. It shows your mind, not your body, so it can be almost empty while you are perfectly healthy. A full bar means a calm mind. If it is low, you have a lot of [madness](/magic/madness/), and you should go and meditate.
+On the left above your hotbar are your hearts, with your exact health as a number. At the top left is a bar called **Sanity**. A full bar means a calm mind. If it is low, you have a lot of [madness](/magic/madness/), and you should go and meditate.
 
 On Java, `/hud` switches parts of this display on and off. On Bedrock you see your hearts as usual, and a bar at the top of the screen shows your spirituality while it isn't full. For your exact health and your madness you open the grimoire.
 
@@ -29,7 +29,7 @@ It comes back by itself, even while you do nothing. From empty to full takes abo
 
 Meditation gives you about 45% a minute, but only outside a fight. During a fight you can drink a Spirit Tonic. Potions and boosters for spirituality come from [Dungeons](/guides/dungeons/). Only one ability that restores spirituality can run at a time.
 
-When you advance, your bar looks emptier than before. You didn't lose anything. Your limit went up, and the new part isn't filled yet.
+When you advance, your limit goes up, so your bar looks emptier than before.
 
 <details>
 <summary>What refills spirituality, and how much</summary>

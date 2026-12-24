@@ -6,15 +6,15 @@ sidebar:
   badge: "New!"
 ---
 
-The Nether and the End are different on Mysterria. The Nether is now the **Spirit World**, and you can enter it from Sequence 7 on. The End is the **Astral World**, and it needs Sequence 4. Both worlds are rebuilt from the ground up, and both slowly raise your madness while you are inside, so don't stay longer than you have to.
+The Nether and the End are different on Mysterria. The Nether is now the **Spirit World**, and you can enter it from Sequence 7 on. The End is the **Astral World**, and it needs Sequence 4. Both slowly raise your madness while you are inside.
 
-**If you die there, expect to lose your things.** They wait in a grave for 15 minutes, but you wake up at home and have to find the spot again without coordinates. Other players can attack you anywhere in both worlds, and the newcomer shield doesn't work there. Leave at home what you don't want to lose.
+**If you die there, expect to lose your things.** They wait in a grave for 15 minutes, but you wake up at home and have to find the spot again without coordinates. Other players can attack you anywhere in both worlds, and the newcomer shield doesn't work there.
 
 ## Going into the Spirit World
 
 Build an ordinary nether portal, light it and step in. Some powers can bring you across too. If you are weaker than Sequence 7, you are stopped at the portal.
 
-You feel light inside, there are seven coloured lights in the sky, and your coordinates are gone. The black water at the bottom is the Styx. Stay out of it, or use a boat, which keeps you dry.
+You have no coordinates inside. The black water at the bottom is the Styx. Stay out of it, or use a boat, which keeps you dry.
 
 `/realms` opens a guide with the numbers for your own Sequence and a map of the Spirit World. While you are inside, `/map` opens that map too. If the screen effects bother you, type `/visuals off`.
 
@@ -57,9 +57,9 @@ Some pathways can stay out longer. Door drifts slower, and from Sequence 5 on no
 
 ## Getting home
 
-The best way is to walk back to your portal. It costs nothing.
+Walk back to your portal if you can, because that costs nothing.
 
-If you can't do that, use the **Return Candle**. It is in your pack when you arrive. Right-click it and hold still for 10 seconds. It goes out if you move or get hurt, and it doesn't work in a fight with another player. You wake up where you would wake up after a death: at your bed, in your apartment or in your homeland.
+If not, use the **Return Candle**. It is in your pack when you arrive. Right-click it and hold still for 10 seconds. It goes out if you move or get hurt, and it doesn't work in a fight with another player. You wake up where you would wake up after a death: at your bed, in your apartment or in your homeland.
 
 The candle costs you 20 madness, so keep it for emergencies. You can't drop it, and it disappears when you leave.
 

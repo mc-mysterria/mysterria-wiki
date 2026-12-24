@@ -9,7 +9,7 @@ If you bring a friend to Mysterria, you both get rewards when they reach certain
 
 ## What your friend has to do
 
-When your friend joins for the first time, they type `/refer` and your name. The best moment is during the prologue. They have 72 hours from their very first join, and after that it isn't possible any more.
+When your friend joins for the first time, they type `/refer` and your name. They have 72 hours from their very first join, and after that it isn't possible any more.
 
 **They can only do this once, and it can't be changed.** So tell them exactly how your name is spelled.
 
@@ -17,13 +17,13 @@ Your friend has to be new. Somebody who played in an earlier epoch doesn't count
 
 ## Link your Discord
 
-Both of you have to link Discord, or no reward is paid. Type `/hub` to go to the lobby, and type `/verify` there. You don't have to hurry with this, because the rewards wait until both of you have done it.
+Both of you have to link Discord, or no reward is paid. Type `/hub` to go to the lobby, and type `/verify` there. The rewards wait until both of you have done it.
 
 ## What you both get
 
 The first reward comes when your friend finishes the prologue. You each get 50 [Emporium](/guides/emporium/) points. More points come when they reach Sequence 8 and Sequence 7, and at Sequence 6 you each get a boon token.
 
-Your friend also has to play on enough different days. For Sequence 8 that is two days, for Sequence 7 five, and for Sequence 6 ten. The day they name you is the first one, and after that every other day on which they log in counts. If your friend reaches Sequence 6 on their ninth day, nothing happens yet. When they log in on the tenth day, the reward is ready.
+Your friend also has to play on enough different days. For Sequence 8 that is two days, for Sequence 7 five, and for Sequence 6 ten. The day they name you is the first one, and after that every other day on which they log in counts. If they get there earlier, the reward comes on the day that is still missing.
 
 You can bring five friends in an epoch, and you get the points for each of them. The boon token comes only once in the whole epoch, however many friends you bring.
 
@@ -49,7 +49,7 @@ The token is an item. Right-click it to use it. You need to be a Beyonder, and y
 
 ## If a reward doesn't come
 
-Type `/refer`. It shows who invited you, which friends you invited and how far they are. Rewards are paid when you log in or type this command, so this alone can be enough.
+Type `/refer`. It shows who invited you, which friends you invited and how far they are. Rewards are paid when you log in or type this command.
 
 If you still get nothing, check that both of you linked Discord, and that your friend has played on enough different days.
 
