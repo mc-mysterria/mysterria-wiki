@@ -34,7 +34,7 @@ All four daily quests together give 67 points. There are 26 weeks of weekly ques
 
 You reached a tier and got nothing? Open **Rewards** in the same menu and click the reward, because the game doesn't give it to you by itself. Make space in your bag first. If it is full, you can't take the reward.
 
-Everybody has the free track. It gives you Emporium points, coppets, Acting Bottles, recipe sheets and dungeon keys on the way. At tier 41 you get a [boon](/magic/boons/), at tier 49 an emote, at tier 75 an **Elytra** and at tier 100 a Potion Token.
+Everybody has the free track. It gives you Emporium points, coppets, Acting Bottles, recipe sheets and [dungeon keys](/guides/dungeons/) on the way. At tier 41 you get a [boon](/magic/boons/), at tier 49 an emote, at tier 75 an **Elytra** and at tier 100 a Potion Token.
 
 The **Premium Battle Pass** from the store adds a second track. It has tokens, another boon, more Emporium points, and things to show off like an aura and an emote. You also get three more quests a week with it, so you climb faster. [Special Items](/guides/special-items/) explains what the tokens and bottles do.
 
