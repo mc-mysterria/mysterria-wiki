@@ -1,70 +1,118 @@
 ---
 title: "Drinks"
-description: "Every brewing recipe on Mysterria, from wheat beer to absinthe: boiling, distilling, barrels and what they do."
+description: "How to brew beer, wine and spirits on Mysterria: cauldron, brewing stand, barrels and all 23 recipes."
 ---
 
-**Anyone can be a brewer, and nobody needs a pathway for it.** These are ordinary drinks for a town with a tavern, not Beyonder potions.
+You can brew beer, wine, vodka and more, even if you never drank a Beyonder potion. You don't need a pathway for it, and it has nothing to do with the potions that make you stronger. All you need at first is a cauldron, a fire and some empty glass bottles.
 
-## How to make one
+## Brewing your first drink
 
-1. **Boil.** Fill a cauldron with water over a fire, a campfire, magma or lava. Right-click the ingredients in. A **clock** in your hand shows how long it has been cooking.
-2. **Bottle it.** Take it out with empty glass bottles.
-3. **Distil**, if the recipe asks for it: bottles in a brewing stand, one glowstone dust on top. The stand does all the runs one after another by itself, and the dust isn't used up.
-4. **Let it age**, if the recipe asks for it: put the bottles into a barrel and wait.
+Put a cauldron over a fire, a campfire, magma or lava and fill it with water. Right-click the cauldron with the ingredients to put them in. Now it cooks, and you have to stop at the right time. Hold a **clock** in your hand and it shows you how long the drink has been cooking. When the time is right, take the drink out with empty glass bottles.
 
-Every bottle shows how good it is. Too long or too short, the wrong wood or a wrong amount make it worse.
+Some drinks are ready now. Others have to be distilled, or have to lie in a barrel for a while, or both. The recipe tells you.
 
-## Good to know
+To distil, put the bottles in a brewing stand and one glowstone dust on top. A recipe can ask for several runs, but the stand does them all by itself, and the dust isn't used up.
 
-* **One year in the barrel is twenty minutes.** You don't have to be there.
-* **You get drunk.** You stumble, your chat gets hard to read, and at some point your stomach gives up.
-* **Bread, milk and coffee** make you sober again.
-* **A drink isn't a tonic.** It won't save you in a fight.
+To age a drink, put the bottles into a barrel and wait. One year in the barrel is twenty minutes, and you don't have to be there. A Fine Wheatbeer needs two years in birch, for example, so it is ready after 40 minutes. A normal Minecraft barrel counts as oak, so for birch you have to build your own barrel. The last section of this page shows how.
 
-## In depth
+Every bottle shows how good it is. A drink gets worse if you cook it too long or too short, use the wrong wood, or put in a wrong amount. The game doesn't tell you which of these it was. So change only one thing the next time and look at the quality again.
 
-### All recipes
+## Recipes
 
-| Drink | Ingredients | Boil, minutes | Distil | Barrel | Strength | Effect |
-|--|--|--|--|--|--|--|
-| Fine Wheatbeer | 3 wheat | 8 | none | Birch, 2 years | 5 |  |
-| Fine Beer | 6 wheat | 8 | none | any, 3 years | 6 |  |
-| Fine Darkbeer | 6 wheat | 8 | none | Dark Oak, 8 years | 7 |  |
-| Red Wine | 5 sweet berries | 5 | none | any, 20 years | 8 |  |
-| Golden Mead | 6 sugar cane | 3 | none | Oak, 4 years | 9 |  |
-| Sweet Golden Apple Mead | 6 sugar cane, 2 apple | 4 | none | Oak, 4 years | 11 | water breathing |
-| Great Apple Cider | 14 apple | 7 | none | any, 3 years | 7 |  |
-| Calvados | 12 apple | 16 | 3 | Acacia, 6 years | 14 |  |
-| Scotch Whiskey | 10 wheat | 10 | 2 | Spruce, 18 years | 26 |  |
-| Golden Rum | 18 sugar cane | 6 | 2 | Oak, 14 years | 30 | fire resistance (a bad one also poisons you) |
-| Russian Vodka | 10 potato | 15 | 3 | none | 20 | weakness, poison |
-| Glowing Mushroom Vodka | 10 potato, 3 red mushroom, 3 brown mushroom | 18 | 5 | none | 18 | weakness, dizziness, night vision, blindness, slowness |
-| Old Tom Gin | 9 wheat, 6 blue flowers, 1 apple | 6 | 2 | none | 20 |  |
-| Tequila anejo | 8 cactus | 15 | 2 | Birch, 12 years | 20 |  |
-| Strong Absinthe | 15 short grass | 3 | 6 | none | 42 | poison |
-| Bright Green Absinthe | 17 short grass, 2 poisonous potato | 5 | 6 | none | 46 | poison, some damage, night vision |
-| Potato soup | 5 potato, 3 short grass | 3 | none | none | 0 | some health |
-| Strong Coffee | 12 cocoa beans, 2 milk bucket | 2 | none | none | sobers you up | regeneration, speed |
-| Advocaat | 5 egg, 2 sugar, 1 milk bucket | 2 | none | any, 3 years | 10 |  |
-| Shimmering Golden Vodka | 10 potato, 2 gold nugget | 18 | 3 | none | 20 | weakness, poison |
-| Blazing Whiskey | 10 wheat, 2 blaze powder | 12 | 3 | Spruce, 18 years | 28 |  |
-| Hot Chocolate | 3 cookie | 2 | none | none | 0 | haste |
-| Strong Iced Coffee | 8 cookie, 4 snowball, 1 milk bucket | 1 | none | none | sobers you up | regeneration, speed |
+Boil is the time in minutes, and distil is the number of runs in the brewing stand. Barrel shows the wood and the years. "Any" means that every wood is fine.
 
-*Blue flowers* are cornflowers or blue orchids. The stronger a drink, the sooner you feel it.
+<details>
+<summary>Beer, wine, mead and cider</summary>
 
-### Barrels
+| Drink | Ingredients | Boil | Distil | Barrel |
+|-------|-------------|------|--------|--------|
+| Fine Wheatbeer | 3 wheat | 8 | no | Birch, 2 years |
+| Fine Beer | 6 wheat | 8 | no | any, 3 years |
+| Fine Darkbeer | 6 wheat | 8 | no | Dark Oak, 8 years |
+| Red Wine | 5 sweet berries | 5 | no | any, 20 years |
+| Golden Mead | 6 sugar cane | 3 | no | Oak, 4 years |
+| Sweet Golden Apple Mead | 6 sugar cane, 2 apple | 4 | no | Oak, 4 years |
+| Great Apple Cider | 14 apple | 7 | no | any, 3 years |
+| Advocaat | 5 egg, 2 sugar, 1 milk bucket | 2 | no | any, 3 years |
 
-| Barrel | How to build it | Holds |
-|--------|-----------------|-------|
-| An ordinary barrel | place it | 6 bottles, counts as oak |
-| A small one | eight stairs of the right wood, two wide, two high and two long. The four lower ones are upside down, and the tall sides of all eight meet in the middle, so it looks round from the front. Then a sign that says *barrel* on the lower right block of the front | 9 bottles |
-| A large one | three wide, three high and four long: 16 stairs along the four long edges (the lower ones upside down, tall sides towards the middle) and 18 planks for the rest, all of the right wood. Then a fence in front of the middle of the bottom row, and a sign that says *barrel* right above the fence | 27 bottles |
+</details>
 
-A **Sealing Table** (two glass bottles over four planks) seals a drink, so it stops ageing.
+<details>
+<summary>Whiskey, rum, vodka and other strong drinks</summary>
 
-## Common questions
+| Drink | Ingredients | Boil | Distil | Barrel |
+|-------|-------------|------|--------|--------|
+| Calvados | 12 apple | 16 | 3 | Acacia, 6 years |
+| Scotch Whiskey | 10 wheat | 10 | 2 | Spruce, 18 years |
+| Blazing Whiskey | 10 wheat, 2 blaze powder | 12 | 3 | Spruce, 18 years |
+| Golden Rum | 18 sugar cane | 6 | 2 | Oak, 14 years |
+| Russian Vodka | 10 potato | 15 | 3 | no |
+| Glowing Mushroom Vodka | 10 potato, 3 red mushroom, 3 brown mushroom | 18 | 5 | no |
+| Shimmering Golden Vodka | 10 potato, 2 gold nugget | 18 | 3 | no |
+| Old Tom Gin | 9 wheat, 6 blue flowers, 1 apple | 6 | 2 | no |
+| Tequila anejo | 8 cactus | 15 | 2 | Birch, 12 years |
+| Strong Absinthe | 15 short grass | 3 | 6 | no |
+| Bright Green Absinthe | 17 short grass, 2 poisonous potato | 5 | 6 | no |
 
-**It says nothing about what went wrong.** Look at the quality on the bottle, then change one thing at a time.
+Blue flowers are cornflowers or blue orchids.
 
-**Does it fill my stomach?** No. The hearty drinks of the last epoch are gone.
+</details>
+
+<details>
+<summary>Coffee, chocolate and soup</summary>
+
+| Drink | Ingredients | Boil | Distil | Barrel |
+|-------|-------------|------|--------|--------|
+| Strong Coffee | 12 cocoa beans, 2 milk bucket | 2 | no | no |
+| Strong Iced Coffee | 8 cookie, 4 snowball, 1 milk bucket | 1 | no | no |
+| Hot Chocolate | 3 cookie | 2 | no | no |
+| Potato soup | 5 potato, 3 short grass | 3 | no | no |
+
+</details>
+
+## What happens when you drink
+
+You get drunk. You stumble, other people can hardly read what you write in chat, and at some point you throw up. The stronger the drink, the sooner this happens. Bread, milk and coffee make you sober again.
+
+Some drinks also have an effect, and it isn't always a good one. Russian Vodka and absinthe poison you, for example. Don't take drinks into a fight instead of tonics, because they won't save you. They also don't fill your hunger bar. The drinks that did that last epoch are gone.
+
+<details>
+<summary>How strong each drink is, and what it does to you</summary>
+
+| Drink | Strength | Effect |
+|-------|----------|--------|
+| Fine Wheatbeer | 5 | none |
+| Fine Beer | 6 | none |
+| Fine Darkbeer | 7 | none |
+| Great Apple Cider | 7 | none |
+| Red Wine | 8 | none |
+| Golden Mead | 9 | none |
+| Advocaat | 10 | none |
+| Sweet Golden Apple Mead | 11 | water breathing |
+| Calvados | 14 | none |
+| Glowing Mushroom Vodka | 18 | weakness, dizziness, night vision, blindness, slowness |
+| Russian Vodka | 20 | weakness, poison |
+| Shimmering Golden Vodka | 20 | weakness, poison |
+| Old Tom Gin | 20 | none |
+| Tequila anejo | 20 | none |
+| Scotch Whiskey | 26 | none |
+| Blazing Whiskey | 28 | none |
+| Golden Rum | 30 | fire resistance, and a bad one also poisons you |
+| Strong Absinthe | 42 | poison |
+| Bright Green Absinthe | 46 | poison, some damage, night vision |
+| Potato soup | 0 | some health |
+| Hot Chocolate | 0 | haste |
+| Strong Coffee | makes you sober | regeneration, speed |
+| Strong Iced Coffee | makes you sober | regeneration, speed |
+
+</details>
+
+## Barrels
+
+An ordinary Minecraft barrel works right away. It holds 6 bottles and counts as oak. For a recipe with another wood you have to build a barrel from that wood.
+
+The small one holds 9 bottles and needs eight stairs and a sign. It is two blocks wide, two high and two long. Place the four lower stairs upside down and the four upper ones normally. The tall side of every stair points to the middle, so the barrel looks round from the front. Then put a sign on the lower right block of the front and write *barrel* on it.
+
+The large one holds 27 bottles. It is three blocks wide, three high and four long, and it needs 16 stairs, 18 planks, a fence and a sign. The stairs go along the four long edges, again with the tall sides to the middle and the lower ones upside down. The planks fill the rest of the walls, and the two blocks in the very middle stay empty. Then put a fence in front of the middle block of the bottom row, and a sign that says *barrel* right above the fence.
+
+If a drink is as old as you want it, you can stop the ageing. Seal the bottle at a **Sealing Table**. You craft one from two glass bottles next to each other, with four planks in a square under them.

@@ -1,56 +1,34 @@
 ---
 title: "Ammunition"
-description: "The five kinds of rounds on Mysterria, eight special rounds, Beyonder rounds and silver bullets, with every recipe."
+description: "Which rounds your gun takes on Mysterria, how to make them, and what the special rounds, Beyonder rounds and silver bullets do."
 ---
 
-import {Figure} from '~/components/mdx';
-import ammoPouch from '~/assets/build/ammo-pouch.png';
-import specialRounds from '~/assets/items/special-rounds.png';
-import weaponsmithAmmunition from '~/assets/menus/weaponsmith-ammunition.png';
-import rounds from '~/assets/items/rounds.png';
+A gun only takes its own kind of rounds, so check that before you craft anything. There are five kinds for all ten guns, and every kind works in two or three of them.
 
-**Five kinds of rounds feed all ten guns.** Learn which one yours eats, and carry something special for special days.
+## Which rounds your gun takes
 
-## Which gun eats what
+**Pistol Rounds** are for Klein's Repeater, the Steam Chatterbox and the Le Mat Carbine. The Le Mat also has a second barrel, and that one takes **Shotgun Shells**, like the Mystical Shotgun.
 
-| Rounds | For |
-|--------|-----|
-| **Pistol Rounds** | Klein's Repeater, Steam Chatterbox, Le Mat Carbine |
-| **Revolver Rounds** | Deathknell, Winter is Coming |
-| **Rifle Rounds** | Steam Rifle, Mondragón Marksman |
-| **Shotgun Shells** | Mystical Shotgun, and the second barrel of the Le Mat |
-| **Heavy Rounds** | Cannon Gun, Inevitable Gun |
+**Revolver Rounds** are for the Deathknell and Winter is Coming. The Deathknell can't fire Pistol Rounds. **Rifle Rounds** are for the Steam Rifle and the Mondragón Marksman. **Heavy Rounds** are for the Cannon Gun and the Inevitable Gun.
 
-<Figure src={rounds} alt="The five plain rounds from left to right: Pistol Rounds, Revolver Rounds, Rifle Rounds, Shotgun Shells and Heavy Rounds." caption="From left to right: Pistol Rounds, Revolver Rounds, Rifle Rounds, Shotgun Shells and Heavy Rounds." gui />
+## How to make rounds
 
-## Making them
+A round has a case and a core, and you make both on a normal crafting table. You mostly need iron, gunpowder and Brass. Three copper ingots and one gold ingot make four Brass. Then you put the case, the core and the gunpowder together.
 
-You can craft rounds on any crafting table. First make the cases and the cores there. Then put them together with gunpowder, on the crafting table or at the Weaponsmith Table. The **Cartridge press** on the Ammunition page of a [Weaponsmith Table](/firearms/) makes **half as many again** from the same material, so walk to the table.
+You can do that last step on the crafting table too, but don't. Go to a [Weaponsmith Table](/firearms/), open the **Ammunition** page and use the **Cartridge press** at the top. It gives you at least 50% more rounds from the same material.
 
-<Figure src={weaponsmithAmmunition} alt="Ammunition page: five kinds of rounds on top with the number one press gives (Shotgun Shells 6, Rifle Rounds 6, Pistol Rounds 12, Revolver Rounds 5, Heavy Rounds 3), below them 24 Pistol Rounds and an Iron Ingot that would make 12 Armor Piercing rounds." caption="The cartridge press is on top, and below it plain rounds and an Iron Ingot become Armor Piercing rounds." gui />
-
-An **Ammo Pouch** holds 256 rounds in one slot. Reloading uses loose rounds first.
-
-## Rounds for a purpose
-
-* **Special rounds** have something added: one hurts the undead, one pulls people together, one blinds.
-* **Beyonder rounds** carry an ingredient. They are the only way to shoot above your own Sequence.
-
-<Figure src={ammoPouch} alt="Recipe of the Ammo Pouch: string, leather, string; leather, an empty slot, leather; three leather." caption="The recipe of the Ammo Pouch." gui />
-
-## In depth
-
-### Plain rounds
+<details>
+<summary>Recipes for the five plain rounds</summary>
 
 | Rounds | Case | Core | One craft takes |
 |--------|------|------|-----------------|
 | Pistol | 1 Brass makes 8 | 4 iron nuggets in a square make 8 | case, core, 2 gunpowder |
 | Revolver | 1 Brass and 1 iron nugget make 6 | 6 iron nuggets make 6 | case, core, 2 gunpowder |
 | Rifle | 2 Brass make 6 | 1 iron ingot and 1 Brass make 6 | case, core, 2 gunpowder |
-| Shells | 1 paper over 1 Brass makes 6 | 3 iron nuggets in a row make 6 | case, pellets, 1 gunpowder |
-| Heavy | the revolver case | the revolver core | case, core, 3 gunpowder, 1 iron nugget |
+| Shells | 1 paper over 1 Brass makes 6 | 3 iron nuggets in a row make 6 pellets | case, pellets, 1 gunpowder |
+| Heavy | same as Revolver | same as Revolver | case, core, 3 gunpowder, 1 iron nugget |
 
-What a full batch gives you:
+If you use up all the cases and cores from one batch, you get this many rounds:
 
 | Rounds | Raw material | Crafting table | Cartridge press |
 |--------|--------------|----------------|-----------------|
@@ -60,37 +38,50 @@ What a full batch gives you:
 | Shells | 1 Brass, 1 paper, 3 nuggets, 6 gunpowder | 24 | 36 |
 | Heavy | 1 Brass, 13 nuggets, 18 gunpowder | 12 | 18 |
 
-### Special rounds
+</details>
 
-On a crafting table, put eight rounds of one kind around the thing you add. At the Weaponsmith Table one piece turns up to twelve.
+## Carrying and loading them
 
-<Figure src={specialRounds} alt="The eight kinds of special Revolver Rounds; top row Armor Piercing, Exorcist, Demon Hunter and Implosive, bottom row Deprivation, Aging, Deceiving and Spirit Control." caption="Special Revolver Rounds, top row Armor Piercing, Exorcist, Demon Hunter, Implosive, bottom row Deprivation, Aging, Deceiving, Spirit Control." gui />
+An **Ammo Pouch** holds 256 rounds in one slot. To craft it, fill the grid with leather, but put string in the two upper corners and leave the middle empty. When you reload, the gun takes loose rounds from your inventory first and the pouch after that.
 
-| Kind | You add | Damage | What it does |
+You can carry several kinds of rounds, but a gun only holds one kind at a time. While something is loaded, you can only add more of the same. If you want to change to a special round in a fight, shoot the gun empty first.
+
+## Special rounds
+
+A special round is a plain round with one more thing added. It works for all five kinds. On a crafting table, put eight plain rounds of the same kind around the thing you add, and you get eight special ones. The Weaponsmith Table is better here too, because one piece is enough for up to twelve rounds. There you put the rounds and the piece in below the **Cartridge press**, on the **Ammunition** page.
+
+Two of them are made for hunting. **Exorcist** rounds do much more damage to undead like skeletons, zombies and the Wither, but not to Phantoms. **Demon Hunter** rounds do the same to Beyonder creatures, and they have no bonus against players.
+
+**Armor Piercing** rounds are for fighting players. They go through part of a mortal's armour and half of a Beyonder's shield. Against ordinary creatures they are worse than plain rounds.
+
+The other five do something extra to the target. **Implosive** pulls everything nearby together, **Deprivation** takes away good potion effects, and **Aging** withers and weakens. **Deceiving** turns the target around, and **Spirit Control** blinds and slows it. Most of these do less damage than a plain round.
+
+Special rounds make your gun dirty faster. They also do nothing to a player you aren't allowed to fight.
+
+<details>
+<summary>What you add for each special round, and its exact effect</summary>
+
+| Kind | You add | Damage | Effect |
 |------|---------|--------|--------------|
-| Armor Piercing | Iron Ingot | 90% | ignores 10 points of a mortal player's armour, and skips half of a Beyonder's shield. Against ordinary creatures it only costs you damage |
-| Exorcist | Glowstone Dust | 100%, and 250% against the undead | the answer to skeletons, zombies and the Wither. Phantoms don't count |
-| Demon Hunter | Volatile Essence | 100%, and 200% against Beyonder creatures | no bonus against players |
-| Implosive | Breeze Rod | 100% | half a second later it pulls everything within 5 blocks to the target |
+| Armor Piercing | Iron Ingot | 90% | ignores 10 points of a mortal player's armour and half of a Beyonder's shield |
+| Exorcist | Glowstone Dust | 100%, undead 250% | no bonus against Phantoms |
+| Demon Hunter | Volatile Essence | 100%, Beyonder creatures 200% | no bonus against players |
+| Implosive | Breeze Rod | 100% | after half a second, pulls everything within 5 blocks to the target |
 | Deprivation | Phantom Membrane | 85% | removes every good potion effect |
 | Aging | Wither Rose | 80% | withers for 5 seconds and weakens for 10 |
 | Deceiving | Eye of Ender | 80% | turns the target around |
 | Spirit Control | Ghast Tear | 70% | blinds, slows and dizzies for a few seconds |
 
-They do nothing to a player you may not fight. They also make the gun dirty faster.
+</details>
 
-### Beyonder rounds
+## Beyonder rounds
 
-On the Ammunition page, under the five kinds of rounds, lay your rounds and one Beyonder ingredient. One ingredient makes up to 16. It is used up even if you lay fewer.
+Normally a gun never shoots above your own Sequence. Beyonder rounds are the only way around that. They take their strength from a potion ingredient, and they can reach up to two Sequences above you.
 
-* The rounds take the pathway and the Sequence of the ingredient. A supplementary one counts one Sequence weaker, so a supplementary ingredient of Sequence 9 is too weak and makes none.
-* They reach at most two Sequences above you.
-* They hurt Beyonders of the same pathway a quarter more, and its neighbours a tenth more.
-* A **Beyonder Characteristic** makes six **silver bullets** that hit half as hard again.
-* Rounds of Sequence 3 or stronger need a Demigod table.
+Open the **Ammunition** page and look under the five kinds of rounds. Put in your plain rounds and one Beyonder ingredient. One ingredient is enough for 16 rounds, and **it is used up even if you put in fewer**, so bring all 16.
 
-## Common questions
+The rounds get the pathway and the Sequence of the ingredient. A main ingredient counts fully. A supplementary one, which is the other kind of ingredient in a [potion recipe](/magic/brewing/), counts one Sequence weaker. That means a supplementary ingredient of Sequence 9 is too weak and gives you no rounds at all.
 
-**My gun doesn't take these.** Look at the table on top. The Deathknell doesn't fire Pistol Rounds.
+The pathway matters too. The rounds do 25% more damage to Beyonders of the same pathway, and 10% more to its [neighbouring pathways](/magic/changing-pathways/).
 
-**Can I mix kinds?** You can carry several, but the gun loads one kind at a time. While it holds rounds it only takes more of the same kind, so shoot it empty before you change.
+Instead of an ingredient you can use a **Beyonder Characteristic**, the item that can replace all main ingredients of a potion. It makes six **silver bullets**, and they hit 50% harder. For rounds of Sequence 3 or stronger you need the Demigod Weaponsmith Table.

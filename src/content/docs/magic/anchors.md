@@ -1,106 +1,59 @@
 ---
 title: "Anchors and the Burden"
-description: "Why strong Beyonders need people on Mysterria: the Burden from Sequence 4 on, and the anchors that hold you."
+description: "Why Beyonders from Sequence 4 on carry the Burden on Mysterria, and how a church, allies and habits make it lighter."
 sidebar:
   badge: "New!"
 ---
 
-**Power is a balloon that wants to carry you away. People are the strings that hold you down.**
+When you reach Sequence 4, a part of your [madness](/magic/madness/) bar fills up and stays full. This part is called the Burden. You can't meditate it away, and it gets bigger at every Sequence after that. Your anchors make it smaller. These are the active members of your church, your allies, and a few habits.
 
-This page matters once you reach **Sequence 4**. If you are weaker than that, read it to learn why stronger players suddenly care about you.
+If you are weaker than Sequence 4, you don't have a Burden. But you can be an anchor for somebody else, and that is why strong players want you in their church.
 
-## The Burden
+## What the Burden does to you
 
-From Sequence 4, your potion leaves a constant weight on your mind. This is the Burden, a kind of madness that **doesn't go away with rest**. It gets heavier the stronger you become.
+Without anchors, the Burden takes 20 of the 100 points in your madness bar at Sequence 4. At Sequence 3 it takes 30, at Sequence 2 it takes 40, and at Sequence 1 it takes 50. It can't make you lose control by itself, but it leaves you less room for the madness you get from casting and fighting.
 
-It can't make you lose control by itself. But it leaves you less room for everything else.
+High madness also has bad effects, and they come in stages. The first stage, Whispers, begins at 25 madness, and the next one, Fraying, begins at 50. So a Sequence 1 player without any anchors is always in Fraying, even after a long rest.
 
-## Anchors
+With enough anchors the Burden can go down to zero.
 
-An anchor is someone or something that keeps you human. The more you have, the lighter the Burden.
+## Your church helps the most
 
-* **Your church.** The biggest help by far. Active members act as anchors.
-* **Your allies.** If your pathway lets you form a lasting group, its members help a little.
-* **Your habits.** Sleep at home regularly. Meditate next to a brewing altar regularly. Ordinary habits keep you ordinary.
+An active [church](/magic/churches/) can take away the whole Burden. Every member who plays regularly counts, down to Sequence 9. Stronger members count a bit more, and so do members whose pathway is the same as yours or a neighbour of it.
 
-## Being an anchor
+There is no fixed number of members you need. Once a day the game looks at how active the churches on the server are and decides from that how much is enough. The stronger you are, the more you need.
 
-You don't have to be powerful. You have to be **present**. A church member counts as an anchor if, over the last couple of weeks, they regularly:
+Your position in the church matters too. The leader gets the full effect, co-leaders and deacons get most of it, and ordinary believers get about two thirds.
 
-* play for a while, not just stand idle
-* make some progress of their own
-* pray
+## Your allies and your habits
 
-This is why strong players want active newcomers in their church and look after them.
+If your pathway lets you form a lasting group, its members can take away up to a fifth of the Burden.
 
-## It moves slowly
+Two habits help as well, and you can do them alone. The first is to sleep at home. Use the bed where you respawn, and sleep until the end. The second is to [meditate](/magic/rest-and-meditation/) within a few blocks of a brewing altar, without being interrupted. Meditation doesn't remove the Burden directly. It is the habit that counts.
 
-Anchors are counted once a day. If some of your anchors stop showing up, the Burden creeps up over hours, not all at once. If you gain anchors, it drops right away after the count.
+You have to do a habit on at least 4 days out of the last 14. Each of the two can take away about a seventh of the Burden. At Sequence 4 you will notice that. At the highest Sequences habits alone aren't enough, and you need a church. You can use all of these together.
 
-## Where to find it
+## How to be an anchor for your church
 
-Open the grimoire and hover over your head. The madness part shows how much of it is Burden. If it goes down after you gain active church members or keep up your habits, your anchors are working.
+You don't have to be strong, but you have to be there. You start to count after three days in the church. You have to play regularly, and standing around idle isn't enough. You also have to make some progress of your own and pray.
 
-## In depth
+If you are about to stop counting, the game warns you when you log in. The leader, co-leaders and deacons can also see which members are one day short. A member who stops playing still helps for a day or two, and then stops counting.
 
-### How heavy is it?
+You don't get a separate reward for being an anchor. You get the normal church perks, and your leader has a good reason to look after you.
 
-Without any anchors, this much of your madness bar is always taken:
+<details>
+<summary>What a member must do to count</summary>
 
-| You are | The Burden |
-|---------|------------|
-| Sequence 4 | 20         |
-| Sequence 3 | 30         |
-| Sequence 2 | 40         |
-| Sequence 1 | 50         |
+| Within the last 14 days | On at least |
+|-------------------------|-------------|
+| Play for 20 minutes or more | 5 days |
+| Make real progress of your own | 3 days |
+| Pray | 3 days |
 
-Remember that Whispers begin at 25 and Fraying at 50. A Sequence 1 player without anchors lives in Fraying permanently.
+</details>
 
-With enough anchors the Burden can go **all the way down to zero**.
+## When you notice a change
 
-### What each anchor can do
+Anchors are counted once a day, at 04:00 UTC. If you have more anchors than the day before, the Burden drops at once. If you have fewer, it rises slowly, by at most 5 points an hour and only while you are online.
 
-| Anchor | Takes away at most |
-|--------|--------------------|
-| Your church | everything         |
-| Your allies | a fifth            |
-| Sleeping at home | about a seventh    |
-| Meditating at an altar | about a seventh    |
-
-You can combine them. Habits alone won't save you at the top, but at Sequence 4 they make a real difference.
-
-### Habits
-
-* **Sleep at home:** a completed sleep in the bed where you respawn, on at least **4 days out of the last 14**.
-* **Meditate at an altar:** a proper, uninterrupted meditation within a few blocks of a brewing altar, also on **4 days out of 14**.
-
-### Who counts as an anchor for a church
-
-A member must, within the last **14 days**, have:
-
-* played on at least **5 days**, for 20 minutes or more each
-* made real progress of their own on **3 days**
-* prayed on **3 days**
-* been a member for at least **3 days**
-
-Stronger members weigh more than weaker ones, and members whose pathway matches or neighbours yours weigh a bit more too. But everybody counts, down to Sequence 9.
-
-### How much is enough?
-
-There is no fixed number. The game looks at how active churches on the server are overall and sets the bar from that, once a day. The stronger you are, the more you need.
-
-Your office matters too. The leader enjoys the full effect, co-leaders and deacons most of it, and ordinary believers about two thirds.
-
-### Timing
-
-Anchors are counted once a day, at 04:00 UTC. After the count, the Burden can rise by at most 5 an hour, and only while you are online. If it falls, it falls at once.
-
-If you are an anchor and about to stop counting, the game warns you when you log in. Your church's clergy can also see who is one day short.
-
-## Common questions
-
-**Can I get rid of the Burden by meditating?** No. Meditation only removes strain.
-
-**Is there any reward for being someone's anchor?** The church perks, and the fact that your leader badly wants you to stay. Don't underestimate that.
-
-**Does an inactive friend still help?** For a day or two. Then they stop counting.
+To see your Burden, open the grimoire and hover over your head. The madness part shows how much of it is Burden. If that number goes down after the count, your anchors are working.

@@ -1,79 +1,38 @@
 ---
 title: "Spirituality and Health"
-description: "The bars on your screen on Mysterria: health and spirituality at every Sequence, Sanity, and how to refill them."
+description: "The bars on your screen on Mysterria: health and spirituality at every Sequence, what happens when you cast without enough, and how to refill both."
 ---
 
-**Health keeps your body alive, spirituality feeds your powers.** One is your blood, the other is your fuel. Both refill by themselves, and there is a quick way to refill each.
+Every spell costs spirituality. The blue spirals on the right above your hotbar show how much you have, with the number beside them. When it runs low, stand still and meditate, and in a little over two minutes it is full again. [Rest and Meditation](/magic/rest-and-meditation/) explains how.
 
-## What you see on your screen
+Being low doesn't hurt you. What hurts is casting a spell you can't pay for, and there is a section about that below.
 
-* **Hearts** on the left above your hotbar, with the exact number beside them.
-* **Blue spirals** on the right: your spirituality, also with its number.
-* **Sanity**, a bar at the top left. It is the opposite of madness: a full bar means a calm mind, an empty one means trouble. See [Madness](/magic/madness/).
+## What the bars mean
 
-On Bedrock you see your hearts as usual, and a bar at the top of the screen shows your spirituality while it isn't full. For the exact health and your madness, open the grimoire there. On Java, `/hud` switches parts of the display on and off.
+On the left above your hotbar are your hearts, with your exact health as a number. At the top left is a bar called **Sanity**. It shows your mind, not your body, so it can be almost empty while you are perfectly healthy. A full bar means a calm mind. If it is low, you have a lot of [madness](/magic/madness/), and you should go and meditate.
 
-## Your hearts are a percentage
+On Java, `/hud` switches parts of this display on and off. On Bedrock you see your hearts as usual, and a bar at the top of the screen shows your spirituality while it isn't full. For your exact health and your madness you open the grimoire.
 
-Everybody has the same row of hearts, but a strong Beyonder's hearts hold far more. A spell that takes almost half of a beginner's hearts only scratches a demigod.
+The grimoire also has all the numbers on Java. Open it and hover over your head. If you click the head, a second page shows everything that affects you right now.
 
-Creatures, fire and lava also hurt you less the stronger you become. Falling doesn't care how strong you are.
+## Casting without enough spirituality
 
-## Spirituality is fuel
+If a spell costs more than you have, it still goes off, and **you pay the rest with madness**. How much depends on how big the missing part is compared to your Sequence.
 
-Every spell costs some. When a spell costs more than you have, **it still goes off, and you pay the rest with madness**. The game stops you before that gets out of hand.
+Say you are Sequence 7. Your base spirituality there is 500, and the spell costs 60 more than you have. That is 12% of 500, so you get 12 strain, the kind of madness that fades with time.
 
-To refill quickly, stand still and meditate. In a little over two minutes you are full again. See [Rest and Meditation](/magic/rest-and-meditation/).
+The game stops you before it gets out of hand. If the spell would bring you to 90 madness, it is refused, and the abilities that are still running are switched off.
 
-## Good to know
+## Refilling your spirituality
 
-* **Being low costs nothing.** Only forcing a spell does.
-* **Madness doesn't slow your recovery.** Being Exhausted does.
-* **In a fight with a player**, food and healing potions don't heal you. You recover slowly by yourself, but only a little. For more you need a real heal or a tonic. See [Fighting](/magic/fighting/).
+It comes back by itself, even while you do nothing. From empty to full takes about two minutes at Sequence 9 and four to seven minutes later on. Madness doesn't slow this down, but being Exhausted does, so sleep now and then.
 
-## Where to find it
+Meditation gives you about 45% a minute, but only outside a fight. During a fight you can drink a Spirit Tonic. Potions and boosters for spirituality come from [Dungeons](/guides/dungeons/). Only one ability that restores spirituality can run at a time.
 
-Open the grimoire and hover over your head for all your numbers. **Click the head** for the second page: everything that affects you right now.
+When you advance, your bar looks emptier than before. You didn't lose anything. Your limit went up, and the new part isn't filled yet.
 
-## In depth
-
-### Health
-
-| Sequence | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
-|--|--|--|--|--|--|--|--|--|--|
-| Health | 100 | 120 | 145 | 175 | 210 | 420 | 500 | 900 | 1,080 |
-
-A full acting bar adds up to 5% more. If you walk several pathways, the strongest one counts.
-
-**Example.** A spell of 40 takes two fifths of a Sequence 9's hearts, but less than a tenth of a Sequence 4's.
-
-**Creatures and accidents** do this much of their normal damage to you:
-
-| Sequence | 9 and 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
-|--|--|--|--|--|--|--|--|--|
-| Damage | 88% | 75% | 60% | 45% | 32% | 20% | 12% | 7% |
-
-**Grey hearts** are what your slow natural recovery can still bring back in this fight. **Dark hearts** only return with a heal or a tonic.
-
-### Spirituality
-
-| Sequence | After advancing | With a full bar |
-|----------|-----------------|-----------------|
-| 9 | 100 | 125 |
-| 8 | 250 | 312 |
-| 7 | 500 | 625 |
-| 6 | 1,000 | 1,250 |
-| 5 | 2,500 | 3,125 |
-| 4 | 5,000 | 6,250 |
-| 3 | 10,000 | 12,500 |
-| 2 | 25,000 | 31,250 |
-| 1 | 70,000 | 87,500 |
-
-Some pathways hold more than others: **Fool, Door, Wheel of Fortune, Darkness, Death, Moon and Red Priest** above all, and Hanged Man, White Tower and Twilight Giant a little, some of them only later.
-
-Left alone, an empty pool is full again in about two minutes at Sequence 9 and in four to seven minutes later on.
-
-### Faster ways to refill
+<details>
+<summary>What refills spirituality, and how much</summary>
 
 | What | Gives |
 |------|-------|
@@ -84,20 +43,56 @@ Left alone, an empty pool is full again in about two minutes at Sequence 9 and i
 | A blessing from a deacon | 15%, once an hour |
 | Being Well-Rested | recovery 15% faster |
 
-Potions and boosters come from [Dungeons](/guides/dungeons/). Only one ability that restores spirituality can run at a time.
+</details>
 
-### Forcing a spell
+<details>
+<summary>How much spirituality you have at each Sequence</summary>
 
-The game compares what is missing with the number of your Sequence under "After advancing" in the table above. Every percent of that becomes 1 strain.
+| Sequence | After advancing | With a full acting bar |
+|----------|-----------------|------------------------|
+| 9 | 100 | 125 |
+| 8 | 250 | 312 |
+| 7 | 500 | 625 |
+| 6 | 1,000 | 1,250 |
+| 5 | 2,500 | 3,125 |
+| 4 | 5,000 | 6,250 |
+| 3 | 10,000 | 12,500 |
+| 2 | 25,000 | 31,250 |
+| 1 | 70,000 | 87,500 |
 
-**Example.** You are Sequence 7, where the number is 500, and a spell costs 60 more than you have. That is 12%, so you gain 12 strain.
+The middle column is the base number the game uses when you cast without enough.
 
-The game refuses if that would bring you to 90 madness, and it switches off the abilities that are still running.
+Some pathways hold more than this. Fool, Door, Wheel of Fortune, Darkness, Death, Moon and Red Priest have the most extra. Hanged Man, White Tower and Twilight Giant have a little. Some of them only get it at a later Sequence.
 
-## Common questions
+</details>
 
-**My Sanity bar is almost empty, but I'm healthy.** That bar is your mind, not your body. Go and meditate.
+## Why everybody has the same hearts
 
-**My hearts don't refill while I eat.** You are fighting a player. Food doesn't heal then. You recover slowly by yourself, up to a fifth of your health above your lowest point. For more, use a heal or a tonic.
+Everybody has the same row of hearts, but a heart of a strong Beyonder holds much more health. A spell that does 40 damage takes 40% of the hearts of a Sequence 9, and less than a tenth of the hearts of a Sequence 4.
 
-**Did I lose spirituality by advancing?** No, your pool grew. It just isn't full yet.
+Creatures, fire and lava also hurt you less as you get stronger. Falling doesn't, so be careful with heights at any Sequence.
+
+<details>
+<summary>Your health, and how much creatures and accidents hurt you</summary>
+
+| Sequence | Health | Damage from creatures, fire and lava |
+|----------|--------|--------------------------------------|
+| 9 | 100 | 88% |
+| 8 | 120 | 88% |
+| 7 | 145 | 75% |
+| 6 | 175 | 60% |
+| 5 | 210 | 45% |
+| 4 | 420 | 32% |
+| 3 | 500 | 20% |
+| 2 | 900 | 12% |
+| 1 | 1,080 | 7% |
+
+A full acting bar adds up to 5% more health. If you walk several pathways, the strongest one counts.
+
+</details>
+
+## Healing in a fight with a player
+
+While you fight another player, **food and healing potions don't heal you**. You recover slowly by yourself, but only up to a fifth of your health above the lowest point you had in this fight. For more you need a healing ability or a Vitality Tonic.
+
+Your hearts show you the difference. Grey hearts can still come back by themselves in this fight. Dark hearts only come back with a heal or a tonic. [Fighting](/magic/fighting/) has the rest of the rules.

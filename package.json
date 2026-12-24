@@ -9,8 +9,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "shots": "uv run scripts/shots/shot.py",
-    "deploy": "npm run build && npx wrangler@4 deploy",
-    "abilities": "uv run scripts/abilities.py"
+    "deploy": "npm run build && npx wrangler@4 deploy"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",

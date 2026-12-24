@@ -1,153 +1,127 @@
 ---
 title: "Ships and the Sea"
-description: "How to build, launch and sail a ship on Mysterria, hire a crew and fight at sea."
+description: "How to build, launch and sail a ship on Mysterria, where to leave her, and what to watch out for at sea."
 sidebar:
   badge: "New!"
 ---
 
-import {Figure} from '~/components/mdx';
-import shipwrightsDock from '~/assets/build/shipwrights-dock.png';
-import shipDock from '~/assets/menus/ship-dock.png';
-import overview from '~/assets/world/overview.webp';
+If you want to cross the sea, you have to build a ship. The deep sea swallows ordinary boats, and swimming tires you out until you lose health. The smallest ship, **The Wren**, takes one evening to build and costs no money. When you arrive somewhere, you can pack the whole ship into an item, the **deed**, and carry it with you.
 
-**You can build a real ship, sail it on the wind, and fold it into your pocket when you arrive.** Think of the ship's **deed** as a car key that also packs the whole car away, luggage included.
+## Building your first ship
 
-You need one. Ordinary boats are swallowed by the deep sea, and swimmers get tired.
+Type `/ships` first. It opens a manual with every recipe. You craft the parts from oak, iron, white wool and a few other everyday things. Only oak and white wool work, so don't collect other wood or other colours.
 
-## How to get your first ship
+Then craft a **Shipwright's Dock** and place it outside the city, for example on the shore. Put all the material for the ship in your own bags, because the dock doesn't take anything out of chests. Right-click the dock, choose the Wren and click the anvil, **Build The Wren**. You get the deed.
 
-1. Type `/ships`. It opens a manual with every recipe.
-2. **Craft the parts.** They are made from oak, iron, white wool and a few other everyday things. No money is needed.
-3. **Build a Shipwright's Dock** and place it outside the city, for example on the shore.
-4. **Right-click the dock and choose a ship.** All materials must be in your own bags, not in a chest.
-5. **Right-click open water with the deed.** Your ship rises from the water.
-6. **Right-click the ship's wheel** and choose **Take the wheel**.
+Right-click open water with the deed, and your ship rises from the water. She needs room for the whole hull and the masts, and you can't raise her in a city, in a dungeon or in a claim where you may not build. Now right-click the ship's wheel and choose **Take the wheel**.
 
-<Figure src={shipDock} alt="The Shipwright's Dock window with the price of the Wren: Keel Section, Bolt of Sailcloth, Mast Spar, Rudder Assembly and oak planks, and the Build The Wren button with its tooltip." caption="The price of the Wren at the dock. The anvil builds her once you carry everything in the row above." gui />
+<details>
+<summary>What the dock and the Wren cost</summary>
 
-The smallest ship, **The Wren**, is a goal for one evening.
+| Material | Dock and Wren together |
+|----------|------------------------|
+| Oak logs | about 63 |
+| Iron ingots | 36 |
+| Copper ingots | 4 |
+| Copper blocks | 2 |
+| White wool | 8 |
+| String | 24 |
+| Honeycomb | 2 |
 
-## How to sail
+For the dock, put Keel Section, Wheel Core, Keel Section in the top row of the crafting grid. The middle row is oak planks, copper block, oak planks. The bottom row is Keel Section, oak planks, Keel Section. How to make these parts, and what the bigger ships cost, is on [Ship Parts](/guides/ship-parts/).
 
-* **W** and **S** set the sails, **A** and **D** steer, **Space** raises and drops the anchor.
-* **F** opens the ship's menu while you steer. **Sneak** leaves the wheel. She keeps sailing on her course.
-* The wind matters. A ship moves in any wind, but every ship has a favourite direction. The bar at the top tells you where the wind comes from.
-* **Fewer people, more speed.** A ship is fastest when the captain at the wheel is the only one aboard.
+</details>
 
-## Arriving
+## Sailing
 
-Ships can't dock in cities. Stop outside, drop the anchor, and right-click the wheel. You have two choices:
+You set the sails with **W** and **S** and steer with **A** and **D**. **Space** raises and drops the anchor, and **F** opens the ship's menu. Sneak to leave the wheel. The ship keeps sailing on her course when you do that.
 
-* **Stow into a deed**, under **Ship settings**. The ship and everything in it go into your pocket.
-* **Dock here**, under **Sailing**. She stays where she is as solid blocks.
+The bar at the top tells you where the wind comes from. A ship moves in any wind, but against it she is only about half as fast. The Wren and the Petrel like the wind from the side, the Robin and the Kingfisher from behind.
 
-If you simply walk away from her at sea, she furls her sails and docks herself.
+A ship is fastest when the captain at the wheel is the only one on board. If somebody else is on deck, she gets slower, even if they stand still.
 
-## The sea is dangerous
+From Backlund to Bayam, for example, it is about 4,800 blocks, and more than half of that is the dangerous Berserk Sea. Alone and with a good wind this takes about 17 minutes, and against the wind more than half an hour.
 
-* **Every sea allows PvP.** Close to the shore the water is still peaceful. See [Ground, Danger and PvP](/general/world-and-safety/).
-* **Swimming wears you out.** In the open ocean a bar called **Breath** runs down, even at the surface. It is your stamina, not your air. If you dive, you can still drown while it looks full.
-* **Pirates sail out there.** They come for any ship afloat with someone aboard, even at anchor. A docked ship is left alone.
-* **A sunk ship is gone.** Her cargo floats up in wreck boats, and anybody can take it.
+<details>
+<summary>How fast a ship sails</summary>
 
-## Good to know
+| Who is on board | Blocks a second |
+|-----------------|-----------------|
+| The captain alone, at the wheel | up to 4.8 |
+| Anyone else on deck too | up to 3 |
 
-* **Anyone standing on your ship can open her chests.** Stow her, or dock inside your own claim.
-* **Stowing at sea leaves you swimming.** Do it near the shore.
-* **A lost deed is no problem.** Any dock gives you a new one under **Your fleet**, and the old one stops working.
-* **The four ships are finished.** You can't build on them or change them.
-* **You can fly at sea only close to a ship you crew.**
+All four ships have the same top speed. Against the wind you get about half of these numbers.
 
-## Where to find it
+</details>
 
-`/ships` for the manual, a dock for buying, the ship's wheel for everything aboard. You don't need any mod.
+## When you arrive
 
-## In depth
+Ships can't dock in a city. Stop in the water near the shore, outside the edge of the city. Then drop the anchor and right-click the wheel. There you have two choices.
 
-### The four ships
+**Stow into a deed**, under **Ship settings**, puts the ship and everything in it into your pocket. Do this close to the shore, because if you stow her at sea, you are left swimming.
 
-| Ship | Made for | Crew | Chests and barrels |
-|------|----------|------|--------------------|
-| **The Wren** | one or two people | 2    | 7                  |
-| **The Petrel** | a small group | 4    | 7                  |
-| **The Robin** | hauling goods | 8    | 83                 |
-| **The Kingfisher** | a big crew | 16   | 19                 |
+**Dock here**, under **Sailing**, leaves her where she is as solid blocks. **Anyone standing on your ship can open her chests**, so only dock inside your own claim, or stow her. You can't dock in a city, in a dungeon or in a claim where you may not build.
 
-They all have the same top speed. The bigger ones turn more slowly. The Wren and the Petrel like the wind from the side, the Robin and the Kingfisher from behind.
+If you walk away from her at sea, she furls her sails and docks herself.
 
-You can own three ships. One in your pocket counts too.
+## What can happen to you at sea
 
-### What the first one costs
+**If your ship sinks, she is gone.** Her cargo floats up in wreck boats, and anybody can take it. So don't take anything with you that you can't afford to lose.
 
-For the dock and the Wren together you need about **63 oak logs, 36 iron ingots, 4 copper ingots, 2 copper blocks, 8 white wool, 24 string and 2 honeycomb**. Only oak and white wool work.
+Every sea allows PvP, and only the water close to the shore is peaceful. How much you lose when a player kills you depends on the sea. [Ground, Danger and PvP](/general/world-and-safety/) lists them all. Other players can only damage your ship where PvP is allowed, and never while your whole crew is offline.
 
-<Figure src={shipwrightsDock} alt="Crafting recipe of the Shipwright's Dock: Keel Section, Wheel Core, Keel Section; oak planks, copper block, oak planks; Keel Section, oak planks, Keel Section." caption="The recipe of the Shipwright's Dock." gui />
+Then there are pirates. They attack any ship that is afloat with somebody on board, even at anchor, but they leave a docked ship alone. They keep their distance, fire at your hull and jump aboard when you are badly flooded. In most seas they cripple your ship and try to kill you on deck, but she stays afloat. In the Berserk Sea and the Sea of Ruins they sink her, so stay out of the Berserk Sea at first.
 
-The Petrel takes a few evenings. The Robin and the Kingfisher are projects for a group.
+If they catch you alone, you can steer or patch holes, but not both. Fight on your own deck first and repair afterwards. When you have beaten their crew, you can take what is in their hold for a few minutes. It has gold, gunpowder, emeralds and iron, and sometimes diamonds. After eight pirate ships, the **Pirate Admiral** comes looking for you in the wildest waters.
 
-Every recipe and the bill of the bigger ships stand on the page [Ship Parts](/guides/ship-parts/).
+## Holes and water
 
-### How fast
+Holes below the waterline let the sea in. To patch one, hold any planks, right-click the hole and stand still until it is closed. To get the water out, scoop it up with an empty bucket and pour it over the side. If she fills up, you have a few moments to jump.
 
-|     | Blocks a second |
-|-----|-----------------|
-| The captain alone, at the wheel | up to 4.8       |
-| Anyone else on deck, even standing still | up to 3         |
-| Against the wind | about half of that |
+Rocks and other hulls stop your ship, but they don't make holes.
 
-### Where ships can and can't go
+## If you have to swim
 
-* Raising a ship needs open water with room for the whole hull and the masts.
-* You can't raise or dock her in a city, a dungeon, or a claim where you may not build.
-* **She stops at a border if one person aboard may not cross it.** The game says who.
-* If a stranger docks in your claim, open that ship's wheel, then **Ship settings**, and **Send her away**. The owner keeps ship and cargo.
+In the open ocean a bar called **Breath** runs down, even at the surface. It is your stamina and not your air, so if you dive, you can still drown while it looks full. Without armour or in leather it lasts about three minutes, and then you start to lose health. You get a warning when a third is left. Out of the water you recover in a minute. Rivers and lakes don't tire you.
 
-<Figure src={overview} alt="The world map of Epoch III: the Northern and Southern Continent in the middle, the Western Continent at the left edge, the Forsaken Land at the right edge, islands and seas between them." caption="The seas of Epoch III." />
+You can only fly at sea within 25 blocks of a ship you crew.
 
-### Holes, water and repairs
-
-Holes below the waterline let the sea in.
-
-* **Patch them:** hold any planks, right-click the hole, and stand still until it is closed.
-* **Bail her out:** scoop the water with an empty bucket and pour it over the side.
-
-If she fills up, you have a few moments to jump. Rocks and other hulls stop you, but they don't make holes.
-
-Other players can only damage her on water where PvP is allowed, and never while your whole crew is offline.
-
-### How long can I swim?
-
-About **three minutes** in the open ocean, then you start to lose health. A warning comes when a third is left. Out of the water you recover in a minute. Rivers and lakes don't count.
+<details>
+<summary>How long you can swim in different armour</summary>
 
 | You wear or use | About |
 |-----------------|-------|
-| nothing, or leather | 3 minutes |
-| iron            | 2 minutes |
-| diamond         | 1 minute 40 |
-| netherite       | 1 minute 15 |
-| a helmet with Respiration III | 5 and a half minutes |
-| a Water Breathing potion | 4 minutes, and running out doesn't hurt |
+| Nothing, or leather | 3 minutes |
+| Iron | 2 minutes |
+| Diamond | 1 minute 40 |
+| Netherite | 1 minute 15 |
+| A helmet with Respiration III | 5 and a half minutes |
+| A Water Breathing potion | 4 minutes, and running out doesn't hurt |
 
-### Pirates
+</details>
 
-They keep their distance, fire at your hull, and jump aboard when you are badly flooded. In most seas they cripple your ship and try to kill you on deck, but the ship stays afloat. **In the Berserk Sea and the Sea of Ruins they sink you.**
+## Friends, borders and lost deeds
 
-You win by beating their crew. Then their hold is yours for a few minutes: gold, gunpowder, emeralds, iron, sometimes diamonds. After eight pirate ships, the **Pirate Admiral** comes looking for you in the wildest waters.
+Your friends can come along, but only people on the crew list can steer. If the ship suddenly stops in the middle of the sea, somebody on board isn't allowed on the water ahead. The game tells you who it is.
 
-Alone, you can steer or patch, but not both. Stay out of the Berserk Sea at first. If they catch you, fight on your own deck first and repair afterwards.
+If you lose a deed, go to any dock and open **Your fleet**. It gives you a new one, and the old one stops working. This is only for a ship that is stowed. If she is still somewhere at sea, the dock shows you her position, and you have to go there and fetch her.
 
-### An example
+If a stranger docks in your claim, open the wheel of that ship, then **Ship settings**, and click **Send her away**. The owner keeps the ship and the cargo.
 
-Mira builds her dock on the shore near Backlund and raises the Wren. The way to Bayam is about 4,800 blocks. More than half of it is the dangerous Berserk Sea, so she takes nothing she can't afford to lose. Seated, with a good wind, she needs about 17 minutes. Against the wind it takes more than half an hour. Outside Bayam she drops the anchor, stows the ship, and walks into the city with it in her pocket.
+## The four ships
 
-## Common questions
+**The Wren** is for one or two people, and **The Petrel** for a small group. You need a few evenings for the Petrel. **The Robin** is made for hauling goods, and **The Kingfisher** for a big crew. These two are projects for a group, and the bigger ships also turn more slowly.
 
-**"Try its harbour", but there is none.** Go outside the edge of the city and use the shore there.
+You can own three ships, and one in your pocket counts too. You can't build on a ship or change her. Only her name and her colours can be different.
 
-**My ship is somewhere at sea.** Any dock shows her position under **Your fleet**, and you have to go there to fetch her. A dock gives a new deed only for a ship that is already stowed.
+<details>
+<summary>Crew and storage of each ship</summary>
 
-**Can my friends come along?** Yes. Only people on the crew list can steer.
+| Ship | Crew | Chests and barrels |
+|------|------|--------------------|
+| The Wren | 2 | 7 |
+| The Petrel | 4 | 7 |
+| The Robin | 8 | 83 |
+| The Kingfisher | 16 | 19 |
 
-**Why does she stop in the middle of the sea?** Somebody aboard isn't allowed on the water ahead.
-
-**I drowned with a full bar.** That bar is stamina. Your air bubbles are separate.
+</details>

@@ -3,112 +3,62 @@ title: "Brewing Potions"
 description: "Recipes, altars, fees and the Heat Ring: how to brew Beyonder potions on Mysterria without losing the ingredients."
 ---
 
-import {Figure} from '~/components/mdx';
-import heatRing from '~/assets/menus/heat-ring.png';
-import crudeAltar from '~/assets/build/crude-altar.png';
-import brewingAltar from '~/assets/menus/brewing-altar.png';
-import potionAndRecipe from '~/assets/items/potion-and-recipe.png';
+You can find your first potion in a chest, but nearly every potion after that you have to brew yourself. For one brew you need a recipe book, the ingredients, an altar and a little money.
 
-**Brewing is cooking: a recipe, the right ingredients, a pot, and a steady hand on the heat.** Apart from a lucky first potion, this is how you get stronger, so you will be doing it a lot.
+Collect everything early, but brew only when you are almost ready to drink. Ingredients keep forever. **A finished potion goes bad after 48 hours.**
 
-## What you need
+## What you need for a brew
 
-**A recipe book.** Found in chests, whole or as loose pages. Put one of each page of the same recipe into a crafting grid to make the book. Inspiration can buy it too. Right-click the book to see every ingredient and where it comes from. A brew uses the book up.
+The **recipe book** comes from chests, whole or as single pages. If you have one of each page of the same recipe, put them together in a crafting grid and you get the book. You can also buy it with [Inspiration](/magic/inspiration/). Right-click the book to see every ingredient and where it comes from. Every brew uses up one book, even a failed one, and without a book you can't brew at all.
 
-<Figure src={potionAndRecipe} alt="Six items of the Fool pathway side by side: a purple recipe book, a potion with purple liquid, a purple Beyonder Characteristic, and the ingredients rose, horn and herb." caption="From left: a recipe, a potion, a Beyonder Characteristic and three ingredients, all of the Fool pathway." gui />
+The **ingredients** come from creatures, chests and glowing nodes in the world. You can also ask the chests for a certain one, which is explained on the [Inspiration](/magic/inspiration/) page. Friendly [Wild Beyonders](/magic/wild-beyonders/) trade ingredients, and the Chemist sells some of the supplementary ones. Each recipe has main ingredients and supplementary ingredients, and it needs exactly the ones it names. A similar one from another recipe doesn't work.
 
-**The ingredients.** They come from creatures, chests and nodes in the world. You can ask the chests for one certain ingredient, see [Inspiration](/magic/inspiration/). Friendly Wild Beyonders trade them, and the Chemist sells some of the supplementary ones.
+The **fee** is a little money, and it gets higher with stronger potions.
 
-**A brewing altar.** The simplest one you build yourself: nine cobblestone in a flat square and a crafting table on the middle one. A better one, the **Ritual Altar**, comes from a scroll you find in chests. You can build and raise altars anywhere you are allowed to build.
+## Which altar to use
 
-**The fee.** A little money. Stronger potions cost more.
+The simplest one is the **Crude Altar**. Lay nine cobblestone on the ground in a flat square, three by three, and put a crafting table on top of the middle one. It can brew every recipe, but it takes 15 points off your score, so you have to play better in the Heat Ring.
 
-## How to brew
+The **Ritual Altar** comes from a scroll that you find in chests, and it doesn't change your score. Right-click the ground with the scroll to see how the altar will stand there, and right-click again to place it. The scroll is used up. A **Grand Altar** adds 15 points. You can put up an altar anywhere you are allowed to build. If your potion is of the Moon pathway, you get 10 points extra on every altar, and it doesn't matter who brews it.
 
-1. Put the book and the ingredients into the altar. If something is missing, it tells you what.
-2. Click **Brew** once. It shows you the fee and what can happen. Nothing is spent yet.
-3. Click again to start.
-4. Keep the **Heat Ring** steady. This is a small timing game. The altar has a practice button, so try it there first.
+## How the brewing goes
 
-<Figure src={brewingAltar} alt="The Brewing Altar window with the Fool recipe book in the still, two main ingredients on the left, one supplementary ingredient on the right, a green ready sign, and the pointer on the green Brew button." caption="Everything the recipe asks for is in place, so the lower window of the still turns green and you can brew." gui />
+Click the finished altar to open it. Put in the recipe book, the main ingredients on the left and the supplementary ones on the right. Inside each half the exact slot doesn't matter. If something is missing, the altar tells you what. If you put in too many, you get the extra ones back.
 
-## How did it go?
+Click **Brew** once and you see the fee and what can happen. Nothing is spent yet. With the second click the brewing starts, and you have to play a small game called the **Heat Ring**. The altar has a button to practise it, so try that before your first real brew.
 
-Your timing decides, not luck.
+The Heat Ring has three rounds. You see a row of nine fields with a marker above it, and one field is bright green. Below are buttons with the numbers 1 to 9. The game tells you in which direction the marker will move. Count how many fields it needs to reach the bright green one, and click that number before the time is up. If the marker comes out at one end of the row, it continues at the other end. A dark green field next to the bright one still gives you part of the points.
 
-* **Excellent:** a fine potion. It gives your next bar a small head start.
-* **Good:** a normal potion.
-* **Unstable:** it works, but drinking it adds some madness.
-* **Failed:** no potion.
+You can't get out of a bad round. If you close the window, it opens again. If you give up with **Abandon**, all rounds you didn't play count as zero. If you get disconnected or log out, your items come back, but that recipe is locked for 10 minutes.
 
-## If you fail
+## What you get
 
-You lose the book, the supplementary ingredients and the fee. But your **main ingredients are not wasted**. They melt together into one **characteristic**, which replaces *all* the main ingredients when you try that potion again.
+Only your score and your altar decide the result. There is no luck in it, so the same score on the same altar always gives the same potion.
 
-Don't log out in the middle to dodge a bad result. You get your items back, but the recipe is locked for a short while.
+An **Excellent** potion fills the first 5% of your next bar. A **Good** potion is a normal one. An **Unstable** potion works too, but you get 8 [madness](/magic/madness/) when you drink it. If the brew is **Failed**, you get no potion.
 
-## Potions don't keep
+<details>
+<summary>The score you need for each result</summary>
 
-A potion goes bad after a couple of days and hardens into a sealed artifact. The label shows the date. Storing it in a chest doesn't stop the clock, so brew when you are nearly ready to drink.
-
-## Where to find it
-
-Click a finished brewing altar.
-
-## In depth
-
-### The altar matters
-
-There are three kinds of altar, and a better one forgives more mistakes:
-
-* a **Crude Altar**, the one from cobblestone, takes 15 points off your score
-* a **Ritual Altar**, from a scroll, changes nothing
-* a **Grand Altar** adds 15 points
-
-<Figure src={crudeAltar} alt="Nine cobblestone in a flat square with a crafting table on the middle one." caption="The Crude Altar: nine cobblestone and a crafting table." gui />
-
-Potions of the **Moon** pathway get 10 points extra on any altar, whoever brews them.
-
-### The grades
-
-Your Heat Ring score, plus the altar's effect, is compared with fixed marks:
-
-| Final score | Result |
-|-------------|--------|
+| Score with the altar added | Result |
+|----------------------------|--------|
 | 80% or more | Excellent |
-| 50% or more | Good   |
+| 50% or more | Good |
 | 20% or more | Unstable |
-| below 20%   | Failed |
+| below 20% | Failed |
 
-So on a good altar a fairly average round is already safe. There is no hidden roll. The same score on the same altar always gives the same grade.
+</details>
 
-**Excellent** starts your next bar at 5%. **Unstable** adds 8 madness when you drink it.
+## If the brew fails
 
-### Ingredients
+You lose the book, the supplementary ingredients and the fee. You don't lose the value of your main ingredients. They melt together into one **Beyonder Characteristic**, an item that replaces all main ingredients of that potion. So for your second try you need a new book, new supplementary ingredients and the fee again, but no main ingredients.
 
-* Every recipe wants exact ingredients. A similar one from another recipe won't do.
-* It doesn't matter which slot you use, as long as main and supplementary ingredients are on their own sides.
-* Putting in too many is fine. You get the extra back.
-* A **characteristic** of the same pathway and Sequence replaces the whole main half. You get characteristics from failed brews, Wild Beyonders and broken artifacts.
+You can use any characteristic this way if it is of the same pathway and the same Sequence as the potion. Besides failed brews, they come from Wild Beyonders and from broken [sealed artifacts](/magic/sealed-artifacts/).
 
-### The Heat Ring
+## How long a potion keeps
 
-* You can abandon it, but the rounds you didn't play score zero. It is not a free retry.
-* Closing the window doesn't stop it. It opens again.
-* If you are disconnected, your items come back, and that one recipe stays locked for 10 minutes.
+The 48 hours start when the potion is in a player's inventory for the first time. After that they keep running, also in a chest and also when you give the potion to someone else. You can brew for a friend, but bring the potion over soon.
 
-<Figure src={heatRing} alt="The Heat Ring game: a white marker stands over the bright green field in a row of nine, with two darker green fields on each side, numbered buttons 1 to 9 below, and one of three round lights lit." caption="Round two of the Heat Ring: the marker stopped on the bright green field, which is a perfect hit." gui />
+When the time is over, the potion hardens into a sealed artifact and nobody can drink it any more. The label shows the date and also which artifact it will become, so some players let a potion go bad on purpose to get the artifact.
 
-### When the clock starts
-
-A potion lasts **48 hours**, counted from the first moment it sits in any player's inventory. After that it keeps running everywhere, including in chests and in the hands of other players. The label even tells you *which* artifact it will turn into, so some people let potions expire on purpose.
-
-Some pathways can extend or freeze this clock. If a potion says it never crystallises, someone did that.
-
-## Common questions
-
-**Should I brew early and wait?** No. Gather early, brew late. Ingredients don't expire, potions do.
-
-**Can someone else brew my potion?** Yes. Potions you brew can be handed over, but the clock is already running.
-
-**I have the main ingredients but no book. Can I brew?** No. The book is always needed, and each brew uses one up, so a second try needs a second book.
+A few pathways have abilities that make this time longer or stop it. If a label says that the potion never crystallises, somebody used one of them.

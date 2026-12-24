@@ -1,84 +1,54 @@
 ---
 title: "Tides and Festivals"
-description: "The special days of Mysterria: what each Tide and Festival does and where to see the next one."
+description: "The special days of Mysterria: what each Tide and Festival does, and how to see the next one."
 ---
 
-**A Tide is a holiday for the world: for one day, something in nature goes wild.** A Festival is a holiday for *you*: for a short while, your own progress gets a boost.
+On some days the world is a bit different. There are more creatures, for example, or better loot in old chests. A day like that is called a Tide. Most days have none, so it is worth playing when one comes. Type `/coi tide` to see if there is one today, and `/coi tide calendar` to see the next ones.
 
-## What changed
+If the calendar is empty, nothing is planned yet.
 
-There used to be a new Tide every day. Now most days have none, so when one comes, it is an event.
+## How you find out about a Tide
 
-## Tides
+A planned Tide is announced the day before and again when it starts. You also get a reminder when you log in. During the day a bar at the top of your screen shows its name and the time that is left. If the bar bothers you, hide it with `/coi tide bar`.
 
-A Tide lasts one day and changes the world for everyone:
+Staff can also start a Tide without a warning, so look at the bar when you log in. A Tide runs from midnight to midnight UTC. Each server of the network can have its own Tides, and `/coi tide` always shows the one where you are.
 
-* **Hunting Tide:** more Beyonder creatures, and they drop ingredients more often.
-* **Wild Tide:** more Wild Beyonders on the roads.
-* **Deep Tide:** more ingredient nodes to collect, and more ingredients in old chests.
-* **Tide of Fortune:** old chests give books, pages and scrolls much more often.
-* **Tide of Inspiration:** twice the Inspiration, for mortals and Sequence 9 to 5. A Secret Order can win this day for everyone.
-* **Crimson Tide:** a much higher chance of a Crimson Moon that night, and better creature drops.
+## The six Tides
 
-A Tide doesn't change how hard you hit, and it doesn't make acting faster.
+**Hunting Tide** brings more Beyonder creatures, and they drop ingredients more often. Use it to hunt the creature that has the ingredient you need. The [Bestiary](/magic/creatures/) tells you where it lives.
+
+**Wild Tide** puts more [Wild Beyonders](/magic/wild-beyonders/) on the roads. Bring money if you want to trade with them, and friends if you want to fight them.
+
+**Deep Tide** is a good day to travel. There are more [ingredient nodes](/magic/loot/) in the world and more ingredients in the chests of old structures, so open those chests on the way. Nodes are personal, and nobody can take yours before you.
+
+**Tide of Fortune** makes old chests give books, pages and scrolls much more often. Go to structures you haven't opened yet.
+
+**Tide of Inspiration** doubles the [Inspiration](/magic/inspiration/) you get when a chest or a creature has nothing for you. It works for mortals and for Sequence 9 to 5. Open chests and hunt as usual. A [Secret Order](/guides/orders/) can win this day for everyone.
+
+**Crimson Tide** makes a [Crimson Moon](/magic/crimson-moon/) that night much more likely, and creatures drop more. Be online at night. The moon rises on about half of these nights, so it can also stay away.
+
+<details>
+<summary>The exact numbers for each Tide</summary>
+
+| Tide | What it does |
+|------|--------------|
+| Hunting | Twice as many creatures, twice the ingredient drops |
+| Wild | Wild Beyonders appear twice as often, and twice as many can be around |
+| Deep | Twice as many nodes, and ingredients in structure chests twice as often |
+| Fortune | Structure chests give recipe books, pages, Sequence 9 potions and altar scrolls 2.5 times as often |
+| Inspiration | Twice the Inspiration from empty finds. The daily limits stay the same |
+| Crimson | Five times the chance of a Crimson Moon, and 50% more creature drops |
+
+</details>
+
+## What a Tide doesn't change
+
+A Tide doesn't make you hit harder, doesn't make acting faster and doesn't change an [Ordeal](/magic/losing-control/). It also gives nobody an advantage in the race for a [Uniqueness](/magic/uniqueness/), because the race counts your acting before any bonus.
 
 ## Festivals
 
-Festivals are run by staff and last from one to three days. They do what Tides don't: boost your acting, or the Inspiration of everybody, whatever their Sequence.
+If you want faster acting, wait for a Festival. Staff start them, they last one to three days, and they are announced about a day before. If you want to take a break from the server, don't take it during a Festival.
 
-If you planned to take a break, don't take it during a Festival.
+There are two kinds. One makes your [acting](/magic/acting/) 50% faster, and the charges you need for acting come back about a third sooner. The other doubles the Inspiration everybody earns, at any Sequence.
 
-## How will I know?
-
-* A planned Tide is announced **the day before**, and again when it starts.
-* On the day, a bar at the top of your screen shows its name and the time left.
-* Festivals are announced about a day ahead.
-* You get a reminder when you log in.
-
-## Where to find it
-
-* `/coi tide` shows what is happening today.
-* `/coi tide calendar` shows the coming Tide days.
-* `/coi tide bar` hides the bar if it bothers you.
-
-## In depth
-
-### What each Tide really does
-
-| Tide | Effect |
-|------|--------|
-| Hunting | Twice as many creatures, twice the ingredient drops |
-| Wild | Wild Beyonders appear twice as often, and twice as many can be around |
-| Deep | Twice as many nodes in the world, and ingredients in structure chests twice as often |
-| Fortune | Structure chests give recipe books, pages, Sequence 9 potions and altar scrolls 2.5 times as often |
-| Inspiration | Twice the Inspiration when a chest or creature has nothing for you, for mortals and Sequence 9 to 5. The daily limits stay |
-| Crimson | Five times the chance of a Crimson Moon, and half again as many creature drops |
-
-### What to do on each
-
-* **Hunting:** the day for ingredients. Go for the creature you need, not just any creature.
-* **Wild:** bring money for trades, and friends for fights.
-* **Deep:** travel. Nodes are personal, so nobody can take yours before you. Open the old chests on the way.
-* **Fortune:** visit structures you haven't opened yet.
-* **Inspiration:** open chests and hunt as usual. Empty finds pay double.
-* **Crimson:** be online at night. The moon comes on about half of the nights.
-
-### Festivals
-
-There are two kinds. One makes acting half again as fast and refills your charges about a third sooner. The other doubles the Inspiration you earn. Only one runs at a time.
-
-A Festival and a Tide can overlap, and then you enjoy both.
-
-### The fine print
-
-* A Tide day runs from midnight to midnight, UTC.
-* Tides can be set separately on each server of the network. `/coi tide` always shows the one you are on.
-* Staff can also start a Tide without warning. That is why it's worth glancing at the bar when you log in.
-* Tides never affect combat strength or Ordeals.
-* Doing well under a Tide gives no unfair edge in a Uniqueness race: races count your acting *before* any bonus.
-
-## Common questions
-
-**When is the next one?** `/coi tide calendar` lists the booked days. If it is empty, nothing is planned yet.
-
-**It's a Crimson Tide but the moon didn't rise.** The chance is much higher, not certain.
+Only one Festival runs at a time. A Festival and a Tide can fall on the same day, and then you get both.

@@ -5,68 +5,106 @@ sidebar:
   badge: "New!"
 ---
 
-import {Figure} from '~/components/mdx';
-import shipParts from '~/assets/items/ship-parts.png';
+You build a ship from parts, and many of these parts are made from smaller parts. Here you can look up how much material you have to collect and how to craft every part. How to launch and sail a ship is on [Ships and the Sea](/guides/ships/).
 
-**A ship is built from parts, and parts are built from parts.** This page is the shopping list for shipwrights. What the ships can do stands on the page [Ships and the Sea](/guides/ships/).
+## Where to start
 
-## Before you start
+Craft a **Shipwright's Dock** first. You choose a ship there and pay with the finished parts. You get a deed for them, and when you right-click open water with the deed, the ship is there.
 
-* Craft a **Shipwright's Dock** first. There you choose a ship and pay with the parts. You get a deed, and you launch the ship by right-clicking open water with it.
-* The smallest ship, **the Wren**, takes an evening of gathering for one person.
-* The two big ones are a project for a whole town.
+Take **the Wren** as your first ship. One person can gather everything for her in an evening. The Robin and the Kingfisher are projects for a whole town. Choose well, because a ship stays as she was built. Later you can only change her name and her colours.
 
-## In depth
+## What to collect
 
-### What each ship takes
+The dock alone takes 21 oak logs, 20 iron ingots, 4 copper ingots and 2 copper blocks. The ship comes on top of that. Only oak and white wool work, so don't collect other kinds.
 
-| Ship | Parts |
-|--|--|
-| The Wren | 3 Keel Section, 4 Bolt of Sailcloth, 1 Mast Spar, 1 Rudder Assembly, 64 oak planks |
-| The Petrel | 6 Keel Section, 6 Strake Bundle, 10 Bolt of Sailcloth, 2 Mast Spar, 1 Rudder Assembly, 1 Wheel Core, 192 oak planks |
-| The Robin | 1 Robin Pattern Frame, 3 Great Keel, 2 Masted Rig, 2 Capstan Assembly, 2 Gun Deck Frame, 24 Strake Bundle, 384 oak planks |
-| The Kingfisher | 1 Kingfisher Pattern Frame, 2 Admiralty Warrant, 6 Great Keel, 4 Masted Rig, 3 Capstan Assembly, 4 Gun Deck Frame, 48 Strake Bundle |
+These are the raw materials for each ship, without the dock:
 
-### The same in raw materials
+| Material | Wren | Petrel | Robin | Kingfisher |
+|----------|------|--------|-------|------------|
+| Oak logs | 42 | 112 | 470 | 664 |
+| Iron ingots | 16 | 32 | 168 | 256 |
+| Copper ingots | none | 4 | 44 | 48 |
+| Copper blocks | none | 1 | 6 | 6 |
+| White wool | 8 | 20 | 24 | 60 |
+| String | 24 | 54 | 102 | 228 |
+| Honeycomb | 2 | 10 | 45 | 86 |
+| Coal | none | 30 | 234 | 426 |
+| Dried kelp | none | 10 | 78 | 142 |
+| Gold blocks | none | none | none | 8 |
+| Paper | none | none | none | 8 |
+| Diamond blocks | none | none | none | 2 |
 
-| Ship | Oak logs | Iron | Copper | White wool | String | Honeycomb | Coal | Dried kelp | Other |
-|--|--|--|--|--|--|--|--|--|--|
-| Dock | 21 | 20 | 4 ingots, 2 blocks |  |  |  |  |  |  |
-| Wren | 42 | 16 |  | 8 | 24 | 2 |  |  |  |
-| Petrel | 112 | 32 | 4 ingots, 1 block | 20 | 54 | 10 | 30 | 10 |  |
-| Robin | 470 | 168 | 44 ingots, 6 blocks | 24 | 102 | 45 | 234 | 78 |  |
-| Kingfisher | 664 | 256 | 48 ingots, 6 blocks | 60 | 228 | 86 | 426 | 142 | 8 gold blocks, 8 paper, 2 diamond blocks |
+You get honeycomb from bee nests with shears. Put a campfire under the nest first.
 
-### Every part
+## Which parts each ship needs
 
-Rows are written from top to bottom.
+When you have the material, craft the parts in this table and bring them to the dock. Carry them yourself, because the dock doesn't look into chests.
 
-<Figure src={shipParts} alt="The eighteen ship parts in order: Iron Fitting, Copper Rivets, Tarred Cordage, Dressed Planking, Pot of Pitch, Keel Section; Bolt of Sailcloth, Wheel Core, Strake Bundle, Mast Spar, Rudder Assembly, Great Keel; Masted Rig, Capstan Assembly, Gun Deck Frame, Robin Pattern Frame, Kingfisher Pattern Frame, Admiralty Warrant." caption="All eighteen ship parts, from the Iron Fitting to the Admiralty Warrant." gui />
+| Part | Wren | Petrel | Robin | Kingfisher |
+|------|------|--------|-------|------------|
+| Keel Section | 3 | 6 | none | none |
+| Bolt of Sailcloth | 4 | 10 | none | none |
+| Mast Spar | 1 | 2 | none | none |
+| Rudder Assembly | 1 | 1 | none | none |
+| Wheel Core | none | 1 | none | none |
+| Strake Bundle | none | 6 | 24 | 48 |
+| Great Keel | none | none | 3 | 6 |
+| Masted Rig | none | none | 2 | 4 |
+| Capstan Assembly | none | none | 2 | 3 |
+| Gun Deck Frame | none | none | 2 | 4 |
+| Robin Pattern Frame | none | none | 1 | none |
+| Kingfisher Pattern Frame | none | none | none | 1 |
+| Admiralty Warrant | none | none | none | 2 |
+| Oak planks | 64 | 192 | 384 | none |
 
-| Part | Makes | Recipe |
-|--|--|--|
-| Iron Fitting | 4 | 2x2 iron ingots |
-| Copper Rivets | 4 | 2x2 copper ingots |
-| Tarred Cordage | 3 | two rows of 3 string |
-| Dressed Planking | 4 | 2x2 oak logs |
-| Pot of Pitch | 2 | coal x3<br/>dried kelp, honeycomb, dried kelp<br/>coal x3 |
-| Keel Section | 1 | Fitting, Planking, Fitting<br/>Planking x3<br/>Fitting, Planking, Fitting |
-| Bolt of Sailcloth | 2 | Cordage, white wool, Cordage<br/>wool, honeycomb, wool<br/>Cordage, wool, Cordage |
-| Wheel Core | 1 | Fitting, Rivets, Fitting<br/>Rivets, copper block, Rivets<br/>Fitting, Rivets, Fitting |
-| Strake Bundle | 2 | Planking x3<br/>Pitch x3<br/>Planking x3 |
-| Mast Spar | 1 | three rows of stripped oak log, Cordage, stripped oak log |
-| Rudder Assembly | 1 | three rows of Fitting, Planking |
-| Great Keel | 1 | three rows of Keel Section, Strake Bundle, Keel Section |
-| Masted Rig | 1 | three rows of Sailcloth, Mast Spar, Sailcloth |
-| Capstan Assembly | 1 | Fitting, Wheel Core, Fitting<br/>Rivets, Mast Spar, Rivets<br/>Fitting, Wheel Core, Fitting |
-| Gun Deck Frame | 1 | Strake, Keel Section, Strake<br/>Rivets x3<br/>Strake, Keel Section, Strake |
-| Robin Pattern Frame | 1 | nothing, Great Keel, nothing<br/>Gun Deck Frame, Rudder Assembly, Gun Deck Frame<br/>nothing, Capstan Assembly, nothing |
-| Kingfisher Pattern Frame | 1 | nothing, Great Keel, nothing<br/>Gun Deck Frame, Rudder Assembly, Gun Deck Frame<br/>nothing, Masted Rig, nothing |
-| Admiralty Warrant | 1 | gold block, paper, gold block<br/>paper, diamond block, paper<br/>gold block, paper, gold block |
-| Shipwright's Dock | 1 | Keel Section, Wheel Core, Keel Section<br/>oak planks, copper block, oak planks<br/>Keel Section, oak planks, Keel Section |
+The big parts of the Robin and the Kingfisher are made from smaller ones, so craft those first.
 
-## Common questions
+## How to craft the small parts
 
-**Where do I get honeycomb?** From bee nests, with shears. Put a campfire under the nest first.
+Each table shows the three rows of the crafting grid from top to bottom. "Makes" is how many you get from one craft. A number in front means that this item fills that many slots of the row, and "empty" is a slot you leave free.
 
-**Can I change a ship after building it?** No. She stays as she was built. Only her name and her colours can change.
+The first five parts are made from raw material. For the ones with two rows of 2, put the four items in a square.
+
+| Part | Makes | Top row | Middle row | Bottom row |
+|------|-------|---------|------------|------------|
+| Iron Fitting | 4 | 2 iron ingots | 2 iron ingots | none |
+| Copper Rivets | 4 | 2 copper ingots | 2 copper ingots | none |
+| Tarred Cordage | 3 | 3 string | 3 string | none |
+| Dressed Planking | 4 | 2 oak logs | 2 oak logs | none |
+| Pot of Pitch | 2 | 3 coal | dried kelp, honeycomb, dried kelp | 3 coal |
+
+From these you make the parts for the Wren and the Petrel. The table uses short names: Fitting is an Iron Fitting, Rivets are Copper Rivets, Cordage is Tarred Cordage, Planking is Dressed Planking and Pitch is a Pot of Pitch.
+
+| Part | Makes | Top row | Middle row | Bottom row |
+|------|-------|---------|------------|------------|
+| Keel Section | 1 | Fitting, Planking, Fitting | 3 Planking | Fitting, Planking, Fitting |
+| Bolt of Sailcloth | 2 | Cordage, white wool, Cordage | white wool, honeycomb, white wool | Cordage, white wool, Cordage |
+| Wheel Core | 1 | Fitting, Rivets, Fitting | Rivets, copper block, Rivets | Fitting, Rivets, Fitting |
+| Strake Bundle | 2 | 3 Planking | 3 Pitch | 3 Planking |
+| Mast Spar | 1 | stripped oak log, Cordage, stripped oak log | the same | the same |
+| Rudder Assembly | 1 | Fitting, Planking | the same | the same |
+
+The dock itself is made from these parts too:
+
+| Part | Makes | Top row | Middle row | Bottom row |
+|------|-------|---------|------------|------------|
+| Shipwright's Dock | 1 | Keel Section, Wheel Core, Keel Section | oak planks, copper block, oak planks | Keel Section, oak planks, Keel Section |
+
+## How to craft the big parts
+
+You only need these for the Robin and the Kingfisher. The short names are the same as above. Sailcloth is a Bolt of Sailcloth and Strake is a Strake Bundle.
+
+<details>
+<summary>Recipes for the Robin and the Kingfisher</summary>
+
+| Part | Makes | Top row | Middle row | Bottom row |
+|------|-------|---------|------------|------------|
+| Great Keel | 1 | Keel Section, Strake, Keel Section | the same | the same |
+| Masted Rig | 1 | Sailcloth, Mast Spar, Sailcloth | the same | the same |
+| Capstan Assembly | 1 | Fitting, Wheel Core, Fitting | Rivets, Mast Spar, Rivets | Fitting, Wheel Core, Fitting |
+| Gun Deck Frame | 1 | Strake, Keel Section, Strake | 3 Rivets | Strake, Keel Section, Strake |
+| Robin Pattern Frame | 1 | empty, Great Keel, empty | Gun Deck Frame, Rudder Assembly, Gun Deck Frame | empty, Capstan Assembly, empty |
+| Kingfisher Pattern Frame | 1 | empty, Great Keel, empty | Gun Deck Frame, Rudder Assembly, Gun Deck Frame | empty, Masted Rig, empty |
+| Admiralty Warrant | 1 | gold block, paper, gold block | paper, diamond block, paper | gold block, paper, gold block |
+
+</details>

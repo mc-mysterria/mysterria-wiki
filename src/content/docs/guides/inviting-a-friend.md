@@ -1,71 +1,58 @@
 ---
 title: "Inviting a Friend"
-description: "How the /refer command works on Mysterria and what you and your friend both get for it."
+description: "How the /refer command works on Mysterria, when your friend has to type it, and what you both get as they get stronger."
 sidebar:
   badge: "New!"
 ---
 
-**Bring a friend, and you are both rewarded as they grow.** It is like a gym that thanks you for a new member, but only once they really start training.
+If you bring a friend to Mysterria, you both get rewards when they reach certain goals. But **your friend has to type the command, not you**, and they should do it right after they join. If they wait until the prologue is over, the first reward is gone for both of you.
 
-## How it works
+## What your friend has to do
 
-1. Your friend joins Mysterria for the first time.
-2. **They** type `/refer` and your name. Not the other way round.
-3. Both of you link your Discord: type `/hub`, then `/verify` in the lobby.
-4. Your friend plays. When they reach a goal, both of you get a reward.
+When your friend joins for the first time, they type `/refer` and your name. The best moment is during the prologue. They have 72 hours from their very first join, and after that it isn't possible any more.
 
-**Do it early.** The best moment is right after joining, during the prologue. If your friend names you only after finishing it, the first reward is gone.
+**They can only do this once, and it can't be changed.** So tell them exactly how your name is spelled.
 
-## Good to know
+Your friend has to be new. Somebody who played in an earlier epoch doesn't count. You also need at least 5 hours of play in this epoch before somebody can name you.
 
-* **Only new people count.** Someone who played in an earlier epoch is not new.
-* **It can't be changed.** One name, once. Spell it right.
-* **There is no hurry afterwards.** Rewards wait until both of you have linked Discord.
-* **Being fast is not enough.** Your friend also has to come back on several different days.
+## Link your Discord
 
-## Where to find it
+Both of you have to link Discord, or no reward is paid. Type `/hub` to go to the lobby, and type `/verify` there. You don't have to hurry with this, because the rewards wait until both of you have done it.
 
-`/refer` on its own shows who invited you, the friends you invited and how far they are.
+## What you both get
 
-## In depth
+The first reward comes when your friend finishes the prologue. You each get 50 [Emporium](/guides/emporium/) points. More points come when they reach Sequence 8 and Sequence 7, and at Sequence 6 you each get a boon token.
 
-### The rewards
+Your friend also has to play on enough different days. For Sequence 8 that is two days, for Sequence 7 five, and for Sequence 6 ten. The day they name you is the first one, and after that every other day on which they log in counts. If your friend reaches Sequence 6 on their ninth day, nothing happens yet. When they log in on the tenth day, the reward is ready.
 
-| Your friend | on at least this many days | They get | You get |
+You can bring five friends in an epoch, and you get the points for each of them. The boon token comes only once in the whole epoch, however many friends you bring.
+
+<details>
+<summary>Every goal and its reward</summary>
+
+| Your friend | Days on which they logged in | They get | You get |
 |-------------|----------------------------|----------|---------|
-| finishes the prologue | 1                          | 50 Emporium points | 50      |
-| reaches Sequence 8 | 2                          | 100      | 100     |
-| reaches Sequence 7 | 5                          | 200      | 200     |
-| reaches Sequence 6 | 10                         | a boon token | 300 and a boon token |
+| finishes the prologue | 1 | 50 points | 50 points |
+| reaches Sequence 8 | 2 | 100 points | 100 points |
+| reaches Sequence 7 | 5 | 200 points | 200 points |
+| reaches Sequence 6 | 10 | a boon token | 300 points and a boon token |
 
-The day they name you is the first one. After that, every other day on which they log in counts.
+</details>
 
-You get **one boon token in the whole epoch**, however many friends you bring. The points come for every friend.
+## Choosing the boon token
 
-### The boon token
+A [boon](/magic/boons/) is a second, smaller pathway that you have beside your own. When you have earned the token, the chat offers you **Second Law** and **Eternal Edict**, and you click one of them.
 
-You choose between **Second Law** and **Eternal Edict**. When you have earned it, the chat offers both, and you click one. The token is an item: right-click it to use it.
+**Your click is final, so check your pathway first.** Second Law suits every pathway. Eternal Edict doesn't suit Door, Sun, Tyrant, Hanged Man, Twilight Giant, Demoness, Red Priest, Abyss, Chained, Black Emperor and Justiciar. You can still take it with these, but every step up then gives you scars, the [madness](/magic/madness/) that doesn't go away with time. The game only warns you later, when you use the token.
 
-You need to be a Beyonder, and you can hold only one boon at a time. Not every boon suits every pathway. Your click in chat is final, and the game warns you only later, when you use the token. Second Law suits every pathway. Eternal Edict does not suit Door, Sun, Tyrant, Hanged Man, Twilight Giant, Demoness, Red Priest, Abyss, Chained, Black Emperor and Justiciar.
+The token is an item. Right-click it to use it. You need to be a Beyonder, and you can only have one boon at a time. **If you already have a boon, a second token replaces it for good.**
 
-### The limits
+## If a reward doesn't come
 
-* Your friend has **72 hours** from their very first join to name you.
-* You must have played at least **5 hours** this epoch before somebody can name you.
-* You can bring **5 friends** in an epoch.
-* Two people can't name each other.
-* Two accounts from the same home: the first is fine, others wait for staff to look at them.
+Type `/refer`. It shows who invited you, which friends you invited and how far they are. Rewards are paid when you log in or type this command, so this alone can be enough.
 
-### An example
+If you still get nothing, check that both of you linked Discord, and that your friend has played on enough different days.
 
-Mira joins on Monday and types `/refer Tom` during the prologue. She finishes it, and as soon as both have linked Discord, each of them gets 50 points the next time they join. On Wednesday she is Sequence 8: 100 each. A week later she is Sequence 7: 200 each.
+If they named you after the prologue, the first reward is lost, but the later ones still come. It is the same for a friend on Bedrock. Bedrock players skip the prologue, so they never get that first reward.
 
-She reaches Sequence 6 on her ninth day. Nothing happens yet. On the tenth day she logs in and gets her token. Tom gets his 300 points and his token when he next logs in or types `/refer`.
-
-## Common questions
-
-**My friend finished the prologue and we got nothing.** If they named you in time, check that both of you linked Discord, then type `/refer` or log in again. If they named you after the prologue, that one reward is lost. The later ones still come.
-
-**They reached the Sequence but there is no reward.** Check that both of you linked Discord and that they have played on enough different days. Then type `/refer` or log in again, because that is when the reward is paid.
-
-**My friend plays on Bedrock.** Bedrock players skip the prologue, so the first reward doesn't come. The others do.
+Two people can't name each other. If two accounts play from the same home, the first one is fine, and any others have to wait until staff have looked at them.
