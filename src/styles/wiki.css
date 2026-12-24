@@ -1473,14 +1473,15 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     white-space: nowrap;
 }
 
-.ws-item__sub {
+.ws-item__sub,
+.ws-item__excerpt {
     grid-column: 1 / -1;
     color: color-mix(in oklab, var(--arc-ink) 72%, var(--arc-muted));
     font-size: 13.5px;
     line-height: 1.45;
 }
 
-.ws-item__sub:not(.ws-item__excerpt)::before {
+.ws-item__sub::before {
     content: "# ";
     color: var(--arc-muted);
 }
