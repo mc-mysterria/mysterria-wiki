@@ -26,7 +26,7 @@ function stem(word: string) {
 /** One typo apart: a letter changed, added, dropped, or two neighbours swapped. Doubled letters don't count ("marionnete"). */
 function nearly(typed: string, known: string) {
 	const [a, b] = [typed, known].map(word => word.replace(/(.)\1+/g, '$1'));
-	if (Math.abs(a.length - b.length) > 1) return false;
+	if (a.length < 4 || Math.abs(a.length - b.length) > 1) return false;
 	let i = 0;
 	while (i < a.length && i < b.length && a[i] === b[i]) i++;
 	if (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2)) return true;
