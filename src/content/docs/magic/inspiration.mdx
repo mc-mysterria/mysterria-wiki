@@ -5,127 +5,69 @@ sidebar:
   badge: "New!"
 ---
 
-import {Figure} from '~/components/mdx';
-import inspiration from '~/assets/menus/inspiration.png';
+When you open a chest and find nothing for your next potion, you get Inspiration. You save it up and buy the recipe or the ingredient you are missing. You can also tell the chests which ingredient you want to find next, and that costs nothing, so do it first.
 
-**Inspiration is a consolation prize you get to spend.** Imagine an arcade that hands you a ticket every time you lose, and a counter where those tickets buy the exact prize you wanted. That is Inspiration.
+Open the grimoire and click **Inspiration**, or type `/coi inspiration`. You see every piece of your next potion there, what it costs, and which creatures drop it.
 
-## What changed
+## Asking the chests for one ingredient
 
-The game used to count your bad luck in secret and fix it for you at some point. Now nothing is secret. You can see your balance, see what everything costs, and decide what to buy.
+Click an ingredient in the Inspiration window and choose **Seek it in chests**. The next ingredient a chest gives you is then the one you picked. You can seek one ingredient at a time, main or supplementary, and you can change it whenever you like. It has to be an ingredient of your own next potion. If you haven't drunk your first potion yet, you can seek an ingredient of any Sequence 9 potion.
 
-## How you earn it
+This works with the chests in the structures of the world. Creatures and Wild Beyonders don't listen to it.
 
-You open a chest, kill a creature or beat a stranger, and it gives you nothing for your next potion. You get a little Inspiration instead. Dangerous places give more than safe ones.
+For potions of Sequence 9 to 4 it takes about 20 chests on average and never more than 39. For Sequence 3 to 1 you only decide which rare ingredient you get. It doesn't come more often, and there is no longest wait.
 
-If you *did* get something for your next step, you get no Inspiration for it. You already won that one.
+When a chest gives you the ingredient, you can choose the next one in chat. Seeking also ends when you buy the ingredient or when you advance. If you got it in some other way, for example from a creature, choose a new one yourself, or the chests will keep looking for the old one.
 
-## What you can buy
+## How you earn Inspiration
 
-Only things for **your own next potion**:
+You get some every time a chest, a creature or a [Wild Beyonder](/magic/wild-beyonders/) gives you nothing for your own next potion. A recipe for somebody else's pathway counts as nothing, so then you keep the recipe and get Inspiration too. If you did find a piece for your next potion, you get no Inspiration for that chest. As long as you haven't drunk a potion, any Sequence 9 recipe or ingredient counts as a piece for you.
 
-* its recipe book
-* its main ingredients
-* its supplementary ingredients
+Dangerous places pay much more. The colour of the ground tells you [how dangerous a place is](/general/world-and-safety/). A chest on Yellow ground gives twice as much as one on safe ground, on Red ground four times as much, and on Black ground seven times as much. So ten chests on Red ground are worth forty near a town. Stronger creatures and stronger Wild Beyonders give more too.
 
-<Figure src={inspiration} alt="The Inspiration window with a recipe book and three ingredients on a shelf, three of them locked and Hemlock Poison marked with a green check, whose tooltip says it costs 38 Inspiration and is guaranteed within 9 more Dark Prowler kills." caption="A Sequence 9 Fool saving for the next potion: only the Hemlock Poison is affordable so far." gui />
+Everyday creatures stop paying after a while each day. You have to hunt a lot to get there, and the game tells you when it happens and how long until it starts again. The stronger your Sequence is, the higher this limit gets. Chests, stronger creatures and Wild Beyonders have no daily limit.
 
-Haven't drunk your first potion yet? Then you can pick from the Sequence 9 recipes of every pathway.
+One kind of Festival doubles the Inspiration you earn. That is the best time to open chests.
 
-Whatever you buy is meant for you, not for trading.
+<details>
+<summary>How much each source gives</summary>
 
-## Ask the chests for one ingredient
+| Source | Compared with an everyday creature |
+|--------|------------------------------------|
+| Everyday creature | 1 |
+| Chest | 4 |
+| Crimson Moon dawn gift | 4 |
+| Elite creature | 6 |
+| Wild Beyonder | 12 |
+| Champion creature | 20 |
+| Raid boss | 40 |
 
-You can also tell the world what you are looking for, **for free**. In the Inspiration window, click an ingredient and choose **Seek it in chests**. From then on, the next ingredient a chest gives you is that one.
+</details>
 
-You can seek one ingredient at a time and change your mind whenever you like. Only chests listen. Creatures and strangers don't.
+## What you should buy
 
-## Good to know
+You can buy the recipe book, the main ingredients and the supplementary ingredients of your own next potion. You can't buy things for the potion after that. If you haven't drunk your first potion yet, you can choose from the Sequence 9 recipes of all pathways. What you buy is for you and not for trading, and recipes for charms are never sold here.
 
-* **It is safe.** You keep it when you die, when you change pathway and when you lose a Sequence.
-* **It is yours alone.** It can't be traded.
-* **It fills up.** Once the meter is full, new Inspiration is lost. Spend it, don't hoard it.
-* **Easy kills stop paying after a while.** Everyday creatures only give so much Inspiration per day. Chests, stronger creatures and strangers keep paying.
-* **It never buys charm recipes.**
+Save for the **recipe book** first. It is the most expensive piece, but you can't ask the chests for a book. So let the chests look for your hardest ingredient, and keep your Inspiration for the book.
 
-## It is not your only safety net
+Buy a **main ingredient** only if its creature is too dangerous for you and you don't want to wait for a chest. It costs a bit more than half of the book. Before you buy one, look at its creature in the [Bestiary](/magic/creatures/). If a creature has an ingredient, it is guaranteed to drop it after enough kills, and the Bestiary shows how many kills are left. If it is only a few, hunt it and save your Inspiration.
 
-* **Chests** can't stay unlucky forever. See [Chests and Nodes](/magic/loot/). Every kind of find has a longest possible wait, and you can seek the ingredient you want next. The **Where loot comes from** button shows it.
-* **Creatures** are guaranteed to drop their ingredient eventually. The Bestiary shows how many kills are left. See [Creatures and the Bestiary](/magic/creatures/).
-* **Strangers** of the kind you need come looking for you if you go too long without meeting one. See [Wild Beyonders](/magic/wild-beyonders/).
+Buy **supplementary ingredients** last. They cost about a fifth of the book, but you also get them from Wild Beyonders, from the Chemist and from normal hunting.
 
-## Where to find it
+For a hard main ingredient of a Sequence 8 potion, for example, you would pay the Inspiration of about 27 empty chests. If you seek it instead, you have it after about 20 chests and still have all your Inspiration for the book.
 
-Grimoire → **Inspiration**, or type `/coi inspiration`. The window lists every piece of your next potion, its price, and which creatures drop it if you would rather hunt.
+Prices get much higher with every Sequence. They don't depend on how lucky you were.
 
-## In depth
+## When your balance doesn't go up
 
-### What counts as "nothing"
+Maybe your last find was a piece for your next potion, or you reached the daily limit for everyday creatures. It can also be that your meter is full, and then **all new Inspiration is lost**. Buy something before that happens.
 
-You earn Inspiration when a source gives you nothing **for your own next step**. That means the recipe book or an ingredient of your next Sequence, on your own pathway.
+The meter holds about twice the price of everything your next potion needs. When you advance, it gets bigger together with the prices.
 
-This can look odd at first. A chest may hand you a nice recipe for somebody else's pathway, and you *still* get Inspiration, because it didn't help *you*.
+You don't lose Inspiration when you die, when you lose a Sequence or when you change your pathway. After a change it buys things for the new pathway. You can't trade it. If you have more than one pathway, the window has a page for each, all of them share one balance, and the most expensive next step decides how much the meter holds.
 
-For a mortal, any Sequence 9 recipe or ingredient counts as a win.
+## Other help against bad luck
 
-### What pays the most
+Chests can't stay empty for you forever. Every kind of find has a longest wait, except the ingredients for Sequence 3 to 1. **Where loot comes from** in the Inspiration window shows how long it can take, and so does the page [Chests and Nodes](/magic/loot/).
 
-Compared with one everyday creature:
-
-| Source | Worth about |
-|--------|-------------|
-| Everyday creature | 1           |
-| Chest  | 4           |
-| Crimson Moon dawn gift | 4           |
-| Elite creature | 6           |
-| Wild Beyonder | 12          |
-| Champion creature | 20          |
-| Raid boss | 40          |
-
-**Danger multiplies this.** A chest on Yellow ground pays double, on Red ground four times, and on Black ground seven times as much as the same chest on safe ground. Creatures and strangers work the same way, based on how strong they are.
-
-So ten chests in a Red zone bring as much as forty near town. That is the choice the system wants you to make.
-
-### Daily limits
-
-Only everyday creatures have one, and you have to hunt a lot to reach it. The limit rises with your Sequence. When you hit it, the game tells you once and shows how long until it resets. Chests, elites, champions and strangers have no daily limit.
-
-### How full it can get
-
-The meter holds about **twice the price of everything your next potion needs**. So you can save up for a whole recipe with room to spare, but you can't stockpile for the one after that. When you advance, the ceiling rises along with the prices. If you walk several pathways, the most expensive next step sets it.
-
-### Prices
-
-Prices rise steeply with each Sequence. Within one recipe, the book is the most expensive piece, a main ingredient costs a bit more than half as much, and a supplementary one about a fifth. Prices are fixed: being lucky or unlucky doesn't change them.
-
-### What should I buy?
-
-Save for **the recipe book** first. Chests can't be asked for a book, but they can be asked for an ingredient. So a good plan is to seek the ingredient that is hardest for you and let the Inspiration pile up for the book.
-
-Buy a **main ingredient** if its creature is too dangerous and you don't want to wait for a chest. **Supplementary ingredients** come last. Wild Beyonders, the Chemist and everyday hunting all provide them.
-
-### Seeking, exactly
-
-* You can seek any ingredient of your own next potion, main or supplementary. A mortal can seek an ingredient of any Sequence 9 potion.
-* Chests in the structures of the world listen, the same ones that give loot.
-* For potions of **Sequence 9 to 4** it takes about 20 chests on average and never more than 39.
-* For **Sequence 3 to 1** seeking decides which rare piece you get, but not how often one comes. There is no longest wait.
-* It ends when a chest gives you the piece, when you buy it with Inspiration, or when you advance. If you get the piece in any other way, such as from a creature, choose a new one yourself. When a chest gives it to you, chat lets you choose the next one.
-
-**Example.** Mira needs a hard main ingredient for her Sequence 8 potion. Buying it would take the Inspiration of about 27 empty chests. She seeks it instead, gets it after 20 chests or so, and still has all her Inspiration for the book.
-
-Look at the creature's page in the Bestiary first. If its guaranteed drop is only a few kills away, hunt instead and save your Inspiration.
-
-### More than one pathway
-
-If you walk several pathways, the window has a page for the next step of each. The balance is shared between them.
-
-## Common questions
-
-**My balance isn't going up.** Either the meter is full, or the last find *was* something for your next step, or you hit the daily limit on everyday creatures.
-
-**Do I lose it if I change pathway?** No. It simply starts buying things for the new one.
-
-**Can I buy things for two Sequences ahead?** No, only for your next step.
-
-**Does a Festival help?** One kind of Festival doubles the Inspiration you earn. That is the best time to open chests.
+If you don't meet a Wild Beyonder of the kind you need for too long, one of them comes looking for you.

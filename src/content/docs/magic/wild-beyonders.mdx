@@ -1,126 +1,71 @@
 ---
 title: "Wild Beyonders"
-description: "Strangers with powers of their own: how to meet, trade with and fight Wild Beyonders on Mysterria."
+description: "The strangers you meet on the roads of Mysterria: who trades with you, who attacks you, and what you get from them."
 ---
 
-import {Figure} from '~/components/mdx';
-import strangers from '~/assets/menus/strangers.png';
-import barter from '~/assets/menus/barter.png';
+Some of the Beyonders you meet outside aren't players. They have a pathway and a Sequence like you, and they walk around alone or in small groups. Before you go close to one, look at the colour of the name.
 
-**Wild Beyonders are strangers on the road. Some will trade, some will attack, and the colour of the name tells you which.** They are not players, but they have a pathway and a Sequence just like you.
+**Green** with scales means the stranger will trade with you. **Red** with crossed swords means the stranger will attack you. **Grey** means they leave you alone.
 
-## Friend or foe?
+## Why your friend sees another colour
 
-Look at the name above their head:
+The colour depends on your pathway. Strangers of your own pathway or a [neighbouring one](/magic/changing-pathways/) are friendly, and all others are hostile. So the same stranger can trade with you and attack your friend. If you don't want that fight, keep your friend away while you trade. The Wheel of Fortune has no neighbours, so its players only have friends on their own pathway.
 
-* **Green, with scales:** they will trade with you. They walk your pathway or a neighbouring one.
-* **Red, with crossed swords:** they will attack you.
-* **Grey:** they will leave you alone.
+A stranger who is three or more Sequences stronger than you ignores you. Strangers ignore mortals too. But if you hit a stranger first, they fight back.
 
-Everyone sees their own colours. The stranger who trades with you may attack your friend.
+## Buying from a stranger
 
-Strangers usually ignore people much weaker than themselves. Hit one, though, and it will answer.
+If you see a green name, stop and right-click. The stranger offers up to three things: an ingredient, a recipe book, and a lead. A lead is a tip that tells you the direction, the rough distance and the Sequence of another stranger, if possible one you need.
 
-## Trading
+**You can buy only one of the three, and only once.** After that the stranger won't sell you anything else. If the stranger walks your own pathway and is strong enough, the ingredient is a main one for your next potion. That is one of the best deals in the game.
 
-Right-click a friendly stranger. They offer up to three things:
+You pay with money, and strangers of a neighbouring pathway cost 25% more. If you don't have enough, the window shows how much is missing. You can come back with the money if the stranger is still there. The offers don't change when you close the window.
 
-* an **ingredient**
-* a **recipe book**
-* a **lead**, which is a tip about where another stranger is
+<details>
+<summary>What exactly they offer</summary>
 
-<Figure src={barter} alt="The barter window of a stranger called Rogue Mystic with three offers: an ingredient, a recipe book marked with a yellow exclamation mark because it is too expensive, and a lead for 28 coppets, whose tooltip is open." caption="A stranger offers three things and sells you only one of them." gui />
+| Offer | Your own pathway | A neighbouring pathway |
+|-------|------------------|------------------------|
+| Ingredient | a main one for your next potion, if the stranger is strong enough to have it | a supplementary one of the stranger's Sequence |
+| Recipe book | the one for your next potion if the stranger is strong enough, otherwise one of the stranger's Sequence | one of the stranger's Sequence |
+| Lead | about another stranger | about another stranger |
 
-**You may buy only one, once.** After that, this stranger is done with you. Choose carefully.
+There is no lead when no other stranger is around.
 
-## Fighting
+</details>
 
-A hostile stranger gives you a short warning before the first spell. Use it.
+## Fighting a stranger
 
-If you win, everyone who did a fair share of the damage gets some acting and an ingredient from the stranger's pathway, sometimes a main one too. One of you also gets a chance at a bigger prize: the stranger's **characteristic** (which can replace the main ingredients of a potion) or a sealed artifact.
+A hostile stranger notices you from about 15 blocks away. They say something, you hear a heartbeat, and about two and a half seconds later comes the first spell. Use that time to get ready or to get away. If you are far enough, they give up.
 
-Beating a stranger also counts for acting methods that ask for a Beyonder opponent. You don't need to fight players for that.
+Some strangers travel in small squads from a known organisation, and they never hurt each other. Two or three at once are much harder than one, so look around before you start.
 
-## Never meeting one?
+If you are losing, run to a city. About 200 blocks before it the stranger stops following you and leaves. If you hit one there, they fight back for a few seconds, but never inside the city.
 
-The game notices. The longer you play without meeting a stranger of the kind *you* need, the closer one gets, until one is sent your way. You are told the direction.
+## What you get for winning
 
-<Figure src={strangers} alt="The Strangers page of the Bestiary with three picture cards and a purple bar a little over half full, whose tooltip says that a stranger of your path is drawing closer." caption="The purple bar fills while you play on ground where your next Sequence walks." gui />
+Everyone who dealt at least 15% of the damage gets some acting and a supplementary ingredient of the stranger's Sequence. About one time in five there is a main ingredient too, and after a long time without one it is guaranteed. The ingredients belong to the stranger's pathway, which usually isn't yours, so trade them or give them to somebody who needs them.
 
-This only builds up while you are actively playing, on ground where such strangers walk. Sitting in a safe town doesn't count. And if you miss that stranger, another will come before long.
+One of the fighters also has a chance at something bigger. That is the stranger's **characteristic**, which can replace the main ingredients of a [potion](/magic/brewing/), or a [sealed artifact](/magic/sealed-artifacts/) if the stranger is Sequence 6 or stronger. The more damage you did, the more likely it is you.
 
-## They grow with the server
+After the fight, the chat shows your share, what you got, and why you didn't get more. The game calls them all Stranger until you trade or fight with them, so you only learn the real name then.
 
-Strangers you meet by chance are never far ahead of the best players. While everybody is weak, so are they, and the most dangerous places have none yet. As players climb, stronger ones appear. Nobody stronger than Sequence 3 walks alone.
+If your [acting method](/magic/acting/) needs a Beyonder as an opponent, a stranger counts. You don't have to fight players for it.
 
-## Where to find it
+## Where you meet them
 
-Grimoire → **Bestiary** → **Strangers** shows where they walk and how close yours is.
+Strangers walk where [creatures](/magic/creatures/) spawn, and they are about as strong as the creatures there. In the Nether they are Sequence 7 to 5. The strongest are Sequence 3, and you only find them on [Black ground](/general/world-and-safety/) and in the astral realm. They stay out of cities.
 
-## In depth
+They get stronger together with the server. A stranger you meet by chance is at most one Sequence stronger than the third-best player of the last two weeks. If that player is Sequence 9, you only meet Sequence 9 and 8, and there are no strangers yet in the Nether, on Black ground and in the astral realm.
 
-### How they choose
+To see where they walk, open your grimoire, then **Bestiary** and **Strangers**.
 
-| The stranger is | Towards you |
-|-----------------|-------------|
-| Your pathway or a neighbouring one | Friendly, will trade |
-| Any other pathway | Hostile     |
-| Three or more Sequences stronger than you | Ignores you unless you hit it |
+## The stranger who comes to you
 
-Mortals are ignored too, unless they strike first. The Wheel of Fortune has no neighbours, so its players only find friends among their own kind.
+If you don't meet the stranger you need, the game sends you one. It always has your pathway and the Sequence you need next, even if strangers that strong don't walk around yet. The purple bar on the **Strangers** page shows how close it is. The page also tells you if something is stopping it.
 
-Before its first spell a hostile stranger says something and you hear a heartbeat. You have about two and a half seconds. It notices you from about fifteen blocks away and gives up if you get far enough.
+The bar only fills while you really play, on ground where a stranger like that could appear. Sitting in a safe town does nothing. If you need Sequence 2 or 1, nobody comes, because strangers that strong don't exist.
 
-### What they sell
+When the stranger arrives, you hear a sound and get a direction. It is a short walk away and waits about ten minutes, so go at once. It trades only with you. If other players kill it without you, they get acting but no items.
 
-* **Ingredient.** From your own pathway: a main ingredient for your next potion, as long as the stranger is strong enough to have it. From a neighbouring pathway: a supplementary ingredient of that stranger's Sequence.
-* **Recipe book.** From your own pathway, it is the one for your next potion if the stranger is strong enough, otherwise one of the stranger's own Sequence. From a neighbour, it is always of the stranger's Sequence.
-* **Lead.** Direction, rough distance and Sequence of another stranger, if possible one that you need. It isn't offered when there is no other stranger around.
-
-The offers are fixed the first time you open the trade. Closing and reopening doesn't change them. You pay with money, and neighbours charge a quarter more than your own kind. If you can't afford something, it shows how much is missing, and you can come back if the stranger is still there.
-
-A main ingredient from a friendly stranger is one of the best deals in the game. If you see a green name, stop.
-
-### What a kill gives
-
-Everyone who dealt at least **15%** of the damage gets:
-
-* a supplementary ingredient of the stranger's pathway and Sequence
-* about a one in five chance of a main ingredient too, with a guarantee after a dry spell
-* a share of acting
-
-Then **one** fighter gets a chance at the big prize, a characteristic or, from Sequence 6 up, a sealed artifact. The more damage you did, the more likely it is you.
-
-Chat shows a short report after the fight: your share, what you got, and why you didn't get more.
-
-Note that the ingredient belongs to the *stranger's* pathway, which is usually not yours. Trade it, or give it to someone who needs it.
-
-### Where they walk
-
-Anywhere creatures spawn, at about the same strength as the creatures there. In the Nether they are Sequence 7 to 5. The strongest ones, down to Sequence 3, walk only on Black ground and in the astral realm.
-
-There is one more limit. A stranger you meet by chance is at most **one Sequence stronger than the third-best player** of the last two weeks. If that player is Sequence 9, you will meet Sequence 9 and 8, and the Nether, Black ground and the astral realm have no strangers yet. The stranger who looks for you ignores this limit.
-
-Sometimes they travel in small squads from a known organisation. Members never hurt each other. Two or three at once is a very different fight, so look around before you start.
-
-### The stranger who looks for you
-
-* It is always the pathway you walk and the Sequence you need next. If you need Sequence 2 or 1, nobody comes: strangers that strong don't exist.
-* It appears a short walk away, and you get a sound and a direction.
-* It waits for about ten minutes, longer than ordinary strangers.
-* It trades only with you. If others kill it without you, they get acting but no items.
-* Only meeting it properly resets your progress: buying something, or doing a fair share of damage.
-
-Progress stops while you are idle, or while you are somewhere such a stranger could never appear. The Bestiary tells you in words how close you are, and what is blocking it.
-
-### Towns
-
-Strangers stay out of cities. About 200 blocks before one they drop their target and walk off, so running to a city is a good way out of a lost fight. Hit one there and it fights back for a few seconds. Inside the city it never does.
-
-## Common questions
-
-**It was green for me and attacked my friend.** Correct. Each of you walks a different pathway. If you don't want that fight, keep your friend away while you trade.
-
-**Why can't I see its real name?** Strangers are called Stranger until you trade or fight with them.
-
-**I was told a stranger is near, but I can't find it.** Go in the direction you were given. If you miss it, the next one comes after a short while of active play, not after the whole wait again.
+If you miss it, you don't have to wait for the whole bar again. The next one comes after a short time of active play. The bar only starts again when you buy something from the stranger or do a fair share of the damage to it.

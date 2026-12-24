@@ -1,48 +1,62 @@
 ---
 title: "Attachments"
-description: "Every gun attachment on Mysterria, which gun it fits and what it makes better and worse."
+description: "Every gun attachment on Mysterria: how to get one, how to change it, which gun it fits and what it makes better and worse."
 sidebar:
   badge: "New!"
 ---
 
-import {Figure} from '~/components/mdx';
-import weaponsmithWorkshop from '~/assets/menus/weaponsmith-workshop.png';
+An attachment makes your gun better at one thing and worse at another. No attachment is best for everybody, so think about what bothers you when you shoot, and choose the one that fixes it.
 
-**Every attachment makes your gun better at one thing and worse at another.** There is no best set, only the one that suits how you shoot.
+## How to get an attachment
 
-## How to get one
+You need a Weaponsmith Table. The page [Guns](/firearms/) tells you how to build one. Open its **Workshop** page and put your gun on it. You now see the slots of this gun, for example Muzzle, Barrel or Feed. Every gun has different ones, so if you can't find a slot, your gun doesn't have it.
 
-1. Open the **Workshop** page of a Weaponsmith Table and lay your gun on it.
-2. Click a slot and choose a part.
-3. Press **Fit it to the gun** and play a short game of skill.
+Click a slot, choose an attachment and press **Fit it to the gun**. Then you play a short skill game. After that the attachment belongs to this gun for good, and you never pay for it again.
 
-<Figure src={weaponsmithWorkshop} alt="Workshop with a Klein's Repeater laid in and its four places for attachments: Muzzle, Barrel, Action and Feed; the Feed place holds an Extended Tube Magazine." caption="The Workshop shows the attachment places of your gun, here with an Extended Tube Magazine in the Feed." gui />
+<details>
+<summary>What an attachment costs</summary>
 
-That gun keeps the part for good. From then on you swap for free, anywhere: **sneak and Q**, or `/mwrefit`. You can't swap for five seconds after you shoot or get hurt, and not while you reload.
+| Material | Any attachment | Suppressor | Kill Tally |
+|----------|----------------|------------|------------|
+| Tempered Steel | 8 | 6 | none |
+| Precision Gear | 10 | none | 4 |
+| Coiled Spring | 5 | 4 | 2 |
+| Gunsmith's Oil | 3 | 2 | 1 |
+| Brass | 16 | 10 | 4 |
+| Aether Filament | 2 | none | none |
+| Volatile Essence | 2 | none | none |
+| Other | none | 8 white wool | 1 clock, 1 comparator |
 
-## Good to know
+You find the recipes for these materials on [Building a Gun](/firearms/crafting/).
 
-* **A scope can be seen.** By day, under the open sky, the players in front of you may notice a glint while you look through it. This goes for the Marksman Scope, the Long Scope and the scope a Steam Rifle has from the start, not for the Reflex Sight.
-* **The Suppressor** is the only way to shoot without waking the neighbourhood.
-* **Kill Tally** isn't an attachment. It counts the kills of this gun and takes no slot.
+</details>
 
-## Where to find it
+## How to change it later
 
-Weaponsmith Table → **Workshop**. How to build the table and the gun stands on the page [Guns](/firearms/).
+Once you made an attachment, you can put it on and take it off for free, anywhere. Sneak and press **Q** while you hold the gun, or type `/mwrefit`. Be careful, because Q without sneaking drops the gun.
 
-## In depth
+It doesn't work in the middle of a fight. You have to wait five seconds after you shoot or get hurt, and you can't change anything while you reload.
 
-Less *time between shots*, *reload time*, *spread*, *kick*, *noise* and *dirt* is better. More *damage*, *range*, *rounds* and *knockback* is better. *Recoil/pressure* is how hard the Cannon Gun and the Inevitable Gun shove a weak shooter back, and how fast the Steam Chatterbox builds up steam and climbs. Less is better.
+## What to choose
 
-### What one costs
+The **Suppressor** is the only way to shoot without everybody around hearing it. It fits every gun except the Cannon Gun and the Inevitable Gun. Sculk doesn't hear it either. You pay for it with a bit of range, and the gun gets dirty faster.
 
-| | Tempered Steel | Precision Gear | Coiled Spring | Gunsmith's Oil | Brass | Other |
-|--|--|--|--|--|--|--|
-| Any attachment | 8 | 10 | 5 | 3 | 16 | 2 Aether Filament, 2 Volatile Essence |
-| Suppressor | 6 | | 4 | 2 | 10 | 8 white wool |
-| Kill Tally | | 4 | 2 | 1 | 4 | a clock and a comparator |
+A scope helps you far away, but other players can see it. By day, under the open sky, players in front of you may notice a glint while you look through it. This happens with the **Marksman Scope**, the **Long Scope** and the scope that every Steam Rifle already has. The **Reflex Sight** has no glint.
 
-### Parts that fit several guns
+Many guns let you choose between more rounds and a faster reload in the **Feed** slot. If you choose more damage, you often shoot or reload slower. The Workshop shows every change as bars, so you can compare them before you decide.
+
+The **Kill Tally** is in the cost table too, but it isn't an attachment. It counts the kills of this gun and takes no slot.
+
+If you want to be stronger against Beyonders, attachments only help a little. The grade of your gun matters far more, and you raise it with **Upgrade** at the table.
+
+## Attachments that fit several guns
+
+Some words in the tables need explaining. Spread is how far your bullets miss the point you aim at, and kick is how much the gun jumps when you shoot. For time between shots, reload time, spread, kick, noise and dirt, less is better. For damage, range, rounds and knockback, more is better.
+
+Three guns also have something called recoil or pressure, and there less is better too. On the Cannon Gun and the Inevitable Gun it is how hard a weak shooter is pushed back. On the Steam Chatterbox it is how fast the steam builds up and the gun climbs.
+
+<details>
+<summary>Shared attachments</summary>
 
 | Attachment | Slot | Fits | What changes |
 |--|--|--|--|
@@ -54,7 +68,14 @@ Less *time between shots*, *reload time*, *spread*, *kick*, *noise* and *dirt* i
 | Marksman Scope | Optic | Steam Rifle, Le Mat Carbine, Steam Chatterbox, Deathknell, Winter is Coming, Mondragón Marksman | range +10%, time between shots +4% |
 | Long Scope | Optic | Le Mat Carbine, Steam Chatterbox, Deathknell, Winter is Coming, Mondragón Marksman | range +25%, spread when moving -15%, time between shots +10% |
 
-### Klein's Repeater
+</details>
+
+## Attachments for one gun only
+
+Open your gun here. You see its slots first, and then the attachments that only this gun can have. Your gun can also use the shared attachments from the table above, if its name stands in the "Fits" column.
+
+<details>
+<summary>Klein's Repeater</summary>
 
 Slots: Muzzle, Barrel, Action, Feed.
 
@@ -67,7 +88,10 @@ Slots: Muzzle, Barrel, Action, Feed.
 | Extended Tube Magazine | Feed | +3 rounds, reload time +15% |
 | Light Fluted Cylinder | Feed | reload time -25%, -1 round |
 
-### Deathknell
+</details>
+
+<details>
+<summary>Deathknell</summary>
 
 Slots: Muzzle, Action, Feed, Iron Sights, Optic.
 
@@ -80,7 +104,10 @@ Slots: Muzzle, Action, Feed, Iron Sights, Optic.
 | Funeral Sights | Iron Sights | spread when moving -35%, range +15%, time between shots +5% |
 | Point-Shooter Bead | Iron Sights | kick -20%, range -10% |
 
-### Mystical Shotgun
+</details>
+
+<details>
+<summary>Mystical Shotgun</summary>
 
 Slots: Muzzle, Action, Feed, Stock.
 
@@ -94,7 +121,10 @@ Slots: Muzzle, Action, Feed, Stock.
 | Widened Loading Port | Feed | reload time -25%, -1 round |
 | Bandolier Stock | Stock | reload time -15%, kick +15% |
 
-### Steam Rifle
+</details>
+
+<details>
+<summary>Steam Rifle</summary>
 
 Slots: Muzzle, Barrel, Boiler, Feed, Optic.
 
@@ -109,7 +139,10 @@ Slots: Muzzle, Barrel, Boiler, Feed, Optic.
 | Extended Box Magazine | Feed | +2 rounds, reload time +15% |
 | Iron Sights | Optic | time between shots -5%, range -15% |
 
-### Le Mat Carbine
+</details>
+
+<details>
+<summary>Le Mat Carbine</summary>
 
 Slots: Muzzle, Feed, Stock, Optic.
 
@@ -119,7 +152,10 @@ Slots: Muzzle, Feed, Stock, Optic.
 | Twin-Bore Linkage | Feed | reload time -25%, kick +15% |
 | Grapeshot Cylinder | Feed | damage +15%, time between shots +9% |
 
-### Steam Chatterbox
+</details>
+
+<details>
+<summary>Steam Chatterbox</summary>
 
 Slots: Muzzle, Feed, Boiler, Barrel, Optic.
 
@@ -127,12 +163,15 @@ Slots: Muzzle, Feed, Boiler, Barrel, Optic.
 |--|--|--|
 | Extended Drum | Feed | +15 rounds, reload time +15% |
 | Quick-Change Drum | Feed | reload time -30%, -10 rounds |
-| Pressure Regulator | Boiler | recoil/pressure -22%, damage -5% |
-| Overpressure Valve | Boiler | damage +10%, recoil/pressure +25% |
+| Pressure Regulator | Boiler | recoil or pressure -22%, damage -5% |
+| Overpressure Valve | Boiler | damage +10%, recoil or pressure +25% |
 | Cooling Jacket | Barrel | spread when moving -30%, range +15%, reload time +10% |
 | Ventilated Barrel | Barrel | dirt -40%, spread when moving +15% |
 
-### Mondragón Marksman
+</details>
+
+<details>
+<summary>Mondragón Marksman</summary>
 
 Slots: Muzzle, Action, Feed, Stock, Optic.
 
@@ -143,7 +182,10 @@ Slots: Muzzle, Action, Feed, Stock, Optic.
 | Charger Guide | Feed | reload time -25%, -2 rounds |
 | Long Box Magazine | Feed | +5 rounds, reload time +15% |
 
-### Winter is Coming
+</details>
+
+<details>
+<summary>Winter is Coming</summary>
 
 Slots: Muzzle, Coil, Feed, Iron Sights, Optic.
 
@@ -155,7 +197,10 @@ Slots: Muzzle, Coil, Feed, Iron Sights, Optic.
 | Deep-Freeze Cylinder | Feed | +1 round, time between shots +9% |
 | Rime Sights | Iron Sights | spread when moving -30%, range -10% |
 
-### Cannon Gun
+</details>
+
+<details>
+<summary>Cannon Gun</summary>
 
 Slots: Bore, Ballast, Brace.
 
@@ -165,10 +210,13 @@ Slots: Bore, Ballast, Brace.
 | Flared Bore | Bore | knockback +30%, range -20%, spread when moving +20% |
 | Brass Ballast Chamber | Ballast | damage +15%, knockback +40%, reload time +12% |
 | Light Frame | Ballast | time between shots -11%, reload time -15%, damage -10% |
-| Hydraulic Recoil Dampener | Brace | recoil/pressure -50%, knockback -20% |
-| Spiked Brace | Brace | knockback +25%, recoil/pressure +25% |
+| Hydraulic Recoil Dampener | Brace | recoil or pressure -50%, knockback -20% |
+| Spiked Brace | Brace | knockback +25%, recoil or pressure +25% |
 
-### Inevitable Gun
+</details>
+
+<details>
+<summary>Inevitable Gun</summary>
 
 Slots: Rifling, Chamber, Breech.
 
@@ -176,13 +224,9 @@ Slots: Rifling, Chamber, Breech.
 |--|--|--|
 | Vortex Rifling | Rifling | range +25%, spread when moving -30%, damage -5% |
 | Grave Rifling | Rifling | damage +8%, range -15% |
-| Ossuary Chamber | Chamber | damage +15%, recoil/pressure +20% |
-| Hollow Chamber | Chamber | recoil/pressure -30%, damage -8% |
-| Hungering Breech | Breech | reload time -30%, time between shots -7%, recoil/pressure +15% |
-| Sealed Breech | Breech | kick -30%, recoil/pressure -15%, reload time +15% |
+| Ossuary Chamber | Chamber | damage +15%, recoil or pressure +20% |
+| Hollow Chamber | Chamber | recoil or pressure -30%, damage -8% |
+| Hungering Breech | Breech | reload time -30%, time between shots -7%, recoil or pressure +15% |
+| Sealed Breech | Breech | kick -30%, recoil or pressure -15%, reload time +15% |
 
-## Common questions
-
-**I can't find a slot.** Your gun doesn't have it. The Workshop only shows the slots of the gun you laid down, and each gun lists its slots above.
-
-**Do attachments help against Beyonders?** A little. The grade of the gun matters far more. See [Guns](/firearms/).
+</details>

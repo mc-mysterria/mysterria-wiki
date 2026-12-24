@@ -1,162 +1,116 @@
 ---
 title: "Incursions and Marks"
-description: "Town against town on Mysterria: when incursions run, how to score, extractions, and what Marks buy."
+description: "Town against town on Mysterria: when incursions run, who gets paid, how to win the beacon, what you can lose, and what Marks buy."
 ---
 
-import {Figure} from '~/components/mdx';
-import marksShop from '~/assets/menus/marks-shop.png';
-import zonesGuide from '~/assets/menus/zones-guide.png';
+Three times a week a piece of land becomes a battlefield for half an hour, and towns fight there for the beacon in the middle. You are paid in **Beyonder Marks**, and with them you can buy acting and rare materials.
 
-**Three evenings a week a piece of land turns into a battlefield for half an hour, and towns fight over the beacon in its middle.** It is king of the hill: the side with more people on the hill moves the flag.
+Incursions start on Wednesday and Friday at 20:00 and on Sunday at 17:00, Kyiv time. At least 15 players have to be online. If there are fewer, the game waits up to ten minutes and then cancels it.
 
-## What changed
+## Who gets paid
 
-* Incursions have **fixed times** now. They no longer start by themselves when enough players are online.
-* They pay **Beyonder Marks** to you, not gold to your town. You can buy acting with them.
-* **A nation scores together**, not every town for itself.
-* Capturing and killing give no acting directly.
+**Without a town you earn nothing.** You can still come and fight. Your [town](/guides/towns/) needs at least three members and has to be about a week old. If it belongs to a nation, one town like that in the nation is enough, and all towns of the nation score together. If you own a Homestead and are also in a town, you count for the bigger of the two.
 
-## How to join
+You also have to be a Beyonder. In a Green zone only Sequence 9 to 5 is paid. Stronger players may come, but they earn nothing there.
 
-1. **Read the chat.** It announces the incursion a day before and again shortly before the start.
-2. **Go to the place.** The chat gives the coordinates and the colour only at the moment it opens, and from then on the web map shows it too. There is no teleport.
-3. **Walk in.** A small window lists the rules. There is nothing to sign up for.
-4. **Stand near the beacon with your people, or fight those who do.**
+## Getting there
 
-At the end everyone gets one message with what they earned.
+The chat announces the incursion one day before and again shortly before it starts. `/mmap events` shows the next one too. You only learn the place when it opens. Then the chat gives you the coordinates and the colour, and the web map shows it. There is no teleport, so you have to travel there.
 
-## Who can earn
+The zones open on the Northern and Southern Continents, never on the Rorsted islands. Walk in and read the small window with the rules. You don't have to sign up. Inside you can't fly, use an elytra or use riptide.
 
-You must be a Beyonder and you need a **town**. It must have at least three members and be about a week old. If your town belongs to a nation, one such town in the nation is enough. Without one you can fight, but you earn nothing. If you own a Homestead and are also in a town, you count for the bigger of the two.
+<details>
+<summary>How many zones open</summary>
 
-## What you risk
-
-The zone has a colour, and the colour decides what a player who kills you gets. See [Ground, Danger and PvP](/general/world-and-safety/). The smallest incursions are **Green**: other players can't take your things there.
-
-<Figure src={zonesGuide} alt="The Incursions page of the ground guide with four coloured strips, green, yellow, red and black, one for each danger level an incursion zone can have." caption="The Incursions page of /mmap guide. Hover over a colour to read what that zone allows and what you can lose." gui />
-
-**One thing surprises everyone.** If a creature kills you, or you fall, that is an ordinary death, even on Green. Your things stay in a grave inside the zone, and after any death you can't go back in for ten minutes. The grave lasts a little longer than that, so be quick.
-
-## Beyonder Marks
-
-Marks are the money of PvP. They go straight to your balance, and you can't lose them by dying. Spend them in `/mmap shop` on acting and rare materials.
-
-You earn them in incursions, and by killing a real opponent on dangerous ground, which mostly means at sea.
-
-## Good to know
-
-* **No flying, no elytra, no riptide** inside.
-* **Your newcomer shield doesn't help here**, and it breaks if you stay.
-* **Fighting nobody pays badly.** If no rival comes, you get less than half.
-* **Logging out in a fight** leaves your body behind.
-
-## Where to find it
-
-`/mmap events` for the next incursion, `/mmap shop` for the shop, `/mmap balance` for your Marks, `/mmap leaderboard` for the ranking.
-
-## In depth
-
-### Times
-
-| Day | Start, Kyiv time |
-|-----|------------------|
-| Wednesday | 20:00            |
-| Friday | 20:00            |
-| Sunday | 17:00            |
-
-An incursion lasts 30 minutes and needs **15 players online**. If there are fewer, it waits up to ten minutes and is then called off.
-
-### How many zones
+Each zone is a circle of 150 blocks around one beacon.
 
 | Players online | Zones |
 |----------------|-------|
-| 15 to 34       | one Green |
-| 35 to 54       | Green and Yellow |
-| 55 to 74       | Green, Yellow and Red |
-| 75 to 94       | all four colours |
-| 95 or more     | all four and a second Green |
+| 15 to 34 | one Green |
+| 35 to 54 | Green and Yellow |
+| 55 to 74 | Green, Yellow and Red |
+| 75 to 94 | all four colours |
+| 95 or more | all four and a second Green |
 
-Each zone is a circle of 150 blocks around one beacon. They open on the Northern and Southern Continents, never on the Rorsted islands.
+</details>
 
-**Green zones pay only Sequence 9 to 5.** Stronger players may come, but earn nothing there.
+## How to win the beacon
 
-### Taking the beacon
+Stand within 20 blocks of the beacon with your people. The side with more people there slowly takes it, and the bigger the difference, the faster it goes. Alone you need 100 seconds for a free beacon, and five of you need 20 seconds. More than five don't make it faster. If both sides have the same number of people, nothing moves.
 
-Stand within 20 blocks of it. The side with more people moves it. The bigger the difference, the faster it goes, and at most five people of a side count.
+If a rival already has the beacon, it takes twice as long, because you have to remove their colour first. If you don't touch your keyboard for five minutes, you no longer count.
 
-| Who stands there | Time to take a free beacon |
-|------------------|----------------------------|
-| You alone        | 100 seconds                |
-| Five of you      | 20 seconds                 |
+The last minutes count double for the ranking, so you can still win late. `/mmap leaderboard` shows the ranking.
 
-Taking it from a rival takes twice as long, because you first have to wash away their colour. With equal numbers nothing moves. Standing there without touching your keyboard for five minutes doesn't count.
+## What you can lose
 
-### What it pays
+Every zone has a colour, and the colour decides what a player gets when they kill you. The smallest incursions are Green, and there other players can't take your things. The other colours are explained on [Ground, Danger and PvP](/general/world-and-safety/).
 
-* **8 Marks for every minute** you spend at a beacon or fighting a rival.
-* **A share of the prize.** The prizes of all open zones are added together, then split by how the nations placed over the whole incursion and by how long each member was active, no matter in which zone.
+**But if a creature kills you or you fall, everything goes into a grave, even on Green.** The grave stays inside the zone. After any death you can't go back in for ten minutes, and a grave only lasts 15, so go straight back when the time is over.
 
-| Zone | Prize to share |
+Your newcomer shield doesn't help you here, and it breaks if you stay. If you log out in a fight, your body stays behind.
+
+Beyonders of Sequence 5 and 4 glow inside a zone and slowly lose health. The game calls this Astral Weight. In a week called **Fog of the Grey** they don't glow, but they still lose health.
+
+## What you earn
+
+You get 8 Marks for every minute you spend at a beacon or fighting a rival. On top there is a prize. Your share of it depends on how your nation did and on how long you were active, and it doesn't matter in which zone. The three best players each get 50 Marks more.
+
+If no rival comes, you get only 40% of all that. With two nations you get the full amount, and with three or more you get 115%. A nation only counts when at least two of its members did real damage to rivals.
+
+For example, one Green zone opens and two nations fight. A player who is active for 20 minutes, wins with a town of four and is one of the three best gets 233 Marks. Without a rival it would be 99.
+
+You are paid at the end, in one message, even if you logged out early. Marks go straight to your balance, and you can't lose them by dying. Your town's treasury gets a fifth of your earnings as an extra, so nobody takes it from you.
+
+Capturing and killing don't give acting directly. But the towns of the winning nation get 10% faster acting for a day, and second place gets 5% for half a day.
+
+<details>
+<summary>How big the prize is</summary>
+
+The prizes of all open zones are added together and then shared.
+
+| Zone | Prize in Marks |
 |------|----------------|
-| Green | 150            |
-| Yellow | 300            |
-| Red  | 600            |
-| Black | 1,200          |
+| Green | 150 |
+| Yellow | 300 |
+| Red | 600 |
+| Black | 1,200 |
 
-* **50 Marks** for each of the three best players.
-* All of it is multiplied by how many nations really fought: 40% with no rival, 100% with two, 115% with three or more. A nation counts when at least two of its members did real damage to rivals.
-* Your town's treasury gets a fifth of your earnings **on top**. It isn't taken from you.
-* The winner's towns act a tenth faster for a day. Second place gets half of that for half a day.
+</details>
 
-The final minutes count double for the ranking, so an incursion is never over early.
+## Marks outside of incursions
 
-### Marks for a kill outside incursions
+You also get Marks when you kill a player on dangerous ground, which mostly means at sea. The player has to be a Beyonder from another town or nation, has to fight back, and can't be three or more Sequences weaker than you. The same person pays you once an hour, and you are paid for at most six kills an hour.
+
+Don't hunt weak players. If you kill three much weaker ones within ten minutes, you become a **Corrupted Monster** for 15 minutes. Then your kills pay nothing, and the web map shows everybody where it happened.
+
+<details>
+<summary>What a kill pays</summary>
 
 | Green | Yellow | Red | Black |
 |-------|--------|-----|-------|
-| 5     | 10     | 15  | 25    |
+| 5 | 10 | 15 | 25 |
 
-Your opponent must be a Beyonder from another town or nation who fought back and isn't three or more Sequences weaker than you. The same person pays once an hour, and you get paid for at most six kills an hour.
+</details>
 
-If you kill three much weaker players within ten minutes, you become a **Corrupted Monster** for a quarter of an hour. Your kills pay nothing, and the web map shows where it happened.
+## Spending your Marks
 
-### The shop
+`/mmap shop` opens the shop, and `/mmap balance` shows how many Marks you have. You can only buy acting with your own Marks, and every Sequence has a limit for it. The window shows how much room is left. For other things, the owner of a town can also pay from the town treasury.
+
+These Marks have nothing to do with the marks of the website shop.
+
+<details>
+<summary>Prices in the Marks shop</summary>
 
 | Item | Marks |
 |------|-------|
-| Acting, small / large | 10 / 50 |
-| Nether goods: blaze rods, nether wart, ghast tears, magma cream | 20 to 40 |
+| Acting, small | 10 |
+| Acting, large | 50 |
+| Blaze rods, nether wart, ghast tears, magma cream | 20 to 40 |
 | Glowstone, quartz, ender pearls, chorus fruit | 15 to 20 |
-| Dragon's breath, shulker shells | 60, 120 |
+| Dragon's breath | 60 |
+| Shulker shells | 120 |
 | Ancient debris, wither skeleton skull, netherite template | 150 to 250 |
 | Elytra | 2,500 |
 
-<Figure src={marksShop} alt="The Marks Shop window with two acting bottles, then blaze rods, nether wart, ghast tears and other materials in stacks, and the Shulker Shell tooltip with a price of 120 Marks for a player who has 145." caption="The Marks Shop opens with /mmap shop. The price is green when you can pay it." gui />
-
-You can only buy acting with your own Marks, and only up to a limit for each Sequence. The window shows how much room is left. A town's owner can pay for other things from the town treasury.
-
-### Thin mind
-
-Beyonders of **Sequence 5 and 4** glow inside a zone and slowly lose health. The game calls it Astral Weight. In a week called **Fog of the Grey** they don't glow, but they still lose health.
-
-### An example
-
-20 players are online, so one Green zone opens. Two nations fight. Mira, Sequence 7, is active for 20 minutes and her town of four wins.
-
-* 20 minutes at 8 Marks: 160
-* her share of the prize: 23
-* she is one of the three best: 50
-
-That makes **233 Marks**. Had nobody come to fight them, it would have been 99.
-
-## Common questions
-
-**When is the next one?** `/mmap events`.
-
-**When do I get paid?** At the end, in one message. You get it even if you logged out early.
-
-**I fought and got nothing.** You are not a Beyonder yet, you had no town, your town is too young or too small, or you are Sequence 4 or stronger in a Green zone.
-
-**Why can't I go back in?** You died there. The zones stay closed to you for ten minutes.
-
-**Are Beyonder Marks the marks of the website shop?** No, they only share the name.
+</details>

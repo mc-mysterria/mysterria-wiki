@@ -1,83 +1,53 @@
 ---
 title: "Rest and Meditation"
-description: "How to recover spirituality and calm your mind on Mysterria: sleep, naps, Cogitation and the weekly reaffirmation rite."
+description: "How to meditate on Mysterria to refill spirituality and lower your madness, what sleep gives you, and how the weekly reaffirmation rite works."
 sidebar:
   badge: "New!"
 ---
 
-**Sleep is a meal. Meditation is a snack.** One keeps you going for a long time, the other helps you right now.
+After a fight, meditate. It fills your [spirituality](/magic/spirituality/) from empty to full in a little over two minutes and lowers your [madness](/magic/madness/) at the same time.
 
-## Tiredness
+## How to meditate
 
-You slowly get tired while you play. For a long time this does nothing. If you let it go all the way, you become **Exhausted**: your spirituality and your mind recover more slowly until you rest.
+In the game this is an ability called Cogitation. Open the grimoire, go to **Abilities** and take the **Cogitation** item. Right-click with it and stand still. It needs about four seconds to start. After that you get about 45% of your spirituality every minute and lose about 9 strain, the kind of madness that fades with time. You also become less tired.
 
-There is no punishment for being a bit tired.
+It stops when you move, even a little, when something hits you, when you attack, or when you enter a fight. There is no cooldown, so you can start again right away. Everybody can see you while you do it, so look for a quiet place first.
 
-## Sleeping
+If your madness stops going down, the rest of it isn't strain, and meditation can't remove it. [Madness](/magic/madness/) explains what helps then.
 
-* Sleep through the **night** as usual, or
-* right-click a bed during the **day** and lie still for a moment. Press **Leave Bed** to get up early.
+You can meditate anywhere, also during a [Crimson Moon](/magic/crimson-moon/). But if you are near a brewing altar, do it right next to it. There it can also count against the [Burden](/magic/anchors/), a weight that starts at Sequence 4, and for the weekly rite.
 
-If you were properly tired, you wake up **Well-Rested**: for a while, your spirituality and your mind recover faster. Going to bed when you aren't tired gives you nothing extra.
+## The weekly rite that heals scars
 
-Being offline rests you too.
+Scars are the madness that time doesn't heal. From Sequence 6 on, the **reaffirmation rite** heals 10 of them, once a week.
 
-## Meditation (Cogitation)
+Stand next to a brewing altar, type `/ritual` and offer one ingredient of your own pathway there. **Make the offering first**, because meditation before it doesn't count. Then meditate beside the altar for five minutes. If something interrupts you, you don't start from zero.
 
-A quick way to recover between fights. While you meditate:
+## Getting tired
 
-* spirituality comes back
-* strain fades
-* tiredness eases
+You slowly get tired while you play. For a long time this does nothing, and it takes more than eight hours of active play until it matters. Then you are **Exhausted**, and your spirituality and your mind recover more slowly until you rest.
 
-It can't heal lasting madness. See [Madness](/magic/madness/) for that.
+Idle time doesn't make you tired, and being offline rests you. After a normal night away you start fresh.
 
-**How:** open the grimoire, go to **Abilities** and take the **Cogitation** item. Right-click with it and stand still. Moving, being hit, or entering a fight ends it.
+## What sleep gives you
 
-From Sequence 6 there is a weekly **reaffirmation rite** that heals scars. Stand next to a brewing altar, type `/ritual` and offer one ingredient of your own pathway there. Then meditate beside the altar for five minutes. Meditation before the offering doesn't count. If you are interrupted, you don't start from zero.
+If you sleep when you are tired enough, you wake up **Well-Rested**. For up to an hour of play, spirituality comes back faster and strain fades faster. You need a bit under two hours of play before a sleep gives you this. If you go to bed earlier, you get nothing extra.
 
-## In depth
+You can sleep through the night as usual, or take a nap during the day. Right-click a bed and lie still for one minute. If something hits you or you press **Leave Bed** before that, the nap doesn't count. You can't nap in the middle of a fight.
 
-### Tiredness
+The hour only runs while you are actively playing. If you log out, the rest of it waits for you, and time offline even adds a few minutes.
 
-* It goes from 0 to 100 and takes **more than eight hours of active play** to fill. Idle time doesn't count.
-* Only at 100 are you Exhausted. Spirituality then comes back 15% slower and strain fades 40% slower, until you rest.
-* Offline, you lose 12 an hour, so a normal night away clears it.
+From Sequence 4 it is good to sleep in your home bed, because a completed sleep there also helps against the [Burden](/magic/anchors/).
 
-### Well-Rested
+<details>
+<summary>Tiredness and rest in numbers</summary>
 
-* You need at least **20 tiredness** when you lie down. That is a bit under two hours of play.
-* It gives you up to **one hour** of play time with spirituality returning 15% faster and strain fading 25% faster.
-* The hour only runs while you are actively playing. Log out, and it waits for you.
-* Time offline adds a few minutes to it as well.
+| State | When | Spirituality returns | Strain fades |
+|-------|------|----------------------|--------------|
+| Normal | tiredness under 100 | normal | normal |
+| Exhausted | tiredness at 100 | 15% slower | 40% slower |
+| Well-Rested | after sleeping with 20 tiredness or more | 15% faster | 25% faster |
 
-**A good habit:** when you log in after a break, play a couple of hours, take a one-minute nap in a bed, and go on.
+Tiredness goes from 0 to 100. You lose 12 for every hour offline.
 
-### Daytime naps
-
-Right-click a bed by day and stay for one minute. Getting hit or pressing **Leave Bed** ends it early, and then it doesn't count. You can't nap in the middle of a fight.
-
-A completed sleep in your home bed also helps against the Burden. See [Anchors and the Burden](/magic/anchors/).
-
-### Meditation
-
-* It takes about four seconds to settle in.
-* After that you get roughly **45% of your spirituality** and lose about **9 strain** every minute.
-* It ends if you move, get hit, attack, or enter a fight.
-* There is no cooldown. You can start again right away.
-
-An empty spirituality bar is full again in a little over two minutes. Compared with waiting, that is enormous, so make it part of your routine: **fight, meditate, fight**.
-
-### Where to meditate
-
-Anywhere is fine for recovery. But next to a brewing altar it can count for two more things: the reaffirmation rite and the Burden. So do it there if you can.
-
-Pick your spot. You have to stay put, and everybody can see you.
-
-## Common questions
-
-**Meditation stopped by itself.** You moved, even slightly, or something hit you.
-
-**My madness stopped going down.** What is left isn't strain. See [Madness](/magic/madness/).
-
-**Can I meditate during a Crimson Moon?** Yes, as long as you aren't in a fight.
+</details>

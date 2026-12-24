@@ -5,77 +5,44 @@ sidebar:
   badge: "New!"
 ---
 
-import {CardGrid, Figure} from '~/components/mdx';
-import backlund from '~/assets/world/backlund.webp';
-import raklev from '~/assets/world/raklev.webp';
-import bayam from '~/assets/world/bayam.webp';
-import trier from '~/assets/world/trier.webp';
-import heartland from '~/assets/world/heartland.webp';
-import overview from '~/assets/world/overview.webp';
+This page is for looking up places: where the cities are, what the way between them costs and which lands let you in. To see the map itself, type `/map` in the game or open [map.mysterria.net](https://map.mysterria.net) in your browser.
 
-**The world is one big map: two continents and an island chain where you can be born, a dangerous continent far to the west, and a dark one that is still closed.** It is 60,000 blocks from west to east and 30,000 from north to south. Everything on it is real: walk or sail far enough and you arrive.
+The whole world is one map, 60,000 blocks from west to east and 30,000 from north to south. The Northern and the Southern Continent lie in the middle, with islands and seas between them. The Western Continent is at the left edge, and the Forsaken Land of the Gods is at the right edge. Every place on it is real, so if you walk or sail far enough, you get there.
 
-<Figure src={overview} alt="The world map of Epoch III: the Northern and Southern Continent in the middle, the Western Continent at the left edge, the Forsaken Land at the right edge, islands and seas between them." caption="The world of Epoch III, drawn from the live map." />
+## The three homelands
 
-`/map` opens it in the game, and [map.mysterria.net](https://map.mysterria.net) in your browser.
+You choose one of these when you start, and **you can't change it later**.
 
-## Where you can be born
+The **Northern Continent** has four cities, the mildest creatures and most of the players. You wake up in Backlund, a city of black roofs with a harbour in the west. If your group isn't sure where to start, start here.
 
-| Homeland | You wake up in | What to expect |
-|----------|----------------|----------------|
-| **Northern Continent** | Backlund | Four cities, the mildest creatures, and most of the players |
-| **Southern Continent** | Raklev | Two cities and wilder land |
-| **Rorsted Archipelago** | Bayam | A small island chain. You leave it only on a ship you build |
+The **Southern Continent** has two cities and wilder land. You wake up in Raklev, a walled city with a river, between a jungle and red badlands.
 
-<Figure src={heartland} alt="A closer map of the Northern and Southern Continent with their countries and the seven cities: Trier, Azshara, Segar and Backlund in the north, Bayam on its islands, Cookawa and Raklev in the south." caption="The two continents you can be born on, their countries and all seven cities." />
+The **Rorsted Archipelago** is a small chain of islands. You wake up in Bayam, a harbour town, and you only get away from there on a ship you build.
 
-The choice is for ever. See [Cities and Travel](/guides/cities-and-travel/).
+What your homeland means for you later is explained in [Cities and Travel](/guides/cities-and-travel/).
 
 ## The seven cities
 
-| City | Where | Coordinates (x, z) | Its patron |
-|------|-------|--------------------|------------|
-| **Backlund** | Loen Kingdom, north | 3259, -6146 | The Evernight Goddess |
-| **Trier** | Intis Republic, north | -5238, -10095 | The Eternal Blazing Sun |
-| **Azshara** | Lenburg, north | -2556, -6973 | The God of Knowledge and Wisdom |
-| **Segar** | Segar, north | -4640, -5050 | The Watcher |
-| **Raklev** | Southern Continent | 4227, 2965 | The Watcher |
-| **Cookawa** | Southern Continent | 1326, 737 | The Watcher |
-| **Bayam** | Rorsted Archipelago | 7206, -3433 | The Watcher |
+All cities have the same rules. Only Backlund, Raklev and Bayam have a dungeon hall, a Chemist and a Shard Trader. In the table, the first coordinate is x and the second is z. The patron is the one who watches over the city.
 
-<CardGrid min={300}>
-  <Figure src={backlund} alt="Backlund from above: black roofs around crossing streets and a harbour in the west." caption="Backlund" />
-  <Figure src={raklev} alt="Raklev from above: a walled city with a river, between a jungle and red badlands." caption="Raklev" />
-  <Figure src={bayam} alt="Bayam from above: a harbour town on a small island." caption="Bayam" />
-  <Figure src={trier} alt="Trier from above: a town between coloured forests and hot springs." caption="Trier" />
-</CardGrid>
+| City | Where | Coordinates | Patron |
+|------|-------|-------------|--------|
+| Backlund | Loen Kingdom, north | 3259, -6146 | The Evernight Goddess |
+| Trier | Intis Republic, north | -5238, -10095 | The Eternal Blazing Sun |
+| Azshara | Lenburg, north | -2556, -6973 | The God of Knowledge and Wisdom |
+| Segar | Segar, north | -4640, -5050 | The Watcher |
+| Raklev | Southern Continent | 4227, 2965 | The Watcher |
+| Cookawa | Southern Continent | 1326, 737 | The Watcher |
+| Bayam | Rorsted Archipelago | 7206, -3433 | The Watcher |
 
-All cities have the same rules. The dungeon halls, the Chemist and the Shard Trader are in Backlund, Raklev and Bayam.
+You will see more names on the map, like St. Millom, Port Farim and Kolain. These places aren't built yet, and nobody may claim the land there.
 
-## Good to know
+## Going from city to city
 
-* **Every first visit counts.** The game names each new country, island and sea and shows how many you have found. There are 31 places in all.
-* **Some names on the map are only names.** St. Millom, Port Farim, Kolain and others are not built yet, and nobody may claim the land there.
-* **The Western Continent asks for Sequence 4.** A ship is stopped at its border if a single person on board is weaker.
+`/travel` takes you between cities on the same continent, once you have walked into both of them. It costs 200 coppets, and 150 more for every 1,000 blocks. Bayam has no other city on its islands, so you can't use it there.
 
-## In depth
-
-### Countries and islands
-
-| Land | Countries | Who may enter | Creatures of Sequence |
-|------|-----------|---------------|------------------------|
-| Northern Continent | Loen, Intis, Feynapotter, Masin, Lenburg, Segar | everyone | 9 to 7 |
-| Feysac Empire, the far north | Feysac | everyone | 9 to 6 |
-| Southern Continent | Highlands Kingdom, West Balam, East Balam | everyone | 9 to 6 |
-| Rorsted Archipelago | | everyone | 9 to 6 |
-| Sonia Island, Gargas and Aurak Archipelago | | everyone, by ship | 9 to 6 |
-| Primitive Island | | everyone, by ship | 7 to 5 |
-| Western Continent | | Sequence 4 or stronger | 7 to 5 |
-| Forsaken Land of the Gods | Nation of Gold, Kingdom of Silver | nobody yet | 4 |
-
-### What travelling costs
-
-`/travel` takes you between cities of the same continent once you have walked into both. It costs 200 coppets and 150 more for every 1,000 blocks.
+<details>
+<summary>What each trip costs</summary>
 
 | From and to | Coppets |
 |-------------|---------|
@@ -87,26 +54,47 @@ All cities have the same rules. The dungeon halls, the Chemist and the Shard Tra
 | Backlund and Segar | 1,410 |
 | Backlund and Trier | 1,613 |
 
-Bayam has no neighbour to travel to.
+</details>
 
-### The way to the sea
+To get to another continent you need a [ship](/guides/ships/). Backlund and Bayam are close to open water, and the voyage between them is about 4,800 blocks. From Raklev the sea is far away, so if you live there and want to go north, start in Cookawa.
 
-| City | Nearest open sea |
-|------|------------------|
-| Backlund | Berserk Sea, about 300 blocks |
-| Bayam | Belluga Whale Sea, about 350 |
-| Cookawa | Berserk Sea, about 1,000 |
-| Segar | Fog Sea, about 1,000 |
-| Trier | Arctic Ice Sheet, about 2,400 |
-| Raklev | Polar Sea, about 3,300 |
-| Azshara | Berserk Sea or Fog Sea, about 3,400 |
+<details>
+<summary>How far each city is from the open sea</summary>
 
-From Backlund to Bayam it is a voyage of about 4,800 blocks. If you live in Raklev and want to go north, start in Cookawa. See [Ships and the Sea](/guides/ships/).
+| City | Nearest open sea | Blocks |
+|------|------------------|--------|
+| Backlund | Berserk Sea | about 300 |
+| Bayam | Belluga Whale Sea | about 350 |
+| Cookawa | Berserk Sea | about 1,000 |
+| Segar | Fog Sea | about 1,000 |
+| Trier | Arctic Ice Sheet | about 2,400 |
+| Raklev | Polar Sea | about 3,300 |
+| Azshara | Berserk Sea or Fog Sea | about 3,400 |
 
-## Common questions
+</details>
 
-**Can I change my homeland?** No.
+## Where you may go
 
-**How do I get to the Forsaken Land?** Not at all for now.
+Most of the world is open to everyone, but the islands need a ship. The first time you come to a country, an island or a sea, the game names it and shows how many you have found. There are 31 places in all.
 
-**Where should my group start?** In the north, if you are not sure.
+The Western Continent is only for Sequence 4 or stronger. If you go by ship, everybody on board has to be strong enough, because the ship stops at the border if one person isn't.
+
+The Forsaken Land of the Gods is closed for now, and there is no way to get in.
+
+<details>
+<summary>Every land, who may enter and how strong its creatures are</summary>
+
+A lower Sequence number means a stronger creature.
+
+| Land | Countries | Who may enter | Creatures of Sequence |
+|------|-----------|---------------|-----------------------|
+| Northern Continent | Loen, Intis, Feynapotter, Masin, Lenburg, Segar | everyone | 9 to 7 |
+| Feysac Empire, the far north | Feysac | everyone | 9 to 6 |
+| Southern Continent | Highlands Kingdom, West Balam, East Balam | everyone | 9 to 6 |
+| Rorsted Archipelago | none | everyone | 9 to 6 |
+| Sonia Island, Gargas and Aurak Archipelago | none | everyone, by ship | 9 to 6 |
+| Primitive Island | none | everyone, by ship | 7 to 5 |
+| Western Continent | none | Sequence 4 or stronger | 7 to 5 |
+| Forsaken Land of the Gods | Nation of Gold, Kingdom of Silver | nobody yet | 4 |
+
+</details>

@@ -1,160 +1,125 @@
 ---
 title: "Churches"
-description: "Prayer, rites, temples and ranks: how churches work on Mysterria and why joining one helps."
+description: "How to join a church on Mysterria, what you get for praying every day, how to go to Confession, and how to run a church and its temples."
 ---
 
-import {Figure} from '~/components/mdx';
-import churchTemple from '~/assets/menus/church-temple.png';
-import church from '~/assets/menus/church.png';
+A church is a group of players who help each other stay sane. If your madness keeps rising or your acting feels slow, join one. You can do it as a complete newcomer, and it doesn't matter which pathway you are on. All you have to do is come back and pray.
 
-**A church is a guild whose members keep each other sane.** It isn't only for the strong. A newcomer gets real help from joining one, and the church needs newcomers just as much.
+## Joining one
 
-## Why join?
+Type `/church` and click **Churches of the world**. You see every church, its leader and how many people follow it.
 
-* **Prayer** calms your madness.
-* **Confession** heals lasting scars and can give you a clue about your acting method.
-* You gain **acting faster** (once you reach the rank of Believer) and **recover from strain faster**.
-* Other members are better at holding you together when you lose control.
-* The church's temples heal you when you are nearby and out of combat.
+You can only join by invitation. Ask the leader or a co-leader of a church you like. They can invite you from the church menu while you are online. If you know the [honorific name](/magic/honorific-names/) of somebody in the church, you can also chant it, and they get a button to invite you.
 
-## What members do
+Before you leave a church, think about it. The same church can't take you back for 3 days, and this is also true if they kick you. Another church can take you at once, but you start again at the lowest rank.
 
-**Pray.** The first prayer each day counts. Do it near one of your church's temples and it helps the temple too.
+## What to do every day
 
-<Figure src={church} alt="The church window of an ordinary member: standing, Pray, Settings and Worship are open, while People, Bless and Consecrate a temple have locks; the tooltip says the first prayer each day counts and the next day starts at 00:00 UTC." caption="The church window of an ordinary member. The locked cards belong to the clergy." gui />
+Open `/church` and click **Pray**. Only the first prayer of the day counts, and it takes away a little strain. That is the kind of [madness](/magic/madness/) you get from casting and dying. The next day starts at 00:00 UTC. If you pray within 32 blocks of one of your church's temples, you help the temple too.
 
-**Attend Mass.** One of the clergy leads it and members gather. Everyone who stays leaves calmer.
+Sometimes the church holds a **Mass**. Come to the temple and stay for the whole minute, and you lose 4 strain. A Mass needs three people. You only count if you have been a member for 3 days and online for at least 10 minutes.
 
-**Give offerings.** Got ingredients you don't need? Offer them at a temple.
+If you have ingredients you don't need, offer them at a temple. Right-click its lectern and choose **Offer held item**.
 
-That is all it takes. Keep coming back and your rank rises by itself: Novice, Believer, Faithful, Elder.
+Each day on which you do one of these things, or go to Confession, is a worship day. Worship days raise your rank by themselves. After 3 of them you are a **Believer**, and from then on you gain acting faster. A higher rank also makes strain go away faster.
 
-## How a church grows
-
-A church gets stronger through **active** members, not through a long list of names. Ten people who pray are worth more than fifty who never log in. The stronger the church, the better the perks for everyone.
-
-## Temples and Sanctity
-
-A temple is like a campfire, and **Sanctity** is the fire. It burns down a little every day, and prayer, Mass, offerings and patronage feed it.
-
-<Figure src={churchTemple} alt="The menu of a temple lectern with the buttons Offer held item, Restore Sanctity, Hold Mass, Confess, Reliquary and Unbinding, and a tooltip with the temple's church, state and Sanctity." caption="Right-click the lectern of your temple to open this menu. Point at the page to read all of it." gui />
-
-* **Dormant:** the fire is out, and the temple gives nobody anything.
-* **Kept:** members nearby heal slowly.
-* **Hallowed:** it reaches further, and members move faster too.
-
-## The reliquary
-
-A shared vault for powerful artifacts. Any member can put one in, and any member can ask for one. A keeper decides who gets it. If the church is ever disbanded, every item still inside goes back to whoever gave it.
-
-## Starting your own
-
-You need to be **Sequence 4 or stronger**, have written an honorific name that was accepted, have a few witnesses who agree, and bring some ingredients and money for the founding rite. Place a lectern, look at it and choose **Found a church here** in `/church`.
-
-## Before you leave
-
-If you leave, or are kicked, that same church can't take you back for **3 days**. Any other church can take you at once. Your rank starts over, though, so hopping around costs you more than it gains.
-
-## Where to find it
-
-Type `/church`. If you aren't in one, click **Churches of the world** to see every church, its leader and how many follow it.
-
-You join **by invitation**. Ask the leader or a co-leader, who can invite you from the church menu while you are online. Chanting the [honorific name](/magic/honorific-names/) of someone in the church also offers them a button to invite you.
-
-## In depth
-
-### Your rank
-
-Rank comes from **worship days**. A day counts if you prayed, attended Mass, made an offering or went to Confession.
+<details>
+<summary>Worship days for each rank</summary>
 
 | Rank | Worship days |
 |------|--------------|
-| Novice | 0            |
-| Believer | 3            |
-| Faithful | 10           |
-| Elder | 25           |
+| Novice | 0 |
+| Believer | 3 |
+| Faithful | 10 |
+| Elder | 25 |
 
-A higher rank recovers from strain faster. From Faithful on, you can be given an office.
+From Faithful on, you can be given an office in the church.
 
-### Offices
+</details>
 
-* **Leader:** founded the church or was handed it.
-* **Co-leader:** up to two. Can do almost everything the leader can.
-* **Deacon:** one for each tier of the church.
-* **Believer:** everyone else.
+## Confession, Blessings and other help
 
-Leader, co-leaders and deacons are the **clergy**. Only they can lead rites and give Blessings.
+**Confession** is worth going to once a week. It heals 5 scars, which is the kind of madness that doesn't go away with time. It also gives you a clue about your [acting](/magic/acting/) method. You can go only for the clue, even if you have no scars. You need to have been a member for 3 days, and one of the clergy has to stay with you for half a minute. The clergy are the leader, the co-leaders and the deacons. To start, right-click the lectern of the temple and choose **Confess**. The buttons **Hold Mass**, **Unbinding** and **Reliquary** are in the same menu.
 
-A leader can hand the church to another member, who must be online and Sequence 4 or stronger. If the leader has been away for **30 days**, a co-leader who is online and Sequence 4 or stronger can take over in the church settings. So keep at least one strong co-leader. Without one, nobody can take over.
+A **Blessing** also comes from the clergy. It takes away strain or tiredness, or gives you back some spirituality. They stand close to you and use the church menu, or they sneak and right-click you with an empty hand. You can get each of the three once an hour, but not while one of you is in a fight.
 
-### The church's tier
+An **Unbinding** is for people who are Sealed after [losing control](/magic/losing-control/). It cuts the time that is left in half, once for each sentence. It works for people outside the church too.
 
-A member is **active** with at least 3 worship days in the last two weeks. Only active members count.
+When you are about to lose control yourself, other members of your church help you more than strangers do.
 
-| Tier | Active members | Faster acting |
-|------|----------------|---------------|
-| 1    | any            | 2%            |
-| 2    | 5              | 3.5%          |
-| 3    | 10             | 5%            |
-| 4    | 16             | 6.5%          |
-| 5    | 24             | 8%            |
+You can also let your church know when you are in trouble. If you are badly hurt, close to madness, losing control or dead, the clergy see roughly where you are. This is off until you turn it on.
 
-The leader's strength sets a ceiling: a Sequence 4 leader can reach tier 3, Sequence 3 can reach tier 4, and Sequence 2 can reach tier 5.
+<details>
+<summary>What each rite needs</summary>
 
-Rising happens at once. Falling is slow, at most one tier a day, so one quiet weekend won't ruin you.
+| Rite | Who leads it | Who has to be there | What it does |
+|------|--------------|---------------------|--------------|
+| Mass | clergy | 3 members for a minute | everyone loses 4 strain, the temple gains Sanctity |
+| Confession | clergy | you and them for half a minute | heals 5 scars, opens an acting clue |
+| Unbinding | clergy | 2 members for a minute and a half | halves the rest of a Sealed sentence |
+| Consecration | leader or co-leader | 2 members | creates another temple |
+| Founding | the founder | 3 witnesses for a minute | creates a church and its first temple |
 
-### Rites
+You have to stay close for nearly the whole rite. If the person who leads it walks off, logs out or gets into a fight, the rite is cancelled and nothing is paid. The same temple can hold a Mass every 4 hours.
 
-| Rite | Who leads | Needs | What it does |
-|------|-----------|-------|--------------|
-| **Mass** | Clergy    | 3 members for a minute | Everyone loses 4 strain, the temple gains Sanctity |
-| **Confession** | Clergy    | You and them for half a minute | Heals 5 scars and opens an acting clue. Once a week |
-| **Unbinding** | Clergy    | 2 members for a minute and a half | Halves the rest of a Sealed sentence, once per sentence. Open to outsiders too |
-| **Consecration** | Leader or co-leader | 2 members, 3 ingredients of your own pathway (Sequence 7 or 6), and 1 VerlDor for the second temple or 2 for the third | Creates another temple |
-| **Founding** | You       | Your honorific name, 3 witnesses for a minute, 6 ingredients of your own pathway (Sequence 6 or 5) and 2 VerlDor | Creates a church and its first temple |
+</details>
 
-You must stay nearby for nearly the whole rite. If the one leading it walks off, logs out or gets into a fight, it is cancelled, and nothing is charged.
+## Keeping a temple alive
 
-To count at Mass you need to have been a member for 3 days and online for at least 10 minutes. Confession also asks for the 3 days. The same temple can hold Mass every 4 hours.
+Every temple has **Sanctity**, a number from 0 to 100, and it falls by 5 every day. Prayers, Masses and offerings bring it back up.
 
-Confession works even when you have no scars, so you can use it just for the clue.
+From 25 on, the temple is **Kept**, and members nearby heal slowly when they aren't in a fight. From 75 on it is **Hallowed**. Then it reaches further, and members also move faster. Below 25 the temple is **Dormant** and gives nobody anything.
 
-### Blessings
+One Mass a day with many people is enough to make a temple grow. If you only pray, you need five members who pray there every day, and that only keeps it where it is.
 
-Clergy can bless a member standing close by, from the church menu or by sneaking and right-clicking them with an empty hand. A Blessing can ease strain, ease tiredness or restore some spirituality. Each kind works on the same person once an hour. Neither of you may be in a fight.
+If somebody destroys the lectern, the temple sleeps, but you haven't lost it. Put a lectern back in the same spot and it wakes up.
 
-### Keeping a temple alive
-
-Sanctity goes from 0 to 100 and falls by **5 every day**.
+<details>
+<summary>How much Sanctity each thing gives</summary>
 
 | Source | Sanctity |
 |--------|----------|
-| A member's daily prayer within 32 blocks | 1        |
-| A Mass | 8, plus 1 per person |
-| Offerings | 1 to 5 per ingredient, up to 10 a day per person |
+| A member's daily prayer within 32 blocks | 1 |
+| A Mass | 8, and 1 more for each person |
+| Offerings | 1 to 5 for each ingredient, up to 10 a day for each person |
 | Patronage | up to 20 a week, 10 from any one patron |
-| **Restore Sanctity**, paid with money at the lectern | up to 25 a week, and only until the temple is Kept again |
+| Restore Sanctity, paid with money at the lectern | up to 25 a week, and only until the temple is Kept again |
 
-Ingredients from stronger Sequences are worth more, and so are those of the church's own pathway.
+Ingredients of a stronger Sequence give more, and so do ingredients of the church's own pathway. Patronage means that a strong member gives the temple some of their [overflow](/magic/overflow/), the acting they earn on a full bar.
 
-**Kept** starts at 25 and **Hallowed** at 75. One well-attended Mass a day keeps a temple growing. With prayer alone you need at least five members praying there daily just to stand still.
+</details>
 
-A small church can have one temple, a large one up to three. They must be well apart from each other.
+## How a church gets stronger
 
-If the lectern is destroyed, the temple sleeps but isn't lost. Put a lectern back in the same spot and it wakes up.
+The church has a tier from 1 to 5, and a higher tier means faster acting for its members. Only active members count for it, which means at least 3 worship days in the last two weeks. Ten people who pray are worth more than fifty who never log in, and alternate accounts don't count.
 
-### The reliquary
+The Sequence of the leader is a limit too. If your tier looks too low, check both. A church rises to a new tier at once, but it falls by one tier a day at most.
 
-It holds from 2 to 8 artifacts, depending on the tier, and only strong, numbered ones. When a keeper approves your request, pick the item up at a temple within 3 days. It is then yours to carry. The church has no way to pull it back, so keepers should choose carefully.
+<details>
+<summary>What each tier needs and gives</summary>
 
-### Calling for help
+| Tier | Active members | Leader's Sequence, or stronger | Faster acting |
+|------|----------------|-------------------|---------------|
+| 1 | any number | 4 | 2% |
+| 2 | 5 | 4 | 3.5% |
+| 3 | 10 | 4 | 5% |
+| 4 | 16 | 3 | 6.5% |
+| 5 | 24 | 2 | 8% |
 
-You can allow your church to see when you are in trouble. If you are badly hurt, close to madness, losing control or dead, the clergy are told the rough area. It is **off** until you turn it on.
+</details>
 
-## Common questions
+## The reliquary
 
-**Do I need the same pathway as the church?** No. Members of any pathway are welcome.
+The reliquary is where the church shares strong [artifacts](/magic/sealed-artifacts/). Any member can put one in, and any member can ask for one. It only takes strong, numbered artifacts, and it holds 2 to 8 of them, depending on the tier.
 
-**I prayed twice and the second did nothing.** Only the first prayer each day counts. The message tells you when the next day starts.
+A keeper decides who gets an artifact. If they say yes to you, pick it up at a temple within 3 days. **The church can't take it back after that**, so keepers should choose carefully. If the church is disbanded, everything still inside goes back to the people who gave it.
 
-**Our tier is lower than our member list suggests.** Count who actually prayed in the last two weeks, and check the leader's ceiling. Alternate accounts don't count.
+## Starting your own church
+
+You need to be Sequence 4 or stronger, and you need an [honorific name](/magic/honorific-names/) that was accepted. Bring three witnesses who agree, 6 ingredients of your own pathway from Sequence 6 or 5, and 2 VerlDor, the biggest [coin](/guides/economy/). Place a lectern, look at it, open `/church` and choose **Found a church here**. The witnesses have to stay for a minute.
+
+You are now the **Leader**. You can name up to two **Co-leaders**, who can do almost everything you can, and one **Deacon** for each tier of the church. Everybody else is called a Believer, whatever their rank is.
+
+Keep at least one co-leader of Sequence 4 or stronger. If you are away for 30 days, they can take over in the church settings while they are online. Without one, nobody can take over. You can also hand over the church yourself, to a member who is online and Sequence 4 or stronger.
+
+A small church can have one temple and a large one up to three, and they have to be well apart from each other. The leader or a co-leader makes a new one with a **Consecration**. The button for it is **Consecrate a temple** in the `/church` window. For that you need 2 members, 3 ingredients of your own pathway from Sequence 7 or 6, and 1 VerlDor for the second temple or 2 for the third.

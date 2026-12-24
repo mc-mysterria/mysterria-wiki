@@ -17,7 +17,6 @@ export const sidebar = [
         collapsed: true,
         items: [
             'magic/becoming-a-beyonder',
-            'magic/pathways',
             'magic/acting',
             'magic/rituals',
             'magic/brewing',
@@ -25,29 +24,6 @@ export const sidebar = [
             'magic/loot',
             'magic/changing-pathways',
             'magic/boons',
-        ],
-    },
-    {
-        label: 'Pathway Abilities',
-        collapsed: true,
-        items: [
-            'abilities/fool', 'abilities/error', 'abilities/door',
-            'abilities/sun', 'abilities/visionary', 'abilities/tyrant', 'abilities/tower', 'abilities/hanged',
-            'abilities/darkness', 'abilities/death', 'abilities/giant',
-            'abilities/priest', 'abilities/demoness',
-            'abilities/hermit', 'abilities/paragon',
-            'abilities/mother', 'abilities/moon',
-            'abilities/abyss', 'abilities/chained',
-            'abilities/emperor', 'abilities/justiciar',
-            'abilities/fortune',
-        ],
-    },
-    {
-        label: 'Boon Abilities',
-        collapsed: true,
-        items: [
-            'abilities/aeon', 'abilities/chaos', 'abilities/chaosmist', 'abilities/condenser', 'abilities/devouring',
-            'abilities/edict', 'abilities/everlasting', 'abilities/patriarch', 'abilities/secondlaw', 'abilities/sublunary',
         ],
     },
     {
