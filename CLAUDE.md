@@ -77,7 +77,9 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Starlight overrides**: `src/components/starlight/` (Head, ThemeProvider, PageFrame, Header,
   ThemeSelect, MobileMenuFooter, Hero, Footer, Search, and TableOfContents and
   MobileTableOfContents wrapped in TocGate), registered in `astro.config.mjs`.
-  Search reads `src/pages/search/en.json.ts` and Starlight's Pagefind index
+  Search is the wiki's own, with no Pagefind: `src/pages/search/en.json.ts` indexes every section, `src/lib/search.ts` ranks them,
+  `src/lib/pathways.ts` lists the main site's pathway pages, and `src/lib/search-words.ts` maps players' words to the wiki's.
+  Add a line to that last one when a search misses
 - **Footer**: `src/components/SiteFooter.astro`, the main site's footer
 - **MDX components**: `src/components/mdx/` (Card, CardGrid, Notice, SequenceTable, Figure)
 

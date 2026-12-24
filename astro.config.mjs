@@ -90,6 +90,8 @@ export default defineConfig({
                 MobileTableOfContents: './src/components/starlight/MobileTableOfContents.astro',
             },
 
+            // the wiki has its own search (Search.astro)
+            pagefind: false,
             sidebar,
         }),
     ],
