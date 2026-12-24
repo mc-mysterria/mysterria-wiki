@@ -3,13 +3,16 @@ title: "Drinks"
 description: "How to brew beer, wine and spirits on Mysterria: cauldron, brewing stand, barrels and all 23 recipes."
 ---
 
-You can brew beer, wine, vodka and more, even if you never drank a Beyonder potion. You don't need a pathway for it, and it has nothing to do with the potions that make you stronger. All you need at first is a cauldron, a fire and some empty glass bottles.
+Everybody can brew beer, wine, vodka and more, even without a pathway. All you need at first is a cauldron, a fire and some empty glass bottles.
 
 ## Brewing your first drink
 
-Put a cauldron over a fire, a campfire, magma or lava and fill it with water. Right-click the cauldron with the ingredients to put them in. Now it cooks, and you have to stop at the right time. Hold a **clock** in your hand and it shows you how long the drink has been cooking. When the time is right, take the drink out with empty glass bottles.
+1. Put a cauldron over a fire, a campfire, magma or lava and fill it with water.
+2. Right-click the cauldron with the ingredients to put them in.
+3. Hold a **clock** in your hand. It shows you how long the drink has been cooking.
+4. When the time is right, take the drink out with empty glass bottles.
 
-Some drinks are ready now. Others have to be distilled, or have to lie in a barrel for a while, or both. The recipe tells you.
+Some drinks are ready now. Others have to be distilled, aged in a barrel, or both.
 
 To distil, put the bottles in a brewing stand and one glowstone dust on top. A recipe can ask for several runs, but the stand does them all by itself, and the dust isn't used up.
 
@@ -74,7 +77,7 @@ Blue flowers are cornflowers or blue orchids.
 
 You get drunk. You stumble, other people can hardly read what you write in chat, and at some point you throw up. The stronger the drink, the sooner this happens. Bread, milk and coffee make you sober again.
 
-Some drinks also have an effect, and it isn't always a good one. Russian Vodka and absinthe poison you, for example. Don't take drinks into a fight instead of tonics, because they won't save you. They also don't fill your hunger bar. The drinks that did that last epoch are gone.
+Some drinks also have an effect, and it isn't always a good one. Russian Vodka and absinthe poison you, for example. They don't replace tonics in a fight, and they don't fill your hunger bar any more.
 
 <details>
 <summary>How strong each drink is, and what it does to you</summary>

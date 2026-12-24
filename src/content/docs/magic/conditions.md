@@ -3,7 +3,7 @@ title: "Conditions"
 description: "Every stun, silence, slow and weakness on Mysterria: what it does to you, how long it lasts and how to get rid of it."
 ---
 
-You suddenly can't move, can't cast, or your heals do almost nothing. Somebody put a condition on you. The ones that stop you completely are over after three or four seconds, and nobody can hold you with them forever.
+If you suddenly can't move, can't cast, or your heals do almost nothing, somebody put a condition on you. The ones that stop you completely are over after three or four seconds, and nobody can hold you with them forever.
 
 To see what you have, look at the small tiles in the top right corner of your screen. Helpful effects are in the first row and harmful ones in the second, with the seconds that are left. If you have no helpful ones, the harmful ones move up into the first row. Three conditions have no tile, Pacified, Afraid and Charmed. You read those above your hotbar, and on Bedrock you read all of them there.
 
@@ -11,7 +11,7 @@ For a full list with names and time left, open the grimoire and click your head.
 
 ## How to get rid of one
 
-Most of the time you wait. While you are stunned or silenced you usually can't free yourself, and there is no potion or tonic that removes a condition.
+While you are stunned or silenced you usually can't free yourself, and there is no potion or tonic that removes a condition.
 
 A friend can help if they have the right pathway. Darkness can free others from Sequence 8, Visionary from Sequence 7 and Twilight Giant from Sequence 6. Sleep also ends with any real damage, so don't hit an enemy who should stay asleep.
 
@@ -19,7 +19,7 @@ If the problem is cold or mental pressure, get away from it. It goes down by its
 
 ## When you can't cast
 
-Try to cast anyway, and the game tells you why, for example "You are silenced and cannot cast". On Java the line is under your crosshair, on Bedrock above your hotbar.
+Try to cast anyway, and the game tells you why. On Java the line is under your crosshair, on Bedrock above your hotbar.
 
 The tiles show you Silenced and Stunned, but there is one thing they don't show. An enemy can lock a single ability of yours. When you try to use it, the game tells you what locked it and for how long.
 
@@ -45,7 +45,7 @@ A wind-up is the short time before a big spell hits. If it breaks, the spell is 
 
 ## Conditions that make you weaker
 
-Other conditions let you go on fighting, but worse. Watch out for **Revive suppressed**. As long as you have it, nothing can save you from death, not even a totem. Without it a totem works, unless your [Reprieve](/magic/death/) is empty. That is the reserve every save uses.
+Watch out for **Revive suppressed**. As long as you have it, nothing can save you from death, not even a totem. Without it a totem works, unless your [Reprieve](/magic/death/) is empty. That is the reserve every save uses.
 
 <details>
 <summary>Conditions that make you weaker</summary>

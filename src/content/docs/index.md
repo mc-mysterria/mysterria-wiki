@@ -18,7 +18,7 @@ hero:
 
 ## New here
 
-If this is your first day, read [Your First Hour](/general/start/). It takes you from the lobby to your first potion. If you played last epoch, [Start Here](/general/start-here/) tells you what is different now. [Commands](/general/commands/) has everything you can type, and if you [invite a friend](/guides/inviting-a-friend/), both of you get something for it.
+[Your First Hour](/general/start/), [What changed since last epoch](/general/start-here/), [Commands](/general/commands/), [Inviting a Friend](/guides/inviting-a-friend/)
 
 </section>
 
@@ -26,7 +26,7 @@ If this is your first day, read [Your First Hour](/general/start/). It takes you
 
 ## Getting stronger
 
-You start by [becoming a Beyonder](/magic/becoming-a-beyonder/). After each potion you [act](/magic/acting/) like its role, then you [brew](/magic/brewing/) the next one and finish a [ritual](/magic/rituals/). Ingredients come from [creatures](/magic/creatures/) and from [chests and nodes](/magic/loot/), and [Inspiration](/magic/inspiration/) helps when you are unlucky. You can also add a [boon](/magic/boons/) or [change your pathway](/magic/changing-pathways/). The pathways and their abilities are on the [main site](https://www.mysterria.net/en/pathways).
+[Becoming a Beyonder](/magic/becoming-a-beyonder/), [Acting](/magic/acting/), [Brewing](/magic/brewing/), [Rituals](/magic/rituals/), [Creatures](/magic/creatures/), [Chests and Nodes](/magic/loot/), [Inspiration](/magic/inspiration/), [Boons](/magic/boons/), [Changing Pathways](/magic/changing-pathways/), [All pathways](https://www.mysterria.net/en/pathways)
 
 </section>
 
@@ -34,7 +34,7 @@ You start by [becoming a Beyonder](/magic/becoming-a-beyonder/). After each poti
 
 ## Staying alive
 
-Abilities use up [spirituality](/magic/spirituality/). Keep your [madness](/magic/madness/) low, because if it gets too high you can [lose control](/magic/losing-control/). Before you walk far, read [what a death costs](/magic/death/). [Fighting](/magic/fighting/) and [Conditions](/magic/conditions/) explain what happens in a fight, and [Rest and Meditation](/magic/rest-and-meditation/) how to recover after it.
+[Spirituality](/magic/spirituality/), [Madness](/magic/madness/), [Losing Control](/magic/losing-control/), [Death](/magic/death/), [Fighting](/magic/fighting/), [Conditions](/magic/conditions/), [Rest and Meditation](/magic/rest-and-meditation/)
 
 </section>
 
@@ -42,7 +42,7 @@ Abilities use up [spirituality](/magic/spirituality/). Keep your [madness](/magi
 
 ## The world
 
-[Kingdoms and Cities](/guides/kingdoms-and-cities/) lists all cities and what travel costs, and [Cities and Travel](/guides/cities-and-travel/) how to get around on it. To cross the sea you build a [ship](/guides/ships/) from [parts](/guides/ship-parts/). The Nether and the End are now the [Spirit World and the Astral World](/guides/spirit-and-astral-world/). Not all ground is safe, so check [where players can attack you](/general/world-and-safety/).
+[Kingdoms and Cities](/guides/kingdoms-and-cities/), [Cities and Travel](/guides/cities-and-travel/), [Ships](/guides/ships/), [Ship Parts](/guides/ship-parts/), [Spirit World and Astral World](/guides/spirit-and-astral-world/), [Where players can attack you](/general/world-and-safety/), [Small Features and Limits](/guides/small-features-and-limits/)
 
 </section>
 
@@ -50,7 +50,7 @@ Abilities use up [spirituality](/magic/spirituality/). Keep your [madness](/magi
 
 ## Monsters and events
 
-[Dungeons](/guides/dungeons/) are for small groups. [World Rifts](/guides/bosses/) bring a boss twice a day, and [Outer Gods Anchors](/guides/outer-gods-anchors/), the [Crimson Moon](/magic/crimson-moon/) and [Festivals](/guides/tides/) are for everybody. In [Incursions](/guides/cosmos-incursions/) towns fight each other, and you only earn something there if you are in a town. You also hunt [Beyonder creatures](/magic/creatures/) and meet [Wild Beyonders](/magic/wild-beyonders/), who trade with you or attack you.
+[Dungeons](/guides/dungeons/), [World Rifts](/guides/bosses/), [Outer Gods Anchors](/guides/outer-gods-anchors/), [Incursions](/guides/cosmos-incursions/), [Crimson Moon](/magic/crimson-moon/), [Tides and Festivals](/guides/tides/), [Wild Beyonders](/magic/wild-beyonders/), [Duels and BedWars](/guides/duels-and-bedwars/)
 
 </section>
 
@@ -58,7 +58,7 @@ Abilities use up [spirituality](/magic/spirituality/). Keep your [madness](/magi
 
 ## Weapons and items
 
-You build your own [gun](/firearms/), and there are pages for its [parts](/firearms/crafting/), [ammo](/firearms/ammunition/) and [attachments](/firearms/attachments/). You can also forge one of the [eight swords](/guides/the-eight-swords/) and learn [how to fight with it](/guides/swords/). [Charms](/magic/charms/), [Sealed Artifacts](/magic/sealed-artifacts/) and [Special Items](/guides/special-items/) do things no normal item can. All charms are [in one list](/magic/every-charm/).
+[Guns](/firearms/), [Building a Gun](/firearms/crafting/), [Ammunition](/firearms/ammunition/), [Attachments](/firearms/attachments/), [Swords](/guides/swords/), [The Eight Swords](/guides/the-eight-swords/), [Charms](/magic/charms/), [Every Charm](/magic/every-charm/), [Sealed Artifacts](/magic/sealed-artifacts/), [Special Items](/guides/special-items/), [Cosmetics](/guides/cosmetics/)
 
 </section>
 
@@ -66,7 +66,7 @@ You build your own [gun](/firearms/), and there are pages for its [parts](/firea
 
 ## Money and shops
 
-You earn [money](/guides/economy/) with odd jobs and [commissions](/guides/commissions/). You also get points for playing every day and for inviting friends, and you spend those in the [Emporium](/guides/emporium/). Players trade with each other in the hidden [Market](/guides/agora/), and [couriers](/guides/couriers/) bring you what you bought there. There are also [drinks](/guides/beverages/) to brew, and a [Battle Pass](/guides/battle-pass/) once its season starts.
+[Money](/guides/economy/), [Commissions](/guides/commissions/), [Emporium](/guides/emporium/), [The Market](/guides/agora/), [Couriers](/guides/couriers/), [Drinks](/guides/beverages/), [Battle Pass](/guides/battle-pass/)
 
 </section>
 
@@ -74,7 +74,7 @@ You earn [money](/guides/economy/) with odd jobs and [commissions](/guides/commi
 
 ## Towns and groups
 
-Claim land for a [homestead or a town](/guides/towns/), join a [church](/magic/churches/), or start a [Secret Order](/guides/orders/) with a few friends. Orders run on [Energy Shards](/guides/energy-shards/), which you get for ingredients you don't need. [Titles](/guides/titles/) stand above your name, and the [Chronicle](/magic/chronicle/) remembers what you did.
+[Homesteads and Towns](/guides/towns/), [Churches](/magic/churches/), [Secret Orders](/guides/orders/), [Energy Shards](/guides/energy-shards/), [Titles](/guides/titles/), [Chronicle](/magic/chronicle/)
 
 </section>
 
@@ -82,6 +82,6 @@ Claim land for a [homestead or a town](/guides/towns/), join a [church](/magic/c
 
 ## For strong Beyonders
 
-Learn to find others with [divination](/magic/divination/), and how not to be found. Later you need [anchors](/magic/anchors/), you can write an [honorific name](/magic/honorific-names/), and the acting you earn on a full bar is saved as [overflow](/magic/overflow/), which you can spend or give away. At the top you fight for a [Uniqueness](/magic/uniqueness/), a [seat](/magic/usurpation/), and one day [Sequence 0](/magic/sequence-zero/).
+[Divination](/magic/divination/), [Anchors](/magic/anchors/), [Honorific Names](/magic/honorific-names/), [Overflow](/magic/overflow/), [Uniqueness](/magic/uniqueness/), [Seats and Contests](/magic/usurpation/), [Sequence 0](/magic/sequence-zero/)
 
 </section>

@@ -5,17 +5,17 @@ description: "What to do when the Holding on bar appears on Mysterria, how frien
 
 If a red bar called **Holding on** has just appeared on your screen, sneak and don't move. You have 30 seconds, and every second you stay still makes your chance better.
 
-This moment is called the Breaking. It comes when your [madness](/magic/madness/) reaches 100, when you skip a ritual, or when you break a binding. If you hold on, you get away with a few scars. If you fail, you go through an Ordeal, which costs you progress or time. You never lose your character. In the past you did, but that rule is gone.
+This moment is called the Breaking. It comes when your [madness](/magic/madness/) reaches 100, when you skip a ritual, or when you break a binding. If you hold on, you get away with a few scars. If you fail, you go through an Ordeal, which costs you progress or time. You never lose your character.
 
 ## How to hold on
 
 The bar shows your real chance, and the game rolls only once, at the very end. If madness was the cause, you start at 30%. Sneaking and standing still adds 1% every second, up to 25%. If something hits you, the chance stops rising for 3 seconds, but you keep what you have. Your abilities are locked during this time.
 
-Other players can also raise your chance. Everyone within about 50 blocks gets a message and sees you glowing red. Another Beyonder can add 10%, or 15% if you are in the same church. Up to three helpers count. So with two friends from your church you can get to 85%, and alone you get to 55%.
+Other players can also raise your chance. Everyone within about 50 blocks gets a message and sees you glowing red. Another Beyonder can add 10%, or 15% if you are in the same church. Up to three helpers count. With two friends from your church you can get to 85%, alone to 55%.
 
 Logging out doesn't save you, it only pauses the bar. If you die, the roll happens right away with the chance you have at that moment.
 
-If you hold on, you get 3 scars and have very little spirituality left. If madness was the cause, it is now at 60. That is still high, so go and [meditate](/magic/rest-and-meditation/).
+If you hold on, you get 3 scars and have very little spirituality left. If madness was the cause, it is now at 60. That is still high, so [meditate](/magic/rest-and-meditation/).
 
 <details>
 <summary>What your chance is made of</summary>
@@ -35,7 +35,7 @@ The total never goes above 95%.
 
 ## How to help somebody
 
-When you see a player glowing red, go to them. Stand within 4 blocks, right-click them with an empty hand and hold still for 3 seconds. It costs you a tenth of your spirituality. Strangers can help too, as long as they aren't enemies of that player. Only somebody who is in a Breaking of their own can't.
+Stand within 4 blocks of the player who glows red, right-click them with an empty hand and hold still for 3 seconds. It costs you a tenth of your spirituality. Strangers can help too, as long as they aren't enemies of that player. Only somebody who is in a Breaking of their own can't.
 
 ## The three Ordeals
 
@@ -106,6 +106,6 @@ In a war it is different. If an opponent drives you over the limit there, you lo
 
 ## How to avoid it
 
-Keep your madness low and don't skip rituals, and you may never see a Breaking at all.
+Keep your madness low and don't skip rituals.
 
 You can also carry an **Anti-Control Charm** in your inventory. It stops a Breaking before it starts and is used up. If madness was the cause, your madness drops to 60. It doesn't help against the punishment for breaking a notarized contract.

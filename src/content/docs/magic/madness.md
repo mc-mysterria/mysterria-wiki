@@ -70,11 +70,11 @@ Scars and other lasting madness can't make you lose control on their own. Togeth
 
 Under 25 nothing happens, and the game calls this **Clear**. From 25 you are in **Whispers**. The edges of your screen get dark, you hear voices, and your damage goes up a little.
 
-From 50 you are in **Fraying**. About one cast in ten now lashes back at you. The spell still works, but you get 3 more strain for it. From 75 madness, which is 25% Sanity, you are on the **Edge**, and there it is one cast in five. So the closer you are to 100, the faster you get there. At 100 the **Breaking** begins, and you have half a minute to hold on.
+From 50 you are in **Fraying**. About one cast in ten now lashes back at you. The spell still works, but you get 3 more strain for it. From 75 madness, which is 25% Sanity, you are on the **Edge**, and there it is one cast in five. At 100 the **Breaking** begins, and you have half a minute to hold on.
 
 You will also see and hear things from Fraying on, like footsteps, doors or whispers. Nobody else hears them and they can't hurt you.
 
-Your damage really does get higher with madness, up to 10% on the Edge, and some players stay there for it. It is risky, because one bad cast can be too much. Don't try it before you know how to get your madness down again.
+Your damage gets higher with madness, up to 10% on the Edge. Staying there for it is risky, because one bad cast can be too much.
 
 <details>
 <summary>All stages with their numbers</summary>
@@ -93,6 +93,6 @@ The extra damage only counts madness you brought on yourself. An enemy can't mak
 
 ## What other players can do to you
 
-In a normal fight, other players can push your madness up to 80 and not further. So they can't make you lose control there. In a war there is no such limit, so there they can push you all the way. In a duel they can't add any.
+In a normal fight, other players can push your madness up to 80 and not further. In a war there is no such limit. In a duel they can't add any.
 
-It also depends on the [ground](/general/world-and-safety/) you stand on. On Green ground other players can't give you madness, and on Yellow only half of it counts. There is a limit per minute too, so nobody can fill your bar in one moment.
+It also depends on the [ground](/general/world-and-safety/) you stand on. On Green ground other players can't give you madness, and on Yellow only half of it counts. There is a limit per minute too.
