@@ -6,91 +6,86 @@ sidebar:
   badge: "New!"
 ---
 
-**The Nether is now the Spirit World and the End is now the Astral World, and neither of them wants you to stay.** Think of diving: it is beautiful down there, but your air runs out, so you always keep one eye on the way back.
+The Nether and the End are different on Mysterria. The Nether is now the **Spirit World**, and you can enter it from Sequence 7 on. The End is the **Astral World**, and it needs Sequence 4. Both worlds are rebuilt from the ground up, and both slowly raise your madness while you are inside, so don't stay longer than you have to.
 
-## The Spirit World
+**If you die there, expect to lose your things.** They wait in a grave for 15 minutes, but you wake up at home and have to find the spot again without coordinates. Other players can attack you anywhere in both worlds, and the newcomer shield doesn't work there. Leave at home what you don't want to lose.
 
-**Sequence 7 or stronger** may enter, through an ordinary nether portal or with a power that crosses over. Anyone weaker is stopped at the portal.
+## Going into the Spirit World
 
-Inside you feel light, the sky holds seven coloured lights, and your coordinates are gone. Two things work against you:
+Build an ordinary nether portal, light it and step in. Some powers can bring you across too. If you are weaker than Sequence 7, you are stopped at the portal.
 
-* **It gnaws at your mind.** Your madness rises slowly the whole time, faster if you are weaker.
-* **You drift.** Far from anything that holds you, a **Drift** bar fills up. When it is full, the Spirit World throws you somewhere far away and deep down.
+You feel light inside, there are seven coloured lights in the sky, and your coordinates are gone. The black water at the bottom is the Styx. Stay out of it, or use a boat, which keeps you dry.
 
-**Stay close to your portal at first.** Near it the bar empties by itself.
+`/realms` opens a guide with the numbers for your own Sequence and a map of the Spirit World. While you are inside, `/map` opens that map too. If the screen effects bother you, type `/visuals off`.
 
-## Your way home
+## Why you can't stay long
 
-* **Walk back to the portal.** It costs nothing.
-* **Light the Return Candle.** You find it in your pack when you arrive. Hold still while it burns and you wake at home. It costs a good piece of your sanity, so keep it for emergencies.
+Your [madness](/magic/madness/) rises the whole time, and faster if you are weaker. At Sequence 7 it is about 3.6 a minute.
 
-## The Astral World
+You also start to drift. When you are far from everything that holds you, a bar called **Drift** fills up. You get a warning at 80%. When it is full, the Spirit World throws you up to 600 blocks away and down into the Underworld, and your madness jumps by 15.
 
-**Sequence 4 or stronger.** You float here, and the further out you go, the lighter you get. How far you may roam depends on your Sequence. If you fall into the void you don't die. You fall into the Spirit World, and the fall costs you 15 madness.
+So stay close to your portal at first. Within 32 blocks of the place where you arrived, the Drift bar empties by itself, and up to 48 blocks it stands still. Further out it fills up, and how fast depends on the land you are in. In the normal land, which is called the Veil, it takes about 12 minutes. In stranger lands it can take only two or three.
 
-## Good to know
+Say you are Sequence 7 and want blaze rods. If you stay within 48 blocks of your portal for five minutes, that costs you about 18 madness. If you walk far away for twenty minutes, you can [lose control](/magic/losing-control/).
 
-* **Other players can attack you in both worlds.** There is no safe ground and the newcomer shield doesn't work.
-* **If you die there, count your things as lost.** They wait in a grave for a quarter of an hour, but you wake at home and have to find the spot again without coordinates.
-* **Black water at the bottom is the Styx.** Stay out of it. A boat keeps you dry.
-* **The Nether goods are still here**: blaze rods, nether wart, quartz, ghast tears. An Inverted Mausoleum stands where you would look for a fortress.
+<details>
+<summary>How much madness you get per minute</summary>
 
-## Where to find it
-
-`/realms` opens a guide with live numbers for your own Sequence, and a map of the Spirit World. While you are inside, `/map` opens that map too. If the screen effects bother you, type `/visuals off`.
-
-## In depth
-
-### How fast it wears you down
-
-| Your Sequence | Spirit World, madness per minute | Astral World, madness per minute |
-|---------------|----------------------------------|----------------------------------|
-| 7             | 3.6                              |                                  |
-| 6             | 3                                |                                  |
-| 5             | 2.4                              |                                  |
-| 4             | 1.8                              | 4.8                              |
-| 3             | 1.2                              | 3.6                              |
-| 2             | 0.6                              | 2.4                              |
-| 1             | none                             | 1.2                              |
+| Your Sequence | Spirit World | Astral World |
+|---------------|--------------|--------------|
+| 7 | 3.6 | you can't enter |
+| 6 | 3 | you can't enter |
+| 5 | 2.4 | you can't enter |
+| 4 | 1.8 | 4.8 |
+| 3 | 1.2 | 3.6 |
+| 2 | 0.6 | 2.4 |
+| 1 | none | 1.2 |
 
 Your mind also recovers by itself, so the bar rises a little slower than this.
 
-### What holds you
+</details>
 
-* The place where you arrived. Within 32 blocks the Drift bar empties, and up to 48 blocks it stands still.
-* A **lodestone compass** tied to a lodestone in the Spirit World, held in either hand. It only holds you near that lodestone, at the same 32 and 48 blocks. Further away it shows you the way back, but the bar fills.
-* The **pale ghosts of the cities**. Each city of our world has one here. The Spirit World map shows them.
+## Going further from the portal
 
-Away from all of these the bar fills in about 12 minutes in the plain Veil. Stranger lands are faster, down to two or three minutes.
+Two other things hold you like your portal does, also within 32 blocks, and up to 48 blocks the bar stands still.
 
-At four fifths you get a warning. When it is full, you are thrown up to 600 blocks away and down into the Underworld, and your madness jumps by 15.
+One is a lodestone in the Spirit World. You need a **lodestone compass** tied to it, and you have to hold the compass in either hand. When you are further away it still shows you the way back, but the bar fills again.
 
-Some pathways feel at home here. **Door** drifts slower and from Sequence 5 not at all. **Death** drifts slower too and from Sequence 3 not at all. **Hermit** drifts slower from Sequence 4.
+The other is the pale ghosts of the cities. Each city of the normal world has one here, and the Spirit World map shows you where.
 
-### The Return Candle
+Some pathways can stay out longer. Door drifts slower, and from Sequence 5 on not at all. Death also drifts slower, and from Sequence 3 on not at all. Hermit drifts slower from Sequence 4 on.
 
-Right-click it and hold still for 10 seconds. It goes out if you move or get hurt, and it doesn't work in a fight with another player. You wake where a death would take you: your bed, your apartment or your homeland. It costs 20 madness. You can't drop it, and it disappears when you leave.
+## Getting home
 
-### How far you may roam in the Astral World
+The best way is to walk back to your portal. It costs nothing.
 
-| Sequence | Blocks from the centre |
-|----------|------------------------|
-| 4 and 3  | 6,000                  |
-| 2        | 12,000                 |
-| 1        | 30,000                 |
+If you can't do that, use the **Return Candle**. It is in your pack when you arrive. Right-click it and hold still for 10 seconds. It goes out if you move or get hurt, and it doesn't work in a fight with another player. You wake up where you would wake up after a death: at your bed, in your apartment or in your homeland.
 
-The sky turns red when you reach your limit. A Door of Sequence 3 may go as far as a Sequence 2.
+The candle costs you 20 madness, so keep it for emergencies. You can't drop it, and it disappears when you leave.
 
-### An example
+## What you can get there
 
-Mira is Sequence 7 and wants blaze rods. She stays within 48 blocks of her portal for five minutes, takes about 18 madness and walks out again. Her friend wanders far away for ten minutes, sees the Drift warning and lights the candle. That trip costs 36 madness for the time and 20 for the candle. A few minutes more and the Drift would have thrown her into the Underworld for another 15, and twenty minutes out there can cost her control.
+The goods you know from the Nether are still here, like blaze rods, nether wart, quartz and ghast tears. Where you would look for a fortress, you find an **Inverted Mausoleum**.
 
-## Common questions
+If you are too weak to enter and need blaze rods, look for Thin Places in the normal world. [Cities and Travel](/guides/cities-and-travel/) explains what they look like.
 
-**How do I get to the Nether?** Reach Sequence 7, then build and light a nether portal.
+## The Astral World
 
-**Do Nether and End biomes still exist?** The worlds are rebuilt from the ground up. The goods you know from the Nether are still there.
+From Sequence 4 on you can go to the Astral World. You float here, and you get lighter the further out you go. Madness rises much faster than in the Spirit World, 4.8 a minute at Sequence 4.
 
-**Where are my coordinates?** The Spirit World hides them. Use the Spirit World map and a lodestone compass.
+How far you may go depends on your Sequence. At Sequence 4 it is 6,000 blocks from the centre, and the sky turns red when you reach your limit.
 
-**I am too weak and need blaze rods.** Look for Thin Places in the normal world. See [Cities and Travel](/guides/cities-and-travel/).
+If you fall into the void, you don't die. You fall into the Spirit World, and the fall costs you 15 madness.
+
+<details>
+<summary>How far you may go in the Astral World</summary>
+
+| Your Sequence | Blocks from the centre |
+|---------------|------------------------|
+| 4 and 3 | 6,000 |
+| 2 | 12,000 |
+| 1 | 30,000 |
+
+A Door of Sequence 3 may go as far as a Sequence 2.
+
+</details>

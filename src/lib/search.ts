@@ -158,13 +158,13 @@ export class Search {
 			.map(({entry: {page, piece}}) => ({page, piece, snippet: this.#snippet(piece[2] || page.description, stems)}));
 	}
 
-	/** The line that answers best, from its first sentence with a searched word. */
+	/** The sentence that answers best, and what follows it in its paragraph. */
 	#snippet(text: string, stems: Set<string>) {
 		const value = (part: string) => [...new Set(wordsOf(part).map(stem))].reduce((sum, s) => sum + (stems.has(s) ? this.#rarity(s) : 0), 0);
 		const top = (parts: string[]) => parts.map((part, i) => ({i, v: value(part)})).reduce((a, b) => (b.v > a.v ? b : a)).i;
-		const lines = text.split('\n');
-		const sentences = lines[top(lines)].split(/(?<=[.!?]) /);
-		let shown = sentences.slice(top(sentences)).join(' ');
+		const lines = text.split('\n').map(line => line.split(/(?<=[.!?]) /));
+		const line = lines[top(lines.map(sentences => sentences[top(sentences)]))];
+		let shown = line.slice(top(line)).join(' ');
 		if (shown.length > 180) shown = `${shown.slice(0, 180).replace(/\s+\S*$/, '')}…`;
 		return shown.split(/([\p{L}\p{N}]+)/u).map((part, i) => ({text: part, mark: i % 2 === 1 && stems.has(stem(normalize(part)))}));
 	}

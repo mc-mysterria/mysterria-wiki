@@ -1,145 +1,106 @@
 ---
 title: "Emporium and Daily Rewards"
-description: "Points for playing, voting and logging in on Mysterria, and what the Emporium sells for them."
+description: "How to get Emporium points on Mysterria for playing every day, and what is worth buying with them."
 ---
 
-import {Figure} from '~/components/mdx';
-import mysteryBoxes from '~/assets/menus/mystery-boxes.png';
-import emporiumIngredients from '~/assets/menus/emporium-ingredients.png';
-import daily from '~/assets/menus/daily.png';
-import emporium from '~/assets/menus/emporium.png';
+Type `/daily` every day you play. You get points there for coming online, and more for staying. In the shop, `/emporium`, you spend those points on ingredients, recipe books and potions.
 
-**Playing every day earns you points, and the Emporium is the shop where you spend them.** It works like a bakery with a stamp card: you get a stamp for coming in, the shelves are filled fresh each morning, and popular things sell out.
+The points aren't money and they aren't items. You don't lose them when you die, and you can't send them to another player. If you want to help a friend, buy something and give them that.
 
-**Emporium points** are not money and not items. You can't lose them when you die, and you can't give them to anyone.
+## Getting points
 
-## What changed
+There are three rewards every day. The first one is for logging in, the second for playing one hour and the third for playing three hours. You have to click each one yourself. **Claim them before midnight UTC**, because rewards you didn't collect are gone the next day.
 
-* **Missing a day no longer costs you anything.** Your count of days played never goes back.
-* Everything is easier to find. You can filter by pathway and Sequence, and search.
-* Mystery boxes always give two rewards, and they lean towards your own pathway.
+The hours don't have to be in one go. The game adds up everything you play that day, but it stops counting when you are away. You are away after three minutes in which you didn't place or break a block, use a chest or a menu, write in chat or type a command. If you only walk, sail or fight, that doesn't count as playing either.
 
-## How you earn points
+The more days you have played, the more points you get, until day 50. The menu calls this a login streak, but you can't lose it. If you miss three days, your number stays where it was.
 
-Type `/daily`. There are three rewards every day:
+You also get points when you [invite a friend](/guides/inviting-a-friend/).
 
-* one for **showing up**
-* one for playing **an hour**
-* one for playing **three hours**
+<details>
+<summary>How many points you get in a day</summary>
 
-<Figure src={daily} alt="The Daily Rewards window with three cards: the login reward of 40 points is claimed, the 1 hour reward of 25 points is ready, and the 3 hour reward of 25 points is locked with 1 hour 24 minutes played so far." caption="Daily Rewards, opened with /daily. The bright card is ready to claim, and a locked one shows how long you have played today." gui />
+| Days you have played | Only log in | Play 1 hour | Play 3 hours |
+|----------------------|-------------|-------------|--------------|
+| 1 | 12 | 23 | 34 |
+| 7 | 24 | 41 | 58 |
+| 14 | 38 | 62 | 86 |
+| 25 | 60 | 95 | 130 |
+| 50 and more | 60 | 120 | 180 |
 
-Click each one when it is ready. The more days you have played, the more they give, up to a limit.
+Each number is everything you get that day, so 3 hours already includes the other two rewards.
 
-You also get points for inviting friends. See [Inviting a Friend](/guides/inviting-a-friend/).
+</details>
 
-## How you spend them
+## What to buy first
 
-Type `/emporium` and pick a section:
+Use your points for the one thing you can't find. If you play three hours a day, you have about 114 points on the third day. That is enough for all ingredients of a Sequence 9 potion, which cost about 100 together. A single one costs about 25 to 35, so you can often buy it on your first or second day.
 
-* **Ingredients**, sold piece by piece
-* **Magic Recipes**, whole recipe books
-* **Potions**, ready to drink
-* **Enchantments**, enchanted books
-* **Mystery Boxes**, a gamble
+A finished Sequence 9 potion costs about 600 points, and you need until day 12 for that. So if you already found the recipe book in a chest, buying the ingredients is much faster.
 
-<Figure src={emporium} alt="The Brilliant Emporium main page: six green cards for Potions, Magic Recipes, Ingredients, Mystery Boxes, Enchantments and Seasonal Events, a wide Daily Rewards button under them, and the player's points at the bottom left." caption="The Emporium, opened with /emporium. The three small signs beside the calendar show today's daily rewards: claimed, ready and still locked." gui />
+Look for the line **"→ Your next Sequence"** in the shop. It marks the things you need for your own next potion.
 
-Look for the line **"→ Your next Sequence"**. It marks the things your own next potion needs.
+## The shelves
 
-The shelves change once a day. If what you need isn't there, come back tomorrow. Nothing stays away for more than two weeks.
+**Ingredients** are sold one by one. If one ingredient of a potion is in the shop, all the others are too. There are buttons under the shelves: the signpost picks a pathway, the stairs pick a Sequence, the magnifier searches for a name and the broom clears everything.
 
-## Good to know
+**Magic Recipes** are whole recipe books, and like the ingredients they go from Sequence 9 to 4. There is nothing in the shop for Sequence 3 or stronger.
 
-* **Claim every day.** Rewards you didn't collect don't carry over.
-* **Standing around doesn't count.** Time spent away from the keyboard is not playing time.
-* **The stock is shared by everyone.** "Sold out" means somebody was faster.
-* **A ready potion spoils.** Its clock starts when you buy it, so buy it when you can drink it.
-* **Make room first.** With a full inventory your purchase drops at your feet, where anybody can take it.
-* **Missing one exact thing? Don't gamble.** Wait for it on the shelf instead of buying a box.
+**Potions** are ready to drink, from Sequence 9 to 6. **A bought potion goes bad after a while**, and the clock starts when you buy it. So buy it when you can drink it.
 
-## Where to find it
+**Enchantments** are enchanted books.
 
-`/daily` for the rewards, `/emporium` for the shop.
+Everything changes once a day, at midnight UTC. If you don't see what you need, come back tomorrow, because nothing stays away for more than two weeks. All players buy from the same stock, so "sold out" means that somebody was faster.
 
-## In depth
+Make space in your inventory before you buy. If it is full, the item falls at your feet and anybody can take it.
 
-### Daily rewards
-
-The day ends at **midnight UTC**. Your shop profile shows a countdown to it.
-
-What you can earn in one day, by how many days you have played:
-
-| Days played | Just show up | Play 1 hour | Play 3 hours |
-|-------------|--------------|-------------|--------------|
-| 1           | 12           | 23          | 34           |
-| 7           | 24           | 41          | 58           |
-| 14          | 38           | 62          | 86           |
-| 25          | 60           | 95          | 130          |
-| 50 and more | 60           | 120         | 180          |
-
-The hours don't have to be in one go. The game adds up everything you play that day and leaves out the minutes you were away. You count as away after three minutes without breaking or placing a block, using a chest or a menu, writing in chat or typing a command. Walking, sailing and fighting alone do not count as playing.
-
-The menu calls it a **login streak**. It is really the number of days you have played, and it never falls.
-
-### What is on the shelves
-
-| Section | Sequences | Copies of each |
-|---------|-----------|----------------|
-| Ingredients | 9 to 4    | 5              |
-| Magic Recipes | 9 to 4    | 2              |
-| Potions | 9 to 6    | 2              |
-| Enchantments |           | 2              |
-| Mystery Boxes | 9 to 4    | 10             |
-
-<Figure src={emporiumIngredients} alt="The Ingredients shelves of the Emporium: six shelves of ingredients, under them the buttons for pathway, Sequence, search and clear filters, and at the bottom back, page arrows, the player's points and close." caption="The Ingredients shelves. The signpost picks a pathway, the stairs a Sequence, the magnifier searches by name and the broom clears it all." gui />
-
-Ingredients come in whole sets. If one ingredient of a potion is on the shelf, all of them are. You still buy them one by one.
-
-### Prices
-
-These are the middle prices. Everything except boxes moves up or down a little each day.
-
-The ingredient price is for the whole set and is split evenly between its pieces. A set has two to five pieces, mostly three or four. So one Sequence 9 ingredient costs about 25 to 35 points, and one Sequence 4 ingredient about 500 to 670.
+<details>
+<summary>Prices in points</summary>
 
 | Sequence | All ingredients of one potion | Recipe book | Ready potion |
-|----------|----------------|-------------|--------------|
-| 9        | 100            | 400         | 600          |
-| 8        | 200            | 650         | 1,200        |
-| 7        | 300            | 1,000       | 1,800        |
-| 6        | 380            | 1,800       | 2,600        |
-| 5        | 750            | 3,500       | not sold     |
-| 4        | 2,000          | 8,000       | not sold     |
+|----------|-------------------------------|-------------|--------------|
+| 9 | 100 | 400 | 600 |
+| 8 | 200 | 650 | 1,200 |
+| 7 | 300 | 1,000 | 1,800 |
+| 6 | 380 | 1,800 | 2,600 |
+| 5 | 750 | 3,500 | not sold |
+| 4 | 2,000 | 8,000 | not sold |
 
-### Mystery boxes
+These are the middle prices, and they go up or down a little every day. The price for all ingredients is split evenly between them. A potion has two to five, mostly three or four. One ingredient for Sequence 4 costs about 500 to 670.
 
-| Box | Price | Inside |
-|-----|-------|--------|
-| Basic | 500   | Sequence 9 |
+</details>
+
+<details>
+<summary>How many of each thing the shop has</summary>
+
+| Section | Copies of each |
+|---------|----------------|
+| Ingredients | 5 |
+| Magic Recipes | 2 |
+| Potions | 2 |
+| Enchantments | 2 |
+| Mystery Boxes | 10 |
+
+</details>
+
+## Mystery Boxes
+
+If you need one exact thing, don't buy a box. Wait until the thing itself is in the shop.
+
+A box gives you two random rewards. Each one is a set of ingredients, a recipe book, a potion or a characteristic, which can replace the main ingredients of a potion. The Legendary box has no potions. All the ingredients in a set count as one reward, so it can look like you got eight things.
+
+About a third of the rewards are picked only from your own pathways. The rest can be from any pathway, so it happens often that a box has nothing for you.
+
+Click the magnifier under a box to see everything it can give and how likely it is. To open a box you bought, hold it and right-click.
+
+<details>
+<summary>The four boxes</summary>
+
+| Box | Price in points | What is inside |
+|-----|-----------------|----------------|
+| Basic | 500 | Sequence 9 |
 | Rare | 1,000 | mostly Sequence 8, sometimes 7 |
 | Epic | 2,400 | mostly Sequence 6, sometimes 5 |
 | Legendary | 8,800 | Sequence 4 |
 
-<Figure src={mysteryBoxes} alt="The Mystery Boxes page: four boxes, Basic for 500 points, Rare for 1000, Epic for 2400 and Legendary for 8800, each with a magnifier under it that shows what is inside." caption="The four mystery boxes and their prices in points. Click the magnifier under a box to see every possible reward and its chance." gui />
-
-A box gives **two rewards**. Each is a set of ingredients, a recipe book, a characteristic or, except in the Legendary box, a potion. A set of ingredients counts as one reward, which is why a box can look like it gave you eight things.
-
-About a third of the picks are made only among your own pathways. Click the magnifying glass under a box in the shop to see what it can hold. To open one you own, hold it and right-click.
-
-### An example
-
-A new Fool plays three hours a day. After a week they have 322 points, and on day 12 they can afford a Sequence 9 potion.
-
-There is a faster way. If they already found the recipe book in a chest, all three ingredients together cost about 100 points, and they have 114 on day 3. A single missing ingredient costs about 34, so even day 1 or 2 is enough. Points are best at filling the one gap you can't close yourself.
-
-## Common questions
-
-**When does the shop change?** At midnight UTC, for everybody at once.
-
-**I missed three days. Is my streak gone?** No. It counts the days you played and stays where it was.
-
-**Can I send points to a friend?** No. You can buy something and hand it over.
-
-**I got nothing for my own pathway from a box.** That happens often. A box only leans towards your pathway, it doesn't promise it.
-
-**Is there anything for Sequence 3 or stronger?** No. The shop stops at Sequence 4.
+</details>

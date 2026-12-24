@@ -1,9 +1,8 @@
 /*
- * Cuts a page's Markdown into the pieces the search box looks through: the opening, each heading's text,
- * and each question under "Common questions" with its answer.
+ * Cuts a page's Markdown into the pieces the search box looks through: the opening and each heading's text.
  */
 
-/** Heading (or question), its anchor, and the plain text under it. */
+/** Heading, its anchor, and the plain text under it. */
 export type Piece = [heading: string, slug: string, text: string];
 export type Page = {title: string; url: string; section: string; description: string; pieces: Piece[]};
 
@@ -46,14 +45,10 @@ export function piecesOf(body: string, headings: {text: string; slug: string}[])
 		.replace(/^import .*$/gm, '')
 		.replace(/\{\/\*[\s\S]*?\*\/\}/g, '')
 		.replace(/<[A-Z][\s\S]*?\/>/g, '');
-	return text.split(/^(?=#{2,3} )/m).flatMap((part, i): Piece[] => {
+	return text.split(/^(?=#{2,3} )/m).map((part, i): Piece => {
 		// the text before the first heading belongs to the page itself
 		const {text: heading, slug} = i ? headings[i - 1] : {text: '', slug: ''};
 		const content = i ? part.slice(part.indexOf('\n') + 1) : part;
-		if (heading !== 'Common questions') return [[heading, slug, linesOf(content).join('\n')]];
-		return content.split(/^(?=\*\*)/m).flatMap((entry): Piece[] => {
-			const [, question, answer] = entry.match(/^\*\*(.+?)\*\*([\s\S]*)$/) ?? [];
-			return question ? [[plain(question), slug, linesOf(answer).join('\n')]] : [];
-		});
+		return [heading, slug, linesOf(content).join('\n')];
 	});
 }

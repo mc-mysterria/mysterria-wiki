@@ -1,139 +1,100 @@
 ---
 title: "Homesteads, Towns and Wars"
-description: "How to claim land on Mysterria, found a town or nation, pay its taxes and go to war."
+description: "How to claim land on Mysterria so nobody can open your chests, how to turn it into a town, what it costs to keep and when somebody can declare war on you."
 ---
 
-**Claim ground, and nobody else can build there, break anything or open your chests.** Alone you own a small house with a lock. With friends, it is the same lock on a whole street, with a shared purse.
+You can claim a piece of ground, and then it belongs to you. Do this before you put down your first chest, because outside a claim anyone can open your chests and break your walls. Inside your claim, strangers can only walk around. They can't build, break anything or take your things.
 
-The game calls every claim a **land**. A small one is a **Homestead**.
+The game calls every claim a **land**. When you start alone, your land is a small one, called a **Homestead**.
 
-## Your first Homestead
+## Claiming your first land
 
-1. Go outside the cities and stand where the middle should be.
-2. Type `/lands create` and a name.
-3. Pay a small price. You start with almost enough.
+Leave the city and stand where the middle of your land should be. Then type `/lands create` and a name. This costs 32 coppets, and you start the game with almost that much. You now own a square of 9 chunks around you.
 
-You now own a square of land around you. You can add more pieces next to it, up to a limit.
+Later you can add more chunks, but each new one has to touch the land you already have. A Homestead can grow to 16 chunks. For all 16 you pay about 270 coppets in total.
 
-**Do this before you put down your first chest.** Outside a claim, anyone can open it.
+If the game doesn't let you claim, look at where you are standing. You can't claim in a city or close to one, on ground that is kept for a future city, at sea, or anywhere PvP is allowed. You also can't claim right next to another land, unless its owner lets you. All of this only works in the Overworld.
+
+`/lands` opens the menu for almost everything else, with your land, the map, members, roles and invitations. You can't teleport to your land, because that is switched off on purpose. If you get stuck in somebody else's land, type `/lands unstuck`.
+
+<details>
+<summary>What land costs</summary>
+
+| What you pay for | Coppets |
+|------------------|---------|
+| Creating a land, with 9 chunks | 32 |
+| Each further chunk | about 28 for the first one, then 2 more each time |
+| Upkeep for each chunk, every two weeks | 12 |
+| Renaming the land | 512 |
+| Giving the land to somebody else | 256 |
+
+</details>
+
+## Paying for it every two weeks
+
+Your land has its own bank, and every two weeks it pays **upkeep** from there. A full Homestead with 16 chunks pays 192 coppets. The first two weeks are free.
+
+The bank has no button in the menu. To put money in, type `/lands bank deposit` and the amount. If the bank is too empty, the game warns you in the last week before you have to pay. If there still isn't enough on that day, the money comes from the owner's own [wallet](/guides/economy/).
+
+**If the owner can't pay either, you lose ground.** You lose as many chunks as you couldn't pay for, starting with the ones you claimed last. The land itself isn't deleted.
+
+## What is safe at home
+
+Your chests are safe in your land, and nobody can fight you there unless the owner allows fighting or you are at war. You can still die at home in other ways, and then it is an ordinary [death](/magic/death/).
+
+Give your animals and villagers a name tag. Beyonder powers can't hurt them inside a claim if they have a name.
+
+## Letting other people in
+
+Invite somebody with `/lands trust` and their name. They become a **Member**, which means they can build, break, farm, open chests and doors, and pay into the bank. So only trust people you would give your chests to. If a friend is only visiting, add a time. `/lands trust Jonas 3d` lets Jonas in for three days.
+
+An **Admin** can do the same as a member and also invite, remove and manage people. Players from your nation and your allies can use doors and buttons, but not chests. The owner can change all of this under **Roles**. If you want everybody to be able to use something in your town, choose **Untrusted** there and allow it.
+
+You can own only one land, but you can be a member of others, up to three towns. You don't have to give up your Homestead to join a town.
+
+Before you join, look at the tax. The owner can ask every member for up to 10 coppets every two weeks, and **a member who can't pay is removed from the land**.
 
 ## Growing into a town
 
-Invite people with `/lands trust` and their name. Every member lets you claim more ground. With five people you can start raising the level of your land, which gives you more space and cheaper upkeep.
+Every person you trust gives you room for five more chunks. When you are five people, you can also raise the level of your land. You pay once from the land's bank and press **Level up**, and you never lose that level again.
 
-## What it costs to keep
+The first level, **Hamlet**, costs 8,192 coppets. It gives you room for 50 more chunks and makes the upkeep a tenth cheaper. Every later level makes it cheaper by another tenth.
 
-Every two weeks your land pays **upkeep** from its bank. If the bank is too empty, the money comes from the owner's own purse. If that is not enough either, **you lose ground**: the pieces you claimed last are given up, as many as you couldn't pay for. A new land pays nothing in its first two weeks, and the game warns you during the last week if the bank is too empty.
+The highest level is **Domain**. A Domain can found a nation with `/nations create` for 32,768 coppets, and up to twenty lands can join it. They pay their nation instead of upkeep, and a land that can't pay has to leave the nation.
 
-## War
+<details>
+<summary>All levels and their prices</summary>
 
-Only towns with **at least five members on both sides** can go to war. If you live alone or with a few friends, nobody can declare war on you. Joining a nation changes that: its wars are your wars too, and you can lose your land in them.
+| Level | People needed | Price in coppets | More chunks in total |
+|-------|---------------|------------------|----------------------|
+| Homestead | none | none | none |
+| Hamlet | 5 | 8,192 | 50 |
+| Parish | 5 | 16,384 | 100 |
+| Borough | 5 | 32,768 | 150 |
+| Domain | 5 | 65,536 | 200 |
 
-A war is announced a day ahead. What the loser pays depends on the goal the attacker chose, from an hour of open chests to losing all claims.
+The five chunks for each trusted member come on top of this.
 
-## Good to know
+</details>
 
-* **You can keep your Homestead and still join a town.** You own one land at most, and you can be a member of others.
-* **Your chests are safe, your body isn't.** Dying at home is an ordinary death.
-* **Give your animals a name tag.** Named animals and villagers inside a claim take no damage from Beyonder powers.
-* **Nobody can fight you at home**, unless the owner allows fighting there or you are at war.
-* **The fifth member changes things.** From then on you can level up your land, and other towns can declare war on it.
+## When somebody can declare war on you
 
-## Where to find it
+War needs at least five members on both sides. If you live alone or with up to three friends, nobody can declare war on you. This changes when the fifth person joins your land.
 
-`/lands` opens almost everything: your land, the map, members, roles and invitations. The bank has no button. To put money in, type `/lands bank deposit` and the amount.
+**It also changes when you join a nation.** The nation's wars are your wars too, and you can lose your land in them.
 
-## In depth
+There are a few more limits. A new land can't be attacked on its first day. The levels of the two lands can be at most one apart. The attacker needs 5,000 coppets in the bank, and at least one defender has to be online when the war is declared. A nation counts with its own nation level, which starts at one, so a new nation can attack even a Homestead or a Hamlet.
 
-### Prices
+## How a war goes
 
-|     | Coppets |
-|-----|---------|
-| Found a land, 9 chunks included | 32      |
-| Each further chunk | about 28 for the first one, and 2 more each time |
-| Upkeep for each chunk, every two weeks | 12      |
-| Rename | 512     |
-| Hand the land to somebody else | 256     |
+The attacker marks the other land as an enemy and declares war. They choose how it is fought and what the winner gets. Then both sides have one day to prepare.
 
-A full Homestead has 16 chunks. That is about 270 coppets once, and 192 every two weeks.
+When the fight begins, you get points for beating enemies and for capturing flags. The two sides can attack each other almost everywhere except in cities. If you capture a flag, the enemy loses that chunk, but you don't get it.
 
-### Where you can't claim
+What the loser pays depends on the goal the attacker chose, and the attacker can lose the same things.
 
-* In a city or close to it, and on ground that is kept for a future city.
-* At sea, and on any ground where PvP is allowed.
-* Right next to another land, unless its owner lets you.
-* Anywhere but the Overworld.
+A **Raid** opens the land for an hour. During that time the winner's people may open the loser's chests and break common blocks.
 
-New chunks must touch the land you already have.
+A **Skirmish** is about money. The winner takes three quarters of the loser's bank, and after that neither side can be attacked for a week. If you know you can't win, surrender, because that costs less than losing.
 
-### What each role may do
-
-| Role | What they can do at first |
-|------|---------------------------|
-| **Member** | build, break, farm, use chests and doors, pay into the bank |
-| **Admin** | the same, and invite, remove and manage people |
-| **Nation, Ally** | use doors and buttons, but not chests |
-| **Everybody else** | walk in                   |
-
-The owner can change all of this under **Roles**. You can also trust a visitor for a limited time: `/lands trust Jonas 3d`.
-
-### Levels
-
-You pay once from the land's bank and press **Level up**. A level is never lost.
-
-| Level | Needs | Price | More chunks in total |
-|-------|-------|-------|----------------------|
-| **Homestead** |       |       |                      |
-| **Hamlet** | 5 members | 8,192 | 50                   |
-| **Parish** | 5     | 16,384 | 100                  |
-| **Borough** | 5     | 32,768 | 150                  |
-| **Domain** | 5     | 65,536 | 200                  |
-
-Each level also makes upkeep a tenth cheaper. Every trusted member adds five chunks on top.
-
-### Taxes
-
-The owner can ask each member for up to 10 coppets every two weeks. **A member who can't pay is removed from the land.** Look at the tax before you join.
-
-### Nations
-
-A **Domain** can found a nation for 32,768 coppets with `/nations create`. Up to twenty lands can join. They pay their nation instead of upkeep, and a land that can't pay has to leave the nation.
-
-### War, step by step
-
-Both sides need five members, and their levels may be at most one apart. A nation counts with its own nation level, which starts at one, so a new nation can attack even a Homestead or a Hamlet. The attacker needs 5,000 coppets in the bank, and at least one defender must be online when war is declared. A new land can't be attacked on its first day.
-
-1. The attacker marks the other land as an enemy and declares war, choosing how it is fought and what is at stake.
-2. Both sides have **one day** to prepare.
-3. The fight begins. Points come from beating enemies and from capturing flags. While it lasts, the two sides can attack each other almost everywhere except in cities.
-
-| Goal | What the winner takes |
-|------|-----------------------|
-| **Raid** | for one hour, their people may open your chests and break common blocks |
-| **Skirmish** | three quarters of the bank. Then neither side can be attacked for a week |
-| **Annexation** | the loser loses all claims |
-| **Vassalage** | the loser has to join the winner's nation |
-
-The attacker can lose the same things. If you know you can't win a Skirmish, surrendering costs less than losing it.
-
-A captured flag also frees that chunk from its owner. The winner doesn't get it.
-
-### An example
-
-Mira founds "Mira Shore" for 32 coppets and later adds the last seven chunks for about 238. She pays 192 every two weeks.
-
-Four friends join, so there is room for more ground. They share the upkeep. They save 8,192 coppets and press **Level up to Hamlet**. The bank is empty now, but the level stays for good.
-
-War has been possible since the fourth friend joined, because that made them five. If somebody declares it, they have a day to get ready.
-
-## Common questions
-
-**Can I be in two towns?** Yes, up to three. You can own a Homestead at the same time.
-
-**Will my town be deleted if we can't pay?** No, but it shrinks: every chunk you can't pay for is lost, the newest first.
-
-**I can't go to my land's spawn.** Teleporting to lands is switched off on purpose.
-
-**How do I let everybody use something in my town?** Under **Roles**, choose **Untrusted**, and allow it there.
-
-**I am stuck in somebody's land.** Type `/lands unstuck`.
+After an **Annexation**, the loser loses **all claims**. After a **Vassalage**, the loser has to join the winner's nation.

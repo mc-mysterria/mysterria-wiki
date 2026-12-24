@@ -24,7 +24,7 @@ A card is a link with a title, an optional line of text and an optional icon. Pu
 
 ```mdx
 <CardGrid>
-  <Card title="Pathways" text="All 22 Pathways, from Sequence 9 to 0." icon="star" href="/magic/pathways/" />
+  <Card title="Pathways" text="All 22 Pathways, from Sequence 9 to 0." icon="star" href="https://www.mysterria.net/en/pathways" />
   <Card title="Acting" text="How to digest a potion." href="/magic/acting/" />
 </CardGrid>
 ```

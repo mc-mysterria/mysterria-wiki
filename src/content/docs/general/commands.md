@@ -3,11 +3,11 @@ title: "Commands"
 description: "Every command a player can type on the Mysterria Minecraft server, sorted by what you want to do."
 ---
 
-**There is one command to remember: `/menu`.** It opens your grimoire, and almost everything in the game starts there. Everything else on this page is a shortcut, like the keys on a keyboard: useful, but you can also click.
+You only need to remember one command, `/menu`. It opens your grimoire, and nearly everything in the game can be reached from there. The grimoire also has a card called **Commands** with the ones for your pathway, your work and events.
 
-The grimoire has a card called **Commands** with the ones for your pathway, your work and events. The map, money, towns, ships and the rest are only on this page.
+Some commands that you may know from other servers don't exist here. There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. You travel with a ship or `/travel`, and you wake up in a bed or an apartment. See [Cities and Travel](/guides/cities-and-travel/).
 
-## The ten to know first
+## The ones you will use most
 
 | Command | What it does |
 |---------|--------------|
@@ -22,13 +22,7 @@ The grimoire has a card called **Commands** with the ones for your pathway, your
 | `/graves list` | Where your grave is and how long it lasts |
 | `/hub`  | Back to the lobby, for Duels and BedWars |
 
-## Commands that don't exist
-
-There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. Use a bed, a ship, `/travel` or an apartment. See [Cities and Travel](/guides/cities-and-travel/).
-
-## In depth
-
-### You and your pathway
+## You and your pathway
 
 | Command | What it does |
 |---------|--------------|
@@ -50,7 +44,7 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/body` | Return to your body |
 | `/trial leave` | Leave a Trial of the Path |
 
-### The world
+## The world
 
 | Command | What it does |
 |---------|--------------|
@@ -64,7 +58,7 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/mmap stars` | Your stars in the city |
 | `/mmap events`, `/mmap shop`, `/mmap balance` | Incursions, the Marks shop, your Marks |
 
-### Money and shops
+## Money and shops
 
 | Command | What it does |
 |---------|--------------|
@@ -75,7 +69,7 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/battlepass` | The Battle Pass |
 | `/refer <player>` | Name the friend who invited you |
 
-### Orders and shards
+## Orders and shards
 
 | Command | What it does |
 |---------|--------------|
@@ -86,7 +80,7 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/commissions` | Jobs that orders pay shards for. Not the same as `/bounty` |
 | `/patron`, `/tidepool` | Give shards for stars, or for the goal of the whole server |
 
-### Towns
+## Towns
 
 | Command | What it does |
 |---------|--------------|
@@ -98,7 +92,9 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/lands chat` | Town chat    |
 | `/nations`, `/lands war` | Nations and wars |
 
-### Bosses, Anchors, dungeons
+To claim land you type `/claim`, and to let a friend open your chests there you type `/trust` and their name. More on that is on the page [Homesteads, Towns and Wars](/guides/towns/).
+
+## Bosses, Anchors and dungeons
 
 | Command | What it does |
 |---------|--------------|
@@ -109,11 +105,13 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/party`, `/recruit`, `/ready` | Your dungeon group |
 | `/leave`, `/stuck` | Leave a dungeon, or free yourself in one |
 
-### Ships
+If you are stuck in a wall, `/stuck` only helps in a dungeon. Anywhere else, ask staff on Discord.
 
-`/ships` is the manual. `/ship list`, `/ship info`, `/ship launch`, `/ship anchor`, `/ship crew add <player>`. See [Ships and the Sea](/guides/ships/).
+## Ships
 
-### Weapons and looks
+`/ships` opens the manual. `/ship list` and `/ship info` tell you about your ships, `/ship launch` puts one on the water and `/ship anchor` holds it in place. With `/ship crew add` and a name you let a friend steer the ship too. See [Ships and the Sea](/guides/ships/).
+
+## Weapons and looks
 
 | Command | What it does |
 |---------|--------------|
@@ -126,7 +124,7 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/skin <name>` | Change your skin |
 | `/advancements` | Every advancement. Your rituals use some of them |
 
-### Chat and screen
+## Chat and screen
 
 | Command | What it does |
 |---------|--------------|
@@ -137,7 +135,7 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/voicechat` | Voice groups. Needs the voice mod |
 | `/discord` | Our Discord  |
 
-### Small comforts
+## Small things
 
 | Command | What it does |
 |---------|--------------|
@@ -145,18 +143,8 @@ There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. U
 | `/finditem <item>` | Points at chests nearby that hold it |
 | `/heads` | Decorative heads for a bone each |
 
-### Only in the lobby
+## Only in the lobby
 
 `/verify` links your Discord and the website. `/register` and `/login` are for players without a bought Minecraft account.
 
-## Common questions
-
-**I am stuck in a wall.** In a dungeon `/stuck`. Anywhere else ask staff on Discord.
-
-**How do I claim land?** `/claim`. See [Homesteads, Towns and Wars](/guides/towns/).
-
-**How do I let a friend use my chests?** `/trust` and their name, on your land.
-
-**How do I check the pathways?** `/menu`, then **Pathways**.
-
-**The old wiki shows a command that doesn't work.** It is from an earlier epoch. This page has the current list.
+If you find a command somewhere else that doesn't work, it is from an earlier epoch. This page has the current ones.

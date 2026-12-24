@@ -27,6 +27,7 @@ export const MOVED = {
     'guides/shards': '/guides/energy-shards/',
     // Epoch III: systems that were merged, renamed or are gone
     'magic/introduction': '/general/start-here/',
+    'magic/pathways': 'https://www.mysterria.net/en/pathways',
     'magic/health': '/magic/spirituality/',
     'magic/mutation': '/magic/madness/',
     'magic/ordeals': '/magic/losing-control/',

@@ -5,7 +5,6 @@
 export const POPULAR = [
     'general/start-here',
     'general/start',
-    'magic/pathways',
     'magic/acting',
     'guides/kingdoms-and-cities',
     'guides/dungeons',

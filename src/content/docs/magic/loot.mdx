@@ -5,81 +5,64 @@ sidebar:
   badge: "New!"
 ---
 
-import {Figure} from '~/components/mdx';
-import ingredients from '~/assets/items/ingredients.png';
-import lootOdds from '~/assets/menus/loot-odds.png';
+The recipes and many of the ingredients for your potions lie in chests. You find these chests in villages, ruins, temples, ships, mines and all other structures of the world. Some ingredients also grow outside as glowing red nodes, and you pick those up with one click.
 
-**The old places of the world are full of chests, and every one of them is a small lottery ticket.** You always know the odds, and a losing ticket is still worth something.
+## Opening chests
 
-## Chests
+When you open a chest, everything you find goes straight into your bags. It can be an ingredient, a recipe page, a whole recipe book, a Sequence 9 potion or a scroll for an altar. If there is nothing for your next potion, you get [Inspiration](/magic/inspiration/), and with that you can buy what you are missing.
 
-Open chests in villages, ruins, temples, ships, mines and every other structure of the world. A chest may hold, for you:
+You can't loot the same chest twice. If a chest is already empty when you find it, another player was there before you. It fills up again after half a day to two days, and it tells you when. Chests that players placed never have any of this.
 
-* an **ingredient**
-* a **recipe page** or a whole **recipe book**
-* a ready **Sequence 9 potion**
-* an **altar scroll**
+Sequence 9 is the only potion you can find in a chest. You brew all the others yourself. The only shortcut is a Potion Exchange Token, which is on the page [Special Items](/guides/special-items/).
 
-What it gives goes straight into your bags. If there is nothing for your next potion, you get [Inspiration](/magic/inspiration/) instead.
+## How good your chances are
 
-You can't loot the same chest twice. If somebody else emptied it before you, it fills up again after a while, and it tells you when.
+An ingredient is the most common find. You get one in about 1 of 20 chests, and never later than after 39. Recipe pages and books are rarer, and the scrolls for altars are the rarest. Each kind is decided separately, so one chest can also hold two things.
+
+Before your first potion every pathway is equally likely, and almost everything you find is for Sequence 9. When you are a Beyonder, most recipes and ingredients are for your own pathway or for one of its [neighbours](/magic/changing-pathways/), and half of them are for your next step.
+
+If you find a recipe for a pathway you don't play, sell it, trade it or give it to a friend. You got Inspiration for that chest anyway.
+
+In the game you can see all chances with `/coi loot odds`, or in the grimoire under **Inspiration** and then **Where loot comes from**. It also shows how long you can still wait at most.
+
+<details>
+<summary>The exact chances, and which pathway a find is for</summary>
+
+| Find | How often | At the latest after |
+|------|-----------|---------------------|
+| Ingredient | 1 in 20 chests | 39 chests |
+| Recipe page | 3 in 100 | 199 chests |
+| Whole recipe book | 1 in 100 | 199 chests |
+| Sequence 9 potion | 1 in 100 | 199 chests |
+| Ritual Altar Scroll | 1 in 400 | 799 chests |
+| Charm Altar Scroll | 1 in 400 | 799 chests |
+
+One in four ingredients is a main ingredient. The others are supplementary.
+
+| As a Beyonder, a recipe or ingredient is for | How often |
+|----------------------------------------------|-----------|
+| your own pathway | 60% |
+| a neighbouring pathway | 25% |
+| any pathway | 15% |
+
+</details>
+
+## If you need one certain ingredient
+
+Look into the recipe book first. Under each ingredient it says if you get it from a creature, a chest or a glowing node. If it is a creature, the **Inspiration** window tells you which one. Most ingredients up to Sequence 4 come from creatures, and [Creatures and the Bestiary](/magic/creatures/) helps you with the hunting.
+
+You can also ask the chests for it, and that is free. Open the **Inspiration** window, click the ingredient and choose **Seek it in chests**. The next ingredient a chest gives you is then that one.
 
 ## Glowing nodes
 
-Some ingredients grow in the world itself. A **node** is a glowing red spot with a beam of light above it. **Right-click it** and the ingredient is yours.
+A node is a red glowing spot with a beam of light above it. Right-click it and you have the ingredient. When you take a node, it only disappears for you, so tell your friends where it is.
 
-Nodes are personal. If you take one, it only disappears for you, so tell your friends where it is.
+New nodes appear every day, mostly in areas where people play. You have to be quite close to see one. At night it is easier, because you can look for the red light.
 
-New ones appear every day, mostly where people play. You only see a node when you are quite close.
+There are two ways to get directions. The divination called **Vein Divination** tells you the direction and the distance to the nearest node, see [Divination and Keeping Secrets](/magic/divination/). And if you have a [commission](/guides/commissions/) to collect nodes, it shows you the way to the next one.
 
-## Good to know
+## Ingredients for Sequence 3 to 1
 
-* **Want one certain ingredient?** Ask the chests for it, for free. See [Inspiration](/magic/inspiration/).
-* **Hunting works too.** Most ingredients up to Sequence 4 come from creatures. See [Creatures and the Bestiary](/magic/creatures/).
-* **Chests that players placed don't count.**
-* **The recipe book tells you the source.** Under each ingredient it says whether a creature, a chest or a glowing node has it. Which creature it is, you see in the **Inspiration** window.
+No creature drops these. Almost all of them are in chests, and a few are nodes. A [Wild Beyonder](/magic/wild-beyonders/) of that Sequence also drops one when you beat it.
 
-## Where to find it
-
-Grimoire → **Inspiration** → **Where loot comes from** shows every chance and how long you can still wait at most. `/coi loot odds` opens the same page.
-
-<Figure src={lootOdds} alt="The window Where loot comes from, an open book with six icons for what a chest can hold on the left and general rules on the right, with a tooltip saying the charm altar scroll comes in exactly 1 of every 400 chests." caption="Point at an icon to see how often a chest holds it and how long you can wait at most." gui />
-
-## In depth
-
-### What a chest can hold
-
-| Find | How often | Never longer than |
-|------|-----------|-------------------|
-| Ingredient, one in four is a main one | 1 in 20 chests | 39 chests |
-| Recipe page | 3 in 100 | 199 |
-| Whole recipe book | 1 in 100 | 199 |
-| Sequence 9 potion | 1 in 100 | 199 |
-| Ritual Altar Scroll | 1 in 400 | 799 |
-| Charm Altar Scroll | 1 in 400 | 799 |
-
-Every row is decided separately, so one chest can hold two things.
-
-**Before your first potion** every pathway is equally likely, and almost everything is for Sequence 9. **As a Beyonder**, a recipe or an ingredient is for your own pathway in six cases out of ten, for a neighbouring one in one out of four, and otherwise for any. Half of them are for your next step.
-
-### Strong ingredients
-
-Everything for Sequence 9 to 4 has a creature, a node or a chest. For **Sequence 3 to 1**, almost all ingredients lie in chests and a few in nodes. No creature carries them, but a [Wild Beyonder](/magic/wild-beyonders/) of that Sequence drops one when you beat it.
-
-<Figure src={ingredients} alt="Fourteen potion ingredient items in two rows: vial, crystal, flower, herb, eye, feather, horn, heart, essence, dust, relic, root, scroll and shell." caption="Ingredients come in many shapes, and the shape tells you what kind of thing it is." gui />
-
-Such a node only shows itself to you if it is for your very next Sequence, or for one you already passed. For a Sequence 3 ingredient you must be Sequence 4 or stronger.
-
-### Finding a node
-
-* The divination **Vein Divination** gives direction and distance to the nearest one. See [Divination and Keeping Secrets](/magic/divination/).
-* A commission that asks you to collect nodes tells you the way to the next one.
-* Or walk. Look for the red light at night.
-
-## Common questions
-
-**The chest is empty.** Somebody was there before you. It refills after half a day to two days.
-
-**I found a recipe for a pathway I don't play.** Sell it, trade it or give it to a friend. You got Inspiration for that chest anyway.
-
-**Where are the potions of Sequence 8?** Not in chests. You brew them. The only shortcut is a Potion Exchange Token, see [Special Items](/guides/special-items/).
+You only see such a node if it is for your very next Sequence or for one you already passed. For a Sequence 3 ingredient, for example, you must be Sequence 4 or stronger.

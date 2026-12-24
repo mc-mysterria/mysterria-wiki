@@ -1,124 +1,95 @@
 ---
 title: "Money"
-description: "Coppets, wallets and vaults on Mysterria: how to earn money, where it goes and how to keep it safe."
+description: "Coppets, wallets and vaults on Mysterria: how to earn your first money, how to keep it safe and what you need it for."
 ---
 
-import {Figure} from '~/components/mdx';
-import vault from '~/assets/menus/vault.png';
-import wallet from '~/assets/menus/wallet.png';
-import coins from '~/assets/items/coins.png';
+You need money mostly for your potions. Every time you brew one you pay a fee, and the fee gets bigger with every Sequence. You can't buy your way up a pathway with money alone, but you can't climb one without it either.
 
-**Money pays for fees, supplies and favours.** You can't buy your way up a pathway, but you can't climb one without money either.
+The small coin is the **coppet**. 64 coppets make a silver **lick**, and 64 licks make a golden **VerlDor**. All prices on this page are in coppets.
 
-## The coins
+## Your first money
 
-**Coppets** are the small change. A stack of coppets makes a **lick**, and a stack of licks makes a **VerlDor**. (A stack means a full Minecraft stack.)
+Drink your first potion, then type `/bounty` and take an odd job. You fish, harvest, mine or deliver something, and you get 120 coppets for it. At Sequence 9 a brew costs 16, so one job pays for several. You get one job a day, and if you miss a day or two they wait for you, up to three.
 
-<Figure src={coins} alt="The three coins side by side: a golden VerlDor, a silver lick and a copper coppet." caption="From left to right: VerlDor, lick and coppet. 64 coppets make a lick, and 64 licks make a VerlDor." gui />
+[Commissions](/guides/commissions/) are on the same board. They are mainly there for acting, but each one also pays 30 coppets. Only the first few of a day pay money: two at Sequence 9 and 8, three at 7 and 6, and five from Sequence 5 on.
 
-## Earning
+The board also has the Weekly Coffer. You collect stamps for it with commissions, fights and other things, and you can get up to three rewards a week. You can choose money each time. That is 200 coppets each for a beginner and up to 1,000 for the strongest players.
 
-* **Odd jobs:** fishing, harvesting, mining, deliveries. Open to every Beyonder, from the first potion on. Type `/bounty`.
-* **Commissions:** every one you finish pays a little, on top of the acting.
-* **The Coffer:** you can choose money as a reward.
+## Keep your money in the wallet
 
-How much you can earn each day is limited, and the limit grows as you get stronger.
+Coins are items, so you can lose them and people can steal them. In your wallet they are safe. Type `/wallet` to see what you have, then click **Balance**, the button with the gold coin. This opens your vault. Click a coin in your bag to put it in, or a coin in the top row to take it out.
 
-## Your wallet
+`/shatter` breaks one big coin in your hand into small ones. To join small ones again, click **Tidy coins** in the vault, the gold nugget at the top right.
 
-`/wallet` shows what you have. Click **Balance** to open the vault: take coins out, put coins in, or sell ore.
+Sometimes the game owes you money and your wallet doesn't change. It remembers what it owes you and pays later, at the latest when you next join.
 
-<Figure src={wallet} alt="The wallet window: your head on the left, and on the right six buttons in two rows, Balance, Rank and Documents above, Server Store, Discord Server and Settings below." caption="The wallet, opened with /wallet. Click the gold coin button, Balance, to open your vault." gui />
+## Paying another player
 
-**Keep your money in the wallet.** Coins are items, so they can be lost or stolen. To pay somebody, type `/pay`, their name and the amount.
+Type `/pay`, the name and the amount. It is safer than handing over coins, and it works even if the other player is offline. There is a fee of 2%, at least 1 coppet, and you pay it on top. If you send 100, you pay 102. For more than 4,096 coppets you have to type the command twice.
 
-## Spending
+## Selling ore
 
-* **Brewing.** Every brew has a fee, and you don't get it back if the brew fails.
-* **Rituals.** Replacing a feat in your ritual, once the free replacements are used up.
-* **Wild Beyonders.** Friendly ones trade for coins.
-* **Artifacts.** Crafting one or breaking one open.
-* **The Chemist.**
+The vault also buys three kinds of ore. You have to bring the whole block, so mine diamond and emerald ore with Silk Touch. Diamond ore pays 2 coppets, emerald ore 3 and ancient debris 5.
 
-Stronger potions cost more, so keep some savings before a big brew.
+Keep your off hand empty and click the ore in your bag. Be careful, because the whole stack is sold at once. You can earn at most 384 coppets a day like this, and accounts on the same internet connection share that limit.
+
+## What you pay for
+
+**Brewing** costs a fee every time, and you don't get it back if the brew fails. So keep some savings before a big brew. See [Brewing](/magic/brewing/).
+
+**Rituals** can cost money too. A [ritual](/magic/rituals/) gives you tasks, which are called feats. If you don't like one of them, you can replace it. The first replacements are free. After that you pay, and every further one for the same ritual costs twice as much as the one before. This gets expensive when you are strong, for example at Sequence 5 or 4.
+
+<details>
+<summary>Brewing fees and ritual replacements</summary>
+
+| For Sequence | Brewing fee | First paid replacement |
+|--------------|-------------|------------------------|
+| 9 | 16 | none |
+| 8 | 28 | 28 |
+| 7 | 47 | 47 |
+| 6 | 82 | 82 |
+| 5 | 140 | 140 |
+| 4 | 241 | 241 |
+
+These prices never change.
+
+</details>
+
+**Wild Beyonders** who are friendly sell ingredients, recipe books and leads. A lead tells you where to find another one. A supplementary ingredient is a little cheaper than a lead, and a main ingredient costs about twice as much as one. Recipe books are the expensive part. They start at 288 coppets for Sequence 9 and cost more than 4,000 for Sequence 4. If the seller is from a neighbouring pathway and not from yours, everything costs 25% more. See [Wild Beyonders](/magic/wild-beyonders/).
+
+**Artifacts** cost a fee when you craft one, and half of that fee when you break one open. See [Sealed Artifacts](/magic/sealed-artifacts/).
+
+<details>
+<summary>Artifact fees</summary>
+
+| Grade | Crafting one | Breaking one open |
+|-------|--------------|-------------------|
+| 3 | 200 | 100 |
+| 2 | 800 | 400 |
+| 1 | 3,200 | 1,600 |
+| 0 | 12,800 | 6,400 |
+
+</details>
+
+If the whole server gets much richer or poorer, the prices of Wild Beyonders, artifacts and the Chemist may be changed.
 
 ## The Chemist
 
-A shopkeeper who sells **supplementary ingredients** for your own pathway, and basic **tonics** for health and spirituality. What you buy is meant for you, not for resale, and each player can only buy so much per week.
+The Chemist is a shopkeeper. You find one in the dungeon hall of each starting city, which are Backlund, Bayam and Raklev. This is where you buy supplementary ingredients for your main pathway, from Sequence 9 up to the one you need next, but nothing stronger than Sequence 5. There are also basic tonics for health and spirituality, for 32 coppets each.
 
-The Chemist never sells main ingredients, recipe books or finished potions. For those you need to hunt, explore, or spend Inspiration.
+You have to be a Beyonder to buy anything. You can get six ingredients and six tonics a week, and on Monday you can buy again. They are for you, so you can't sell them on, and the Chemist doesn't buy anything back.
 
-## In depth
+The Chemist never has main ingredients, recipe books or finished potions. For those you hunt, explore or spend [Inspiration](/magic/inspiration/).
 
-### What things cost
+<details>
+<summary>What one ingredient costs at the Chemist</summary>
 
-In coppets. 64 coppets are 1 lick, and 64 licks are 1 VerlDor.
+| For Sequence | Price |
+|--------------|-------|
+| 9 | 12 |
+| 8 | 20 |
+| 7 | 34 |
+| 6 | 59 |
+| 5 | 101 |
 
-| For Sequence | Brewing fee | First paid ritual replacement |
-|--------------|-------------|-------------------------------|
-| 9            | 16          |                               |
-| 8            | 28          | 28                            |
-| 7            | 47          | 47                            |
-| 6            | 82          | 82                            |
-| 5            | 140         | 140                           |
-| 4            | 241         | 241                           |
-
-Each further paid replacement for the same ritual costs twice the one before.
-
-### What you can earn
-
-* One odd job pays **120**. You get one a day and can save three.
-* The Coffer pays from **200** for beginners to **1000** for the strongest, for each reward you take as money, and there are up to three a week.
-* Every commission you finish pays **30**, up to 60 a day at Sequence 9 and 8, 90 at 7 and 6, and 150 from Sequence 5 on.
-
-Compare the two tables: at Sequence 9, one odd job pays for several brews. Money is rarely what holds you back early. Ritual replacements double each time, so a stubborn feat late in the game is worth saving for.
-
-### Selling ore
-
-The wallet buys three kinds of ore, as **whole blocks**. You need Silk Touch for the first two.
-
-<Figure src={vault} alt="The vault window: the top row shows the wallet's money as coins, the row below shows the coins and ore blocks from the player's bag, and a gold nugget at the top right is the Tidy coins button." caption="Your vault. Click a coin in the top row to take it out, or a coin or ore from your bag below it to put it in or sell it." gui />
-
-| Block | Coppets each |
-|-------|--------------|
-| Diamond ore | 2 |
-| Emerald ore | 3 |
-| Ancient debris | 5 |
-
-At most 384 coppets a day, and accounts on the same internet connection share that. Your off hand must be empty, and a stack is sold whole.
-
-### Paying other players
-
-`/pay` works even if they are offline. The fee is 2%, at least 1 coppet, and it comes on top: if you send 100, you pay 102. Above 4,096 coppets you type the command twice.
-
-It is safer than handing over coins. `/shatter` breaks one big coin in your hand into small ones, and **Tidy coins** in the vault joins small ones again.
-
-### The Chemist in detail
-
-* Sells supplementary ingredients of your **main pathway**, from Sequence 9 up to the one you need next, but never stronger than Sequence 5.
-* You can buy **6 ingredients and 6 tonics a week**. The stock resets on Monday.
-* A basic tonic costs 32.
-* It is never a way to make money: the Chemist doesn't buy anything back.
-* One stands in the dungeon hall of each starting city: Backlund, Bayam and Raklev. Only Beyonders can buy.
-* Ingredients cost 12 coppets for Sequence 9, 20 for 8, 34 for 7, 59 for 6 and 101 for 5.
-
-### What strangers charge
-
-A lead is cheap, a supplementary ingredient a little cheaper still, a main ingredient about twice as much as a lead, and a recipe book about thirty times: from 288 coppets at Sequence 9 to more than 4,000 at Sequence 4. Strangers from a neighbouring pathway ask a quarter more than your own kind.
-
-### Artifact fees
-
-| Grade | Crafting |
-|-------|----------|
-| 3     | 200      |
-| 2     | 800      |
-| 1     | 3200     |
-| 0     | 12800    |
-
-Breaking one open costs half of that.
-
-## Common questions
-
-**Do prices change?** Brewing fees and ritual replacement prices don't. The Chemist, strangers and artifact fees may be adjusted if the whole server gets much richer or poorer.
-
-**I was owed money and my wallet didn't change.** If the game can't pay you right away, it remembers and pays you later, at the latest when you next join.
+</details>
