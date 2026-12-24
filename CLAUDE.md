@@ -38,7 +38,12 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Sidebar Navigation**: an explicit list in `src/lib/sidebar.mjs` (see Development Notes)
 - **Frontmatter**: Standard Starlight frontmatter for metadata and page configuration
 - **Source of the text**: the Outline collection "Player Guide" (docs.mysterria.net, staff only). Correct a page there
-  first, then make the same change here; Outline has no pictures, the wiki adds them. The skill `player-guide` has the style rules
+  first, then make the same change here; the wording is the same in both
+- **How pages are written** (owner, 2026-12-24; newer than the skill `player-guide`): connected paragraphs of two to five plain
+  sentences, in the order a player meets things. No bullet or numbered lists, only `##` headings that say what the reader gets,
+  no fixed page skeleton. Exact numbers go into a `<details>` under the paragraph they belong to. No idioms, jokes or clever
+  endings, "50% more" instead of "half as much again", serious warnings first and in bold. Models: `guides/dungeons.mdx`,
+  `magic/acting.mdx`, `firearms/index.mdx`
 - **Pathways, boons and their abilities** are on the main site only (owner, 2026-12-24): link to `https://www.mysterria.net/en/pathways`
 - **Not on the wiki on purpose**: the Factions plugin while its testzone hides it, how the Grand Altar and the Grand
   Sacrificial Altar are built, the exact Defense Score weights, coordinates of market doors, relic riddles and Vortex conditions
@@ -46,6 +51,8 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
   the English page
 
 ### Pictures
+- **No page shows pictures at the moment** (owner, 2026-12-24: the text first, pictures later). The specs and the drawn files
+  stay for that. When they come back, give them all the width of the text
 - Menu, item and tooltip pictures are **drawn from the resource pack, never screenshots**: each is an entry in
   `scripts/shots/*.yml` (named after its file under `src/assets/`), and `npm run shots` redraws them all. **After any change to
   pack art or a menu, pull `mysterria-resources`, run it, look at the changed PNGs in `git diff --stat`, commit.** One picture:
