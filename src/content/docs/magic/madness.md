@@ -93,6 +93,6 @@ The extra damage only counts madness you brought on yourself. An enemy can't mak
 
 ## What other players can do to you
 
-In a normal fight, other players can push your madness up to 80 and not further. So they can't make you lose control there. In a war there is no such limit, so there they can push you all the way. It is the same in a duel if you both agreed to **Full**. In a **Spar** they can't add any.
+In a normal fight, other players can push your madness up to 80 and not further. So they can't make you lose control there. In a war there is no such limit, so there they can push you all the way. In a duel they can't add any.
 
 It also depends on the [ground](/general/world-and-safety/) you stand on. On Green ground other players can't give you madness, and on Yellow only half of it counts. There is a limit per minute too, so nobody can fill your bar in one moment.
