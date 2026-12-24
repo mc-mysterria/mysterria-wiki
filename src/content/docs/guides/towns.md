@@ -46,13 +46,9 @@ Give your animals and villagers a name tag. Beyonder powers can't hurt them insi
 
 ## Letting other people in
 
-- **Member:** invite somebody with `/lands trust` and their name. They can build, break, farm, open chests and doors, and pay into the bank, so only trust people you would give your chests to.
-- **Visitor:** add a time. `/lands trust Jonas 3d` lets Jonas in for three days.
-- **Admin:** the same as a member, and they can also invite, remove and manage people.
-- **Nation and allies:** they can use doors and buttons, but not chests.
-- **Everybody:** choose **Untrusted** under **Roles** and allow what you want.
+Invite somebody with `/lands trust` and their name, and they become a **Member**. They can build, break, farm, open chests and doors, and pay into the bank, so only trust people you would give your chests to. If a friend is only visiting, add a time. `/lands trust Jonas 3d` lets Jonas in for three days.
 
-The owner can change all of this under **Roles**.
+An **Admin** can do the same as a member and also invite, remove and manage people. Players from your nation and your allies can use doors and buttons, but not chests. The owner can change all of this under **Roles**. What you allow there for **Untrusted** counts for everybody.
 
 You can own only one land, but you can be a member of others, up to three towns. You don't have to give up your Homestead to join a town.
 
@@ -85,12 +81,7 @@ The five chunks for each trusted member come on top of this.
 
 War needs at least five members on both sides, so nobody can declare war on you if you live alone or with up to three friends. **This changes when the fifth person joins your land, and also when you join a nation.** The nation's wars are your wars too, and you can lose your land in them.
 
-There are a few more limits:
-
-- A new land can't be attacked on its first day.
-- The levels of the two lands can be at most one apart. A nation counts with its own nation level, which starts at one, so a new nation can attack even a Homestead or a Hamlet.
-- The attacker needs 5,000 coppets in the bank.
-- At least one defender has to be online when the war is declared.
+There are a few more limits. A new land can't be attacked on its first day. The levels of the two lands can be at most one apart. A nation counts with its own nation level, which starts at one, so a new nation can attack even a Homestead or a Hamlet. The attacker needs 5,000 coppets in the bank, and at least one defender has to be online when the war is declared.
 
 ## How a war goes
 
@@ -100,9 +91,6 @@ You get points for beating enemies and for capturing flags. The two sides can at
 
 What the loser pays depends on the goal the attacker chose, and the attacker can lose the same things.
 
-- **Raid:** the land is open for an hour. The winner's people may open the loser's chests and break common blocks.
-- **Skirmish:** the winner takes three quarters of the loser's bank, and after that neither side can be attacked for a week.
-- **Annexation:** the loser loses **all claims**.
-- **Vassalage:** the loser has to join the winner's nation.
+After a **Raid**, the land is open for an hour. The winner's people may open the loser's chests and break common blocks. After a **Skirmish**, the winner takes three quarters of the loser's bank, and after that neither side can be attacked for a week. After an **Annexation**, the loser loses **all claims**, and after a **Vassalage**, the loser has to join the winner's nation.
 
 If you know you can't win, surrender, because that costs less than losing.

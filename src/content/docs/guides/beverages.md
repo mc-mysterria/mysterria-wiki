@@ -7,10 +7,7 @@ Everybody can brew beer, wine, vodka and more, even without a pathway. All you n
 
 ## Brewing your first drink
 
-1. Put a cauldron over a fire, a campfire, magma or lava and fill it with water.
-2. Right-click the cauldron with the ingredients to put them in.
-3. Hold a **clock** in your hand. It shows you how long the drink has been cooking.
-4. When the time is right, take the drink out with empty glass bottles.
+Put a cauldron over a fire, a campfire, magma or lava and fill it with water. Right-click the cauldron with the ingredients to put them in. Hold a **clock** in your hand. It shows you how long the drink has been cooking. When the time is right, take the drink out with empty glass bottles.
 
 Some drinks are ready now. Others have to be distilled, aged in a barrel, or both.
 
