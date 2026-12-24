@@ -7,7 +7,7 @@
  * reaches for search. With nothing typed, the box offers good places to start.
  *
  * With Smart search on, the first row hands the question to John Mysterria (src/lib/ask-john.ts), and his
- * answer takes that row's place above the same results.
+ * answer takes that row's place above the same results. For a month the two are compared (src/lib/search-trial.ts).
  */
 import {POPULAR} from '../../lib/popular.mjs';
 
@@ -44,6 +44,11 @@ const strings = {
 				<button type="button" class="ws-close" data-close>{strings.close}</button>
 			</div>
 			<div class="ws-results" id="ws-results" role="listbox" aria-label={t('search.label')}></div>
+			<div class="ws-vote" hidden>
+				{s('wiki.search.helped', 'Did this help?')}
+				<button type="button" aria-pressed="false" data-helped="yes">{s('wiki.search.yes', 'Yes')}</button>
+				<button type="button" aria-pressed="false" data-helped="no">{s('wiki.search.no', 'No')}</button>
+			</div>
 		</div>
 	</dialog>
 </wiki-search>
@@ -59,6 +64,7 @@ const strings = {
 <script>
 	import {Search} from '../../lib/search';
 	import type {Page} from '../../lib/search-index';
+	import {opensSmart, remember, SearchVisit, trialRuns} from '../../lib/search-trial';
 
 	const escapeHtml = (text: string) => text.replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]!);
 
@@ -67,19 +73,22 @@ const strings = {
 		#active = -1;
 		#query = 0;
 		#asking?: AbortController;
+		/** What this visit to the box is counted as, while the comparison runs. */
+		#visit?: SearchVisit;
 
 		connectedCallback() {
 			const dialog = this.querySelector('dialog')!;
 			const input = this.querySelector<HTMLInputElement>('.ws-input')!;
 			const smart = this.querySelector<HTMLInputElement>('[data-smart]')!;
-			smart.checked = localStorage.getItem('wiki-smart-search') === 'on';
 			smart.addEventListener('change', () => {
-				localStorage.setItem('wiki-smart-search', smart.checked ? 'on' : 'off');
+				remember(smart.checked);
+				if (trialRuns()) (this.#visit ??= new SearchVisit()).switched = true;
 				input.focus();
 				this.#render(input.value);
 			});
 			const open = () => {
 				if (dialog.open) return;
+				smart.checked = opensSmart();
 				dialog.showModal();
 				document.body.toggleAttribute('data-search-modal-open', true);
 				input.select();
@@ -99,9 +108,22 @@ const strings = {
 			this.querySelector('[data-close]')!.addEventListener('click', close);
 			dialog.addEventListener('close', () => {
 				this.#asking?.abort();
+				this.#endVisit();
 				document.body.toggleAttribute('data-search-modal-open', false);
 			});
-			dialog.addEventListener('click', event => (event.target === dialog || (event.target as Element).closest('.ws-results a')) && close());
+			window.addEventListener('pagehide', () => this.#endVisit());
+			const vote = this.querySelector<HTMLElement>('.ws-vote')!;
+			vote.addEventListener('click', event => {
+				const button = (event.target as Element).closest<HTMLElement>('[data-helped]');
+				if (!button || !this.#visit) return;
+				this.#visit.helped = button.dataset.helped === 'yes';
+				for (const each of vote.querySelectorAll('button')) each.setAttribute('aria-pressed', String(each === button));
+			});
+			dialog.addEventListener('click', event => {
+				const link = (event.target as Element).closest<HTMLAnchorElement>('.ws-results a');
+				if (link) this.#endVisit(link);
+				if (link || event.target === dialog) close();
+			});
 
 			window.addEventListener('wiki-search:open', open);
 			window.addEventListener('keydown', event => {
@@ -115,7 +137,10 @@ const strings = {
 				}
 			});
 
-			input.addEventListener('input', () => this.#render(input.value));
+			input.addEventListener('input', () => {
+				if (trialRuns() && input.value.trim()) (this.#visit ??= new SearchVisit()).query = input.value;
+				this.#render(input.value);
+			});
 			input.addEventListener('keydown', event => {
 				// a search field clears itself on Escape first: close the box in one press instead
 				if (event.key === 'Escape') {
@@ -141,6 +166,13 @@ const strings = {
 			});
 		}
 
+		#endVisit(link?: HTMLAnchorElement) {
+			const visit = this.#visit;
+			this.#visit = undefined;
+			for (const button of this.querySelectorAll('.ws-vote button')) button.setAttribute('aria-pressed', 'false');
+			visit?.end(this.querySelector<HTMLInputElement>('[data-smart]')!.checked, link && (link.dataset.section ?? 'Linked by John'));
+		}
+
 		#load() {
 			this.#index ??= fetch('/search/en.json').then(r => r.json()).then((pages: Page[]) => ({pages, search: new Search(pages)}));
 			// a failed download is tried again on the next letter
@@ -159,8 +191,9 @@ const strings = {
 			box.scrollTop = 0;
 
 			const link = (href: string, title: string, meta: string, heading = '', excerpt = '') =>
-				`<a role="option" aria-selected="false" class="ws-item" href="${escapeHtml(href)}"><span class="ws-item__title">${escapeHtml(title)}</span><span class="ws-item__meta">${escapeHtml(meta)}</span>${heading && `<span class="ws-item__sub">${escapeHtml(heading)}</span>`}${excerpt && `<span class="ws-item__excerpt">${excerpt}</span>`}</a>`;
+				`<a role="option" aria-selected="false" class="ws-item" data-section="${escapeHtml(meta)}" href="${escapeHtml(href)}"><span class="ws-item__title">${escapeHtml(title)}</span><span class="ws-item__meta">${escapeHtml(meta)}</span>${heading && `<span class="ws-item__sub">${escapeHtml(heading)}</span>`}${excerpt && `<span class="ws-item__excerpt">${excerpt}</span>`}</a>`;
 
+			this.querySelector<HTMLElement>('.ws-vote')!.hidden = !this.#visit || query.trim().length < 3;
 			if (!query.trim()) {
 				const popular: string[] = JSON.parse(this.dataset.popular!);
 				const list = popular.map(id => pages.find(p => p.url === `/${id}/`)).filter(Boolean) as Page[];
@@ -175,6 +208,7 @@ const strings = {
 			const smart = this.querySelector<HTMLInputElement>('[data-smart]')!.checked;
 			const ask = `<button type="button" role="option" aria-selected="false" class="ws-item ws-ask"><span class="ws-item__title">${escapeHtml(strings.ask)}</span></button>`;
 			box.innerHTML = (smart ? ask : '') + (results || (smart ? '' : `<p class="ws-empty">${escapeHtml(strings.empty)}</p>`));
+			if (this.#visit) this.#visit.failed = !results && !smart;
 			box.querySelector('.ws-ask')?.addEventListener('click', () => this.#ask(query.trim()));
 		}
 
@@ -189,12 +223,18 @@ const strings = {
 			answer.textContent = strings.thinking;
 			box.querySelector('.ws-ask')!.replaceWith(answer);
 			this.#active = -1;
+			const visit = this.#visit;
+			if (visit) visit.asked = true;
 			try {
 				const {askJohn} = await import('../../lib/ask-john');
 				await askJohn(question, asking.signal, html => (answer.innerHTML = html));
+				if (visit) visit.answered = true;
 				answer.insertAdjacentHTML('beforeend', `<p class="ws-answer__caution">${escapeHtml(strings.caution)}</p>`);
 			} catch (error) {
-				if (!asking.signal.aborted) answer.textContent = (error as Error).message || strings.unavailable;
+				if (!asking.signal.aborted) {
+					answer.textContent = (error as Error).message || strings.unavailable;
+					if (visit) visit.failed = true;
+				}
 			}
 			answer.removeAttribute('aria-busy');
 		}
