@@ -1,120 +1,52 @@
 ---
 title: "Death and What It Costs"
-description: "What you lose when you die on Mysterria: ground colours, graves, Reprieve, and when a death can take a Sequence."
+description: "Where your items are after you die on Mysterria, what a player can take from you on each ground, and when a death can cost you a Sequence."
 ---
 
-**What you lose depends on the ground you died on.** Learn the colours and you will always know what you are risking.
+If a creature, a fall, lava or water killed you, your things are in a grave where you died. Everything you carried is in it, together with your experience, and only you can open it. **You have 15 minutes.** After that the grave breaks and your things lie on the ground for anyone.
 
-## The ground under your feet
+Chat tells you the place, and `/graves list` shows it again. There is also a **[Recap]** button in chat. Click it to see what killed you and what you kept or lost.
 
-Read this like a traffic light that keeps getting redder.
+This kind of death works the same everywhere, even on dangerous ground. It never takes acting or a Sequence from you. Most deaths add 2 strain, so your [madness](/magic/madness/) goes up a little. Your ability items stay with you.
 
-| Ground | Can players attack you? | If you die fighting a player |
-|--------|-------------------------|------------------------------|
-| **Safe** | They can't kill you     |                              |
-| **Neutral** | Not normally. A duel, a war or some events allow it | In a war, everything goes into your grave. In an agreed duel or an event you keep everything |
-| **Green** | Yes                     | You keep your items. Your experience goes into a grave |
-| **Yellow** | Yes                     | Your backpack drops. Hotbar, armour and off hand stay |
-| **Red** | Yes                     | Everything drops             |
-| **Black** | Yes                     | Everything drops, and you may lose progress. From Sequence 6 to 4 that can mean a whole Sequence |
+## When a player kills you
 
-The last column applies when a player kills you, or when you die shortly after fighting one. On Yellow, Red and Black ground your experience goes into a grave too, and only you can open it.
+Here the colour of the ground decides what you lose. Type `/where` to see what you are standing on and which rules it has. [Ground, Danger and PvP](/general/world-and-safety/) explains where each colour is. The riskier the ground, the stronger the creatures and the better the rewards.
 
-## The ordinary death
+On **Green** ground you keep your items, and only your experience goes into a grave. On **Yellow** your backpack drops, but you keep your hotbar, your armour and your off hand. On **Red** everything drops. On **Black** everything drops too, and you can also lose acting or even a Sequence.
 
-A creature, a fall, lava, water: this is how most people die, and the ground doesn't matter for it. **Everything you carry goes into a grave** where you fell, together with your experience.
+What drops lies there for anyone to take. Your experience always goes into a grave that only you can open.
 
-* Only you can open it.
-* It stands for **15 minutes**. After that it breaks, and your things lie on the ground for anyone.
-* Chat tells you the place, and `/graves list` shows it again.
+On **Safe** ground players can't kill you. On **Neutral** ground they can only attack you in a duel, a war or some events. If you agreed to a duel or joined an event, you keep everything. In a war, everything goes into your grave.
 
-So on Green ground a careless swim can cost you more than a pirate.
+These rules also count if you fought a player and then die of something else within 30 seconds. So if a player hits you and you fall off a cliff, that is a death in a fight.
 
-Type `/where` to see what ground you are on and its rules.
+A [Mysterria sword](/guides/swords/) is an exception, because you can never keep it when you die. Where you would normally keep it, for example on Green ground or in your hotbar on Yellow, it goes into your grave instead. If a player kills you on Red or Black ground, or if the sword was in your backpack on Yellow, anyone can pick it up.
 
-Riskier ground has stronger creatures and better rewards. That is the trade. More on this in [Ground, Danger and PvP](/general/world-and-safety/).
+## What Black ground takes from you
 
-## What else it costs
+**Don't go onto Black ground right after you advance.** From Sequence 6 on, if you die there in a fight with a player, you lose half a bar of acting. If your bar is less than half full, you fall one Sequence instead. You arrive at the weaker one with its bar almost full, so you can climb back soon if you have another potion.
 
-Most deaths also add a little madness. Your ability items stay with you. A **Mysterria sword** never stays on you. Where you would keep it, even on Green ground, it goes into your grave instead. If a player kills you on Red or Black ground, or it was in your backpack on Yellow, it lies loose for anyone.
+If you are Sequence 3 or stronger, you can't fall a Sequence this way, but you still lose the half bar. At Sequence 9 to 7 you only lose items.
 
-An ordinary death **never** takes a Sequence. Only a death on Black ground or a failed Ordeal can.
+When somebody falls a Sequence, their characteristic drops on the spot, and anyone can take it. A characteristic replaces the main ingredients when you [brew](/magic/brewing/) that potion. The killer can also get up to half of the acting you lost.
 
-## Logging out won't save you
+Apart from this, only a failed [Ordeal](/magic/losing-control/) can take a Sequence from you. Inspiration, ritual progress and the recipes you know survive every death. If you have a [Uniqueness](/magic/uniqueness/), dying on PvP ground lowers your accommodation a little, at most once an hour.
 
-If you quit in the middle of a fight, your body stays behind for a while. Whoever kills it gets whatever that ground makes you drop.
+## Don't log out in a fight
 
-## Getting saved from death
+If you quit in the middle of a fight, your body stays behind for 60 seconds. It is exactly as strong as you are. If somebody kills it, that counts as your death, with all the rules of that ground. If nobody does, you get everything back when you log in.
 
-Some abilities can save you at the last moment, and so can a Totem of Undying. They all drink from one cup, called **Reprieve**. Every save takes half of it, whether it is a full revive, a smaller save or a totem.
+## Totems and other things that save you
 
-The cup refills in a few minutes of play, but **not while you are in a fight**. If your totem didn't work, the cup was too empty because something had already saved you recently. The totem stays in your hand.
+A Totem of Undying can save you, and so can some abilities. They all use the same reserve, called **Reprieve**, and every save costs half of it. So two saves can work in one fight, but a third one can't. After the first one, try to get away.
 
-## After you die
+An empty Reprieve needs about five minutes of play to fill. It doesn't fill during a fight or while you are offline. After you respawn, it is full again.
 
-You wake at your bed or anchor, in your apartment if you rent one, or in your homeland, with a few seconds of protection. Attack someone and the protection ends.
+If your totem didn't work, open the recap. Either your Reprieve was too low, or an enemy power was stopping you from being revived. When Reprieve was the reason, the totem is still in your hand.
 
-In chat there is a **[Recap]** button. Click it to see what killed you and what you kept or lost.
+## After you respawn
 
-## In depth
+You wake up at your bed or anchor, in your apartment if you rent one, or in your homeland. For 3 seconds almost nothing can hurt you, except the void. The protection ends as soon as you attack someone.
 
-### What counts as dying in a fight
-
-The ground's rules apply when:
-
-* another player kills you, or
-* you die of *anything* within 30 seconds of fighting a player
-
-So being hit by a player and then falling off a cliff still counts. Dying to a creature with no player involved doesn't. That is an ordinary death.
-
-### What Black ground takes
-
-Being strong doesn't protect you here. From Sequence 6 on:
-
-* **If your bar is at least half full, you lose half a bar.** You keep your Sequence.
-* **If your bar is less than half full, you fall one Sequence** instead. You arrive at the weaker one with its bar almost full, so you can climb back soon if you have another potion.
-* From **Sequence 3** on you can't fall this way, but you still lose the half bar.
-* **Sequence 9 to 7** lose items only.
-
-When someone falls a Sequence, their **characteristic** drops on the spot for anyone to take. The killer may also gain up to half of the lost acting.
-
-This means the worst moment to walk onto Black ground is right after advancing, when your bar is empty.
-
-### The hollow body
-
-Quit while in combat and your body stays for 60 seconds.
-
-* If nobody kills it, you get everything back when you log in.
-* If somebody does, it counts as your death, with all the rules of that ground.
-
-It isn't tougher or weaker than you would be.
-
-### Reprieve
-
-| Saved by | Costs |
-|----------|-------|
-| A full revive | half the cup |
-| A partial save | half the cup |
-| A Totem of Undying | half the cup |
-
-An empty cup takes about five minutes of play to fill. It doesn't fill during a fight or while you are offline, and it is full again after you respawn.
-
-In practice: **any two saves can work in one fight, a third one can't.** Plan to leave after the first.
-
-### After you respawn
-
-You have 3 seconds in which almost nothing can hurt you. The void still can. The protection ends the moment you attack someone.
-
-### The recap
-
-Click **[Recap]** to see the last hits you took, who dealt them and with what, which saves worked or were refused and why, and everything you kept or lost. If you log out on the death screen, it waits for you for about ten minutes.
-
-When you report something about a fight, please attach a screenshot of this. It answers most questions by itself.
-
-## Common questions
-
-**My totem didn't work.** Open the recap. Either your Reprieve was too low, or an enemy power was blocking revival.
-
-**Do I lose Inspiration, ritual progress or recipes I know?** No. Those survive every kind of death.
-
-**What about my Uniqueness?** Dying on PvP ground lowers your accommodation a little, at most once an hour.
+The recap shows the last hits you took, who dealt them and with what, and which saves worked or were refused. If you log out on the death screen, it waits for you for about ten minutes. When you want to report something about a fight, attach a screenshot of it, because it answers most questions.

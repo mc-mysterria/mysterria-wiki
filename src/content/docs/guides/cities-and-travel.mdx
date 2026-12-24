@@ -3,150 +3,86 @@ title: "Cities and Travel"
 description: "Homelands, cities, apartments, the Watcher and every way to travel the Epoch III world of Mysterria."
 ---
 
-import {Figure} from '~/components/mdx';
-import travel from '~/assets/menus/travel.png';
-import backlund from '~/assets/world/backlund.webp';
-import heartland from '~/assets/world/heartland.webp';
-
-**You are born in one of three cities, and a city is the one place where no player can ever kill you, not even in a war.** Think of a city as a museum: everyone is welcome, nobody may break anything, and a guard remembers your face.
+This page explains the three homelands, the rules in a city and every way to travel. The homeland comes first. After the prologue you choose where you were born, and **you can never change it**. The three homelands are far apart with sea between them. If you want to play with friends, agree on one before anyone clicks, because otherwise one of you has to cross the sea to meet the other.
 
 ## Choosing your homeland
 
-After the prologue you choose where you were born.
+The **Northern Continent** is the best choice for most people. You wake up in Backlund, and there are three more cities on the continent that you can travel to.
 
-<Figure src={heartland} alt="A closer map of the Northern and Southern Continent with their countries and the seven cities: Trier, Azshara, Segar and Backlund in the north, Bayam on its islands, Cookawa and Raklev in the south." caption="The seven cities of Epoch III." />
+The **Southern Continent** is wilder. You wake up in Raklev, and there is a second city, Cookawa. The creatures can be one Sequence stronger than around the northern cities. The dangerous Berserk Sea lies between you and the north, so you need a ship before you can visit.
 
-| Homeland | You wake in | Good for |
-|----------|-------------|----------|
-| **Northern Continent** | Backlund    | Most people. It has four cities, and you can travel between them |
-| **Southern Continent** | Raklev      | A wilder land, with a second city you can travel to. Creatures here can be one Sequence stronger than around the northern cities. The north is across the dangerous Berserk Sea, so plan to build a ship before you visit |
-| **Rorsted Archipelago** | Bayam       | Sailors. It is a small island chain, and the only way off is a ship |
+The **Rorsted Archipelago** is for people who want to sail. You wake up in Bayam on a small island chain, and the only way off is a ship.
 
-**You can never change it.** The homelands are far apart with sea between them, so agree with your friends before anyone clicks.
+Your homeland also decides where you wake up after a death if you have no bed. It gives your powers no bonus. The map, all seven cities and their coordinates are on [Kingdoms and Cities](/guides/kingdoms-and-cities/).
 
-Your homeland decides where you wake up after a death if you have no bed. It gives no bonus to your powers.
+## What is different in a city
 
-## Life in a city
+No player can ever kill you in a city, not even in a war. Their blows hurt, but they stop before you die, and their powers do nothing to you. The city only stops other people, so you can still fall, burn or drown.
 
-* **Players can't kill you here.** Their blows hurt, but stop before the end. Their powers do nothing to you.
-* **No monsters appear.** Wild ones also turn away from the land around a city, about 200 blocks out. Strike one there and it fights back.
-* **You can't build.** Whatever you break grows back and gives you nothing.
-* **You can still fall, burn or drown.** The city only stops other people.
+You can't build in a city. Whatever you break grows back and gives you nothing, so go outside the walls for wood and stone.
 
-<Figure src={backlund} alt="Backlund from above." caption="Backlund from above." />
-
-Around each city lies a wide ring called the **Outskirts**. You can build there, but no town can claim it. The water near the harbour is calm too.
+No monsters appear in the city either, and wild ones turn away from the land around it, up to about 200 blocks out. If you hit one there, it fights back. The wide ring around each city is called the **Outskirts**. You can build there, but no town can claim it. The water near the harbour is calm too.
 
 ## The Watcher
 
-Every city has a patron who watches. Break the rules and you earn **stars**, like in a game about stealing cars. One star is a warning. With more, the city hurts you, throws you out and finally closes its gates to you for a while.
+Every city has a patron who watches what people do. If you break the rules, you get **stars**. Four broken blocks give you the first one, and so does one punch at a player. Fire, TNT and fireballs are much worse. Each further star takes a little more.
 
-**Stars fade while you stay outside that city.** Inside, they never fade.
+One star is only a warning. With two you can't use `/travel` to or from this city any more. With four the city throws you out, and with five it doesn't let you back in for two hours.
 
-If somebody hits you first, you may hit back for free. The one who started it pays.
+To lose your stars, leave the city. One star fades for every 10 minutes outside, also while you are offline. Inside the city they never fade. Every city counts its own stars, and `/mmap stars` shows yours.
 
-## Finding your way
+If somebody hits you first, you may hit back and get no stars for it. Only the person who started it gets them.
 
-* `/map` paints the whole world on your screen. Look around to move the cursor, and click a place to be pointed there. Places you haven't found are under fog.
-* `/where` tells you where you stand and what the rules are.
-* [map.mysterria.net](https://map.mysterria.net) shows the world in your browser.
-
-## Getting around
-
-* **On foot or on a horse**, like always.
-* **By ship** across the sea. See [Ships and the Sea](/guides/ships/).
-* **With** `**/travel**` between two cities on the same continent, once you have walked into both. It costs money, and the window shows the price before you click.
-* **By power.** Some pathways learn to open doors through space.
-
-There is no `/home`, no `/spawn` and no `/tpa`. Distance matters in this world.
-
-## Where to find it
-
-`/map`, `/where`, `/travel`, `/apartment`, and `/mmap stars` for your stars.
-
-For the whole map with every city, country and price, see [Kingdoms and Cities](/guides/kingdoms-and-cities/).
-
-## In depth
-
-### The cities
-
-| City | Where | Coordinates | Patron |
-|------|-------|-------------|--------|
-| Backlund | Northern Continent | 3259, -6146 | The Evernight Goddess |
-| Trier | Northern Continent | -5238, -10095 | The Eternal Blazing Sun |
-| Azshara | Northern Continent | -2556, -6973 | The God of Knowledge and Wisdom |
-| Segar | Northern Continent | -4640, -5050 | The Watcher |
-| Bayam | Rorsted Archipelago | 7206, -3433 | The Watcher |
-| Raklev | Southern Continent | 4227, 2965  | The Watcher |
-| Cookawa | Southern Continent | 1326, 737 | The Watcher |
-
-Nobody is born in Trier, Azshara, Segar or Cookawa. The world map names more cities than these. They are planned and not built yet, and no town may settle on their places.
-
-### What earns stars
+<details>
+<summary>What gives you stars, and what each star does</summary>
 
 | What you do | How serious |
 |-------------|-------------|
-| Changing signs, flower pots, armour stands and the like | very small  |
-| Breaking or placing a block | small       |
-| Using powers on buildings | medium      |
-| Striking a player first, or using a power on one | serious, for every blow |
+| Changing signs, flower pots, armour stands and similar things | very small |
+| Breaking or placing a block | small |
+| Using powers on buildings | medium |
+| Hitting a player first, or using a power on one | serious, for every blow |
 | Fire, TNT and fireballs | very serious |
 | Trying to enter while you are banished | very serious |
 
-Four broken blocks earn your first star. So does one punch. Each further star takes a little more.
-
 | Stars | What happens |
 |-------|--------------|
-| 1     | A warning    |
-| 2     | Darkness for a moment. You can't use `/travel` to or from this city |
-| 3     | You are slowed and dizzy |
-| 4     | Lightning takes half of your health and you are thrown out |
-| 5     | Banished for two hours |
+| 1 | A warning |
+| 2 | Darkness for a moment, and no `/travel` to or from this city |
+| 3 | You are slowed and dizzy |
+| 4 | Lightning takes half of your health, and you are thrown out |
+| 5 | Banished for two hours |
 
-One star fades for every 10 minutes outside the city. Every city counts for itself. Time offline counts as time outside.
+</details>
 
-### Using /travel
+## Finding your way
 
-1. Walk into a city once. The chat says it is on your list.
-2. Stand in any city on that continent and type `/travel`.
-3. Click a city and stand still for 5 seconds. If you move or get hurt, nothing happens and you pay nothing.
+`/map` shows the whole world on your screen. Look around to move the cursor, and click a place to be pointed there. Places you haven't found yet are under fog. You can also open [map.mysterria.net](https://map.mysterria.net) in your browser.
 
-<Figure src={travel} alt="The Travel from Backlund window with three maps, one for each city you have visited, and the Trier tooltip showing a fare of 1,613 coppets." caption="The /travel window lists the cities you have already visited. Hover over a map to see the fare." gui />
+`/where` tells you where you are standing and which rules count there.
 
-Today that means four cities in the north (Backlund, Trier, Azshara and Segar) and two in the south (Raklev and Cookawa). The price is 200 coppets plus 150 for every 1,000 blocks. It doesn't work across the sea, in a fight, on a mount, or with two or more stars in either city.
+## Getting from place to place
 
-### Renting a place to wake
+There is no `/home`, no `/spawn` and no `/tpa`. You walk or ride a horse, and you cross the sea by [ship](/guides/ships/). Some pathways also learn to open doors through space.
 
-With `/apartment rent` in a city you wake up **there** after a death, instead of in your homeland. You pay by the week, and it renews by itself while you can pay. It is only an address: there is no room and no storage. A bed does the same for free, so an apartment is for people who want to live in a city far from home.
+Between two cities on the same continent you can use `/travel`. First you have to walk into both of them once, and the chat tells you when a city is on your list. Then stand in one of them, type `/travel`, click the other city and stand still for 5 seconds. If you move or get hurt, nothing happens and you pay nothing.
 
-You wake in this order: your bed or respawn anchor, then your apartment, then your homeland.
+You see the price before you click. It is 200 coppets, and 150 more for every 1,000 blocks. If the window shows no city, you haven't walked into a second one on this continent yet.
 
-### Thin Places
+It works between Backlund, Trier, Azshara and Segar in the north, and between Raklev and Cookawa in the south. Bayam has no other city to travel to. You can't use `/travel` across the sea, in a fight, on a mount, or with two or more stars in either city.
 
-Out in the wild you may find roofed ruins of black stone. The veil is thin there. Blazes and wither skeletons live inside, and the chest always holds blaze rods and nether wart. For anyone too weak for the Spirit World, this is the way to a brewing stand.
+## Where you wake up after a death
 
-### Names better left unsaid
+If you have a bed or a respawn anchor, you wake up there. If not, you wake up in your apartment, and if you don't have one of those either, in your homeland city. There is no other spawn, so put a bed where you live.
 
-Some names draw attention when you write them in chat. If the world goes dark and something seems to look at you, stop saying it.
+An apartment is for people who want to live in a city far from home. Type `/apartment rent` in a city, and you wake up there after a death instead of in your homeland. If you have a bed, you still wake up at the bed. You pay by the week, and it renews by itself as long as you can pay. It is only an address, so you get no room and no storage.
 
-### Closed lands
+## Thin Places and blaze rods
 
-* **The Forsaken Land of the Gods** is sealed for now. There is no hidden way in.
-* **The Sea of Ruins** only lets in Sequence 4 or stronger.
-* **The Western Continent** only lets in Sequence 4 or stronger too.
+You need blaze rods for a brewing stand, but the [Spirit World](/guides/spirit-and-astral-world/), which replaces the Nether, only opens at Sequence 7. Until then, look for Thin Places. They are roofed ruins of black stone out in the wild. Blazes and wither skeletons live inside, and the chest always has blaze rods and nether wart in it.
 
-### An example
+## Lands and names to stay away from
 
-Mira digs up four blocks in a Backlund park and earns her first star. A stranger laughs, she punches them twice, and that is her second star. Now `/travel` is closed to her here. She walks outside, and after twenty minutes both stars are gone.
+The Western Continent and the Sea of Ruins only let you in from Sequence 4 on. The Forsaken Land of the Gods is closed for everyone for now, and there is no hidden way in.
 
-## Common questions
-
-**Where is spawn?** There is none. You wake in your homeland city, or at your bed.
-
-**Can I get home quickly?** Only by dying, by ship, by `/travel` between cities, or with a power. Put your bed where you live.
-
-**Why can't I chop the trees in the city?** They belong to the city and grow back. Walk out past the walls.
-
-`**/travel**` **shows no city.** You have to walk into a second city on the same continent first. From Bayam there is none yet.
-
-**My friend was born on another continent.** One of you has to cross the sea.
+Some names draw attention when you write them in chat. If the world goes dark and something seems to look at you, stop writing that name.

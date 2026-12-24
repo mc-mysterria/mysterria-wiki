@@ -16,7 +16,6 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 | `npm run preview` | Preview build locally before deploying |
 | `npm run astro ...` | Run Astro CLI commands |
 | `npm run shots` | Redraw every menu, item and map picture from the resource pack and the live map (see Pictures) |
-| `npm run abilities` | Rewrite the pathway and boon pages in `src/content/docs/abilities/` from the plugin's texts |
 
 ## Architecture
 
@@ -27,7 +26,7 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Site URL**: https://wiki.mysterria.net
 
 ### Key Directories
-- `src/content/docs/` - All pages, English only, in five folders (`general/`, `magic/`, `guides/`, `firearms/`, `abilities/`)
+- `src/content/docs/` - All pages, English only, in four folders (`general/`, `magic/`, `guides/`, `firearms/`)
 - `src/content/i18n/en.json` - UI strings that are not page content (header, footer, landing)
 - `src/assets/` - Images and media files organized by content category
 - `src/components/` - Custom Astro components
@@ -40,9 +39,7 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Frontmatter**: Standard Starlight frontmatter for metadata and page configuration
 - **Source of the text**: the Outline collection "Player Guide" (docs.mysterria.net, staff only). Correct a page there
   first, then make the same change here; Outline has no pictures, the wiki adds them. The skill `player-guide` has the style rules
-- **Generated pages**: `src/content/docs/abilities/*.mdx` come from CircleOfImagination's lang file and pathway classes
-  (`scripts/abilities.py`, plus our own lines in `scripts/pathways.yml`). Never edit them by hand; pull CircleOfImagination
-  (`development`) and run `npm run abilities`
+- **Pathways, boons and their abilities** are on the main site only (owner, 2026-12-24): link to `https://www.mysterria.net/en/pathways`
 - **Not on the wiki on purpose**: the Factions plugin while its testzone hides it, how the Grand Altar and the Grand
   Sacrificial Altar are built, the exact Defense Score weights, coordinates of market doors, relic riddles and Vortex conditions
 - **Old languages**: the seven translations were removed on 2026-12-24. Every old address (`/uk/...`, `/de/...`) redirects to

@@ -49,7 +49,6 @@ const uiStrings = z
 		'wiki.search.more': z.string(),
 		'wiki.search.popular': z.string(),
 		'landing.popular': z.string(),
-		'landing.allPages': z.string(),
 	})
 	.partial();
 

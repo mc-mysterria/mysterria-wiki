@@ -3,148 +3,106 @@ title: "Advancing and Rituals"
 description: "What you need for the next Sequence on Mysterria: a full bar, a potion, and a ritual of advancements picked for you."
 ---
 
-import {Figure} from '~/components/mdx';
-import advancement from '~/assets/menus/advancement.png';
-import ritual from '~/assets/menus/ritual.png';
-import nextSequence from '~/assets/menus/next-sequence.png';
+To get to the next Sequence you need three things: a full bar, the next potion, and a finished ritual. You fill the bar by [acting](/magic/acting/) and you [brew the potion](/magic/brewing/) yourself. The ritual is a short list of Minecraft advancements that the game picks for you.
 
-**Advancing is like an exam: you can walk in slightly unprepared, but you'll pay for it.** When your potion is digested, you drink the next one and become stronger.
+Start with the ritual on the day you reach a new Sequence. The list for the next one is ready at that moment, and you can work on it while your bar fills up. **Next Sequence** in the grimoire shows how far you are with everything.
 
-## What changed
+## How the ritual works
 
-Returning players know rituals as a random list of advancements. They are back, with the old annoyances fixed: your list never changes behind your back, it never holds something you already did, nobody can finish it for you by handing you items, and you replace an impossible task yourself instead of waiting for staff.
+When you reach a Sequence, the game tells you in chat which advancements you need for the next one. It calls them **feats**. For example, you have to breed two foxes, find a desert temple or trade with a wandering trader. Type `/ritual` to see your list, and `/advancements` to see what exactly each one asks for.
 
-## What you need
+You always get feats you have never done before, so it doesn't help to do advancements before you have the list. Your list is only for you. Another player on the same pathway gets a different one. It also stays the same when you log out or when the server restarts. What you have finished stays finished, even if you die, lose a Sequence or change your pathway.
 
-* **A digested potion.** Your bar must be full, or very nearly.
-* **The next potion.** See [Brewing Potions](/magic/brewing/).
-* **Your ritual.** A short list of advancements chosen for you.
-* **A calm mind.** Drinking adds madness if you cut corners. If it would push you over the edge, the game stops you.
+The first lists are short. For the step to Sequence 8 you have two easy feats, which are things like a small trip or a single kill. A medium feat takes about an evening. A hard one is a collection, for example dyeing sheep in every colour or taming every kind of cat, and it counts for more of the ritual than an easy one. For the step to Sequence 1 you have five feats, and four of them are hard.
 
-<Figure src={nextSequence} alt="The checklist for Sequence 7, Magician: digestion is full and ticked, the ritual and madness rows show a warning mark, and the potion row shows a red cross; the tooltip says a potion is drinkable from 95% digestion." caption="Green is done, an exclamation mark means you can go on at a price, and a red cross stops you." gui />
+Your friends can come with you to look for a structure or to fight a mob, but you have to get the advancement yourself. They can't do it for you by giving you an item. Feats that work that way are never picked.
 
-At the strongest Sequences there are only so many places on each pathway. If they are all taken, you can't simply walk in.
+If you did a feat and it isn't ticked, open `/ritual`, because that checks your list again.
 
-## You always see the price first
-
-Before the potion is drunk, a screen shows what it will cost and what your madness will be afterwards. Nothing is spent until you confirm, so you can open it just to look.
-
-<Figure src={advancement} alt="The Advancement window with three rows, digestion, ritual and madness, all ticked green, a green Confirm button below them and a Back button; the madness row reads 6% now and 6% after drinking." caption="When every row has a green tick, drinking the next potion costs you nothing extra." gui />
-
-A bar that is nearly full is allowed, but the missing part is paid for in madness. Finishing it properly costs nothing.
-
-## Rituals
-
-Every step from your first potion on has a ritual. The moment you reach a Sequence, the formula of the next one names a few **feats** for you: advancements you have never done, like breeding two foxes, finding a desert temple or trading with a wandering trader. The game tells you in chat, and the list is yours alone. Two players on the same pathway get different lists.
-
-<Figure src={ritual} alt="The window Ritual for Sequence 7 with three feats: two are done and ticked, the third, Screaming Milk, is open and its tooltip asks you to milk a screaming goat and offers one free replacement." caption="A ritual is a short list of advancements, and you can click an open one to swap it for another." gui />
-
-The lists grow with you. Before Sequence 8 you get two easy feats. Before Sequence 1 you get five, and four of them are hard.
-
-While you digest your potion, work through the list. Use `/advancements` to see exactly what each one asks.
-
-## Stuck on one?
-
-Click it on the ritual screen to **replace** it with another feat of the same difficulty. The first replacements for each list are free. After that each one costs coins, and the price doubles every time. The screen always shows the next price before you confirm.
-
-If a feat truly can't be done on this server, staff can remove it. Everyone who had it gets it counted as done.
-
-## Can I skip it?
-
-* **For Sequence 8 to 5:** yes, at a price. You take madness for whatever you left undone, and some of it is the lasting kind. The early Sequences charge much less.
-* **For Sequence 4 and stronger:** skipping is a gamble. You start losing control, and you have to hold on. Fail and the potion is gone too. The more of the ritual you finished, the better your odds. See [Losing Control](/magic/losing-control/).
-
-## A rite worth repeating
-
-From Sequence 6 there is a **reaffirmation** rite you can repeat every week, and it heals lasting madness.
-
-## Where to find it
-
-Grimoire → **Next Sequence** is your checklist. Type `/ritual` to see your ritual and replace a feat.
-
-## In depth
-
-### How full is full enough?
-
-The potion is refused below **95%**, and nothing is lost by trying. From there to 100% you may drink, but you pay for the gap:
-
-| Your bar | Madness added |
-|----------|---------------|
-| 95%      | 30            |
-| 97%      | 18            |
-| 100%     | none          |
-
-Madness goes from 0 to 100, so 30 is a lot. If the result would reach 100, the game won't let you drink.
-
-### What each ritual asks
+<details>
+<summary>How many feats each ritual has</summary>
 
 | Ritual before | Easy | Medium | Hard |
 |---------------|------|--------|------|
-| Sequence 8    | 2    |        |      |
-| Sequence 7    | 2    | 1      |      |
-| Sequence 6    | 1    | 2      |      |
-| Sequence 5    | 1    | 3      |      |
-| Sequence 4    |      | 3      | 1    |
-| Sequence 3    |      | 3      | 2    |
-| Sequence 2    |      | 2      | 3    |
-| Sequence 1    |      | 1      | 4    |
+| Sequence 8 | 2 | none | none |
+| Sequence 7 | 2 | 1 | none |
+| Sequence 6 | 1 | 2 | none |
+| Sequence 5 | 1 | 3 | none |
+| Sequence 4 | none | 3 | 1 |
+| Sequence 3 | none | 3 | 2 |
+| Sequence 2 | none | 2 | 3 |
+| Sequence 1 | none | 1 | 4 |
 
-An easy feat is a small trip or a single kill. A medium one takes an evening. A hard one is a collection, like dyeing sheep in every colour or taming every kind of cat. Hard feats count for more of the ritual than easy ones.
+You don't get feats in the Nether until the ritual before Sequence 6, and no feats in the End until the ritual before Sequence 3.
 
-Feats that need the Nether only appear from the ritual before Sequence 6, and feats that need the End from the ritual before Sequence 3.
+</details>
 
-### Rules for your list
+## If you can't do a feat
 
-* **It is chosen once.** It does not change when you log out, when the server restarts or when staff edit the list of feats.
-* **It is always new to you.** It never names an advancement you already have, and never one you were given in an earlier ritual and replaced.
-* **Doing it earlier doesn't help.** A feat finished before your list was chosen simply won't be picked.
-* **Gifts don't count.** Feats you could finish just by holding, eating or placing an item someone gave you are never picked.
-* **Friends can help.** Going together to find a structure or fight a mob is fine. The advancement must be yours.
-* **Progress is permanent.** It survives death, losing a Sequence, and switching pathways.
+Maybe you need a snow fox and the next snow is very far away. Click the feat on the ritual screen and you can **replace** it with another one of the same difficulty. The feat you replaced never comes back in a later ritual.
 
-### Replacing a feat
+You have one to three free replacements for each list. After that a replacement costs coins, and every further one costs twice as much as the one before. The screen shows the price before you confirm. A feat you already finished can't be replaced.
+
+If a feat is really impossible on this server, tell the staff. They can remove it, and then it counts as done for everyone who had it.
+
+There are also **Ritual Books**, a rare item that finishes feats for you. The simplest one finishes one feat, the next one two, and the best one finishes everything that is left. You find out where to get them on [Special Items](/guides/special-items/).
+
+<details>
+<summary>How many replacements are free, and what the next ones cost</summary>
 
 | Ritual before | Free replacements |
 |---------------|-------------------|
-| Sequence 8 to 6 | 1                 |
-| Sequence 5 and 4 | 2                 |
-| Sequence 3 to 1 | 3                 |
+| Sequence 8 to 6 | 1 |
+| Sequence 5 and 4 | 2 |
+| Sequence 3 to 1 | 3 |
 
-A paid replacement costs about a quarter of what a potion of that Sequence is worth, then twice that, then four times, and so on. A finished feat can't be replaced. The new feat has the same difficulty.
+The first paid replacement costs about a quarter of what a potion of that Sequence is worth. The next one costs twice as much as the first, the one after that four times as much, and so on.
 
-### The price of skipping
+</details>
 
-Into **Sequence 5**, skipping the whole ritual costs 10 scars and 25 strain. If you did half of it, you pay half. The earlier rituals cost less for the same share:
+## Drinking the potion
 
-| Ritual before | Whole ritual skipped |
-|---------------|----------------------|
-| Sequence 8    | 2 scars, 5 strain    |
-| Sequence 7    | 3 scars, 8 strain    |
-| Sequence 6    | 5 scars, 13 strain   |
-| Sequence 5    | 10 scars, 25 strain  |
+Before you drink, a screen shows you what it will cost and how much [madness](/magic/madness/) you will have afterwards. Nothing happens until you confirm, so you can open it only to look. A green tick means that part is fine. An exclamation mark means you can go on but you pay for it, and a red cross means you can't go on yet.
 
-Into **Sequence 4 and stronger**, skipping starts a Breaking. If you did none of the ritual, you begin with about a 40% chance to hold on. If you did almost all of it, the chance is near 90%. You can raise it further the usual way, by keeping still and getting help. If you hold on, you advance, but it leaves 3 scars and little spirituality. If you fail, the potion is gone and you face the Hollowing.
+If your bar is full and your ritual is finished, drinking costs you nothing extra. You advance, and your bar starts again from empty.
 
-### A worked example
+You can drink from 95% on, but the missing part gives you madness. At 95% that is 30, which is a lot, because madness only goes from 0 to 100. Below 95% the game refuses the potion and you lose nothing. It also stops you if the potion would bring your madness to 100.
 
-Mira reaches Sequence 7. Her ritual before Sequence 6 names an easy feat (trade with a wandering trader) and two medium ones (breed two snow foxes, and milk a screaming goat). Snowy forests are far from her home, so she replaces the foxes for free and gets "ride a saddled pig in a boat in a minecart" instead. Two days later her bar is full with two of three feats done. Drinking now would cost her a few scars, so she spends one more evening hunting a screaming goat and drinks for free.
+At the strongest Sequences every pathway has only a few places. If all of them are taken, a full bar and a potion are not enough. [Seats and Contests](/magic/usurpation/) explains what you do then.
 
-### Ritual books
+<details>
+<summary>What a bar that isn't full costs</summary>
 
-These rare items complete feats for you. The simplest finishes one, the next finishes two, and the best finishes everything that is left.
+| Your bar | Madness added |
+|----------|---------------|
+| 95% | 30 |
+| 97% | 18 |
+| 100% | none |
 
-### Reaffirmation
+</details>
 
-It opens at Sequence 6 and can be done once a week: one offering and a short meditation at an altar. It heals 10 scars. If you have scars, do this every week. See [Rest and Meditation](/magic/rest-and-meditation/).
+## If you don't finish the ritual
 
-## Common questions
+For the steps to Sequence 8, 7, 6 and 5 you can drink without finishing it and pay with madness. You get two kinds of it. Strain goes away with time, but scars stay until you heal them. You only pay for the part you didn't do, so half of the ritual costs half. The early rituals are much cheaper to skip than the one before Sequence 5.
 
-**I did the advancement but the ritual didn't tick.** Open `/ritual`: it checks again. If you did it before your list was chosen, it was never on your list.
+**For the step to Sequence 4 and every later one, skipping can cost you the potion.** You start to lose control and have to hold on. If you did nothing of the ritual, your chance is about 40%, and if you did almost everything, it is close to 90%. You can raise it by keeping still and getting help from other players. If you hold on, you advance, but with 3 scars and very little spirituality left. If you fail, the potion is gone and you go through the Hollowing, one of the three Ordeals. [Losing Control](/magic/losing-control/) explains what happens there.
 
-**Can I start the next ritual before my bar is full?** Yes, and you should. Your list is ready the moment you reach a Sequence.
+<details>
+<summary>What it costs to skip a whole ritual</summary>
 
-**Can a friend do a feat for me?** No. They can come along and help you do it.
+| Ritual before | Scars | Strain |
+|---------------|-------|--------|
+| Sequence 8 | 2 | 5 |
+| Sequence 7 | 3 | 8 |
+| Sequence 6 | 5 | 13 |
+| Sequence 5 | 10 | 25 |
 
-**Why is my replacement not free any more?** Each list has only a few free replacements. The screen shows the price of the next one.
+</details>
 
-**What happens to my bar when I advance?** It starts again from empty.
+## Healing scars every week
+
+From Sequence 6 you can do a small rite called the **reaffirmation** once a week. You make one offering at an altar and meditate there for a short time, and it heals 10 scars. If you have scars, do it every week. [Rest and Meditation](/magic/rest-and-meditation/) tells you how it works.
+
+## If you played last epoch
+
+You know the ritual as a random list of advancements, and it still is one. But now the list doesn't change after you got it, it never has something you already did, and you can replace an impossible feat yourself instead of waiting for staff.

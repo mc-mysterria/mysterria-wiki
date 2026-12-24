@@ -1,12 +1,12 @@
 ---
 /*
  * The landing page (any page with `hero` in its frontmatter: src/content/docs/index.md), drawn the main site's way: a large flared title and a quiet lede over
- * the night art, then the two ways readers find things here.
+ * the night art, then the pages most people start with.
  *
  * Most readers arrive looking for one page (Search Console: the landing page takes most of
  * the wiki's clicks). So the hero puts search first, a wide box that opens the same search as
- * the header, beside the Quick Start for new players. Under it are the most read pages, then
- * every page of the wiki grouped by section, in the sidebar's order.
+ * the header, beside the Quick Start for new players. Under it are the pages most people
+ * start with. The rest of the page is the text of src/content/docs/index.md.
  *
  * The copy comes from the page itself: the frontmatter's `title` and `hero` (tagline, and the
  * primary action). Section names and page titles are the sidebar's.
@@ -14,9 +14,8 @@
 import {Image} from 'astro:assets';
 import StdButton from '../std/StdButton.vue';
 import StdSectionHead from '../std/StdSectionHead.vue';
-import StdTag from '../std/StdTag.vue';
 import banner from '../../assets/brand/banner.webp';
-import {flatLinks as flat, links, pageId, plainLabel, type SidebarGroup} from '../../lib/sections';
+import {links, pageId, plainLabel, type SidebarGroup} from '../../lib/sections';
 import {POPULAR} from '../../lib/popular.mjs';
 
 const route = Astro.locals.starlightRoute;
@@ -55,28 +54,5 @@ const placeholder = t('wiki.search.placeholder');
 		<ul class="landing-popular">
 			{popular.map(page => <li><a href={page.href} class="landing-chip">{plainLabel(page.label)}</a></li>)}
 		</ul>
-	</section>
-
-	<section class="landing-block" aria-labelledby="landing-all" data-pagefind-ignore="all">
-		<StdSectionHead title={t('landing.allPages')} id="landing-all"/>
-		<div class="landing-index">
-			{
-				groups.map((group, i) => (
-					<section class="landing-group" aria-labelledby={`landing-group-${i}`}>
-						<StdSectionHead title={group.label} count={flat(group).length} level={3} id={`landing-group-${i}`}/>
-						<ul class="landing-links">
-							{flat(group).map(page => (
-								<li>
-									<a href={page.href} class="landing-link">
-										<span>{page.label}</span>
-										{page.badge && <StdTag tone="acc" label={page.badge.text}/>}
-									</a>
-								</li>
-							))}
-						</ul>
-					</section>
-				))
-			}
-		</div>
 	</section>
 </div>
