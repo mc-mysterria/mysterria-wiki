@@ -1,0 +1,257 @@
+# Advancing: brewing, Inspiration, altars, divination, and the small items that help. Slots as in CircleOfImagination's
+# gui classes (BrewingAltarMenu, TimingMinigame, InspirationGUI, LootOddsGUI, PatronageGUI, SacrificeGUI, CharmAltarGUI,
+# DivinationGUI); tints from its items/*.yml.
+menus/brewing-altar:
+  rows: 6
+  glyphs: [coi_brewing]
+  title: Brewing Altar
+  title_color: '#f2e6cc'
+  items:
+    0: iron_block
+    8: book
+    13: 'circleofimagination:recipes/fool'
+    22: lime_dye
+    10: &rose {item: 'circleofimagination:archetypes/flower', tint: '#d9739a'}
+    11: &horn {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a'}
+    15: &hemlock {item: 'circleofimagination:archetypes/herb', tint: '#6b8f3a'}
+    27: *rose
+    28: *horn
+    32: *hemlock
+    54: {item: iron_ingot, count: 23}
+    55: {item: coal, count: 41}
+    57: {item: oak_log, count: 32}
+    63: {item: string, count: 9}
+    81: iron_sword
+    82: iron_pickaxe
+    83: {item: bread, count: 14}
+    84: {item: torch, count: 37}
+    89: shield
+  hover: 44
+  tooltip: ['#55ff55|Brew', '#aaaaaa|Click to see what this brew will do']
+# Round 2 of an easy brew: the flame has landed on the bright rune, the two on each side still score.
+menus/heat-ring:
+  rows: 6
+  glyphs: [coi_minigame_timing]
+  title: Synchronize your spirit
+  title_color: '#f2e6cc'
+  items:
+    13: compass
+    18: &dark black_stained_glass_pane
+    19: *dark
+    20: *dark
+    21: *dark
+    22: *dark
+    23: end_rod
+    24: *dark
+    25: *dark
+    26: *dark
+    27: &rune gray_stained_glass_pane
+    28: *rune
+    29: *rune
+    30: &band green_stained_glass_pane
+    31: *band
+    32: lime_stained_glass_pane
+    33: *band
+    34: *band
+    35: *rune
+    36: light_blue_dye
+    37: {item: light_blue_dye, count: 2}
+    38: {item: light_blue_dye, count: 3}
+    39: {item: light_blue_dye, count: 4}
+    40: {item: light_blue_dye, count: 5}
+    41: {item: light_blue_dye, count: 6}
+    42: {item: light_blue_dye, count: 7}
+    43: {item: light_blue_dye, count: 8}
+    44: {item: light_blue_dye, count: 9}
+    57: lime_dye
+    58: gray_dye
+    59: gray_dye
+# Prices from the live inspiration.yml; the Sequence 8 step of the Fool pathway costs 442 in all, the meter holds 884.
+menus/inspiration:
+  rows: 6
+  glyphs: [coi_inspiration]
+  title: Inspiration
+  title_color: '#f2e6cc'
+  items:
+    4: written_book
+    11: 'circleofimagination:recipes/fool'
+    12: *rose
+    14: *horn
+    15: *hemlock
+    20: 'coi:gui/lock'
+    21: 'coi:gui/lock'
+    23: 'coi:gui/lock'
+    24: 'coi:gui/check'
+    27: amethyst_shard
+    35: 'coi:gui/check'
+    36: brewing_stand
+    44: 'coi:gui/lock'
+    45: lantern
+    53: 'coi:gui/lock'
+  bars:
+    - {slot: 28, value: 0.081, color: '#d8b45a'}
+    - {slot: 37, value: 0.163, color: '#6e9a44'}
+    - {slot: 46, value: 0.4, color: '#b57edc'}
+  hover: 15
+  tooltip: ['#ffff55|Hemlock Poison', '#ffaa00|---', '#aaaaaa|Costs 38 Inspiration.', '#aaaaaa|You can buy it now.', '#aaaaaa|Dropped by:',
+            '#aaaaaa|Dark Prowler: Guaranteed within', '#aaaaaa|9 more kills', '#aaaaaa|Chests and strangers can hold', '#aaaaaa|it too.', '#aaaaaa|', '#ffff55|Click to buy or seek']
+  tooltip_style: coi:card_gold
+menus/loot-odds:
+  rows: 6
+  glyphs: [coi_odds]
+  title: Where loot comes from
+  title_color: '#f2e6cc'
+  items: {19: potion, 20: enchanted_book, 21: paper, 28: wheat, 29: flower_banner_pattern, 30: mojang_banner_pattern,
+          23: compass, 24: experience_bottle, 25: amethyst_shard, 33: clock}
+  hover: 30
+  tooltip: ['#ffaa00|Charm altar scroll row', '#ffaa00|---', '#ffffff|1 in 400 chests', '#aaaaaa|Exactly 1 in every 400 chests,', '#aaaaaa|so never more than 799 apart.']
+  tooltip_style: coi:card_gold
+# A Sequence 4 patron of the Fool pathway: 1.10 of 3.50 bars banked, Afterglow II at 1.60 of 3.00, two newcomers online, one temple.
+menus/patronage:
+  rows: 6
+  glyphs: [coi_next_fool]
+  title: Patronage
+  title_color: '#f2e6cc'
+  items: {0: experience_bottle, 9: glowstone_dust, 18: clock, 27: player_head, 36: player_head, 45: lectern,
+          35: 'coi:gui/entry', 44: 'coi:gui/entry', 53: 'coi:gui/entry', 57: book, 59: clock}
+  bars:
+    - {slot: 1, value: 0.314, color: '#aa00aa'}
+    - {slot: 10, value: 0.533, color: '#aa00aa'}
+    - {slot: 19, value: 1, color: '#aa00aa'}
+    - {slot: 28, value: 1, color: '#aa00aa'}
+    - {slot: 37, value: 1, color: '#aa00aa'}
+    - {slot: 46, value: 1, color: '#aa00aa'}
+  hover: 35
+  tooltip: ['#55ff55|Mira', '#ffaa00|---', '#aaaaaa|Sponsor a newcomer', '#aaaaaa|', '#ffff55|Click to select']
+  tooltip_style: coi:card_gold
+menus/sacrificial-altar:
+  rows: 6
+  glyphs: [coi_offering_sacrifice]
+  title: Sacrificial Altar
+  title_color: '#f2e6cc'
+  items:
+    0: experience_bottle
+    8: book
+    20: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a', count: 4}
+    21: {item: 'circleofimagination:archetypes/herb', tint: '#6b8f3a', count: 6}
+    23: {item: 'circleofimagination:characteristics/generic', tint: '#8f4fd1'}
+    54: {item: soul_sand, count: 12}
+    55: {item: bone, count: 8}
+    81: iron_sword
+    82: iron_pickaxe
+    83: {item: bread, count: 14}
+    84: {item: torch, count: 37}
+  bars: [{slot: 27, length: 9, value: 0.4002, color: '#55ff55'}]
+  hover: 35
+  tooltip: ['#55ffff|3150 / 7871', '#ffaa00|---', '#55ff55|40%', '#aaaaaa|Target: Sequence 8']
+  tooltip_style: coi:card_gold
+# The altar of the Fool, Door and Error family as a Sequence 9 Fool sees it: the one recipe she knows is paid for.
+menus/charm-altar:
+  rows: 6
+  glyphs: [coi_charm_altar]
+  title: Charm Altar
+  title_color: '#f2e6cc'
+  items:
+    0: ender_eye
+    1: iron_ingot
+    2: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}
+    18: arrow
+    22: book
+    26: arrow
+    28: &locked 'coi:gui/lock'
+    29: *locked
+    30: *locked
+    31: *locked
+    32: *locked
+    33: recovery_compass
+    34: *locked
+    37: *locked
+    38: *locked
+    39: *locked
+    40: *locked
+    41: *locked
+    42: *locked
+    43: *locked
+    46: *locked
+    47: *locked
+    54: {item: iron_ingot, count: 22}
+    55: {item: coal, count: 41}
+    63: {item: string, count: 9}
+    81: iron_sword
+    82: iron_pickaxe
+    83: {item: bread, count: 14}
+    84: {item: torch, count: 37}
+  hover: 33
+  tooltip:
+    - "#55ffff|Dreamy Gaze Charm"
+    - [["#aa00aa", "\ue00e\ue011\ue00a\ue011\ue000\ue011\ue00e\ue011\ue01b", "card"], ["#e8e2f0", "\u1d04\u029c\u1d00\u0280\u1d0d", "flat"], ["#aa00aa", "\ue014", "card"], ["#463e50", "\ue00e\ue011\ue008\ue011\ue006\ue011\ue002\ue011\ue000\ue011\ue00e\ue011\ue019\ue017\ue013", "card"], ["#e8e2f0", "\ua730\u1d0f\u1d0f\u029f", "flat"], ["#463e50", "\ue014", "card"], ["#463e50", "\ue00e\ue011\ue008\ue011\ue006\ue011\ue004\ue011\ue002\ue011\ue000\ue011\ue00e\ue011\ue019\ue017\ue015\ue013", "card"], ["#e8e2f0", "\ua731\u1d07q 9", "flat"], ["#463e50", "\ue014", "card"]]
+    - "#aaaaaa|"
+    - "#aaaaaa|Node Divination: learn the bearing of the"
+    - "#aaaaaa|nearest ingredient node."
+    - "#aa00aa|---"
+    - [["#aaaaaa", "\uf701", "card"], ["#aaaaaa", "Cooldown"], ["#ffffff", "\ue01c\ue01a\ue018\ue016\ue012\ue010", "card"], ["#ffffff", "240 s"]]
+    - [["#aaaaaa", "\uf702", "card"], ["#aaaaaa", "Charges"], ["#ffffff", "\ue01e\ue016\ue010", "card"], ["#ffffff", "5/5"]]
+    - [["#55ff55", "\uf700", "card"], ["#aaaaaa", "Each use"], ["#ffffff", "\ue01a\ue018\ue014", "card"], ["#55ff55", "\uf707", "card"], ["#55ff55", "Own path \u00b7 no cost"]]
+    - "#aa00aa|---"
+    - "#55ff55|Click to craft"
+  tooltip_style: coi:card_fool
+# A Seer at 104 of 118 spirituality; Vein Divination has 140 of its 300 seconds left.
+menus/divination:
+  rows: 6
+  glyphs: [coi_pathway_fool]
+  title: Divination
+  title_color: '#ffffff'
+  items: {0: lapis_lazuli, 8: 'coi:gui/check', 18: diamond_sword, 23: ender_eye, 27: iron_chestplate, 32: lime_dye,
+          36: amethyst_shard, 41: compass, 45: writable_book}
+  bars:
+    - {slot: 1, value: 0.881, color: '#55c25a'}
+    - {slot: 19, length: 3, value: 1, color: '#55c25a'}
+    - {slot: 24, length: 3, value: 1, color: '#55c25a'}
+    - {slot: 28, length: 3, value: 1, color: '#55c25a'}
+    - {slot: 33, length: 3, value: 1, color: '#55c25a'}
+    - {slot: 37, length: 3, value: 0.533, color: '#e0a030'}
+    - {slot: 42, length: 3, value: 1, color: '#55c25a'}
+    - {slot: 46, length: 3, value: 1, color: '#55c25a'}
+  hover: 35
+  tooltip: ['#ffaa00|Ingredient Reading', '#ffaa00|---', '#aaaaaa|Learn where an ingredient is', '#aaaaaa|found. Ingredients far above', '#aaaaaa|your sequence reveal only',
+            '#aaaaaa|part of their secret at first.', '#55ffff|9 spirit', '#aaaaaa|', '#ffff55|Click to select']
+  tooltip_style: coi:card_gold
+items/tonics:
+  cols: 6
+  grid:
+    - {item: 'circleofimagination:archetypes/flask', tint: '#e0605a'}
+    - {item: 'circleofimagination:archetypes/flask', tint: '#c8302c'}
+    - {item: 'circleofimagination:archetypes/flask', tint: '#8e0f16'}
+    - {item: 'circleofimagination:archetypes/vial', tint: '#7fc8e8'}
+    - {item: 'circleofimagination:archetypes/vial', tint: '#3f8fd0'}
+    - {item: 'circleofimagination:archetypes/vial', tint: '#2a4fb0'}
+items/special-items:
+  cols: 6
+  grid:
+    - {item: 'circleofimagination:baubles/ingredient-token', frame: 10}
+    - 'circleofimagination:baubles/recipe-token'
+    - 'circleofimagination:baubles/recipe-sheet-token'
+    - 'circleofimagination:baubles/potion-token'
+    - {item: 'circleofimagination:baubles/pathway-transfer-token', frame: 11}
+    - 'circleofimagination:baubles/boon-token'
+    - 'circleofimagination:baubles/acting-multiplier-small'
+    - 'circleofimagination:baubles/acting-multiplier-medium'
+    - 'circleofimagination:baubles/acting-multiplier-large'
+    - 'circleofimagination:baubles/spirituality-potion-small'
+    - 'circleofimagination:baubles/spirituality-potion-medium'
+    - 'circleofimagination:baubles/spirituality-potion-large'
+    - 'circleofimagination:baubles/ritual-book-tier1'
+    - 'circleofimagination:baubles/ritual-book-tier2'
+    - 'circleofimagination:baubles/ritual-book-tier3'
+    - 'circleofimagination:baubles/acting-bottle'
+    - 'circleofimagination:baubles/spirituality-regen-booster-small'
+    - 'circleofimagination:baubles/anti-control-charm'
+# item/potion: the model itself, because the plugin's potion colour is not custom model data.
+items/potion-and-recipe:
+  grid:
+    - 'circleofimagination:recipes/fool'
+    - {item: 'item/potion', tint: '#aa00aa'}
+    - {item: 'circleofimagination:characteristics/generic', tint: '#8f4fd1'}
+    - *rose
+    - *horn
+    - *hemlock

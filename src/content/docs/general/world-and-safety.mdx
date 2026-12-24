@@ -1,0 +1,149 @@
+---
+title: "Ground, Danger and PvP"
+description: "Where players can attack you on Mysterria, what each ground colour means, and how the newcomer shield works."
+---
+
+import {Figure} from '~/components/mdx';
+import zonesGuideBlack from '~/assets/menus/zones-guide-black.png';
+
+**The colour of the ground decides who may attack you and what you can lose.** Think of flags on a beach: the sea looks the same everywhere, but the flag tells you whether it is safe to swim today.
+
+## The six colours
+
+| Ground | Can players attack you? | If a player kills you |
+|--------|-------------------------|-----------------------|
+| **Safe** | They can hurt you, but not kill you |                       |
+| **Neutral** | No, except in a war or on a town's own land that allows it | Everything goes into your grave |
+| **Green** | Yes                     | You keep your items, except a Mysterria sword. It goes into your grave |
+| **Yellow** | Yes                     | Your backpack falls. Hotbar, armour and off hand stay |
+| **Red** | Yes                     | Everything falls, armour too |
+| **Black** | Yes                     | Everything falls, and you can lose progress |
+
+<Figure src={zonesGuideBlack} alt="The tooltip of the Black zone: not safe from players, you lose your items, Sequence 6 and stronger can lose acting and Sequence, no flying, building allowed, and anyone can walk in." caption="Hover over a colour in <code>/mmap guide</code> and it tells you its rules. This is Black, during an incursion." gui />
+
+Riskier ground has stronger creatures and better rewards. That is the trade.
+
+## Where each colour is
+
+* **Cities** are Safe.
+* **Almost all land** is Neutral. You can play for weeks on land without a single player attacking you.
+* **Every sea** allows PvP. The water close to the shore is still Neutral. Danger starts further out.
+* **The Forsaken Land of the Gods** is Black, and closed for now.
+* **Incursions** paint their own colour on the ground while they last.
+* **The Spirit World and the Astral World** have no colour. Players can attack you there.
+
+## How to know where you stand
+
+The game tells you. A title appears when you enter a new place, a bar at the top shows the colour on dangerous ground, and coloured dust hangs in the air along a dangerous border.
+
+For more, type `/where`. It shows the rules of the ground under your feet. Type `/where safety` and it points you to the nearest ground without PvP.
+
+The first time you come near each kind of dangerous ground, a small window lists its rules. **That window is a warning, not a shield.** Whatever you click, the rules apply once you walk in.
+
+## New players are protected
+
+For your first hours you carry a **newcomer shield**. On Green and Yellow ground, players can't hurt you and you can't hurt them.
+
+It ends when you have played long enough, when you reach Sequence 7, or when you choose to strike another player. It does **not** protect you on Red or Black ground.
+
+## You can't run from a fight
+
+Once you trade blows with a player on dangerous ground, you are **in combat** for half a minute. Until it ends you can't travel, step onto peaceful ground, or log out safely. If you quit, your body stays behind for whoever is hunting you. See [Death and What It Costs](/magic/death/).
+
+## Good to know
+
+* **You can only fight people on the same colour.** Nobody can shoot you from the beach while you swim.
+* **Neutral land is not a sparring ground.** Two friends can't fight there. Use the Duels server: type `/hub` and pick Duels.
+* **You can't fly over the sea** unless you are close to a ship you crew.
+* **You can't build at sea**, not even in a tunnel under it.
+* **Peaceful ground is only peaceful with people.** Creatures attack you everywhere except in a city and on the land close around it.
+
+## Where to find it
+
+Type `/where`. For the full rules in game, type `/mmap guide`. The world map on [map.mysterria.net](https://map.mysterria.net) has a layer called **Danger levels**.
+
+## In depth
+
+### The seas
+
+| Sea | Ground |
+|-----|--------|
+| North Sea, Sonia Sea, Belluga Whale Sea, Polar Sea and the ice sheets | Green  |
+| Berserk Sea, between the two continents | Yellow |
+| Fog Sea, in the west | Red    |
+| Sea of Ruins, in the east. Only Sequence 4 or stronger may enter | Black  |
+
+If you are learning to sail, learn on Green water.
+
+### Strong against weak
+
+On **Green** ground a stronger Beyonder's powers and weapons are scaled down to fit their target. On **Yellow** they are scaled half of the way. On **Red and Black** they hit with full strength. A weaker player is never made stronger.
+
+Madness follows the same idea. Other players' powers cause you none on Green, half on Yellow, and all of it on Red and Black.
+
+Mythical forms don't work on Safe, Green or Yellow ground.
+
+### The newcomer shield
+
+* It lasts for your first **8 hours of play**, or until **Sequence 7**, whichever comes first.
+* On Red or Black ground, in an incursion or in an extraction, you have **30 seconds in your whole life**. After that the shield is gone for good.
+* Your first strike at a player is held back with a warning. Strike again within a few seconds and you give the shield up.
+* While you have it, you can't pick up what another player dropped in a fight.
+* To give it up on purpose, type `/mmap shield drop`.
+
+### In combat
+
+A hit, an arrow, a spell or a theft between two players on dangerous ground starts it. It lasts **30 seconds** and starts again with every new hit.
+
+| You can | You can't |
+|---------|-----------|
+| run, swim and fight on the same ground | step onto Safe or Neutral ground |
+| throw ender pearls and eat chorus fruit | teleport more than 48 blocks, or to another world |
+|         | use `/travel` or open `/map` |
+
+This matters most at the coast. If someone hits you at sea, you can't cross back into the calm water near the shore until the fight is over. That line lies out in the water, well before the beach.
+
+### Flying and building
+
+| Ground | Fly, glide or blink | Build |
+|--------|---------------------|-------|
+| Cities | yes                 | no    |
+| Land   | yes                 | yes, outside other people's claims |
+| Sea    | only within 25 blocks of a ship you crew | no. You may only break kelp, ice, coral and other things that grow there |
+| Incursions, the Forsaken Land | no                  | incursions yes |
+
+### Who can fight on Neutral land
+
+* **Two towns at war**, everywhere except in cities.
+* **On a town's own land**, if that town allows it. Towns start peaceful.
+* **A duel** given to you by a commission.
+
+### Marks for a kill
+
+Killing a real opponent on dangerous ground pays **Marks**, which you spend in `/mmap shop`.
+
+| Green | Yellow | Red | Black |
+|-------|--------|-----|-------|
+| 5     | 10     | 15  | 25    |
+
+They must be a Beyonder from another town who fought back, and not three or more Sequences weaker than you. The same person pays once an hour. Hunting much weaker players turns you into a **Corrupted Monster** for a while, and your kills pay nothing.
+
+### An example
+
+Mira, Sequence 8, sails out with a full backpack and a player kills her.
+
+* On the **Sonia Sea** (Green) she keeps every item.
+* On the **Berserk Sea** (Yellow) her backpack floats on the water for anyone. Her axe, food and armour stay with her.
+* On the **Fog Sea** (Red) all of it floats there, armour included.
+
+Now the surprise. If Mira simply **drowns** in the Sonia Sea with no fight, everything she carries goes into a grave under the water. She has 15 minutes to come back for it. On Green, a careless swim can cost more than a murderer.
+
+## Common questions
+
+**I clicked "Not now" and still got attacked.** The window only informs you. Stay off that ground if you don't want its rules.
+
+**Can I practise with a friend?** Not on open land. Use the Duels server, or a town that allows fighting on its land.
+
+**Why can't I leave the water?** You are in combat. Wait 30 seconds without being hit.
+
+**Is my position visible on the web map?** Not on ground where PvP is allowed.

@@ -1,0 +1,19 @@
+---
+/*
+ * Starlight's page footer (previous and next page), with one line above it that asks readers for feedback.
+ */
+import Default from '@astrojs/starlight/components/Footer.astro';
+import {BUGS_URL, FEEDBACK_URL} from '../../lib/site';
+
+const {id, entry} = Astro.locals.starlightRoute;
+const isArticle = id !== '' && id !== '404' && entry.data.tableOfContents !== false;
+---
+
+{
+	isArticle && (
+		<p class="page-feedback not-content" data-pagefind-ignore>
+			Something wrong, unfair or hard to understand? Tell us in <a href={FEEDBACK_URL} rel="noopener noreferrer">#feedback</a> on Discord. If it is broken, use <a href={BUGS_URL} rel="noopener noreferrer">#bug-reports</a>.
+		</p>
+	)
+}
+<Default/>

@@ -11,9 +11,9 @@ import StdTag from '../std/StdTag.vue';
 import {flatLinks, pageId, type SidebarGroup} from '../../lib/sections';
 
 const route = Astro.locals.starlightRoute;
-const folder = pageId(`/${route.id}/`, route.locale).split('/')[0];
+const folder = pageId(`/${route.id}/`).split('/')[0];
 const inFolder = (href: string) => {
-	const id = pageId(href, route.locale);
+	const id = pageId(href);
 	return id.startsWith(`${folder}/`);
 };
 const groups = route.sidebar

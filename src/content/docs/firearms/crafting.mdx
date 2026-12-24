@@ -1,74 +1,188 @@
 ---
-title: "Weaponsmith Table and Gun Crafting"
-description: "How to craft the Weaponsmith Table, Brass and gun parts on Mysterria, and where Deathknell and Steam Rifle parts drop. Builds every LOTM firearm."
-sidebar:
-    label: Weaponsmith Table and Crafting
-    order: 2
+title: "Building a Gun"
+description: "Everything you need to build a gun on Mysterria: notes, blueprints, parts, material recipes, resonance and skins."
 ---
 
-import {Figure, Notice} from '~/components/mdx';
-import weaponsmithTable from '../../../assets/firearms/weaponsmithtable.png';
-import brass from '../../../assets/firearms/brass.png';
-import kleinBarrel from '../../../assets/firearms/kleinbarrel.png';
-import kleinCylinder from '../../../assets/firearms/kleincylinder.png';
-import kleinFrame from '../../../assets/firearms/kleinframe.png';
-import kleinGrip from '../../../assets/firearms/kleingrip.png';
+import {CardGrid, Figure} from '~/components/mdx';
+import ammoPouch from '~/assets/build/ammo-pouch.png';
+import bountyBoard from '~/assets/build/bounty-board.png';
+import practiceDummy from '~/assets/build/practice-dummy.png';
+import temperedSteel from '~/assets/build/tempered-steel.png';
+import precisionGear from '~/assets/build/precision-gear.png';
+import coiledSpring from '~/assets/build/coiled-spring.png';
+import gunsmithOil from '~/assets/build/gunsmith-oil.png';
+import brass from '~/assets/build/brass.png';
+import cleaningKit from '~/assets/build/cleaning-kit.png';
+import gunMaterials from '~/assets/items/gun-materials.png';
+import weaponsmithParts from '~/assets/menus/weaponsmith-parts.png';
+import weaponsmithAssembly from '~/assets/menus/weaponsmith-assembly.png';
+import weaponsmithTable from '~/assets/build/weaponsmith-table.png';
+import weaponsmithDraft from '~/assets/menus/weaponsmith-draft.png';
+import all from '~/assets/guns/all.png';
 
-Every gun is built from parts at a **Weaponsmith Table**. Klein's Repeater parts are crafted, and Deathknell and Steam Rifle parts are found in chests. The guns' stats are in the [stats table](/firearms/#weapon-stats).
+**A gun is a recipe in four steps: notes, blueprint, parts, assembly.** This page is the shopping list. How guns shoot and what they are good at stands on the page [Guns](/firearms/).
 
-## The Weaponsmith Table
+<Figure src={all} alt="The nine guns players can build, in three rows: Klein's Repeater, Deathknell, Mystical Shotgun; Steam Rifle, Le Mat Carbine, Steam Chatterbox; Mondragón Marksman, Winter is Coming, Cannon Gun." caption="The nine guns you can build, in the same order as on the Blueprints page." gui />
 
-Craft it with a Smithing Table in the centre, 4 Iron Blocks on the sides and 4 Redstone Blocks in the corners.
+## The short version
 
-<Figure src={weaponsmithTable} alt="Crafting grid: Smithing Table in the centre, Iron Blocks on the sides, Redstone Blocks in the corners, making a Weaponsmith Table" caption="The Weaponsmith Table recipe." contain />
+1. Collect **Gunsmith's Notes** from old chests.
+2. Turn them into a **blueprint** at the Weaponsmith Table: **Draft a blueprint**.
+3. Forge each **part** on the Blueprints page.
+4. Lay all parts on the **Assembly bench** and press the button.
 
-Place it anywhere. If you break it, it drops as a Weaponsmith Table again.
+<Figure src={weaponsmithDraft} alt="Draft page: every gun with its price in Gunsmith's Notes, green where Mira can pay and red where she cannot, with a salvage tray and her Notes counted below." caption="The Draft page turns Gunsmith's Notes into the blueprint you choose, and the tray below salvages spare blueprints and parts." gui />
 
-## How do I build a gun?
+**Keep the blueprint in your inventory until the gun is finished.** You need it to forge every part, and again at the Assembly bench, which uses it up. You can't draft a second blueprint of the same gun while you carry one.
 
-1. Put all the parts for one gun in your inventory (any slot).
-2. **Right-click** the Weaponsmith Table. The chat shows the gun you can build and the parts it needs.
-3. **Shift + right-click** the table to build it. The parts are used up and the gun goes into your inventory.
+## The table
 
-There is no menu. If you carry parts but not a full set, the chat lists the parts you have instead.
+Redstone blocks in the corners, iron blocks on the four sides, a smithing table in the middle. It is two blocks wide, so keep the block to its right free. Hit it five times to take it down again.
 
-<Notice tone="warn" title="Carry one set at a time">
-If you carry full sets for more than one gun, the table builds the first one in this order: Klein's Repeater, Deathknell, Steam Rifle. Put the other parts in a chest first.
-</Notice>
+<Figure src={weaponsmithTable} alt="Recipe: redstone blocks in the corners, iron blocks on the sides, a smithing table in the middle." caption="The recipe of the Weaponsmith Table." gui />
 
-## Brass
+| Card or button | What you do there |
+|----------------|-------------------|
+| **Blueprints** | click a gun whose blueprint you carry and forge its parts |
+| **Ammunition** | press rounds. See [Ammunition](/firearms/ammunition/) |
+| **Workshop** | attachments. See [Attachments](/firearms/attachments/) |
+| **Upgrade** | raise the grade of a gun with Beyonder ingredients |
+| **Draft a blueprint** | turn notes into a blueprint, or salvage what you don't need |
+| **Assembly bench**, at the very bottom | put the parts together |
 
-Brass goes into all cartridge cases and the Rifle Cartridge Core.
+**Salvage gives half back**, rounded down: half the notes of a blueprint, half the material of a part.
 
-3 Copper Ingots + 1 Gold Ingot make **4 Brass** (shapeless recipe).
+## In depth
 
-<Figure src={brass} alt="Crafting grid: 3 Copper Ingots and 1 Gold Ingot making 4 Brass" caption="Brass." contain />
+### What each gun needs
 
-## Klein's Repeater parts
+| Gun | Notes | Parts | Table |
+|--|--|--|--|
+| Klein's Repeater | 12 × I | 4: Repeater Barrel, Cylinder, Frame, Grip | any |
+| Deathknell | 12 × I | 5: Deathknell Barrel, Cylinder, Frame, Grip, Lockwork | any |
+| Mystical Shotgun | 12 × I | 4: Shotgun Barrel, Pump, Receiver, Stock | any |
+| Steam Rifle | 20 × II | 5: Steam Rifle Barrel, Steam Pipe Assembly, Mechanical Power Box, Military Rifle Stock, Steam Rifle Bolt | any |
+| Le Mat Carbine | 20 × II | 5: High-Capacity Cylinder, Central Smoothbore Barrel, Extended Rifled Barrel, Reinforced Stock Assembly, Articulated Hammer | any |
+| Steam Chatterbox | 20 × II | 4: Chatterbox Barrel, Drum, Boiler, Receiver | any |
+| Mondragón Marksman | 20 × II | 4: Mondragón Barrel, Action, Magazine, Stock | any |
+| Winter is Coming | 30 × III | 3: Winter Barrel, Cylinder, Frame | Demigod table, and 1 Heavy Core |
+| Cannon Gun | 30 × III | 3: Reinforced Cannon Barrel, Heavy Cannon Cylinder, Brass Cannon Frame | Demigod table, and 1 Heavy Core |
 
-Each Klein's Repeater part is crafted at a normal crafting table.
+<Figure src={weaponsmithAssembly} alt="Assembly bench with the four repeater parts laid in the frame on the left and the finished Klein's Repeater with a green tick on the right." caption="All four parts lie in the frame and the blueprint is in the inventory, so the gun can be assembled." gui />
 
-| Part | Recipe |
-|---|---|
-| Repeater Barrel | 3 Iron Ingots + 1 Lapis Lazuli |
-| Repeater Cylinder | 2 Iron Ingots + 1 Redstone Dust |
-| Repeater Frame | 2 Iron Ingots + 1 Lapis Lazuli |
-| Repeater Grip | 2 Iron Ingots + 1 Dark Oak Log |
+<Figure src={weaponsmithParts} alt="Part forge for Klein's Repeater: barrel and cylinder are done and ticked, the frame is chosen, and one part costs 6 steel, 6 gears, 3 springs, 2 oil, 9 brass and 1 breeze rod." caption="The part forge for Klein's Repeater: choose a part, then press the anvil button." gui />
 
-One full gun costs 9 Iron Ingots, 2 Lapis Lazuli, 1 Redstone Dust and 1 Dark Oak Log.
+You need the Demigod table only for the last step, the assembly. The page [Guns](/firearms/) tells you how an ordinary table becomes one.
 
-<Figure src={kleinBarrel} alt="Crafting grid for the Repeater Barrel" caption="Repeater Barrel." contain />
-<Figure src={kleinCylinder} alt="Crafting grid for the Repeater Cylinder" caption="Repeater Cylinder." contain />
-<Figure src={kleinFrame} alt="Crafting grid for the Repeater Frame" caption="Repeater Frame." contain />
-<Figure src={kleinGrip} alt="Crafting grid for the Repeater Grip" caption="Repeater Grip." contain />
+### All materials for a whole gun
 
-## Deathknell and Steam Rifle parts
+| | Klein's Repeater, Mystical Shotgun | Deathknell | Chatterbox, Mondragón | Steam Rifle, Le Mat | Winter, Cannon |
+|--|--|--|--|--|--|
+| Tempered Steel | 24 | 30 | 36 | 45 | 48 |
+| Precision Gear | 24 | 30 | 36 | 45 | 48 |
+| Coiled Spring | 12 | 15 | 20 | 25 | 24 |
+| Gunsmith's Oil | 8 | 10 | 12 | 15 | 18 |
+| Brass | 36 | 45 | 48 | 60 | 72 |
+| Breeze Rod | 4 | 5 | 12 | 15 | |
+| Aether Filament | | | 12 | 15 | 24 |
+| Volatile Essence | | | 16 | 20 | 27 |
+| Resonant Core | | | | | 3 |
+| Echo Shard | | | | | 3 |
+| Netherite Ingot | | | | | 6 |
+| Heavy Core | | | | | 1 |
 
-These parts **cannot be crafted**. Each time a chest in a vanilla structure in the Overworld generates its loot, there is a **25% chance** that one random part is added. The part is picked from all 9 Deathknell and Steam Rifle parts, so expect duplicates. Parts are normal items you can trade or store.
+### Materials you make yourself
 
-| Gun | Parts needed |
-|---|---|
-| [Deathknell](/firearms/deathknell-revolver/) (4 parts) | Deathknell Barrel, Deathknell Cylinder, Deathknell Frame, Deathknell Grip |
-| [Steam Rifle](/firearms/steam-rifle/) (5 parts) | Steam Rifle Barrel, Steam Pipe Assembly, Mechanical Power Box, Military Rifle Stock, Sniper Scope |
+| Makes | From | How |
+|-------|------|-----|
+| 4 Brass | 3 copper ingots, 1 gold ingot | any order |
+| 2 Tempered Steel | 4 iron ingots, 2 Blocks of Coal, 1 blaze powder | iron in the four corners, coal above and below, blaze powder in the middle |
+| 2 Precision Gears | 4 Brass, 1 Tempered Steel | a plus of Brass, steel in the middle |
+| 2 Coiled Springs | 2 string, 1 Tempered Steel | a column: string, steel, string |
+| 2 Gunsmith's Oil | 2 slime balls, 1 ink sac, 1 glass bottle | slime, ink, slime, and the bottle under the ink |
+| 2 Aether Filament | 6 copper ingots, 2 glowstone dust, 1 phantom membrane | copper left and right, glowstone, membrane, glowstone down the middle |
+| 1 Resonant Core | 1 echo shard, 2 Volatile Essence, 1 diamond, 1 Aether Filament | echo shard on top, essence, diamond, essence, filament below |
+| 2 Cleaning Kits | 1 white wool, 1 Gunsmith's Oil, 1 stick | a column: wool, oil, stick |
 
-[Loot and Loot Focus](/magic/loot/) explains how chest loot and refills work.
+<Figure src={gunMaterials} alt="Gunsmith materials; first row Tempered Steel, Precision Gear, Coiled Spring and Gunsmith's Oil, second row Brass, Aether Filament, Resonant Core and Volatile Essence, third row Gunsmith's Notes I, II and III." caption="First row Tempered Steel, Precision Gear, Coiled Spring, Gunsmith's Oil, second row Brass, Aether Filament, Resonant Core, Volatile Essence, last row Gunsmith's Notes I to III." gui />
+
+<CardGrid min={200}>
+  <Figure src={temperedSteel} alt="Recipe for 2 Tempered Steel: iron ingot, block of coal, iron ingot; blaze powder in the middle; iron ingot, block of coal, iron ingot." caption="Tempered Steel" gui />
+  <Figure src={precisionGear} alt="Recipe for 2 Precision Gears: Tempered Steel in the middle with Brass on all four sides." caption="Precision Gears" gui />
+  <Figure src={coiledSpring} alt="Recipe for 2 Coiled Springs in one column: string, Tempered Steel, string." caption="Coiled Springs" gui />
+  <Figure src={gunsmithOil} alt="Recipe for 2 Gunsmith's Oil: slime ball, ink sac, slime ball, with a glass bottle under the ink sac." caption="Gunsmith's Oil" gui />
+  <Figure src={brass} alt="Recipe for 4 Brass: three copper ingots and one gold ingot in any order." caption="Brass" gui />
+  <Figure src={cleaningKit} alt="Recipe for 2 Cleaning Kits in one column: white wool, Gunsmith's Oil, stick." caption="Cleaning Kits" gui />
+</CardGrid>
+
+**Volatile Essence** comes from fights. Ghasts, evokers and wither skeletons sometimes drop it (at most a dozen a day), and so do Beyonder creatures (no limit). Some weekly gun bounties and a good place in the weekly challenge pay it too. Creatures from a spawner give nothing.
+
+### Resonance
+
+Lay the main ingredient of a pathway beside the parts when you assemble the gun. One ingredient is used up, and the gun keeps the effect for good. Every few hits it adds a small effect.
+
+| Pathway | Effect |
+|--|--|
+| Fool | slows the target 1.5 s |
+| Error | makes the target dizzy 2 s |
+| Door | you get Speed II for 1.5 s |
+| Visionary | weakens the target 2 s |
+| Sun | sets the target on fire 2 s |
+| Tyrant | pushes the target |
+| White Tower | the target glows 4 s |
+| Hanged Man | withers the target 2 s |
+| Darkness | blinds the target 1 s |
+| Death | heals you by a tenth of the hit |
+| Twilight Giant | you get Resistance for 2 s |
+| Demoness | poisons the target 2 s |
+| Red Priest | you get Speed for 3 s |
+| Mother | you get Regeneration for 3 s |
+| Moon | slows the target 1.5 s, night vision for you 10 s |
+| Abyss | hunger 3 s and weakness 2 s |
+| Chained | slows the target hard for 1 s |
+| Black Emperor | mining fatigue 3 s |
+| Justiciar | slows the target 1 s |
+| Hermit, Paragon | puts one round back in the gun |
+| Wheel of Fortune | a small shield for 3 s |
+
+### Useful things beside the table
+
+| Thing | Recipe | What for |
+|-------|--------|----------|
+| **Ammo Pouch** | string, leather, string over leather, nothing, leather over three leather | 256 rounds in one slot |
+| **Bounty Board** | three paper over stick, lectern, stick | fetch the reward of a gun bounty |
+| **Practice Dummy** | hay bale over stick, armour stand, stick over a target | shows the damage you do |
+| **Weapon Display Stand** | a gold ingot over three smooth stone slabs | shows a gun off |
+
+<CardGrid min={200}>
+  <Figure src={ammoPouch} alt="Recipe of the Ammo Pouch: string, leather, string; leather, an empty slot, leather; three leather." caption="Ammo Pouch" gui />
+  <Figure src={bountyBoard} alt="Recipe of the Bounty Board: three paper above a stick, a lectern and a stick." caption="Bounty Board" gui />
+  <Figure src={practiceDummy} alt="Recipe of the Practice Dummy: a hay bale on top, stick, armor stand and stick in the middle, a target block below." caption="Practice Dummy" gui />
+</CardGrid>
+
+`/mwengrave` and a name gives your gun a name of up to 24 letters, for five levels, beside a Weaponsmith Table.
+
+### A skin for every gun
+
+One skin of each gun is earned by using it. `/mwskin` shows them.
+
+| Gun | Skin | Challenge |
+|-----|------|-----------|
+| Klein's Repeater | Nickel Presentation | 75 headshot kills |
+| Deathknell | Blued Steel | 200 kills |
+| Mystical Shotgun | Gravedigger | 150 kills from 4 blocks or closer |
+| Steam Rifle | Expedition | 50 kills from 40 blocks or further |
+| Le Mat Carbine | Gilded Ivory | 250 kills |
+| Steam Chatterbox | Soot & Verdigris | 20 bursts that kill three or more |
+| Mondragón Marksman | Parade Nickel | 100 headshot kills |
+| Winter is Coming | Copper Rose | 100 headshot kills |
+| Cannon Gun | Gunmetal | 300 kills |
+| Inevitable Gun | Desert Bone | 40 Beyonders killed |
+
+## Common questions
+
+**I walked away in the middle of forging.** Nothing is lost. Right-click any Weaponsmith Table and go on.
+
+**Where do Breeze Rods come from?** From the breezes in trial chambers.
+
+**Can a friend forge a part for me?** Yes, if your friend carries a blueprint of that gun too. Forging parts doesn't use the blueprint up, and finished parts are ordinary items you can hand over.

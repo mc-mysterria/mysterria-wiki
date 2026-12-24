@@ -1,123 +1,131 @@
 ---
 title: "Secret Orders"
-description: "Secret Orders on Mysterria, the LOTM Minecraft server: create a private order, level it with Energy Shards, and unlock the stash, summons, rituals and a lair."
-sidebar:
-    label: Secret Orders
-    order: 33
+description: "How to found a Secret Order on Mysterria for free, what its levels open, the stash, the Secret Lair and order commissions."
 ---
 
-import {Card, CardGrid, Notice, Figure} from '~/components/mdx';
-import levelup from '../../../assets/orders/levelup.png';
+import {Figure} from '~/components/mdx';
+import orderCommissions from '~/assets/menus/order-commissions.png';
+import orderAbilities from '~/assets/menus/order-abilities.png';
+import orderTreasury from '~/assets/menus/order-treasury.png';
+import orderHall from '~/assets/menus/order-hall.png';
 
-A **Secret Order** is a small private organization. Members share a private chat, a stash and powers that grow as the Order levels up with **Energy Shards**.
+**A Secret Order is a small private club with its own chat, a cupboard you can open from anywhere, and later a world of its own.** Nobody has to know that it exists.
 
-The command is `/o` (also `/org` and `/organization`). Type `/o` to open the Order menu.
+## Starting one
 
-## Who can create a Secret Order?
+**Anyone can found an order, for free.** Type `/o create` and a name.
 
-Creating an Order and levelling it up needs the **Shepherd Subscription** supporter rank from the [server store](https://www.mysterria.net/en/store). Anyone can be invited into an Order.
+Invite people with `/o invite` and their name. They have a minute to click **[Accept]**. You can be in one order at a time.
 
-If the leader's subscription ends, the Order drops to level 0. When the subscription comes back, the Order gets its **previous level back**.
+`/o` opens the hall of your order. Everything below starts there.
 
-## Commands
+## What an order gives you
 
-| Command | What it does |
-|---|---|
-| `/o` | Open the Order menu |
-| `/o create <name>` | Create an Order (needs the supporter rank) |
-| `/o invite <player>` | Invite a player (leader or vice leader) |
-| `/o kick <player>` | Remove a member (leader or vice leader) |
-| `/o vice set <player>`, `/o vice remove <player>` | Add or remove a vice leader |
-| `/o levelup` | Level up the Order (leader, with the supporter rank) |
-| `/o sos` | Send your coordinates to the Order chat (level 1 or higher) |
-| `/o rename <name>` | Rename the Order (leader only) |
-| `/o info [order]` | Show information about an Order |
-| `/o leave` | Leave the Order (the leader cannot leave) |
-| `/o disband` | Disband the Order |
-| `/o confirm` | Confirm a leave, kick or disband |
-| `/oc <message>` | Send a message to the Order chat |
+* **A chat** of your own, from the first minute: `/oc` and your message.
 
-For Order chat, use `/oc <message>` or type `!o`, `!oc`, `!org` or `!order` in front of a message. Messages show as `[ORG] Name: message`.
+**Level 1** costs 10 shards and adds:
 
-## How do Order levels work?
+* **A stash** that every member opens from anywhere, except in a fight.
+* **An SOS signal** that sends your place to every member who is online.
+* **Order commissions:** ask for ordinary items, pay with shards, and let the whole server deliver them.
 
-Members put **Energy Shards** into the Order's shared pool, and the leader spends the pool on levels.
+**The higher levels** add a **Pocket Dimension** to meet in, a **Secret Lair** to build in, and a way to jump to a friend.
 
-1. Open `/o` and use the **Your Shards** item. Left-click deposits 1 shard, right-click deposits 10, and shift and left-click deposits all.
-2. When the pool is big enough, the leader uses **Level Up** in the menu or types `/o levelup`.
+## What it costs
 
-<Figure src={levelup} alt="The Your Shards item in the Order menu: personal 0, organization 342, with the deposit controls" caption="Depositing Energy Shards into the Order's pool." />
+Orders run on [Energy Shards](/guides/energy-shards/), the shards you get for spare ingredients. Members put them into the **Treasury**, and the leader and vice leaders spend them. Only the leader can buy the next level.
 
-| Level | Name | Max members | Cost to reach | Unlocks |
-|---|---|---|---|---|
-| 0 | **Whisper of Mist** | 3 | - | Invites, vice leaders, Order chat |
-| 1 | **Shadow of Mist** | 4 | 50 shards | Organization Stash, `/o sos` |
-| 2 | **Gaze of Mist** | 5 | 200 shards | Pocket Dimension |
-| 3 | **Embrace of Mist** | 6 | 1,000 shards | Instant Summon, Growth Ritual |
-| 4 | **Heart of Mist** | 7 | 5,000 shards | Secret Lair, Battle Cry, Global Announcement, permanent upgrades |
+**Shards only go in.** You can't take them out again, not even when you leave.
 
-Get [Energy Shards](/guides/economy/#energy-shards) by selling spare ingredients to a jobless villager or nitwit, or from the Battle Pass.
+An order for free grows to **level 1** and four members. For the higher levels the **leader** needs the Shepherd subscription. The other members need nothing.
 
-## Order abilities
+## Good to know
 
-Open them from the **Abilities** item in the `/o` menu.
+* **The stash is trust.** Every member can take everything. The **Stash log** shows the leader and vice leaders who took what in the last seven days, but only after the order has bought it for 60 shards.
+* **Members can't hurt each other with abilities.** Ordinary weapons still do.
+* **Secret means secret.** Your order isn't on the public list unless you switch that on.
+* **Disbanding burns the treasury and closes the Secret Lair for good**, with everything in it. The stash goes to the leader.
 
-### Organization Stash (level 1)
+## Where to find it
 
-A shared 27-slot storage that every member can open. Buy more pages at max level (see [upgrades](#permanent-upgrades)).
+`/o` for the hall, `/o help` for every command. The dungeon halls in Backlund, Bayam and Raklev have a **Shard Trader** where you get your first shards.
 
-### Pocket Dimension (level 2)
+<Figure src={orderHall} alt="The hall of an order named Lantern Society: three large cards for abilities, members and the treasury, small buttons for level, how to get shards, SOS signal and order chat, and below them members online, the treasury balance and the next goal." caption="The hall of an order. The big cards open the abilities, the members and the treasury." gui />
 
-A private meeting space for the Order.
+## In depth
 
-- The leader or a vice leader opens a session. It lasts **10 minutes** and can be opened once every **24 hours**.
-- Members join from the abilities menu while the session is open.
-- While you are inside, a copy of you stays where you left. If it is attacked, you are pulled back.
+### Levels
 
-### Instant Summon (level 3)
+| Level | Name | Members | Price in shards | Opens |
+|-------|------|---------|-----------------|-------|
+| 0 | Whisper of Mist | 3 | | order chat, treasury |
+| 1 | Shadow of Mist | 4 | 10 | stash, SOS Signal, order commissions |
+| 2 | Gaze of Mist | 5 | 60 | Pocket Dimension, Secret Lair, the Lantern |
+| 3 | Embrace of Mist | 6 | 300 | Instant Summon |
+| 4 | Heart of Mist | 7 | 1,200 | Battle Cry, Global Announcement, Rite of Legacy |
 
-Teleport yourself to an online member of your Order.
+From level 2 on, the leader needs Shepherd. Extra member slots cost 40, 80 and 160 shards. The first one opens at level 3, the other two at level 4, so a full order has ten people.
 
-- Costs **1.5% to 3%** of your Acting, picked at random. You must be a Beyonder.
-- **5-second** warm-up. Moving or taking damage cancels it.
-- Only works in the same dimension.
-- **30-minute** cooldown.
+**If Shepherd runs out**, the order keeps its level for a week and then falls back to level 1. Members and stash stay. The lair closes, but everything in it is kept until the leader renews.
 
-### Growth Ritual (level 3)
+### The treasury
 
-The leader or a vice leader gives every **online** member **+20% to 25% Acting speed** for **24 hours**. It can be used **once a week**.
+* **Your Shards:** left-click puts in 1, right-click 10, Shift and left-click all of them.
+* **Extra Stash Page:** 60, 120, 240, 480 and 960 shards. Six pages at most.
+* **Stash sorting** 40, **Stash log** 60, **Long pocket sessions** 120, and frames for announcements 15 each.
+* **Projects** for the lair: another sky for 60, more room for 400, 800 and 1,600, a lectern that opens the stash for 200, a hearth where members arrive for 160.
 
-### Secret Lair (level 4)
+<Figure src={orderTreasury} alt="The treasury window: balance, deposit and level up in the first row, a locked extra member slot and an extra stash page in the second, and unlocks, projects and commissions below; the Level Up tooltip says 300 shards are needed and the order has 118." caption="The treasury. The next level costs 300 shards, so this order still has to save." gui />
 
-A permanent private world for your Order.
+### Pocket Dimension
 
-- The leader or a vice leader founds it with 50 Energy Shards, 20 Obsidian, 5 Ender Pearls and 3 Diamonds from their own inventory.
-- Each trip in uses a **Lair Teleportation Crystal**. Craft them in the Secret Lair menu for 10 Energy Shards, 1 Ender Pearl and 2 Crying Obsidian each.
-- There are 30 minutes between teleports, and 30 minutes after you leave before you can enter again.
-- Walk past the lair's boundary and you are sent back to the centre.
+The leader or a vice leader presses **Start Session**. It lasts 10 minutes, once a day. A copy of you stays where you stood. If somebody hits it, you are brought back unharmed. Nobody can build or fight inside.
 
-### Battle Cry (level 4)
+### Secret Lair
 
-The leader or a vice leader gives every online member **Speed II, Strength II and Regeneration I** for 5 minutes. It costs **50 shards** from the Order's pool and works once every **12 hours**.
+A round private world where only members enter and build. No creatures, no fights, and you keep your things if you die there.
 
-### Global Announcement (level 4)
+* **Creating it** takes 10 shards, 20 obsidian, 5 ender pearls and 3 diamonds from the bag of whoever clicks.
+* **Going in** takes a **Lair Teleportation Crystal**, one for each trip. The leader or a vice leader makes them from 2 shards, an ender pearl and 2 crying obsidian. Right-click it and stand still for five seconds.
+* You wait half an hour between trips.
+* **Getting out** costs nothing: **Exit Secret Lair** in the menu. You return to where you came from.
+* **The Lantern** burns for a week and costs 12 shards for each member, at least 36. While it burns, nobody needs a crystal, the wait is five minutes, and the lair feeds and heals you.
 
-The leader or a vice leader sends an **anonymous message to the whole server** in the Order's name, once every **24 hours**.
+### The strong abilities
 
-### Permanent upgrades
+Every member can use Instant Summon. Only the leader and the vice leaders can use the other two.
 
-At level 4 the leader or a vice leader can buy permanent upgrades with shards from the Order's pool:
+<Figure src={orderAbilities} alt="The abilities window of a level 2 order: Organization Stash, Pocket Dimension, Secret Lair and the Lantern are unlocked in the top row, while Instant Summon, Battle Cry and Global Announcement are grey with a lock." caption="The abilities of a level 2 order. Grey icons with a lock open at higher levels." gui />
 
-| Upgrade | Costs | Maximum |
-|---|---|---|
-| **Extra Member Slot** | 200, then 400, then 800 shards | +3 members (10 in total) |
-| **Extra Stash Page** | 300, then 600, then 1,200 shards | 4 pages |
+| Ability | What it does | How often |
+|---------|--------------|-----------|
+| **Instant Summon** | Takes **you** to a member. Costs 2% of your bar and five seconds of standing still. Not in fights, near a rift or across the sea | every 30 minutes |
+| **Battle Cry** | Speed, haste and a full food bar for members within 48 blocks. Not for fights against players | every 12 hours, 12 shards |
+| **Global Announcement** | A message and a sound for the whole server | once a day |
 
-There is no Remote Exchange or Unification Ritual any more. To pass items between members, use the shared stash or a [courier](/guides/couriers/).
+### Order commissions
 
-## Related pages
+These are not the daily jobs on `/bounty`.
 
-<CardGrid>
-  <Card title="Energy Shards" text="How to earn the shards Orders run on." icon="coin" href="/guides/economy/#energy-shards" />
-  <Card title="Couriers" text="Send items to any player." icon="gift" href="/guides/couriers/" />
-</CardGrid>
+<Figure src={orderCommissions} alt="The commission board of an order with five wanted items on a parchment background; the tooltip asks for 128 obsidian, 48 are delivered, and the reward is 40 shards, 36 after tax." caption="The order's commission board. Carry the items in your bag and click the card to deliver them." gui />
+
+* The leader or a vice leader holds a plain item and types `/o commission`, how many you want, and what you pay in shards. The treasury pays, and what people bring goes into the stash.
+* `/commissions` shows every public one. **Anybody can deliver**, with or without an order.
+* A tenth of the pay is lost as tax. One order pays the same player at most 60 shards a week, and all players together at most 200.
+* An order can have five open at once. They disappear after a week.
+
+### Renown
+
+Everything your order achieves adds **renown**, and renown never falls. At 50 the leader or a vice leader can put the name of the order in front of your messages in the order chat, with `/o settings tag` and a colour. At 150 there are three more colours, at 400 you can mix two, and at 1,000 the name is gold in `/o top`. Only members see the order chat.
+
+### Leaving
+
+`/o leave`, then `/o confirm`. A leader hands the order over first with `/o transfer`, or disbands it.
+
+## Common questions
+
+**Do I have to pay real money?** No. A free order has the chat, the stash, the commissions and everything the treasury sells for level 1.
+
+**Can I sell what's in the stash?** The leader and vice leaders can trade spare ingredients in it for shards. It sets aside what members **who are online** still need, so ask the others first.
+
+**I left. Do I get my shards back?** No.

@@ -6,10 +6,9 @@ import { z } from 'astro/zod';
 /*
  * The `i18n` collection carries UI strings that are not part of a page's
  * content: the header, the footer, the landing page and the search box.
- * Starlight ships its own chrome (search, "On this page", the
- * untranslated-content notice) translated for every locale we register.
+ * Starlight ships the rest of its chrome ("On this page" and so on).
  *
- * Most keys are copied from the main site (mysteria-frontend src/locales/*.json:
+ * Most keys are copied from the main site (mysteria-frontend src/locales/en.json:
  * navGame -> nav.guide and so on, see scripts/sync-main-site-strings.mjs) so the
  * two properties read as one product; `wiki.*` and `landing.*` are the wiki's own.
  */
@@ -26,7 +25,6 @@ const uiStrings = z
 		'header.themeLight': z.string(),
 		'header.toggleNav': z.string(),
 		'header.closeNav': z.string(),
-		'header.languageLabel': z.string(),
 		'footer.disclaimer': z.string(),
 		'footer.playHeading': z.string(),
 		'footer.serverHeading': z.string(),

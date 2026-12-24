@@ -1,110 +1,96 @@
 ---
 title: "Ammunition"
-description: "Every Mysterria gun round: recipes for Klein, Deathknell and Rifle Rounds, the 12 special effects, their materials, and the real cost per round."
-sidebar:
-    label: Ammunition
-    order: 3
+description: "The five kinds of rounds on Mysterria, eight special rounds, Beyonder rounds and silver bullets, with every recipe."
 ---
 
-import {Figure, Notice} from '~/components/mdx';
-import kleinCartridge from '../../../assets/firearms/kleincartridge.png';
-import deathknellCartridge from '../../../assets/firearms/deathknellcartridge.png';
-import rifleCartridge from '../../../assets/firearms/riflecartridge.png';
-import kleinCore from '../../../assets/firearms/kleincore.png';
-import deathknellCore from '../../../assets/firearms/deathknellcore.png';
-import rifleCore from '../../../assets/firearms/riflecore.png';
-import kleinRounds from '../../../assets/firearms/kleinrounds.png';
-import deathknellRounds from '../../../assets/firearms/deathknellrounds.png';
-import rifleRounds from '../../../assets/firearms/riflerounds.png';
-import effectAmmo from '../../../assets/firearms/effectammo.png';
+import {Figure} from '~/components/mdx';
+import ammoPouch from '~/assets/build/ammo-pouch.png';
+import specialRounds from '~/assets/items/special-rounds.png';
+import weaponsmithAmmunition from '~/assets/menus/weaponsmith-ammunition.png';
+import rounds from '~/assets/items/rounds.png';
 
-Each gun fires its own rounds: **Klein Rounds** for Klein's Repeater, **Deathknell Rounds** for the Deathknell and **Rifle Rounds** for the Steam Rifle. You craft standard rounds from a case, a core and gunpowder, and can turn them into one of 12 kinds of special round.
+**Five kinds of rounds feed all ten guns.** Learn which one yours eats, and carry something special for special days.
 
-The damage of each round in each gun is listed under [Damage by ammo type](/firearms/#damage-by-ammo-type).
+## Which gun eats what
 
-## Step 1: Brass
+| Rounds | For |
+|--------|-----|
+| **Pistol Rounds** | Klein's Repeater, Steam Chatterbox, Le Mat Carbine |
+| **Revolver Rounds** | Deathknell, Winter is Coming |
+| **Rifle Rounds** | Steam Rifle, Mondragón Marksman |
+| **Shotgun Shells** | Mystical Shotgun, and the second barrel of the Le Mat |
+| **Heavy Rounds** | Cannon Gun, Inevitable Gun |
 
-3 Copper Ingots + 1 Gold Ingot = **4 Brass**, as shown on [Gun Crafting](/firearms/crafting/#brass).
+<Figure src={rounds} alt="The five plain rounds from left to right: Pistol Rounds, Revolver Rounds, Rifle Rounds, Shotgun Shells and Heavy Rounds." caption="From left to right: Pistol Rounds, Revolver Rounds, Rifle Rounds, Shotgun Shells and Heavy Rounds." gui />
 
-## Step 2: Cartridge cases
+## Making them
 
-| Case | Recipe | Makes |
-|---|---|---|
-| Klein Cartridge Case | 1 Brass | 8 |
-| Deathknell Cartridge Case | 1 Brass + 1 Iron Nugget | 6 |
-| Rifle Cartridge Case | 2 Brass | 6 |
+You can craft rounds on any crafting table. First make the cases and the cores there. Then put them together with gunpowder, on the crafting table or at the Weaponsmith Table. The **Cartridge press** on the Ammunition page of a [Weaponsmith Table](/firearms/) makes **half as many again** from the same material, so walk to the table.
 
-<Figure src={kleinCartridge} alt="Crafting grid: 1 Brass making 8 Klein Cartridge Cases" caption="Klein Cartridge Case." contain />
-<Figure src={deathknellCartridge} alt="Crafting grid: Brass and an Iron Nugget making 6 Deathknell Cartridge Cases" caption="Deathknell Cartridge Case." contain />
-<Figure src={rifleCartridge} alt="Crafting grid: 2 Brass making 6 Rifle Cartridge Cases" caption="Rifle Cartridge Case." contain />
+<Figure src={weaponsmithAmmunition} alt="Ammunition page: five kinds of rounds on top with the number one press gives (Shotgun Shells 6, Rifle Rounds 6, Pistol Rounds 12, Revolver Rounds 5, Heavy Rounds 3), below them 24 Pistol Rounds and an Iron Ingot that would make 12 Armor Piercing rounds." caption="The cartridge press is on top, and below it plain rounds and an Iron Ingot become Armor Piercing rounds." gui />
 
-## Step 3: Cartridge cores
+An **Ammo Pouch** holds 256 rounds in one slot. Reloading uses loose rounds first.
 
-| Core | Recipe | Makes |
-|---|---|---|
-| Klein Cartridge Core | 4 Iron Nuggets in a square | 8 |
-| Deathknell Cartridge Core | 6 Iron Nuggets | 6 |
-| Rifle Cartridge Core | 1 Iron Ingot + 1 Brass | 6 |
+## Rounds for a purpose
 
-<Figure src={kleinCore} alt="Crafting grid: 4 Iron Nuggets making 8 Klein Cartridge Cores" caption="Klein Cartridge Core." contain />
-<Figure src={deathknellCore} alt="Crafting grid: 6 Iron Nuggets making 6 Deathknell Cartridge Cores" caption="Deathknell Cartridge Core." contain />
-<Figure src={rifleCore} alt="Crafting grid: an Iron Ingot and Brass making 6 Rifle Cartridge Cores" caption="Rifle Cartridge Core." contain />
+* **Special rounds** have something added: one hurts the undead, one pulls people together, one blinds.
+* **Beyonder rounds** carry an ingredient. They are the only way to shoot above your own Sequence.
 
-## Step 4: Standard rounds
+<Figure src={ammoPouch} alt="Recipe of the Ammo Pouch: string, leather, string; leather, an empty slot, leather; three leather." caption="The recipe of the Ammo Pouch." gui />
 
-All three are shapeless recipes.
+## In depth
 
-| Rounds | Recipe | Makes |
-|---|---|---|
-| Klein Rounds | 1 Klein Cartridge Case + 1 Klein Cartridge Core + 1 Gunpowder | 4 |
-| Deathknell Rounds | 1 Deathknell Cartridge Case + 1 Deathknell Cartridge Core + 2 Gunpowder | 3 |
-| Rifle Rounds | 1 Rifle Cartridge Case + 1 Rifle Cartridge Core + 2 Gunpowder | 3 |
+### Plain rounds
 
-<Figure src={kleinRounds} alt="Crafting grid making 4 Klein Rounds" caption="Klein Rounds." contain />
-<Figure src={deathknellRounds} alt="Crafting grid making 3 Deathknell Rounds" caption="Deathknell Rounds." contain />
-<Figure src={rifleRounds} alt="Crafting grid making 3 Rifle Rounds" caption="Rifle Rounds." contain />
+| Rounds | Case | Core | One craft takes |
+|--------|------|------|-----------------|
+| Pistol | 1 Brass makes 8 | 4 iron nuggets in a square make 8 | case, core, 2 gunpowder |
+| Revolver | 1 Brass and 1 iron nugget make 6 | 6 iron nuggets make 6 | case, core, 2 gunpowder |
+| Rifle | 2 Brass make 6 | 1 iron ingot and 1 Brass make 6 | case, core, 2 gunpowder |
+| Shells | 1 paper over 1 Brass makes 6 | 3 iron nuggets in a row make 6 | case, pellets, 1 gunpowder |
+| Heavy | the revolver case | the revolver core | case, core, 3 gunpowder, 1 iron nugget |
 
-### What does a full batch cost?
+What a full batch gives you:
 
-One batch uses up a whole craft of cases and cores:
+| Rounds | Raw material | Crafting table | Cartridge press |
+|--------|--------------|----------------|-----------------|
+| Pistol | 1 Brass, 4 nuggets, 16 gunpowder | 64 | 96 |
+| Revolver | 1 Brass, 7 nuggets, 12 gunpowder | 18 | 30 |
+| Rifle | 3 Brass, 1 iron ingot, 12 gunpowder | 24 | 36 |
+| Shells | 1 Brass, 1 paper, 3 nuggets, 6 gunpowder | 24 | 36 |
+| Heavy | 1 Brass, 13 nuggets, 18 gunpowder | 12 | 18 |
 
-| Rounds | Raw materials | Makes |
-|---|---|---|
-| Klein Rounds | 1 Brass + 4 Iron Nuggets + 8 Gunpowder | 32 rounds |
-| Deathknell Rounds | 1 Brass + 7 Iron Nuggets + 12 Gunpowder | 18 rounds |
-| Rifle Rounds | 3 Brass + 1 Iron Ingot + 12 Gunpowder | 18 rounds |
+### Special rounds
 
-## Step 5: Special rounds
+On a crafting table, put eight rounds of one kind around the thing you add. At the Weaponsmith Table one piece turns up to twelve.
 
-Put one effect material in the centre of a crafting table and surround it with **8 standard rounds of the same type**. You get **8 special rounds** of that type. For example, 8 Klein Rounds around Blaze Powder make 8 **Fire Klein Rounds**, which only fit Klein's Repeater.
+<Figure src={specialRounds} alt="The eight kinds of special Revolver Rounds; top row Armor Piercing, Exorcist, Demon Hunter and Implosive, bottom row Deprivation, Aging, Deceiving and Spirit Control." caption="Special Revolver Rounds, top row Armor Piercing, Exorcist, Demon Hunter, Implosive, bottom row Deprivation, Aging, Deceiving, Spirit Control." gui />
 
-<Figure src={effectAmmo} alt="Crafting grid: 8 Klein Rounds around Blaze Powder making 8 Fire Klein Rounds" caption="Fire Klein Rounds: 8 Klein Rounds around Blaze Powder." contain />
+| Kind | You add | Damage | What it does |
+|------|---------|--------|--------------|
+| Armor Piercing | Iron Ingot | 90% | ignores 10 points of a mortal player's armour, and skips half of a Beyonder's shield. Against ordinary creatures it only costs you damage |
+| Exorcist | Glowstone Dust | 100%, and 250% against the undead | the answer to skeletons, zombies and the Wither. Phantoms don't count |
+| Demon Hunter | Volatile Essence | 100%, and 200% against Beyonder creatures | no bonus against players |
+| Implosive | Breeze Rod | 100% | half a second later it pulls everything within 5 blocks to the target |
+| Deprivation | Phantom Membrane | 85% | removes every good potion effect |
+| Aging | Wither Rose | 80% | withers for 5 seconds and weakens for 10 |
+| Deceiving | Eye of Ender | 80% | turns the target around |
+| Spirit Control | Ghast Tear | 70% | blinds, slows and dizzies for a few seconds |
 
-Mixing Klein, Deathknell and Rifle Rounds around the material does not craft anything.
+They do nothing to a player you may not fight. They also make the gun dirty faster.
 
-Special rounds are named "*Effect* *Gun* Rounds", for example "Fire Deathknell Rounds" or "Demon Hunter Rifle Rounds". Counting standard rounds, each gun has 13 kinds of ammo.
+### Beyonder rounds
 
-| Effect | Centre material | Damage | What it does |
-|---|---|---|---|
-| Fire | Blaze Powder | 85% | Sets the target on fire for 5 seconds |
-| Poison | Spider Eye | 85% | Poison I for 8 seconds |
-| Armor Piercing | Iron Ingot | 90% | Ignores armour |
-| Aging | Clock | 85% | Slowness I and Wither II for 10 seconds |
-| Spirit Control | Soul Sand | 85% | Slowness IV and Blindness for 5 seconds |
-| Deceiving | Eye of Ender | 85% | Turns the target around 180 degrees |
-| Deprivation | Milk Bucket | 85% | Removes the target's positive potion effects |
-| Exorcist | Glowstone Dust | 100%, or 250% against undead mobs | No status effect |
-| Implosive | Diamond | 125% | No status effect, just more damage |
-| Rotten | Rotten Flesh | 85% | Hunger III and Weakness I for 8 seconds |
-| Weakening | Fermented Spider Eye | 85% | Weakness II and Mining Fatigue II for 10 seconds |
-| Demon Hunter | Nether Star | 100%, or 250% against Beyonder Creatures | No status effect |
+On the Ammunition page, under the five kinds of rounds, lay your rounds and one Beyonder ingredient. One ingredient makes up to 16. It is used up even if you lay fewer.
 
-### Who do Exorcist and Demon Hunter rounds work on?
+* The rounds take the pathway and the Sequence of the ingredient. A supplementary one counts one Sequence weaker, so a supplementary ingredient of Sequence 9 is too weak and makes none.
+* They reach at most two Sequences above you.
+* They hurt Beyonders of the same pathway a quarter more, and its neighbours a tenth more.
+* A **Beyonder Characteristic** makes six **silver bullets** that hit half as hard again.
+* Rounds of Sequence 3 or stronger need a Demigod table.
 
-**Exorcist** rounds work on zombies, zombie villagers, husks, drowned, skeletons, strays, wither skeletons, the Wither, zoglins and zombified piglins. Other mobs and players take normal damage.
+## Common questions
 
-**Demon Hunter** rounds work on the [Beyonder Creatures](/magic/creatures/) that the server spawns. They give **no bonus against Beyonder players**.
+**My gun doesn't take these.** Look at the table on top. The Deathknell doesn't fire Pistol Rounds.
 
-## Loading the right rounds
-
-When the magazine is **empty**, a reload takes the first stack of matching rounds in your inventory, standard or special. When the gun is **partly loaded**, you can only top up with the same kind of round already inside. To switch between standard and special rounds, fire the magazine empty and keep the rounds you want first in your inventory.
+**Can I mix kinds?** You can carry several, but the gun loads one kind at a time. While it holds rounds it only takes more of the same kind, so shoot it empty before you change.

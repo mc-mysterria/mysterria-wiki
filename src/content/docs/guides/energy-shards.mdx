@@ -1,0 +1,90 @@
+---
+title: "Energy Shards"
+description: "What spare ingredients are worth on Mysterria: how to get Energy Shards and what to spend them on."
+sidebar:
+  badge: "New!"
+---
+
+import {Figure} from '~/components/mdx';
+import shardTrade from '~/assets/menus/shard-trade.png';
+import energyShard from '~/assets/items/energy-shard.png';
+
+**Energy Shards are what your leftovers are worth.** Think of a bottle return machine: you bring what you don't need, and get tokens you can spend elsewhere.
+
+<Figure src={energyShard} alt="An Energy Shard, a purple crystal that looks like an amethyst shard." caption="An Energy Shard. In the game it also shimmers like an enchanted item." gui />
+
+They buy things for your order, your buildings and the whole server. They never buy ingredients, potions or strength.
+
+## How to get them
+
+* **Type `/tradeall`** anywhere. A window shows every ingredient you carry and what it pays.
+* **Visit the Shard Trader** in the dungeon hall of Backlund, Bayam or Raklev. It is the same window.
+* **Do nothing.** From Sequence 7 on, weak ingredients that creatures drop for you turn into shards by themselves.
+* **Deliver to an order.** `/commissions` lists orders that pay shards for ordinary items.
+
+<Figure src={shardTrade} alt="The Trade for Shards window: a parchment sheet lists the ingredients the player carries, and under it are the switch for weak drops, a close button and a green check button whose tooltip offers 79 shards for 23 pieces." caption="The trade window, opened with /tradeall or at a Shard Trader. The green button trades every chosen piece at once." gui />
+
+The window keeps back what your next two potions need, so you don't sell your future by accident.
+
+## What to spend them on
+
+* your [Secret Order](/guides/orders/)
+* another card on the commission board, when the free swap is used up
+* **stars beside your name**: `/patron offer`
+* the seals of the closed [Dungeons](/guides/dungeons/)
+* the weekly goal of the whole server: you give with `/patron offer`, or from your order's treasury with `/o tidepool` and a number. `/tidepool` shows how far it is
+* building blocks from the Quartermaster in [the Market](/guides/agora/)
+
+## Good to know
+
+* **A shard is an item.** You can drop it, lose it and have it stolen like any other.
+* **Your friend may still need it.** The window only thinks of *your* next two potions.
+* **Two things are called shards.** *Shard of* something, from a dungeon, is a piece of that item. An Energy Shard is just an Energy Shard.
+
+## In depth
+
+### What a piece pays
+
+| Sequence of the ingredient | 9 | 8 | 7 | 6 | 5 | 4 |
+|--|--|--|--|--|--|--|
+| Shards | 2 | 3 | 4 | 5 | 6 | 7 |
+
+There is no fee and no limit.
+
+### The trade window
+
+* Glowing kinds are chosen. Click one to keep it, click again to trade it.
+* The green button pays you. **Right-click it to pay your order's treasury instead.**
+* It doesn't take ingredients of Sequence 3 to 1, things that are bound to you, or a few beginner pieces that nobody can hunt: "Leave it for someone who needs it."
+* You need room in your bag for the shards.
+
+### Weak drops
+
+From Sequence 7 on, a dropped ingredient turns into shards if it is of your own Sequence or weaker, and never if it is stronger than Sequence 6 or needed for your next two potions or your boon.
+
+**Switch it off** with the button in `/tradeall` or with `/tradeall drops off`. Do that if you collect for friends.
+
+### Prices
+
+| What | Shards |
+|------|--------|
+| Second and third swap of a commission card in one day | 2 and 4 at Sequence 9, up to 7 and 14 from Sequence 4 |
+| First, second, third, fourth and fifth star | 20, 50, 95, 163 and 264 in all |
+| Everything a free order can buy | 1,970 |
+| Seal of Embers Resurgence, Root of the Canopy, The Dust Citadel | 1,000, 1,500 and 2,000 from the whole server |
+
+### Patrons
+
+What you give with `/patron offer` is gone for good. It counts toward your next star. The three who gave the most in a week wear a crown until the next Monday. `/patron top` shows the list.
+
+### The weekly goal
+
+From the second week of the epoch there is one goal for everybody. If it is full by Monday at midnight UTC, there is one day of **double Inspiration** for everybody who is a mortal or Sequence 9 to 5. The order that gave the most chooses the day, from Thursday to Sunday. The same order can't win twice in a row. If the goal is missed, nothing is lost: what was given counts for the next week. `/tidepool` shows how far it is.
+
+## Common questions
+
+**Where did my drops go?** They became shards. Look for the small line above your hotbar, or switch it off with `/tradeall drops off`.
+
+**Can I buy an ingredient with shards?** No. Try [Inspiration](/magic/inspiration/) or the [Emporium](/guides/emporium/).
+
+**We filled a seal and nothing happened.** A full seal still has to be opened, and that is not possible yet.

@@ -10,7 +10,6 @@
   "header.themeLight": "Switch to light mode",
   "header.toggleNav": "Toggle navigation",
   "header.closeNav": "Close navigation",
-  "header.languageLabel": "Language",
   "footer.disclaimer": "An unofficial fan project inspired by Lord of the Mysteries (Lord of Mysteries) and Circle of Inevitability. Not affiliated with the author or Mojang.",
   "footer.playHeading": "Play",
   "footer.serverHeading": "Server",
@@ -33,7 +32,7 @@
   "wiki.search.placeholder": "Search the wiki",
   "wiki.search.empty": "No page matches that.",
   "wiki.search.more": "Also mentioned on",
-  "wiki.search.popular": "Most read",
-  "landing.popular": "Most read",
+  "wiki.search.popular": "Good places to start",
+  "landing.popular": "Good places to start",
   "landing.allPages": "Every page"
 }

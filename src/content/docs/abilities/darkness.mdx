@@ -1,0 +1,246 @@
+---
+title: "Darkness Pathway"
+description: "Every ability of the Darkness Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Darkness"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/darkness.webp';
+
+<Figure src={sigil} alt="The emblem of the Darkness Pathway" width={160} contain eager />
+
+**Guardian of the night. Sleep, stealth and nightmares that turn a fight before it starts.**
+
+A hunter of the night. You sing foes to sleep, frighten and silence them, and hit harder in the dark. From Sequence 5 spirits work for you.
+
+| At a glance | |
+|--|--|
+| Difficulty | Moderate |
+| Good for | Solo, Control, Support |
+| Mark | Slumber |
+| Neighbours | [Death](/abilities/death/), [Twilight Giant](/abilities/giant/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Sleepless
+
+### Spirit Vision
+
+Toggle, drains spirituality. Every living thing within 50 blocks glows through walls. Whoever you look at shows their health, a player also their spirituality and Pathway.
+
+### Nocturnality
+
+* Passive. Your Darkness Reserve fills at night, in dim light and in a Night Domain, and drains elsewhere.
+* **From 25%:** Night Vision, plus Strength and Speed from Sequence 8.
+* **Full:** Darkness abilities deal 10% more damage, up to 25% at Sequence 1.
+* In darkness, whoever hunts you nearby glows purple for you.
+
+### Spiritualism
+
+Passive. Every 5 seconds, you regain 1% of your maximum spirituality on top of the normal amount.
+
+### Divination
+
+Works only at night. Open a menu of divinations: see danger, find a mob, a player, an ingredient or a Wild Beyonder, or get a clue for your acting.
+
+### Night Bolt
+
+Hurl a bolt that follows the foe you look at, up to 24 blocks away. It deals damage.
+
+## Sequence 8: Midnight Poet
+
+### Lullaby
+
+Sing at foes in a 12-block cone for up to 8 seconds. This fills their Slumber, a sleep meter. The first foe whose meter is full falls asleep until hit, players for at most 3 seconds and mobs for 5.
+
+### Verse of Horror
+
+Shriek at foes in an 8-block cone for up to 6 seconds, damaging and slowing them. A sleeping foe wakes up, takes 50% more damage and is silenced for 1 second. Beyonders also gain 3 madness.
+
+### Tranquilize
+
+Calm everyone within 10 blocks. You and allies are freed from stuns, slows and similar effects and lose 5 madness. For 5 seconds, enemy players deal 20% less damage and mobs stop attacking.
+
+## Sequence 7: Nightmare
+
+### Nightmare
+
+* **Aimed:** pull the player you look at within 30 blocks into a 30-second dream fight.
+* **Sneaking:** pull up to 10 enemy players within 20 blocks, 2 more per Sequence.
+* **Bed:** click in chat to pull a player who goes to bed within 100 blocks.
+* Everyone fights with borrowed gear, and yours is better. Whoever dies there wakes up with half their health.
+
+### Nightmare Limbs
+
+* **Limbs:** toggle, drains spirituality. Four shadow limbs take 20% of the damage dealt to you, up to half your health. Then they break and hurt you. When you hit with a weapon, they strike foes within 6 blocks.
+* **Lash:** strike the foe you look at within 8 blocks.
+* Left-click uses the other mode without switching. Both deal 30% more damage to sleeping foes.
+
+### Nightmare State
+
+* **Right-click:** leave your body as a spirit for 45 seconds, up to 180 at Sequence 1. Again, or any hit on your body: return.
+* **Left-click a player within 96 blocks:** watch them. At night, left-click them again: give them the chosen nightmare, which ends the state.
+* **Sneak + scroll or sneak + left-click:** choose it.
+* **Nightmare Strike (60 spirituality):** damage.
+* **Sensory Nightmare (90):** blinds and slows for 3 seconds.
+* **Withering Nightmare (110):** Weakness II and damage over 30 seconds.
+
+## Sequence 6: Soul Assurer
+
+### Soul Shriek
+
+Send a ring of sound 10 blocks ahead. Foes within 2 blocks of its path take damage and are silenced for 0.75 seconds. Walls stop it.
+
+### Requiem
+
+Sing within 10 blocks. Foes are slowed for 2 seconds and get 40% Slumber. Undead mobs fall asleep at once. You and allies lose 15 madness, planted desires and curse links.
+
+### Ritual Proficiency
+
+Passive. Ritual abilities cost 20% less spirituality. In Darkness this is Requiem, and it also helps with rituals you copy from another Pathway.
+
+### Permanent Spirit Vision
+
+Passive. You see players within 50 blocks who are in spirit form or hidden by the Self Concealment or Secret of a Beyonder weaker than you. Other ways of hiding still work on you.
+
+## Sequence 5: Spirit Warlock
+
+### Spirit Control
+
+* Each cast uses up a sealed spirit of the right kind.
+* **Terror Banshee (Terror):** damages and slows foes around the one you look at within 30 blocks.
+* **Severed Hands (Poltergeist):** damages a foe within 20 blocks and pulls them to you.
+* **Shapeshifting Decoy (any):** a double draws mobs for 8 seconds or until hit.
+* **Natural Flight (Natural):** fly for 15 seconds, 300 at Sequence 1.
+* **Mud Spirit (Poltergeist):** burrow 10 blocks forward.
+* **Command Spirits (any):** up to 6 fight for you.
+* **While they are out, left-click:** they attack the foe you look at, or come back to you. Sneak + left-click: seal them again for the cost of a cast.
+
+### Spirit Sealing
+
+* Passive. Killing these mobs seals their spirits for Spirit Control, up to 2 of each kind, 32 at Sequence 1.
+* **Terror:** zombies, ghasts, withers.
+* **Poltergeist:** skeletons, vexes.
+* **Natural:** phantoms, zombified piglins, allays.
+* **Right-click soul sand or soul soil:** use it up. For 15 seconds, double-tap jump to leap and float down. Sneak to place the block instead.
+
+## Sequence 4: Nightwatcher
+
+### Night Domain
+
+Open a 16-block domain for 12 seconds. Foes inside take damage every second, are slowed and deal 20% less damage to you. While you are inside, your Darkness Reserve is full.
+
+### Hair Entanglement
+
+Right-click: raise dark hair under the foe you look at, or the spot you look at, within 20 blocks. After half a second, a foe there takes damage, is rooted for 1.25 seconds and gets 35% Slumber. Players can step out in time, but mobs cannot. If it catches nobody, it costs nothing.
+
+### Self Concealment
+
+* **Self:** right-click to toggle, drains 40 spirituality each second. You are hidden from everyone, except players strong enough to see through it. Mobs and aimed abilities cannot target you. You cannot hit players or cast.
+* **Shroud:** you or the ally you look at within 20 blocks are harder to divine for 10 minutes.
+* **Mist:** you or that ally look like another player for 5 minutes. Right-click again to take off your own mist.
+* **Sneak + right-click:** always yourself, never the ally.
+* Fighting ends Self and Mist, and you cannot start them in a fight.
+
+### Misfortune Blessing
+
+Passive. Fortune curses of weaker Beyonders do not work on you. Every 12th hit you take within 26 seconds misses. Damage over time and hits below 3% of your health do not count.
+
+### Bloodline
+
+Passive. Right-click a Blood Vial from a player of Sequence 4 to 1 to copy one of their passives. From Sequence 2, you can also copy an active ability. Replacing a copy gives you 40 madness and locks that slot for 7 days.
+
+## Sequence 3: Horror Bishop
+
+### Sword of Darkness
+
+* **Right-click:** toggle, drains spirituality. Hold a dark blade.
+* **Fully charged swing:** deals damage and gives 20% Slumber. Sleeping foes take 30% more. Fast clicks land as soon as the blade is charged.
+* **Right-click with the blade:** send a wave 18 blocks ahead, once every 12 seconds.
+* **Drop key with the blade:** put it away.
+
+### Sleep
+
+Right-click: channel for 1.5 seconds. Then every foe within 12 blocks falls asleep for 2.5 seconds or until hit. It does not work on players stronger than you. If you repeat it within 18 seconds, it gets shorter each time, and the fourth does nothing.
+
+### Horror Aura
+
+* **Right-click:** toggle, drains spirituality. Foes within 10 blocks take damage every second. Players there who look at you take extra damage, gain 2 madness and are blinded for 1 second, once every 3 seconds.
+* **Left-click while it is on:** damage foes in a 10-block cone and slow them for 1.5 seconds, once every 12 seconds.
+
+### Nightmare World
+
+* **Right-click:** open a 16-block dream around you for 10 seconds. Foes inside are slowed, and you and allies inside gain no madness from others.
+* **Right-click again while it is open:** blink to where you look inside it, up to 24 blocks, once every 3 seconds. The mode changes to Step by itself and back when the dream ends.
+
+## Sequence 2: Servant of Concealment
+
+### Concealed World
+
+* **Right-click:** toggle, drains spirituality. Hide a field and everyone in it from outsiders. Combat closes it.
+* **Left-click:** pick a radius of 15, 30, 60 or 100 blocks. Once it is open, choose who may enter.
+* **Sneak + left-click while yours is closed:** travel to another open Concealed World.
+* Allies can enter, but cannot leave until it closes. Everyone else is pushed out, except Darkness Beyonders of Sequence 2 or higher.
+
+### Authority of Concealment
+
+* **Banish:** the foe you look at within 20 blocks is stunned and blinded for 3 seconds, but nothing can hurt them.
+* **Vanish:** for 2 seconds, you are invisible and nothing can hurt you, but you cannot attack or cast.
+* **Secret:** up to 4 allies within 40 blocks, first the one you look at, then the nearest, are invisible for 10 minutes or until they fight. Not in combat.
+
+### Truth of Concealment
+
+The player you look at within 30 blocks cannot use the last ability they cast for 8 seconds.
+
+### Reverse Concealment
+
+Reveal enemy players within 40 blocks who were hidden by a Beyonder weaker than you. They cannot hide again for 30 seconds.
+
+### Serene Body
+
+Passive. You gain 30% less madness, and monsters stop hunting you. While you are not hidden, other players within 12 blocks, allies too, cannot use Devil's Instinct or Premonition.
+
+## Sequence 1: Knight of Misfortune
+
+### Knight's Strength
+
+Passive. While your Darkness Reserve is under 25%, you have Strength II, Speed II and Resistance II. From 25% to 50%, you have level I of each, and above that nothing.
+
+### Darkness Resistance
+
+Passive. You take 20% less damage from Darkness abilities.
+
+### Blessing of Misfortune
+
+Curse the foe you look at within 30 blocks for 12 seconds. They take 15% more damage. If they are a player, every 3rd ability they use fails.
+
+### Kingdom of Misfortune
+
+Claim the ground 16 blocks around you for 20 seconds. Every 3 seconds, up to 4 foes inside each get a 3-block circle under them. After 1.5 seconds, everyone still in a circle takes damage.
+
+### Darkness Authority
+
+* **Darkness Wave:** a wave sweeps 18 blocks ahead, damages foes and blinds them for 3 seconds.
+* **Darkness Slash:** damage every foe up to 4 blocks in front of you.
+* **Darkness Prison:** root and blind the foe you look at within 25 blocks for 2 seconds.
+
+### Servant of Darkness
+
+Passive. If you are in darkness, at night or in a Night Domain, a killing blow leaves you at 30% health instead. It costs 25 Darkness Reserve and 50 Reprieve, a meter that all your death saves share, and works once every 10 minutes.
+
+### Darkness Fusion
+
+* **Right-click:** for 3 seconds, you are invisible, have Speed II and nothing can hurt you, but you cannot attack or cast.
+* **Left-click:** end it early.
+
+### Commander of Spirits
+
+* **Right-click:** wild undead and spirit mobs within 16 blocks fight for you for 60 seconds, then vanish. They count towards your summon limit. You also steal the summons of weaker Death and Darkness foes.
+* **Left-click:** send all your summons at the foe you look at, or call them back if there is none.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

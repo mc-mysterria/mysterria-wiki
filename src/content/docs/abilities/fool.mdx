@@ -1,0 +1,231 @@
+---
+title: "Fool Pathway"
+description: "Every ability of the Fool Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Fool"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/fool.webp';
+
+<Figure src={sigil} alt="The emblem of the Fool Pathway" width={160} contain eager />
+
+**Trickster of fate and puppeteer of the unseen. Spirit-body tricks, borrowed tools and strings on friends and foes alike.**
+
+A trickster who never fights fair. You tie threads to foes with omens and paper daggers, slip away behind paper figurines, and from Sequence 5 turn a foe into a puppet that fights for you.
+
+| At a glance | |
+|--|--|
+| Difficulty | Demanding |
+| Good for | Solo, Control, Support |
+| Mark | Strung |
+| Neighbours | [Error](/abilities/error/), [Door](/abilities/door/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Seer
+
+### Divination
+
+Open a menu of divinations: sense danger, find a mob, an ingredient or a Wild Beyonder, see where a player is, or get a clue for your acting. Danger Premonition also ties a Strung thread to each foe it reveals.
+
+### Spiritualism
+
+Passive. Every 5 seconds you regain 1% of your maximum spirituality, plus 1% for each foe tied with Strung threads, up to 3% extra.
+
+### Seer's Omen
+
+Damage the foe you look at within 16 blocks and tie a Strung thread to them, up to 3 for 10 seconds. Air Bullet deals 10% more damage for each thread and uses them up.
+
+## Sequence 8: Clown
+
+### Paper Dagger
+
+Passive. Right-click with plain paper to throw it at a foe up to 40 blocks away. It deals damage and ties a Strung thread. You hold up to 3 throws, and one returns every 4 seconds.
+
+### Body Control
+
+Passive. Falls up to 20 blocks do not hurt. Once every 12 seconds, you dodge the next melee or projectile hit, and an Air Bullet fired within 5 seconds of it goes through every foe in its path.
+
+## Sequence 7: Magician
+
+### Damage Transfer
+
+Heal 60% of the damage you took in the last 10 seconds. What you do not need is thrown back at your last attacker within 20 blocks. You hold 2 charges, and one returns every 30 seconds.
+
+### Flaming Jump
+
+* **Right-click:** jump to the spot you look at, up to 40 blocks away, 60 at Sequence 5 and 100 at Sequence 4. Foes where you land get a Strung thread.
+* **Sneak and right-click:** jump to the waypoint you face, using it up. Sneak and place a torch, lantern, campfire or jack o'lantern to set one.
+* **Left-click:** pick a waypoint, or turn on auto mode, which jumps to one when a hit leaves you at 30% health, once a minute.
+* You hold 4 waypoints within 300 blocks, up to 8 within 2,500 at Sequence 3.
+
+### Air Bullet
+
+Fire a bullet of air up to 100 blocks. Each Strung thread on the foe adds 10% damage and is used up. From Sequence 5, it also bursts and damages foes near the impact.
+
+### Paper Figurine
+
+* **Create Figurine:** turn 8 paper into a figurine in 5 seconds, one after another until you hold 4. Cast again to stop. The first one turns auto mode on.
+* **Use Figurine:** toggle auto mode. A figurine cancels any hit from a foe worth at least 10% of your maximum health, moves you away and leaves a decoy that bursts.
+* **Purify Figurine:** use one up to remove harmful effects and block new ones for 5 seconds.
+* **Sneak and right-click:** swap out at once to the spot you look at, up to 30 blocks away. Clicking with a figurine in hand does the same.
+
+### Sound Illusion
+
+Send a note at the foe you look at. It bounces to other foes, damages each once and ties two Strung threads to the last. You send 1 note at Sequence 7, 2 at Sequence 5 and up to 6 at Sequence 0.
+
+### Underwater Breathing
+
+Passive. You can breathe underwater down to 20 blocks below the surface, 30 at Sequence 6 and 50 at Sequence 5.
+
+## Sequence 6: Faceless
+
+### Shapeshifting
+
+* Take the look of any online player or one of 9 mobs. From Sequence 4, 7 more mobs, such as Enderman and Warden.
+* **Right-click:** pick a look from a menu, or change back.
+* **Sneak and right-click:** copy whoever you look at within 30 blocks. Look at nobody to take your last look again.
+
+## Sequence 5: Marionettist
+
+### Spirit Thread Control
+
+* **Right-click:** thread the foe you look at within 15 blocks. Stay that close for 40 seconds to turn them into your marionette. Wounds and Strung threads make it faster, and their hits on you undo progress. Foes 3 or more Sequences above you are immune.
+* **Sneak and left-click:** let go.
+* **Sneak and right-click, from Sequence 4:** switch to all foes within 10 blocks.
+* A marionette of your Sequence or stronger gives you madness while you keep it.
+
+### Marionette Control
+
+* **Right-click:** control the marionette you look at, your last one or your only one within 50 blocks, up to 2,500 at Sequence 3. Your own body stays behind. Again to return.
+* **Left-click:** send marionettes within 25 blocks of the foe you aim at to attack it.
+* **Sneak and left-click:** call those within 50 blocks to follow you, or halt them if they already do.
+* **Sneak and right-click:** pick or manage them in a menu.
+* You deal 20% less damage in one without a Worm of Spirit. If it dies, you return with 10 madness.
+
+### Marionette Perception
+
+For 30 seconds, your marionettes glow for you, and your action bar shows how many you have and the nearest one's health and distance. Cast again to end it early.
+
+## Sequence 4: Bizarro Sorcerer
+
+### Worms of Spirit
+
+Give up 40% of your maximum spirituality and half your maximum health to draw out a Worm of Spirit, the item Bestowal needs. You must have more than half your health.
+
+### Bestowal
+
+* **Right-click:** give the marionette you look at a Worm of Spirit, or pick one from a menu. It then acts on its own. If it dies, it returns after 30 seconds for 15% of your maximum spirituality. A third death within 10 minutes destroys it.
+* A player marionette goes free after 20 minutes. Bestowal keeps a copy of them one Sequence weaker instead, and you can own one such copy.
+
+### Marionette Position Swap
+
+* **Right-click:** swap places with the marionette you look at, your last one or your only one, up to 1,000 blocks away, or 2,500 from Sequence 3. If you have several and used none yet, pick one from a list.
+* **Sneak and right-click:** always open the list.
+* It does not work with player marionettes.
+
+### Return to Body
+
+Stop controlling your marionette and return to your own body.
+
+## Sequence 3: Scholar of Yore
+
+### Historical Void Borrowing
+
+* **Right-click:** borrow what you have chosen.
+* **Borrow Power:** heal 10% health every 2 seconds for 20 seconds.
+* **Borrow Lucidity:** cure Mental Plague, Desire, mutation and up to 35 madness, and hide half of your scars for a short time.
+* **Borrow Spirituality:** pay 50% now, then regain 100% over a minute while weakened.
+* **Snapshots:** save your health and madness. The spell then turns to Restore by itself, and the next right-click within 5 minutes brings them back.
+
+### Historical Projection Summoning
+
+* **Right-click:** use the chosen mode.
+* **Left-click with projections out:** send them all at the foe you look at. With no foe there: call them back.
+* **Sneak + left-click:** change mode.
+* **Summon from Kill:** bring back the strongest thing you killed in the last 5 minutes for 30 seconds. Sneak + right-click: pick from a list.
+* **Make Pact:** the player you look at, or the nearest within 10 blocks, can agree to be summoned later. Record Item Pact does this for the item in your off hand.
+* **Possess Projection:** see through the nearest one for 45 seconds. Sneak to return.
+* **Dismiss:** end them all.
+* You can have 3 at once, more from Sequence 2.
+
+### Historical Void Hiding
+
+* **Right-click:** become an invisible, flying spirit that nothing can hurt, for 10 seconds or 3 in combat. You cannot attack, cast or go more than 8 blocks from where you started.
+* **Right-click again:** step out early, where you went in.
+
+### Historical Fog
+
+Right-click: fill 20 blocks around where you stand with fog for 12 seconds. Foes who enter are slowed and can barely see. On players the slow lasts 8 seconds and the darkness 4.
+
+## Sequence 2: Miracle Invoker
+
+### Astral Projection
+
+* **Right-click:** roam as a spirit within 120 blocks of your body for 60 seconds, not in combat.
+* **Right-click again:** return.
+* You are warned when your body is hit, and the damage reaches you when you return. If the body is destroyed, you return with 1 health and 20 madness.
+
+### Wish Scroll Generation
+
+Create a wish scroll and give it to another player. They right-click with it to pick an item, and the wish appears on your Wish Board, which holds 5.
+
+### Wish Board
+
+See the wishes made with your scrolls. Click one while its player is online and you carry the items to hand them over and earn Wish Pool, up to 400 a week. Accept tells the player you will bring them. Wish Pool pays for your miracles.
+
+### Miracle Invocation
+
+* **Right-click:** pick a miracle. The sizes cost 50, 150, 300 and 600 Wish Pool.
+* **Sneak + right-click:** repeat your last miracle of this size without the menu. If you cannot pay or it would distort, the menu opens.
+* Major adds Conjuration, which creates an item.
+* Grand adds Resurrection, which saves you from one death for 1,000 and 50 Reprieve.
+* All others fill your Distortion, which drains over time. A miracle that would fill it to the top fails or backfires and gives you 5 to 30 madness.
+
+### Wisher's Guide
+
+Open a written guide to wishes, item tiers, Distortion, the Wish Pool and miracles.
+
+### Enhanced Intuition
+
+Passive. An outline marks mobs hunting you within 30 blocks, or 40 at Sequence 1, and hostile players within 20 blocks who just attacked. A chime rings for each new one.
+
+## Sequence 1: Attendant of Mysteries
+
+### Realm of Mysteries
+
+Raise a Realm 64 blocks around you for up to 10 minutes. Cast again to end it. It drains spirituality. Enemy players pay 10% of their spirituality to enter and glow for you inside. Your abilities cost 20% less there.
+
+### Location Grafting
+
+* Link two spots up to 256 blocks apart where you may build. You and allies who step on one end move to the other. You can have three links.
+* **Right-click:** mark the spot you stand on. Do it again elsewhere to link the two for 10,000 spirituality, or on the same spot to unmark it.
+* **Left-click:** switch or remove a link, or type coordinates.
+
+### Spirit Thread Regeneration
+
+Passive. When someone you are turning into a marionette eats within 24 blocks of you, you get 15% closer.
+
+### Combat Grafting
+
+* Affects enemy players within 36 blocks.
+* **Loop:** for 45 seconds, they cannot leave a dome until they have tried several times.
+* **Abilities:** for 30 seconds, they cannot switch their toggles, which then turn off.
+* **Consumables:** for 45 seconds, their food feeds you.
+* **Spirituality:** for 15 seconds, they pay your costs, up to 25% of your maximum.
+
+### Inventory Grafting
+
+* **Container:** open the container you look at. If you look at none, it reopens the last one from up to 96 blocks away, where claims allow.
+* **Ender Chest:** open your own Ender Chest.
+
+### Grey Fog's Concealment
+
+Passive. You are much harder to divine, sense, observe or prophesy about. Every 5 seconds, each harmful potion effect on you drops one level.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

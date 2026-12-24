@@ -1,115 +1,114 @@
 ---
-title: "Brewing and Potions"
-description: "How to brew Beyonder potions on Mysterria: the Magic Cauldron and altar tiers, recipes and pages, ingredients, the brewing minigame and potion expiry."
-sidebar:
-  label: Brewing and Potions
-  order: 3
+title: "Brewing Potions"
+description: "Recipes, altars, fees and the Heat Ring: how to brew Beyonder potions on Mysterria without losing the ingredients."
 ---
 
-import {Figure, Notice} from '~/components/mdx';
-import cauldron from '../../../assets/magic/cauldron.png';
-import practiceMenu from '../../../assets/magic/brewing-practice-menu.webp';
-import practiceResult from '../../../assets/magic/brewing-rehearsal-result.webp';
-import minigame from '../../../assets/magic/brewing-minigame.webp';
-import drinkConfirm from '../../../assets/magic/brewing-drink-confirm.webp';
+import {Figure} from '~/components/mdx';
+import heatRing from '~/assets/menus/heat-ring.png';
+import crudeAltar from '~/assets/build/crude-altar.png';
+import brewingAltar from '~/assets/menus/brewing-altar.png';
+import potionAndRecipe from '~/assets/items/potion-and-recipe.png';
 
-Every Sequence starts with a potion, and you brew it yourself at a Magic Cauldron. Brewing works the same way for Sequence 9 and for every potion after it.
+**Brewing is cooking: a recipe, the right ingredients, a pot, and a steady hand on the heat.** Apart from a lucky first potion, this is how you get stronger, so you will be doing it a lot.
 
-## What do I need to brew a potion?
+## What you need
 
-- A **recipe** for the potion's Pathway and Sequence, or a full set of its **Recipe Pages**.
-- A **Magic Cauldron**, the brewing altar you build from a blueprint.
-- The recipe's **main** and **supplementary ingredients**. One **Beyonder Characteristic** of the same Pathway and Sequence can replace all the main ingredients.
+**A recipe book.** Found in chests, whole or as loose pages. Put one of each page of the same recipe into a crafting grid to make the book. Inspiration can buy it too. Right-click the book to see every ingredient and where it comes from. A brew uses the book up.
 
-To drink anything stronger than Sequence 9, you also need at least 95% [Acting](/magic/acting/), and your [ritual](/magic/rituals/) counts.
+<Figure src={potionAndRecipe} alt="Six items of the Fool pathway side by side: a purple recipe book, a potion with purple liquid, a purple Beyonder Characteristic, and the ingredients rose, horn and herb." caption="From left: a recipe, a potion, a Beyonder Characteristic and three ingredients, all of the Fool pathway." gui />
 
-## The Magic Cauldron (brewing altar)
+**The ingredients.** They come from creatures, chests and nodes in the world. You can ask the chests for one certain ingredient, see [Inspiration](/magic/inspiration/). Friendly Wild Beyonders trade them, and the Chemist sells some of the supplementary ones.
 
-The altar comes in three tiers, and the tier shifts your brewing result by one grade.
+**A brewing altar.** The simplest one you build yourself: nine cobblestone in a flat square and a crafting table on the middle one. A better one, the **Ritual Altar**, comes from a scroll you find in chests. You can build and raise altars anywhere you are allowed to build.
 
-| Altar | Effect on the brewing minigame |
-|---|---|
-| **Crude Altar** | Your result drops one grade (Excellent becomes Good, Good becomes Poor, Poor becomes Failed) |
-| **Ritual Altar** | No change |
-| **Grand Altar** | Your result rises one grade (Failed becomes Poor, Poor becomes Good, Good becomes Excellent) |
+**The fee.** A little money. Stronger potions cost more.
 
-Blueprints come from loot chests as a **Strange Scroll**, the **Altar Scrolls** category of [Loot Focus](/magic/loot/#loot-focus-pity). Hold the scroll and **right-click a block** to preview the structure, then **right-click again** to place it in a clear area. Left-clicking does nothing.
+## How to brew
 
-<Notice tone="warn" title="Sacrificial Altars cannot brew">
-  The **Crude Sacrificial Altar**, **Sacrificial Altar** and **Grand Sacrificial Altar** look similar, but they are for advancing [Boons](/magic/boons/) and cannot brew potions. Check the scroll's name before you place it.
-</Notice>
+1. Put the book and the ingredients into the altar. If something is missing, it tells you what.
+2. Click **Brew** once. It shows you the fee and what can happen. Nothing is spent yet.
+3. Click again to start.
+4. Keep the **Heat Ring** steady. This is a small timing game. The altar has a practice button, so try it there first.
 
-## Recipes and Recipe Pages
+<Figure src={brewingAltar} alt="The Brewing Altar window with the Fool recipe book in the still, two main ingredients on the left, one supplementary ingredient on the right, a green ready sign, and the pointer on the green Brew button." caption="Everything the recipe asks for is in place, so the lower window of the still turns green and you can brew." gui />
 
-You can find a **full recipe**, or a recipe split into **Recipe Pages** named "Recipe Page *n* (Sequence *s*)".
+## How did it go?
 
-| Page | Contains |
-|---|---|
-| Page 1 | The main ingredients |
-| Page 2 | The supplementary ingredients |
-| Page 3 | The ritual requirements |
+Your timing decides, not luck.
 
-Sequence 9 has no ritual, so its recipes have only pages 1 and 2. Right-click a page to read it. To turn pages into a recipe, put **exactly one of each page** for the same Pathway and Sequence into a crafting grid, with nothing else.
+* **Excellent:** a fine potion. It gives your next bar a small head start.
+* **Good:** a normal potion.
+* **Unstable:** it works, but drinking it adds some madness.
+* **Failed:** no potion.
 
-Recipes can be for any Pathway, not only your own. To switch Pathway with a potion, see [Pathways](/magic/pathways/#can-i-change-pathways).
+## If you fail
 
-## Ingredients
+You lose the book, the supplementary ingredients and the fee. But your **main ingredients are not wasted**. They melt together into one **characteristic**, which replaces *all* the main ingredients when you try that potion again.
 
-Each potion has its own main and supplementary ingredients, and they come in three kinds.
+Don't log out in the middle to dodge a bad result. You get your items back, but the recipe is locked for a short while.
 
-- **Foundable** ingredients come mostly from loot chests.
-- **Droppable** ingredients come mostly from [Beyonder Creatures](/magic/creatures/).
-- **Mineable** ingredients grow as glowing red nodes in the world. Right-click one to harvest it.
+## Potions don't keep
 
-Wild Beyonders and Rift Bosses are other sources, covered in [Loot and Loot Focus](/magic/loot/#ingredients). With the [Client Mod](/guides/client-mod/), hovering an ingredient shows its Pathway, its Sequence, and whether it is main or supplementary.
+A potion goes bad after a couple of days and hardens into a sealed artifact. The label shows the date. Storing it in a chest doesn't stop the clock, so brew when you are nearly ready to drink.
 
-## How do I brew?
+## Where to find it
 
-Open your Magic Cauldron. Put the **main ingredients** (or one Beyonder Characteristic) in the red slots on the **left**, the **supplementary ingredients** in the blue slots on the **right**, and the **recipe** in the yellow slot at the **top centre**.
+Click a finished brewing altar.
 
-<Figure src={cauldron} alt="The Magic Cauldron menu with the main slots on the left, the supplementary slots on the right and the recipe slot at the top" caption="Main ingredients left, supplementary right, recipe at the top." contain />
+## In depth
 
-Put the ingredients in the same order the recipe lists them. If anything is wrong, nothing happens and you keep your items. Extra copies of an ingredient are given back.
+### The altar matters
 
-When everything matches, a short **brewing minigame** starts, and your grade decides the result.
+There are three kinds of altar, and a better one forgives more mistakes:
 
-| Grade | Result |
-|---|---|
-| **Excellent** | You get the potion |
-| **Good** | You get the potion |
-| **Poor** | 50% chance of the potion. Otherwise the brew fails |
-| **Failed** | The brew fails, with a small explosion and a few seconds of Poison |
+* a **Crude Altar**, the one from cobblestone, takes 15 points off your score
+* a **Ritual Altar**, from a scroll, changes nothing
+* a **Grand Altar** adds 15 points
 
-**A failed brew** uses up the **recipe** and the **supplementary ingredients**. Your main ingredients fuse into a **Beyonder Characteristic** of that Pathway and Sequence, which you can use as the main ingredient next time.
+<Figure src={crudeAltar} alt="Nine cobblestone in a flat square with a crafting table on the middle one." caption="The Crude Altar: nine cobblestone and a crafting table." gui />
 
-The minigame gets harder for stronger Sequences, from very easy at Sequence 9 to hardest at Sequence 2 and above. **Moon** Beyonders get it one step easier.
+Potions of the **Moon** pathway get 10 points extra on any altar, whoever brews them.
 
-<Figure src={minigame} alt="The Focus your will minigame, a chest menu with three buttons where one glows green" caption="Focus your will, one of the minigames. Click the glowing button before time runs out." contain />
+### The grades
 
-`/coi practice` lets you rehearse the minigames for free, with nothing at stake.
+Your Heat Ring score, plus the altar's effect, is compared with fixed marks:
 
-<Figure src={practiceMenu} alt="The Choose a rehearsal menu with six minigame icons" caption="The menu that /coi practice opens. Pick a minigame to rehearse it." contain />
+| Final score | Result |
+|-------------|--------|
+| 80% or more | Excellent |
+| 50% or more | Good   |
+| 20% or more | Unstable |
+| below 20%   | Failed |
 
-<Figure src={practiceResult} alt="Chat lines reading Rehearsal result Good 60 percent, practice only, nothing was gained or lost" caption="A rehearsal ends with your grade in chat." contain />
+So on a good altar a fairly average round is already safe. There is no hidden roll. The same score on the same altar always gives the same grade.
 
-## Drinking the potion
+**Excellent** starts your next bar at 5%. **Unstable** adds 8 madness when you drink it.
 
-When you drink, a confirmation screen shows what the advancement will cost in missing Acting, an incomplete ritual or a risky Pathway switch. Nothing happens until you confirm, and cancelling gives the potion back.
+### Ingredients
 
-<Figure src={drinkConfirm} alt="The Advancement Details screen with a green Confirm button, the potion, and a tooltip saying there are no drawbacks and the advancement is safe" caption="The confirmation screen for a first potion. With nothing missing, it says the advancement is safe." contain />
+* Every recipe wants exact ingredients. A similar one from another recipe won't do.
+* It doesn't matter which slot you use, as long as main and supplementary ingredients are on their own sides.
+* Putting in too many is fine. You get the extra back.
+* A **characteristic** of the same pathway and Sequence replaces the whole main half. You get characteristics from failed brews, Wild Beyonders and broken artifacts.
 
-After you confirm, another short minigame runs. **Excellent** gives a short burst of Regeneration and Speed, and **Good** gives nothing extra. **Poor** or **Failed** adds some temporary Madness (more on Failed), plus Nausea or Blindness for a few seconds.
+### The Heat Ring
 
-A potion only works if it is **exactly one Sequence stronger** than your current Sequence. Any other potion is refused. See [Madness and Mutation](/magic/mutation/#advancement-costs) for what advancing can cost.
+* You can abandon it, but the rounds you didn't play score zero. It is not a free retry.
+* Closing the window doesn't stop it. It opens again.
+* If you are disconnected, your items come back, and that one recipe stays locked for 10 minutes.
 
-## How long does a potion last?
+<Figure src={heatRing} alt="The Heat Ring game: a white marker stands over the bright green field in a row of nine, with two darker green fields on each side, numbered buttons 1 to 9 below, and one of three round lights lit." caption="Round two of the Heat Ring: the marker stopped on the bright green field, which is a perfect hit." gui />
 
-A potion lasts **48 hours** from the moment it is made, and its description shows the time left. When it expires, it turns into a **Sealed Artifact** of the same Pathway and Sequence. If there is none, it becomes a **Beyonder Characteristic**, and failing that a **Ruined Potion**. An expired potion can no longer advance you.
+### When the clock starts
 
-A potion you receive as a reward gets a fresh 48 hours when it first enters your inventory.
+A potion lasts **48 hours**, counted from the first moment it sits in any player's inventory. After that it keeps running everywhere, including in chests and in the hands of other players. The label even tells you *which* artifact it will turn into, so some people let potions expire on purpose.
 
-## Other ways to get a potion
+Some pathways can extend or freeze this clock. If a potion says it never crystallises, someone did that.
 
-- Loot chests sometimes hold a finished potion, and the **Potions** category of [Loot Focus](/magic/loot/#loot-focus-pity) guarantees one.
-- A Sun Beyonder at Sequence 4 can dissolve a potion or Sealed Artifact held in the offhand into its Beyonder Characteristic, with **Beyonder Characteristic Purification**.
-- The **Sequence 0** potion is brewed from the Sequence 0 recipe and **three Sequence 1 Beyonder Characteristics** of the same Pathway, with nothing else. See [Sequence 0](/magic/sequence-zero/).
+## Common questions
+
+**Should I brew early and wait?** No. Gather early, brew late. Ingredients don't expire, potions do.
+
+**Can someone else brew my potion?** Yes. Potions you brew can be handed over, but the clock is already running.
+
+**I have the main ingredients but no book. Can I brew?** No. The book is always needed, and each brew uses one up, so a second try needs a second book.

@@ -1,159 +1,85 @@
 ---
-title: "Beyonder Loot and Loot Focus"
-description: "Where to find Beyonder recipes, pages, potions and ingredients on Mysterria, how loot chests refill, and how Loot Focus (pity) guarantees what you need."
+title: "Chests and Nodes"
+description: "What the chests in the structures of Mysterria can hold, with exact chances, and how to find glowing ingredient nodes."
 sidebar:
-  label: Loot and Loot Focus
-  order: 4
+  badge: "New!"
 ---
 
 import {Figure} from '~/components/mdx';
-import lootFocus from '../../../assets/magic/loot-focus-menu.webp';
-import sequenceFocus from '../../../assets/magic/loot-sequence-focus.webp';
-import pityBar from '../../../assets/magic/loot-pity-action-bar.webp';
+import ingredients from '~/assets/items/ingredients.png';
+import lootOdds from '~/assets/menus/loot-odds.png';
 
-Recipes, Recipe Pages, potions, altar blueprints and many ingredients come from **loot chests** in the world. **Loot Focus**, the pity system, makes sure bad luck never lasts forever.
+**The old places of the world are full of chests, and every one of them is a small lottery ticket.** You always know the odds, and a losing ticket is still worth something.
 
-## Where are the loot chests?
+## Chests
 
-**Every chest in a naturally generated structure is a Beyonder loot chest.** That includes villages, mineshafts, dungeons, temples, shipwrecks, buried treasure, bastions and ruined portals. There is no special glowing Beyonder chest to look for.
+Open chests in villages, ruins, temples, ships, mines and every other structure of the world. A chest may hold, for you:
 
-When you open one and Beyonder loot drops, it **pops out next to the chest** and glows for a few seconds. A chat message tells you something has appeared.
+* an **ingredient**
+* a **recipe page** or a whole **recipe book**
+* a ready **Sequence 9 potion**
+* an **altar scroll**
 
-:::note[Each chest pays you only once]
-Each player gets a given chest's loot **once**. After **12 hours to 2 days** the chest refills, but only for players who have not looted it yet. Your action bar shows "Refill in ..." when you open it. A chest someone else emptied still pays you, but your own old chests do not.
-:::
+What it gives goes straight into your bags. If there is nothing for your next potion, you get [Inspiration](/magic/inspiration/) instead.
 
-## What can a chest give?
+You can't loot the same chest twice. If somebody else emptied it before you, it fills up again after a while, and it tells you when.
 
-Each chest you open rolls for Beyonder loot.
+## Glowing nodes
 
-| Loot | Chance per chest | Notes |
-|---|---|---|
-| Recipe | 1% | A full recipe for one potion |
-| Recipe Page | 3% | One page of a recipe. See [Brewing](/magic/brewing/#recipes-and-recipe-pages) |
-| Potion | 1% | A finished potion. It expires 48 hours after it is made |
-| Altar Scroll | 2% | A **Strange Scroll**, the blueprint for a brewing altar or a Sacrificial Altar |
+Some ingredients grow in the world itself. A **node** is a glowing red spot with a beam of light above it. **Right-click it** and the ingredient is yours.
 
-Most loot is for low Sequences. The rough odds are below.
+Nodes are personal. If you take one, it only disappears for you, so tell your friends where it is.
 
-| Sequence | Share |
-|---|---:|
-| 9 | about 44% |
-| 8 | 22% |
-| 7 | 15% |
-| 6 | 10% |
-| 5 | 7% |
-| 4 | 1% |
-| 3 | 0.5% |
-| 2 | 0.2% |
-| 1 | 0.1% |
-| 0 | 0.05% |
+New ones appear every day, mostly where people play. You only see a node when you are quite close.
 
-The **Law of Convergence** favours your own Pathway. In 60% of chests the item follows your own Pathway (70% of those) or one of your [neighbours](/magic/pathways/#neighbouring-pathways). Otherwise it is a random Pathway.
+## Good to know
 
-Chests in Ancient Cities also have a 7.5% chance to hold a custom music disc.
+* **Want one certain ingredient?** Ask the chests for it, for free. See [Inspiration](/magic/inspiration/).
+* **Hunting works too.** Most ingredients up to Sequence 4 come from creatures. See [Creatures and the Bestiary](/magic/creatures/).
+* **Chests that players placed don't count.**
+* **The recipe book tells you the source.** Under each ingredient it says whether a creature, a chest or a glowing node has it. Which creature it is, you see in the **Inspiration** window.
 
-:::tip[Daily Tides]
-On a **Tide of Fortune** day, chests give loot 2.5 times as often, pity fills in half the chests, and rare loot is 2.5 times as likely. On a **Deep Tide** day there are twice as many mineable nodes and chests find ingredients twice as often. See [Daily Tides](/guides/tides/).
-:::
+## Where to find it
 
-## Ingredients
+Grimoire → **Inspiration** → **Where loot comes from** shows every chance and how long you can still wait at most. `/coi loot odds` opens the same page.
 
-Ingredients come in three kinds, and **none of them can be focused** with Loot Focus.
+<Figure src={lootOdds} alt="The window Where loot comes from, an open book with six icons for what a chest can hold on the left and general rules on the right, with a tooltip saying the charm altar scroll comes in exactly 1 of every 400 chests." caption="Point at an icon to see how often a chest holds it and how long you can wait at most." gui />
 
-### Foundable ingredients
+## In depth
 
-These turn up in loot chests, next to the chest like other loot, so explore new structures.
+### What a chest can hold
 
-### Droppable ingredients
+| Find | How often | Never longer than |
+|------|-----------|-------------------|
+| Ingredient, one in four is a main one | 1 in 20 chests | 39 chests |
+| Recipe page | 3 in 100 | 199 |
+| Whole recipe book | 1 in 100 | 199 |
+| Sequence 9 potion | 1 in 100 | 199 |
+| Ritual Altar Scroll | 1 in 400 | 799 |
+| Charm Altar Scroll | 1 in 400 | 799 |
 
-These drop from [Beyonder Creatures](/magic/creatures/). Hunt the right creature in the right biome. A [Crimson Moon](/magic/crimson-moon/) brings far more creatures.
+Every row is decided separately, so one chest can hold two things.
 
-### Mineable ingredients
+**Before your first potion** every pathway is equally likely, and almost everything is for Sequence 9. **As a Beyonder**, a recipe or an ingredient is for your own pathway in six cases out of ten, for a neighbouring one in one out of four, and otherwise for any. Half of them are for your next step.
 
-These appear in the world as **nodes** that **glow red** and send up a **beam** you can spot from a distance. **Right-click** a node to harvest it.
+### Strong ingredients
 
-- A new set of nodes is placed **every day**, near where players are active.
-- Common ingredients get about 3 nodes a day. Rarer ones get fewer, and the rarest have a 15% chance of a single node each day.
-- Beyonders with a Divination ability can use **Vein Divination** to find a node, once every 5 minutes.
-- The "mineable ingredients" [bounty](/magic/acting/#bounties) points you to a live node too.
+Everything for Sequence 9 to 4 has a creature, a node or a chest. For **Sequence 3 to 1**, almost all ingredients lie in chests and a few in nodes. No creature carries them, but a [Wild Beyonder](/magic/wild-beyonders/) of that Sequence drops one when you beat it.
 
-### Other sources
+<Figure src={ingredients} alt="Fourteen potion ingredient items in two rows: vial, crystal, flower, herb, eye, feather, horn, heart, essence, dust, relic, root, scroll and shell." caption="Ingredients come in many shapes, and the shape tells you what kind of thing it is." gui />
 
-- [Wild Beyonders](/magic/wild-beyonders/) trade Pathway goods and can drop ingredients.
-- [Rift Bosses](/guides/bosses/) pay out in a roulette that can hold ingredients, recipes, potions and Beyonder Characteristics.
-- The [Brilliant Emporium](/guides/emporium/) sells some ingredients.
-- Spare ingredients can be sold to nitwit and jobless villagers for [Energy Shards](/guides/economy/#energy-shards).
+Such a node only shows itself to you if it is for your very next Sequence, or for one you already passed. For a Sequence 3 ingredient you must be Sequence 4 or stronger.
 
-## Loot Focus (pity)
+### Finding a node
 
-**Loot Focus** guarantees the loot you need. You pick one type of loot, and every loot chest you open adds 1 to its counter. When the counter reaches the **threshold**, that chest is guaranteed to give you the focused loot.
+* The divination **Vein Divination** gives direction and distance to the nearest one. See [Divination and Keeping Secrets](/magic/divination/).
+* A commission that asks you to collect nodes tells you the way to the next one.
+* Or walk. Look for the red light at night.
 
-### How do I set my Loot Focus?
+## Common questions
 
-1. Type `/magic`.
-2. Click **Loot Focus** (the hopper).
-3. Pick one type: **Recipes**, **Pages**, **Potions** or **Altar Scrolls**.
-4. Optionally pick a **Sequence bracket** (see below), or keep **Any Sequence**.
+**The chest is empty.** Somebody was there before you. It refills after half a day to two days.
 
-<Figure src={lootFocus} alt="The Loot Focus menu with the Recipes tooltip showing 0 of 150 chests" caption="The Loot Focus menu. Hover over a type to see your progress toward it." contain />
+**I found a recipe for a pathway I don't play.** Sell it, trade it or give it to a friend. You got Inspiration for that chest anyway.
 
-After each chest, your action bar shows your progress as "Pity: X/Y".
-
-<Figure src={pityBar} alt="The action bar reading Pity: 1/150 and Refill in 1d 16h after opening a loot chest" caption="The action bar after opening a loot chest with a Loot Focus set." contain />
-
-### How many chests does it take?
-
-With **Any Sequence**, the thresholds are below.
-
-| Focus | Chests |
-|---|---|
-| Altar Scrolls | 50 |
-| Pages | 100 |
-| Recipes | 150 |
-| Potions | 200 |
-
-Recipes and Pages have separate counters. Focus Pages if you are collecting pages, and Recipes if you want a finished recipe.
-
-### Sequence brackets
-
-You can narrow the reward to a bracket of Sequences. The threshold is then multiplied by the bracket's multiplier, and again by **x1.5 for every Sequence** between your own Sequence and the strongest Sequence in the bracket. A Sequence 9 player aiming at the High bracket (9 to 7) pays x1.5 twice.
-
-| Bracket | Sequences | Multiplier |
-|---|---|---|
-| High Sequences | 9 to 7 | x2 |
-| Middle Sequences | 6 to 4 | x4 |
-| Low Sequences | 3 to 1 | x8 |
-| Peak | 0 | x15 |
-
-Example thresholds for **Recipes**:
-
-| Your Sequence | High (9 to 7) | Middle (6 to 4) | Low (3 to 1) | Peak (0) |
-|---|---|---|---|---|
-| 9 | 675 | 4,557 | 30,755 | 86,498 |
-| 7 | 300 | 2,025 | 13,669 | 38,444 |
-| 4 | 300 | 600 | 4,050 | 11,391 |
-
-Aim at brackets close to your own Sequence. The menu shows your real threshold for each bracket before you pick it.
-
-<Figure src={sequenceFocus} alt="The Sequence Focus menu with one icon for each bracket" caption="Click a focused type again to open the Sequence Focus menu and pick a bracket." contain />
-
-### Pinning your next potion
-
-When you focus **Potions**, you can also click **Aim at your next Sequence** and pin one exact potion (a Pathway and a Sequence).
-
-- A pin on a Pathway **you already walk** costs the same as its bracket.
-- A pin on **another Pathway** costs twice as much, and is refused if that Sequence's seats are full.
-- If a pin can no longer be delivered, your progress is **kept**, not spent. Pin another target to claim it.
-
-Even without a pin, a potion paid out by pity aims at a Pathway you walk, at your next Sequence.
-
-### When does the counter reset?
-
-- A pity payout always resets the counter to 0.
-- Finding the focused loot naturally resets it only if it falls inside your bracket (or is your pinned potion). A lower-tier natural drop keeps your progress.
-- Changing your focus to another type drops a bracket that the new type cannot pay out in.
-
-:::note[Path of Resolve]
-New players who chose **Path of Resolve** start with their Recipes counter one chest short of the guarantee. Focus **Recipes** with **Any Sequence** and the next chest gives a recipe, for any Pathway and Sequence. See [Quick Start](/general/start/#4-choose-your-starter-bonus).
-:::
+**Where are the potions of Sequence 8?** Not in chests. You brew them. The only shortcut is a Potion Exchange Token, see [Special Items](/guides/special-items/).

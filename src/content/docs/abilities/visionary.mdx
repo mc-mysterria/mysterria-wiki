@@ -1,0 +1,257 @@
+---
+title: "Visionary Pathway"
+description: "Every ability of the Visionary Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Visionary"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/visionary.webp';
+
+<Figure src={sigil} alt="The emblem of the Visionary Pathway" width={160} contain eager />
+
+**Reader of minds and dreams. Reads intent, soothes or unsettles, and fights through the mind.**
+
+You read a foe first and break them second. Looking and light attacks build Insight, then you spend it to slow, silence, root or stun.
+
+| At a glance | |
+|--|--|
+| Difficulty | Moderate |
+| Good for | Solo, Control |
+| Mark | Insight |
+| Neighbours | [Sun](/abilities/sun/), [Tyrant](/abilities/tyrant/), [White Tower](/abilities/tower/), [Hanged Man](/abilities/hanged/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Spectator
+
+### Unnerving Gaze
+
+Fire an eye up to 20 blocks. The first foe hit takes damage and gives you 1 Insight, up to 3 per foe for 12 seconds. Your stronger abilities use it up for more effect.
+
+### Body Language Analysis
+
+Passive. Keep your aim on a Beyonder within 20 blocks for 3 seconds to see their Pathway, Sequence, health and spirituality, or on a mob for 5 seconds to see its health. Reading a foe gives 1 Insight. From Sequence 8 you also see which of their abilities are on cooldown.
+
+### Enhanced Vision
+
+Toggle. You have Night Vision, and players within 15 blocks in plain sight glow for you alone. From Sequence 7, keeping it on costs nothing.
+
+## Sequence 8: Telepathist
+
+### Mind Probe
+
+* Hold your aim on a foe within 16 blocks for half a second to damage them, more for each Insight used.
+* **Players:** their next hostile ability aimed at you within 4 seconds fails, goes on cooldown and hurts them.
+* **Mobs:** cannot hurt you for 3 seconds, except bosses.
+
+### Emotion Perception
+
+Passive. Foes within 20 blocks and below 40% health carry a mark only you see. Hitting one gives 1 extra Insight, once every 4 seconds per foe.
+
+## Sequence 7: Psychiatrist
+
+### Psychological Cue
+
+* Affects a foe within 8 blocks after half a second. Each Insight used adds 0.4 seconds. From Sequence 6, it reaches 12 blocks and lasts 0.5 seconds longer.
+* **Stillness:** roots for 1.2 seconds.
+* **Hush:** silences for 1.2 seconds.
+* **Blind Spot:** they cannot see you for 2.5 seconds or until you strike.
+* **Lucid:** removes one control effect from you, but you cannot cast it while stunned or silenced.
+* **Sneak and right-click:** Lucid in any mode while a control effect holds you.
+
+### Frenzy
+
+Fire a bolt up to 20 blocks. The first foe takes damage and gives 1 Insight. If they already had 3, they are slowed for 2 seconds, lose spirituality and gain 3 madness instead. Mobs attack each other for 5 seconds.
+
+### Awe
+
+After half a second, foes within 6 blocks, or 10 from Sequence 4, take damage, are rooted for 1 second and give 1 Insight. From Sequence 4, foes with 3 Insight fall asleep for 2 seconds instead.
+
+### Placate
+
+* Takes 20 madness, plus 5 for each Sequence the target is below you, ends one control effect and cures Mental Plague.
+* **Right-click:** the ally you look at within 10 blocks, or yourself if you look at nobody.
+* **Sneak and right-click:** yourself.
+
+### Physical Enhancements
+
+Passive. You always have Speed I, and Night Vision wherever the light is dim.
+
+## Sequence 6: Hypnotist
+
+### Psychological Invisibility
+
+Turn invisible for 5 seconds, or 8 from Sequence 4. You cannot cast. Swinging, casting this again or taking damage ends it. Your first hit within 3 seconds after deals 25% more damage and gives 2 more Insight.
+
+### Battle Hypnotism
+
+* Hold your aim on a foe within 15 blocks for half a second to damage them and use up their Insight.
+* 0 or 1 Insight: slowed for 1.5 seconds.
+* 2 Insight: silenced for 1.5 seconds.
+* 3 Insight: stunned for 1 second.
+
+### Non-Combat Hypnotism
+
+* Works within 10 blocks.
+* **Beyonder players:** outside combat, pick one of their passives to switch off for 20 seconds. This triples the cooldown.
+* **Mobs:** one fights for you for 45 seconds, or 90 from Sequence 4. It does not work on bosses.
+* **Left-click:** send it at a foe within 25 blocks, or call it back if you aim at none.
+* **Sneak and left-click:** let it go.
+
+### Dragon Scales
+
+Passive. You take 8% less physical damage, 15% at Sequence 4 and 20% at Sequence 2. In your mythical form this doubles, up to 30%.
+
+## Sequence 5: Dreamwalker
+
+### Deep Calm
+
+Passive. Your Placate takes 15 more madness and ends every control effect instead of one. A player losing control to madness gets a 10% better chance to hold on, unless they are 2 or more Sequences above you.
+
+### Dream Traversal
+
+* **Step:** blink behind a player, villager, illager, witch, piglin or Beyonder creature within 24 blocks, damage them and gain 1 Insight.
+* **Travel:** outside combat, teleport to a sleeping player within 500 blocks after 3 seconds. The range doubles with each Sequence. They are told your name, and damage stops it.
+
+### Alteration
+
+* Write a dream card with sneak and left-click, outside combat.
+* Cast it on a player within 12 blocks who has your Insight. For 60 seconds, the first 2 times they do the card's action, such as jumping or casting, its effect hits them: root, silence, slow, darkness, damage or glowing. Insight spent adds more times.
+
+## Sequence 4: Manipulator
+
+### Hallucination
+
+For 6 seconds, the next hit from a player lands on their nearest ally within 12 blocks instead, and you wear that ally's face for 4 seconds. If no ally is near, the hit is halved.
+
+### Mind Storm
+
+Place a storm under the foe you look at, or on the ground up to 20 blocks away, for 6 seconds. Foes within 7 blocks, or 10 at Sequence 1, take damage every second and give Insight. Beyonders also gain 2 madness each time, up to 10. Walls block it.
+
+### Mind Dragon Breath
+
+After half a second, damage every foe in a cone 8 blocks ahead, more for each Insight used. Foes with 3 Insight are silenced for 1.5 seconds. If it hits no one, half the cooldown comes back.
+
+### Virtual Persona
+
+* You hold 3 mind wards, 4 from Sequence 3 and 5 from Sequence 1, and regain one a minute. Each blocks one control effect from a foe, such as a stun, root, silence or blindness. A slow still lands.
+* **Cast:** use all of them to end every control effect on you and block new ones for 2 seconds.
+
+### Manipulation
+
+* Write a card with sneak and left-click, outside combat. Every foe within 12 blocks with your Insight obeys it and loses the Insight.
+* **Kneel:** rooted for 1.5 seconds.
+* **Falter:** slowed for 2 seconds.
+* **Hush:** silenced for 1.5 seconds.
+* **Lower Guard:** takes 25% more damage for 4 seconds.
+* **Daze:** abilities cost 25% more for 3 seconds.
+* **Sleep:** 2 seconds.
+
+### Mental Plague
+
+Infect the first foe within 15 blocks. For 16 seconds, carriers take damage and gain 2 madness every 2 seconds, and it spreads to foes within 5 blocks, up to 5 carriers. Cast again to end it with heavy damage.
+
+## Sequence 3: Dream Weaver
+
+### Dream Weaving
+
+* **Sneak + scroll:** choose what to weave.
+* **Clone:** a copy of an envisioned player fights your foe for 30 seconds. Its hits add 5 madness. Sneak + Right-click: pick whose.
+* **Illusion:** throw a lure. A foe who picks it up is slowed for 8 seconds and gains 15 madness.
+* **Scene, 60 seconds:** Desert gives Fire Resistance but 10% more damage taken, Ocean Speed and ice on water, Plains Speed and Strength, Dreamscape Regeneration.
+* **Envision:** look at players to save them. Right-click again to stop.
+
+### Persona Manifestation
+
+Passive. With at least 2 mind wards from Virtual Persona, a killing blow leaves you at 40% health instead. It uses up every ward, works once every 10 minutes and costs 50 Reprieve, a meter that all your death saves share.
+
+### Enhanced Mental Attributes
+
+Passive. You cannot be blinded or darkened, and Mind Probe and Emotion Perception find nothing in you.
+
+## Sequence 2: Discerner
+
+### Dream Maze
+
+* **Right-click:** lock a player within 15 blocks in a maze for up to 30 seconds, or until they kill the figures in the right order.
+* **Sneak and left-click:** pick the order of 3 figures and up to 3 traps. It is kept until you log out. Without it, the order is random with 1 trap.
+* Each trap they kill adds damage when they leave. Two also add 5 madness, three add 15.
+
+### Enhanced Psychological Cue
+
+* **Right-click:** keep your aim for 3 seconds on a player within 20 blocks who is as strong as the chosen power. You get more damage and potion effects, but your Sequence does not change.
+* **Left-click:** change the power, or stop aiming.
+* **Sequence 2, Author:** 5 minutes. Costs 30% acting and 10 madness.
+* **Sequence 2, Visionary:** 45 seconds, then you start losing control.
+* **Sequence 1, Author:** 3 minutes, no player needed.
+* **Sequence 1, Visionary:** 75 seconds. Costs 20% acting and 5 madness.
+
+### Quick Psychological Cue
+
+* Take a form for 30 seconds, or 8 for Density. Right-click again to end it early.
+* **Mountain:** double size, 25% more health, Speed I, no fall damage and a shockwave when you land.
+* **Ant:** half size and Speed II.
+* **Density:** 40% less damage taken, but 30% slower and you fall fast.
+* **Wings:** you can fly.
+
+### Discernment
+
+Passive. You see players hidden by invisibility or concealment, unless it is a stronger one such as Darkness's Self Concealment.
+
+## Sequence 1: Author
+
+### Dream of Reality
+
+* Not in combat.
+* **Enter Realm:** go to your own pocket dimension. Cast again inside to leave.
+* **Forge Key:** make a numbered key that lets others in, up to 7. You are told of every visitor.
+* **Void a Key:** choose which key stops working.
+
+### Coincidence
+
+* Lasts 60 seconds, reaches 64 blocks, up to 3 players you can see.
+* **Curse:** the foe you aim at and those you are fighting take 15% more damage, and every 4th ability they cast costs 25% more.
+* **Bless:** the ally you look at, you and your nearest allies deal 10% more damage.
+* **Sneak and right-click:** choose the players yourself.
+
+### Envisioning
+
+* Write a card with sneak and left-click, outside combat, then cast it on a foe within 120 blocks. After 3 seconds, it strikes where they stood.
+* **Meteor:** one heavy hit.
+* **Lightning, Earthquake, Tornado:** repeated damage, and slows.
+* **Snowstorm:** repeated damage, slows and blinds.
+* **Desire Beasts:** four beasts attack for 1 minute.
+* **Wild Beyonder:** one of Sequence 5 hunts them for 1 minute.
+
+### Envisioning Orders
+
+* Cast a written card on a player within 200 blocks. Write cards with sneak and left-click.
+* **Leave:** go 100 blocks away in 3 minutes.
+* **Closer:** come to where you cast in 3 minutes.
+* **Gather:** 3 foes meet in 5 minutes.
+* **Find:** get an item in 5 minutes.
+* Failing one of these deals heavy damage.
+* **Madness:** up to 20 madness, can cause loss of control.
+* **Plague:** damage, weaker healing.
+* **Win:** a player, or you if you look at nobody, survives one death in the next 5 minutes for 50 Reprieve. Once every 30 minutes each.
+
+### Authority
+
+Passive. Ordinary monsters within 32 blocks never attack you. Wardens, Elder Guardians, bosses, Beyonder creatures, Wild Beyonders and summons still do.
+
+### Instigation
+
+* **Right-click:** every ordinary monster within 16 blocks of the foe you look at, up to 30 blocks away, attacks them for 10 seconds. If the foe dies, they turn on the next one.
+* **Left-click:** send them at another foe.
+* Bosses, Beyonder creatures, Wild Beyonders and summons do not obey.
+
+### Awareness
+
+Passive. When someone says your name or one of up to 3 words you chose in public chat, you are pinged and get their next two lines. Use the menu to set words and block players.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

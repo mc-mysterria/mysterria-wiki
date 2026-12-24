@@ -1,0 +1,111 @@
+# Money, the Emporium and secret orders
+menus/wallet:
+  rows: 3
+  glyphs: [{id: bronze_wallet, shift: -48}]
+  items: {10: player_head, 13: 'wallet:balance', 14: 'wallet:rank', 15: 'wallet:documents', 22: 'wallet:website', 23: 'wallet:discord', 24: 'wallet:settings'}
+menus/vault:
+  rows: 3
+  glyphs: [wiic_board_3]
+  title: Your Vault
+  title_color: '#ffffff'
+  items: {1: 'wallet:balance', 2: 'wiic:verldor', 3: {item: 'wiic:lick', count: 12}, 4: {item: 'wiic:coppet', count: 40}, 8: gold_nugget, 10: {item: 'wiic:lick', count: 5}, 11: {item: 'wiic:coppet', count: 18}, 12: {item: diamond_ore, count: 12}, 13: {item: emerald_ore, count: 4}, 14: {item: ancient_debris, count: 3}, 27: {item: diamond_ore, count: 12}, 28: {item: emerald_ore, count: 4}, 29: {item: 'wiic:lick', count: 5}, 36: {item: ancient_debris, count: 3}, 37: {item: 'wiic:coppet', count: 18}, 54: iron_sword, 55: iron_pickaxe, 56: {item: bread, count: 14}, 57: {item: torch, count: 37}}
+  hover: 8
+  tooltip: ['#ffaa00|ᴛɪᴅʏ ᴄᴏɪɴs', '#aaaaaa|Combine coin stacks into fresh', '#aaaaaa|stacks under today''s mark.']
+menus/market:
+  rows: 6
+  glyphs: [wiic_board_6]
+  title: Underground Market
+  title_color: '#ffffff'
+  items: {1: chest, 2: iron_sword, 3: iron_pickaxe, 4: iron_chestplate, 5: potion, 6: enchanted_book, 7: 'wiic:gui/search', 8: 'sacredorder:gui/stash_sort', 9: 'circleofimagination:recipes/door', 10: {item: golden_apple, count: 4}, 11: saddle, 12: {item: ender_pearl, count: 16}, 13: name_tag, 14: {item: blaze_rod, count: 12}, 15: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b', count: 3}, 16: {item: slime_ball, count: 32}, 17: {item: diamond, count: 12}, 18: {item: ancient_debris, count: 6}, 19: 'circleofimagination:recipes/sun', 20: heart_of_the_sea, 21: {item: honeycomb, count: 24}, 22: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 23: {item: phantom_membrane, count: 8}, 49: 'sacredorder:gui/info', 81: iron_sword, 82: iron_pickaxe, 83: {item: bread, count: 14}, 84: {item: torch, count: 37}}
+  hover: 17
+  tooltip: ['#ffffff|Diamond', '', '#7EC8E3| 5 licks', [['#9370BB', 'Expires in '], ['#7EC8E3', 2d 14h]]]
+menus/emporium:
+  rows: 6
+  glyphs: [emp_main, {id: emp_badge_claimed_149, shift: 74}, {id: emp_badge_ready_149, shift: 92}, {id: emp_badge_locked_149, shift: 111}, {id: emp_coin_184, shift: 23}, {id: emp_reel_6_186, shift: 52}, {id: emp_reel_4_186, shift: 62}, {id: emp_reel_0_186, shift: 72}]
+  title: Brilliant Emporium
+  title_color: '#f0e3b8'
+  tooltip_style: emporium:shop
+  items: {}
+  hover: 17
+  tooltip: ['#F3E2C0|Ingredients', [['#7EC8E3', '91'], ['#B9A98A', ' items today']], '', [['#7EC8E3', Click], ['#B9A98A', ' to browse']]]
+menus/mystery-boxes:
+  rows: 3
+  glyphs: [emp_boxes, {id: emp_card_20, shift: 0}, {id: emp_box_basic_28, shift: 5}, {id: emp_look_85, shift: 0}, {id: emp_pale_5_63, shift: 8}, {id: emp_pale_0_63, shift: 14}, {id: emp_pale_0_63, shift: 20}, {id: emp_card_20, shift: 36}, {id: emp_box_rare_28, shift: 41}, {id: emp_look_85, shift: 36}, {id: emp_pale_1_63, shift: 41}, {id: emp_pale_0_63, shift: 47}, {id: emp_pale_0_63, shift: 53}, {id: emp_pale_0_63, shift: 59}, {id: emp_card_20, shift: 90}, {id: emp_box_epic_28, shift: 95}, {id: emp_look_85, shift: 90}, {id: emp_pale_2_63, shift: 95}, {id: emp_pale_4_63, shift: 101}, {id: emp_pale_0_63, shift: 107}, {id: emp_pale_0_63, shift: 113}, {id: emp_card_20, shift: 126}, {id: emp_box_legendary_28, shift: 131}, {id: emp_look_85, shift: 126}, {id: emp_pale_8_63, shift: 131}, {id: emp_pale_8_63, shift: 137}, {id: emp_pale_0_63, shift: 143}, {id: emp_pale_0_63, shift: 149}, {id: emp_coin_130, shift: 50}, {id: emp_reel_6_132, shift: 79}, {id: emp_reel_4_132, shift: 89}, {id: emp_reel_0_132, shift: 99}]
+  title: Mystery Boxes
+  title_color: '#f0e3b8'
+  tooltip_style: emporium:shop
+  items: {}
+  hover: 35
+  tooltip: ['#ffaa00|What is inside', '#aaaaaa|Every possible reward and its', '#aaaaaa|chance']
+menus/daily:
+  rows: 2
+  glyphs: [emp_daily, {id: emp_daily_claimed_20, shift: 0}, {id: emp_reward_login_28, shift: 11}, {id: emp_small_coin_63, shift: 15}, {id: emp_num_4_64, shift: 26}, {id: emp_num_0_64, shift: 32}, {id: emp_daily_ready_20, shift: 54}, {id: emp_reward_1h_28, shift: 67}, {id: emp_small_coin_63, shift: 69}, {id: emp_num_2_64, shift: 80}, {id: emp_num_5_64, shift: 86}, {id: emp_daily_locked_20, shift: 108}, {id: emp_reward_3h_28, shift: 121}, {id: emp_small_coin_63, shift: 123}, {id: emp_num_2_64, shift: 134}, {id: emp_num_5_64, shift: 140}, {id: emp_coin_112, shift: 50}, {id: emp_reel_6_114, shift: 79}, {id: emp_reel_4_114, shift: 89}, {id: emp_reel_0_114, shift: 99}]
+  title: Daily Rewards
+  title_color: '#f0e3b8'
+  tooltip_style: emporium:shop
+  items: {}
+  hover: 17
+  tooltip: ['#ff5555|3 Hour Playtime Reward', '#aaaaaa|Play for 3 hours today to earn', '#aaaaaa|extra bonus points.', '', [['#B9A98A', 'Reward:'], ['#ffaa00', ' '], ['#7EC8E3', 25 points]], [['#B9A98A', 'Streak bonus:'], ['#ffff55', ' '], ['#7EC8E3', +1 per day (×15)]], '', [['#B9A98A', 'Playtime:'], ['#ff5555', ' '], ['#FF8080', 1h 24m/3h 0m]]]
+menus/order-hall:
+  rows: 6
+  glyphs: [so_hall]
+  title: Lantern Society
+  title_x: 49
+  title_color: '#e9dcff'
+  tooltip_style: sacredorder:order
+  items: {8: 'sacredorder:gui/info', 46: 'sacredorder:gui/crest_2', 48: 'sacredorder:gui/question', 50: 'sacredorder:gui/sos', 52: 'sacredorder:gui/chat_on', 65: player_head, 67: 'sacredorder:gui/shard', 69: 'sacredorder:gui/goal'}
+  hover: 26
+  tooltip: ['#9444ff|Treasury', '#aaaaaa|Deposit shards, level up and buy', '#aaaaaa|upgrades', '#ffc0ff|Order treasury: 118 shards', '', '#55ff55|Click to open']
+menus/order-abilities:
+  rows: 5
+  glyphs: [so_abilities]
+  title: Organization Abiliti…
+  title_x: 39
+  title_color: '#e9dcff'
+  tooltip_style: sacredorder:order
+  items: {10: 'sacredorder:gui/ability_stash', 12: 'sacredorder:gui/ability_pocket', 14: 'sacredorder:gui/ability_lair', 16: 'sacredorder:gui/lair_hearth', 29: 'sacredorder:gui/ability_summon_locked', 31: 'sacredorder:gui/ability_battle_cry_locked', 33: 'sacredorder:gui/ability_announcement_locked', 58: 'sacredorder:gui/crest_2'}
+  hover: 16
+  tooltip: [[['#9444ff', The Lantern, bold]], '#aaaaaa|Enter the lair without a crystal.', '#aaaaaa|Inside, it feeds and heals you', '#aaaaaa|Not lit: 48 shards light it for 7', '#aaaaaa|days', '', '#55ff55|Click to activate this ability']
+menus/order-treasury:
+  rows: 4
+  glyphs: [so_treasury]
+  title: Treasury
+  title_x: 65
+  title_color: '#e9dcff'
+  tooltip_style: sacredorder:order
+  items: {11: 'sacredorder:gui/coin', 13: 'sacredorder:gui/shard', 15: 'sacredorder:gui/up', 30: 'sacredorder:gui/lock', 32: 'sacredorder:gui/ability_stash', 47: 'sacredorder:gui/unlocks', 49: 'sacredorder:gui/projects', 51: 'sacredorder:gui/commissions'}
+  hover: 15
+  tooltip: ['#9444ff|Level Up', '#aaaaaa|Next Level: Embrace of Mist', '#aaaaaa|Cost: 300 shards', '#ffc0ff|Organization Shards: 118', '', '#ff5555|Not enough shards!']
+menus/order-commissions:
+  rows: 3
+  glyphs: [so_commissions]
+  title: Commissions
+  title_x: 60
+  title_color: '#e9dcff'
+  tooltip_style: sacredorder:order
+  items: {9: {item: oak_log, count: 64}, 11: {item: glass, count: 64}, 13: {item: iron_ingot, count: 40}, 15: {item: bone, count: 24}, 17: {item: obsidian, count: 64}, 39: 'sacredorder:gui/coin', 41: 'sacredorder:gui/plus'}
+  hover: 17
+  tooltip: ['#9444ff|128x Obsidian', '#aaaaaa|Delivered: 48 / 128', [['#ffc0ff', '|||||||'], ['#555555', '|||||||||||||'], ['#aaaaaa', ' 48 / 128']], '#ffc0ff|Reward: 40 shards (36 after tax)', '#aaaaaa|Posted by Tom, 5 days left', '#aaaaaa|Public: anyone can deliver', '#aaaaaa|(/commissions)', '', '#55ff55|You carry 32: about 9 shards', '#55ff55|for them', '#55ff55|Click: deliver from your inventory', '#aaaaaa|Shift + right-click: take it down']
+menus/emporium-ingredients:
+  rows: 6
+  glyphs: [emp_shelf_paged_6, {id: emp_small_coin_192, shift: 66}, {id: emp_pale_6_192, shift: 76}, {id: emp_pale_4_192, shift: 82}, {id: emp_pale_0_192, shift: 88}, {id: emp_no_previous_178, shift: 36}]
+  title: Ingredients
+  title_color: '#f0e3b8'
+  tooltip_style: emporium:shop
+  items: {0: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 1: {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}, 2: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 3: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 4: {item: 'circleofimagination:archetypes/ore', tint: '#c9a64a'}, 5: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 6: {item: 'circleofimagination:archetypes/thread', tint: '#d9d4c4'}, 7: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 8: {item: 'circleofimagination:archetypes/fur', tint: '#8b6b4a'}, 9: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a'}, 10: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 11: {item: 'circleofimagination:archetypes/ore', tint: '#c9a64a'}, 12: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 13: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 14: {item: 'circleofimagination:archetypes/herb', tint: '#6b8f3a'}, 15: {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}, 16: {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}, 17: {item: 'circleofimagination:archetypes/bone', tint: '#d9d4c4'}, 18: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 19: {item: 'circleofimagination:archetypes/heart', tint: '#b01c2e'}, 20: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 21: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 22: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 23: {item: 'circleofimagination:archetypes/egg', tint: '#e8e0b0'}, 24: {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}, 25: {item: 'circleofimagination:archetypes/eye', tint: '#d9c24a'}, 26: {item: 'circleofimagination:archetypes/thread', tint: '#d9d4c4'}, 27: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 28: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 29: {item: 'circleofimagination:archetypes/eye', tint: '#d9c24a'}, 30: {item: 'circleofimagination:archetypes/flower', tint: '#d9739a'}, 31: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 32: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 33: {item: 'circleofimagination:archetypes/stone', tint: '#8a8f99'}, 34: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 35: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 36: {item: 'circleofimagination:archetypes/ore', tint: '#c9a64a'}, 37: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 38: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 39: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 40: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 41: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 42: {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}, 43: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 44: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 45: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}}
+  hover: 62
+  tooltip: ['#F3E2C0|Clear filters', '#B9A98A|No filters active']
+menus/shard-trade:
+  rows: 6
+  glyphs: [so_trade]
+  title: Trade for Shards
+  title_x: 43
+  title_color: '#e9dcff'
+  tooltip_style: sacredorder:order
+  items: {10: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b', count: 3}, 11: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b', count: 2}, 12: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a'}, 13: {item: 'circleofimagination:archetypes/flower', tint: '#d9739a', count: 4}, 14: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a', count: 2}, 15: {item: 'circleofimagination:archetypes/feather', tint: '#e8e2d0', count: 5}, 16: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a', count: 2}, 19: {item: 'circleofimagination:archetypes/fur', tint: '#8b6b4a', count: 3}, 20: {item: 'circleofimagination:archetypes/root', tint: '#8f6a3a'}, 21: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 22: {item: 'circleofimagination:archetypes/dust', tint: '#b8a98a', count: 2}, 47: 'sacredorder:gui/shard', 54: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b', count: 3}, 55: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b', count: 2}, 56: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a'}, 57: {item: 'circleofimagination:archetypes/flower', tint: '#d9739a', count: 4}, 58: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a', count: 2}, 59: {item: 'circleofimagination:archetypes/feather', tint: '#e8e2d0', count: 5}, 60: {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a', count: 2}, 61: {item: 'circleofimagination:archetypes/fur', tint: '#8b6b4a', count: 3}, 62: {item: 'circleofimagination:archetypes/root', tint: '#8f6a3a'}, 63: {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}, 64: {item: 'circleofimagination:archetypes/dust', tint: '#b8a98a', count: 2}, 81: iron_sword, 82: iron_pickaxe, 83: {item: bread, count: 14}}
+  hover: 51
+  tooltip: ['#55ff55|Trade 23 pieces for 79 shards', '#aaaaaa|Click: the shards are yours', '#ffc0ff|Right-click: pay the shards into', '#ffc0ff|the treasury of Lantern Society']
+items/coins:
+  grid: ['wiic:verldor', 'wiic:lick', 'wiic:coppet']
+items/energy-shard:
+  grid: [amethyst_shard]

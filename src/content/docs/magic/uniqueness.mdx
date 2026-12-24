@@ -1,126 +1,182 @@
 ---
 title: "Uniqueness"
-description: "How Mysterria grants each Pathway's Uniqueness, how accommodation grows, what its four traits do, and how it can change hands. A Lord of the Mysteries guide."
-sidebar:
-  label: Uniqueness
-  order: 31
+description: "The one crown of each Pathway on Mysterria: how to find, win, hold and lose a Uniqueness."
 ---
 
-import {Notice, Figure} from '~/components/mdx';
-import uniquenessMenu from '../../../assets/magic/uniqueness-menu.webp';
-import uniquenessCandidacy from '../../../assets/magic/uniqueness-candidacy.webp';
+import {Figure} from '~/components/mdx';
+import uniqueness from '~/assets/menus/uniqueness.png';
 
-## What is a Uniqueness?
+**Every pathway has one crown, and only one person can wear it.** That crown is the Uniqueness. It makes its holder stronger, it can be won and lost, and everyone can see who has it.
 
-A **Uniqueness** is a Pathway's single authority, held by one Beyonder at a time. Holding your Pathway's Uniqueness and **accommodating** it to 95% is a requirement for [Sequence 0](/magic/sequence-zero/), and on the way it wakes four bonus traits.
+## What changed
 
-Each of the 22 normal Pathways has exactly one. Outer Pathways and Boons do not.
+Forget the old score. There is no hidden ranking that hands the Uniqueness to someone and takes it away overnight. You get it by rules that everyone can read below, and you keep it until something specific takes it from you.
 
-## How do I open the Uniqueness menu?
+## Who can go for it
 
-Open your character menu (`/coi menu character`, or the M key with the [Client Mod](/guides/client-mod/)) and choose **Uniqueness**. Without the mod it opens as a chest menu. Its five sections are **Where you stand**, **Candidacy score**, **Participation**, **Physical manifestation** and **Usurpation**.
+You need to be:
 
-<Figure src={uniquenessCandidacy} alt="The Uniqueness menu in the Client Mod, showing the candidacy score cards" caption="The Uniqueness menu in the Client Mod. The numbers here come from a test character." />
+* Sequence 4 or stronger (Sequence 2 for a free one while the queue applies, see below)
+* **settled** on that pathway (if you recently switched to it, you must wait a while first)
+* not holding another Uniqueness already
 
-<Figure src={uniquenessMenu} alt="Where you stand section of the Uniqueness menu, Sun at 64 percent accommodation with two traits awake" caption="Where you stand, for a test holder of the Sun Uniqueness at 64% accommodation." />
+## If nobody holds it
 
-## How is a Uniqueness granted?
+There are two ways, and the server uses one of them:
 
-Nobody buys or rolls a Uniqueness. Every 2 hours the server scores every eligible Beyonder on the Pathway and grants it to the strongest candidate.
+* **The queue.** The first settled player to reach Sequence 2 on that pathway receives it, and others wait in line. This is the rule as long as no place is ready for the race.
+* **The race.** This is what the rest of this section describes.
 
-### Who can be a candidate?
+You can see which one applies on the Contest board.
 
-- **Sequence 4 or stronger** on that Pathway
-- an account at least **7 days** old
-- at least **10 hours** of playtime
-- an activity index of at least **1.5**
-- a total score of at least **40**
-- not withdrawn from evaluation
+Once enough players on the pathway are ready for it, the Uniqueness **appears somewhere in the world**. It shows up on dangerous ground where PvP is allowed.
 
-You can hold only one Uniqueness at a time.
+1. **The warning.** Everyone is told where it will appear, a day or two ahead.
+2. **The opening.** A glowing core rises at that spot.
+3. **The guards.** Walk close and guards rise for *you*. Beat them, then touch the core. You are now in the race, and entering is free.
+4. **The race.** It lasts about three days. You don't stand next to the core. You go and **play your role**, and the best score wins.
 
-### The candidacy score
+You can still enter after the race has started, but points only count from the moment you touch the core.
 
-Each part is scored out of 100, then weighted:
+If you are the only one who enters, you can win early, but you still have to earn a minimum score. If nobody earns enough, the Uniqueness stays free and will appear again later.
 
-| Part | Weight | What it measures |
-|---|---:|---|
-| Sequence | 35% | Sequence 1 = 100, Sequence 2 = 90, Sequence 3 = 80, Sequence 4 = 60 |
-| Playtime | 25% | Total hours on the server, counted up to 100 |
-| Activity | 20% | How recently and regularly you play (index up to 5.0). This drops if you stop logging in |
-| Acting | 15% | How far along the whole Pathway you have acted, from Sequence 9 up. Advancing never lowers it |
-| Dedication | 5% | Half from days you played at least 30 minutes (up to 31), half from your average session length (up to 180 minutes) |
+## If somebody holds it
 
-Staff can add a **Manual adjustment** from -20 to +20 on top of the weighted total. It is shown in the menu.
+You can challenge them.
 
-The current holder's whole score is multiplied by up to **x1.25** at 100% accommodation, which makes a settled holder harder to replace.
+1. You pay a **stake** from your overflow. See [Overflow and Patronage](/magic/overflow/).
+2. The challenge is announced to everyone, and the race begins a day or two later.
+3. The holder is entered automatically and pays nothing. Anyone else eligible can join by paying the same stake.
+4. After about three days, the best score takes the crown. In a tie, the holder keeps it. A challenger also has to earn a minimum score to win.
 
-Daily Tides never change Uniqueness scoring.
+**If you win, you get your whole stake back. If you lose, half of it burns.** If the race is cancelled, everyone is refunded.
 
-## How can a Uniqueness change hands?
+A new holder can't be challenged for about two weeks, and there is a pause between challenges.
 
-Killing the holder does **not** move it. These five things do:
+If the holder is away, the race waits for them, but only up to about a week. Going on holiday doesn't save the crown.
 
-1. The **automatic re-check** moves it to another candidate who scores at least **6 points** higher than the holder. A new holder is safe from this for **3 days**.
-2. Another player spends Overflow on a [paid challenge](/magic/usurpation/#how-do-i-challenge-a-uniqueness) to force a re-score.
-3. A rival who wins a [Sequence 0 vigil](/magic/sequence-zero/) against the holder takes the Uniqueness, but not the throne.
-4. If the holder withdraws from evaluation, it goes straight to the next candidate.
-5. Entering an [Ordeal](/magic/ordeals/) releases it automatically.
+## How the race is scored
 
-<Notice tone="warn" title="A new holder always starts from 0%">
-When a Uniqueness changes hands, accommodation, the death count and the growth record all reset to zero.
-</Notice>
+* Your own **acting method** is worth the most.
+* **Commissions, creatures and events** count for half as much.
+* Acting that was bought, bottled, stolen or given to you counts for nothing.
+* Only so many points count per day, so playing a bit every day beats one sleepless night.
+* Being loyal to one pathway gives a small bonus.
+* Players at different Sequences are scored fairly against each other.
 
-## Can I opt out?
+<Figure src={uniqueness} alt="The Uniqueness Contest board with three players and their score bars: the holder leads with a gold bar and a check mark, and the tooltip shows Mira on rank 2 of 3 with a score of 24.2." caption="An example of the contest board during a race. The gold bar is the holder, the purple bars are the challengers." gui />
 
-Yes. Taking part is the default. Switch it off under **Participation** with **Withdraw from evaluation**. The button asks you to confirm twice.
+## What the holder gets
 
-- If you hold the Uniqueness, it goes to the next candidate **immediately**.
-- Rejoining later puts you back in the queue. It does not give the Uniqueness back.
-- While withdrawn you are not scored and cannot challenge for a Uniqueness.
+The crown has to grow on you. This is called **accommodation**, and it rises only when you perform your pathway's acting method. As it grows, you unlock:
 
-## How does accommodation grow?
+1. faster spirituality recovery
+2. stronger abilities
+3. more spirituality
+4. faster acting
 
-Accommodation is how far the Uniqueness has settled into you, from 0% to 100%. It grows only while you hold it, from using your Pathway:
+Dying on PvP ground knocks some accommodation off.
 
-| Source | Accommodation gained |
-|---|---|
-| Acting earned | +0.02 points per 100 Acting |
-| Spirituality spent | +0.001 points per 100 Spirituality |
-| Each ability cast | +0.00005 points |
+## How you can lose it
 
-Acting is by far the biggest source. These amounts are then multiplied by your Sequence:
+* someone beats you in a challenge
+* you don't log in for about two weeks
+* you leave the pathway
+* you fall weaker than Sequence 4 and don't climb back within a few days
+* you give it up yourself (you then have to wait before trying for one again)
 
-| Sequence | Growth multiplier |
-|---|---:|
-| 1 | x1.2 |
-| 2 | x1.1 |
-| 3 | x1.0 |
-| 4 | x0.8 |
+## Where to find it
 
-### Dying costs accommodation
+Grimoire → **Beyond** → **Uniqueness**. The **Contest board** there shows the holder, any race in progress, the scores and the stake.
 
-Each death while holding a Uniqueness costs a flat **10 percentage points** (80% becomes 70%), whatever killed you. It never goes below **10%**. A death that is cancelled, for example by an artifact, costs nothing.
+## In depth
 
-## What does it give?
+### A whole race, start to finish
 
-### The four traits
+*The Sun's Uniqueness is free.* Three players on the Sun pathway are Sequence 4 or stronger, settled, and have been online recently.
 
-Each trait wakes at a set accommodation and then grows in a straight line with accommodation, reaching its full value at 100%.
+1. **Monday evening.** Everyone reads that it will appear at a certain place. The time is at least a day away, and always in the evening (18:00 UTC), so the race never starts while most people sleep.
+2. **Wednesday, 18:00 UTC.** The core rises. Anna goes there, two guards appear, she beats them and touches the core. Her points start now.
+3. **Wednesday night.** Boris arrives. Anna's fight doesn't help him: he faces his own two guards.
+4. **Thursday and Friday.** Both go home and play their role, take commissions and hunt. They never have to meet.
+5. **Saturday, 18:00 UTC.** Seventy-two hours are over. Anna has 41 points, Boris 38. Anna wins, and there is a ceremony.
 
-| Trait | Wakes at | Effect at 100% | Value when it wakes |
-|---|---:|---|---|
-| **Spiritual Dominance** | 25% | +50% Spirituality regeneration | +12.5% |
-| **Authority Amplification** | 50% | +30% ability power and damage | +15% |
-| **Divine Resilience** | 75% | +20% maximum Spirituality | +15% |
-| **Acting Acceleration** | 100% | +40% Acting gains | +40% |
+Clara was also allowed to enter but never touched the core, so she had no chance, however much she played.
 
-Pathway-specific traits are not in the game.
+### Points
 
-### The road to Sequence 0
+* **One point is one percent of your own bar.** A commission that pays 4% of your bar is worth 2 points, because commissions count half.
+* At most **20 points a day** count. That is why playing steadily wins.
+* You need at least **5 points** to win anything.
+* Bonuses don't help you. Only the basic value of what you did counts, before your church, a Festival or the Uniqueness itself add anything.
+* Loyalty can add up to a quarter. Someone who has walked this pathway since Sequence 9 has the most.
+* The stronger you are, the longer a bar takes to fill, so points are adjusted to make an hour of play worth about the same at any Sequence.
+* A full bar is no problem. Acting still scores even when it has nowhere to go, and it still makes your accommodation grow.
+* Playing while idle scores nothing.
 
-To claim a throne you must hold your Pathway's Uniqueness **and** have it at **95%** accommodation or more. [Sequence 0](/magic/sequence-zero/) lists the other requirements.
+### Conditions for appearing
 
-### Physical manifestation
+* At least **three** players must be able to claim it. A lone player can't take it just by being first.
+* The pathway that has been empty the longest goes first, and at most two appear at the same time.
+* If nobody wins, it waits about three days before trying again.
 
-Each Uniqueness has a cosmetic item. You can take it out or hide it from the **Physical manifestation** section. It is bound to you and can never leave your inventory. Some can be worn on the head.
+### If you are alone in the race
+
+You win **24 hours** after it opened or after you entered, whichever is later, as long as you have your 5 points. With fewer, nobody gets it.
+
+### Challenging a holder
+
+* **Stake:** half a bar of overflow. If you lose, you get half of the stake back.
+* **Protection:** a new holder is safe for **14 days**.
+* **Cooldown:** 7 days after a challenge before the next. If no challenger reached 5 points, there is no cooldown.
+* Several people can challenge in the same race, each with their own stake. Only the best one wins, and the others lose half of theirs.
+* You can be in only one Uniqueness race at a time.
+* You can't challenge a god, or a holder in the middle of their ascension.
+
+Before you pay, look at the Contest board. It shows how many have entered and the leader's score. You can also join late, if you think you can still catch up.
+
+### If you are the holder
+
+* You are entered automatically and risk no overflow, only the crown.
+* You win ties.
+* The race needs to see you online on **three different days** before it ends. If you are away it waits, but for no more than **7 days**. After that, your score stands as it is, even if it is zero.
+* If you defend it, that counts as a great deed, and challengers have to wait.
+
+### Accommodation in detail
+
+It goes from 0 to 100, and **only your own acting method** raises it. Commissions and hunting don't.
+
+| Accommodation | You gain |
+|---------------|----------|
+| 25            | faster spirituality recovery |
+| 50            | stronger abilities |
+| 75            | more maximum spirituality |
+| 100           | faster acting |
+
+A bonus doesn't stop growing once it wakes up. It keeps getting bigger as accommodation rises. Reaching 100 takes roughly **four full bars** of acting methods, so this is a long relationship.
+
+A death on PvP ground costs 5, at most once an hour, and never takes you below 10.
+
+If you lose the Uniqueness and win it back later, you start again from zero.
+
+### All the ways to lose it
+
+| What happened | When it is gone |
+|---------------|-----------------|
+| You lose a challenge | at once         |
+| You don't log in | after 14 days   |
+| You leave the pathway | at once         |
+| You fall weaker than Sequence 4 | after 3 days, if you haven't climbed back |
+| You give it up | at once, and you can't try for one for 14 days |
+
+You are always told why, even if it happened while you were offline.
+
+## Common questions
+
+**Do I have to fight the other contenders?** No. But the core stands on PvP ground, so the trip there can be dangerous.
+
+**Can my friends help me score?** They can help you hunt and act. They can't give you points directly: gifts, bottles and stolen acting count for nothing.
+
+**I'm Sequence 4 and nothing appears.** Either someone holds it, or the server still uses the queue and you need Sequence 2, or there aren't enough eligible players yet, or you are still settling. Open the Contest board: the card **The holder** shows who has it, or which of the two ways applies.
+
+**Is it worth it at Sequence 4?** Yes. You can hold it from Sequence 4 all the way up, and the earlier you start accommodating it, the more you get from it.

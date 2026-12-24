@@ -3,7 +3,7 @@
  * The wiki's search, in place of Starlight's Pagefind box.
  *
  * Readers mostly look for a page, not a sentence. So the box first ranks a small index of
- * titles, sections, headings and bold terms (/search/<lang>.json, src/pages/search/[lang].json.ts):
+ * titles, sections, headings and bold terms (/search/en.json, src/pages/search/en.json.ts):
  * it is a few kilobytes, loads when the reader first reaches for search, and answers as they
  * type. A title match beats a heading match, which beats a passing mention. When that list is
  * short, Pagefind's full-text index (still built by Starlight) adds "Also mentioned on".
@@ -12,8 +12,6 @@
 import {POPULAR} from '../../lib/popular.mjs';
 
 const {t} = Astro.locals;
-const {locale} = Astro.locals.starlightRoute;
-const lang = locale ?? 'en';
 const s = (key: string, fallback: string) => {
 	const value = (t.all() as Record<string, string>)[key];
 	return value && value !== key ? value : fallback;
@@ -27,7 +25,7 @@ const strings = {
 };
 ---
 
-<wiki-search class={Astro.props.class} data-lang={lang} data-popular={JSON.stringify(POPULAR)} data-strings={JSON.stringify(strings)}>
+<wiki-search class={Astro.props.class} data-popular={JSON.stringify(POPULAR)} data-strings={JSON.stringify(strings)}>
 	<button type="button" data-open-modal aria-label={t('search.label')} aria-keyshortcuts="Control+K" aria-haspopup="dialog">
 		<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM15.5 15.5L20 20"/></svg>
 		<span aria-hidden="true">{t('search.label')}</span>
@@ -60,7 +58,6 @@ const strings = {
 
 	const norm = (text: string) => text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
 	const wordsOf = (text: string) => norm(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-	const CJK = /[\u3400-\u9fff\uf900-\ufaff]/;
 
 	/** One typo apart: a letter changed, added, dropped, or two neighbours swapped. */
 	function nearly(a: string, b: string) {
@@ -76,8 +73,7 @@ const strings = {
 	 * typo away ("acitng"), compared with the start of the word ("crimsn" finds Crimson). Shorter
 	 * words match exactly only, or "boon" would find the Moon.
 	 */
-	function hits(token: string, text: string, words: string[]) {
-		if (CJK.test(token)) return text.includes(token);
+	function hits(token: string, words: string[]) {
 		return words.some(word => word.startsWith(token)
 			|| (token.length >= 5 && (nearly(word.slice(0, token.length), token) || nearly(word, token))));
 	}
@@ -88,13 +84,13 @@ const strings = {
 	function rank(pages: Page[], query: string): Hit[] {
 		const typed = norm(query.trim());
 		const q = ALIASES[typed] ?? typed;
-		const tokens = CJK.test(q) ? q.split(/\s+/).filter(Boolean) : wordsOf(q);
+		const tokens = wordsOf(q);
 		if (!tokens.length) return [];
 		const out: Hit[] = [];
 		pages.forEach((page, order) => {
 			const title = norm(page.t);
 			const titleWords = wordsOf(page.t);
-			const all = (text: string, words = wordsOf(text)) => tokens.every(token => hits(token, norm(text), words));
+			const all = (text: string, words = wordsOf(text)) => tokens.every(token => hits(token, words));
 			let score = 0;
 			if (title === q) score += 1000;
 			else if (title.startsWith(q)) score += 600;
@@ -196,7 +192,7 @@ const strings = {
 		}
 
 		#load() {
-			this.#pages ??= fetch(`/search/${this.dataset.lang}.json`).then(r => r.json()).catch(() => []);
+			this.#pages ??= fetch('/search/en.json').then(r => r.json()).catch(() => []);
 			return this.#pages;
 		}
 

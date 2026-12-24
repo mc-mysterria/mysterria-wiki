@@ -1,13 +1,12 @@
 ---
 /*
- * The landing page (any page with `hero` in its frontmatter: src/content/docs/index.md and
- * its translations), drawn the main site's way: a large flared title and a quiet lede over
+ * The landing page (any page with `hero` in its frontmatter: src/content/docs/index.md), drawn the main site's way: a large flared title and a quiet lede over
  * the night art, then the two ways readers find things here.
  *
  * Most readers arrive looking for one page (Search Console: the landing page takes most of
  * the wiki's clicks). So the hero puts search first, a wide box that opens the same search as
  * the header, beside the Quick Start for new players. Under it are the most read pages, then
- * every page of the wiki grouped by section, in the sidebar's order and the reader's language.
+ * every page of the wiki grouped by section, in the sidebar's order.
  *
  * The copy comes from the page itself: the frontmatter's `title` and `hero` (tagline, and the
  * primary action). Section names and page titles are the sidebar's.
@@ -28,7 +27,7 @@ const primary = actions.find(action => action.variant === 'primary') ?? actions[
 
 const groups = route.sidebar.filter((entry): entry is SidebarGroup => entry.type === 'group');
 const allLinks = groups.flatMap(group => links(group));
-const popular = POPULAR.map(id => allLinks.find(link => pageId(link.href, route.locale) === id)).filter(link => link !== undefined);
+const popular = POPULAR.map(id => allLinks.find(link => pageId(link.href) === id)).filter(link => link !== undefined);
 const placeholder = t('wiki.search.placeholder');
 ---
 

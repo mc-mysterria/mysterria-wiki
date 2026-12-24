@@ -1,103 +1,123 @@
 ---
 title: "Boons"
-description: "Boons on Mysterria, the LOTM Minecraft server: the ten Outer God Boons, how to get a Boon Token, and how to advance a Boon to Sequence 5 by sacrifice."
-sidebar:
-  order: 42
+description: "The ten Outer God boons on Mysterria: how to get a Boon Token, how to build a Sacrificial Altar and what each step costs."
 ---
 
-import {Figure} from '~/components/mdx';
-import boonShop from '../../../assets/magic/boons-token-in-shop.webp';
-import altarMenu from '../../../assets/magic/boons-sacrificial-altar.webp';
+import {CardGrid, Figure} from '~/components/mdx';
+import crudeSacrificialAltar from '~/assets/build/crude-sacrificial-altar.png';
+import sacrificialAltar from '~/assets/build/sacrificial-altar.png';
+import sacrificialAltarMenus from '~/assets/menus/sacrificial-altar.png';
 
-A Boon is a second, smaller Pathway granted by an Outer God. You hold it next to your normal Pathway, and it gives you its own abilities.
+**A boon is a second, smaller pathway, a gift from an Outer God.** Think of a side job: you keep your real career, and the side job teaches you a few tricks of its own. But it never grows bigger than the career.
 
-Boons work differently from normal Pathways:
+## What a boon is
 
-- A Boon goes from **Sequence 9 to Sequence 5**, never further.
-- It has **no Acting bar, no potions and no rituals**. Using its abilities does not advance it.
-- It advances only by **sacrificing** ingredients at a **Sacrificial Altar**.
-- You can hold **one Boon at a time**.
+* It gives you its own abilities, beside those of your pathway.
+* It goes from **Sequence 9 to Sequence 5** and no further.
+* It has no acting, no potions and no rituals. It only grows by **offerings**.
+* You can hold **one** at a time.
 
-## Which Boons are there?
+## Getting one
 
-There are ten. Each main site page lists that Boon's abilities.
+You need a **Boon Token**. Hold it and right-click. You must already be a Beyonder.
 
-| Boon (in-game name) | Main site page |
-|---|---|
-| Aeon | [aeon](https://www.mysterria.net/en/pathways/aeon) |
-| Chaos Primogenitor | [chaos](https://www.mysterria.net/en/pathways/chaos) |
-| Chaos Mist | [chaosmist](https://www.mysterria.net/en/pathways/chaosmist) |
-| Condenser | [condenser](https://www.mysterria.net/en/pathways/condenser) |
-| Devouring | [devouring](https://www.mysterria.net/en/pathways/devouring) |
-| Eternal Edict | [edict](https://www.mysterria.net/en/pathways/edict) |
-| Everlasting | [everlasting](https://www.mysterria.net/en/pathways/everlasting) |
-| Patriarch | [patriarch](https://www.mysterria.net/en/pathways/patriarch) |
-| Second Law | [secondlaw](https://www.mysterria.net/en/pathways/secondlaw) |
-| Sublunary Eye | [sublunary](https://www.mysterria.net/en/pathways/sublunary) |
+* **The Reward Shop**, `/oga rewards`, sells all ten. The points come from [World Rifts](/guides/bosses/) and [Outer Gods Anchors](/guides/outer-gods-anchors/).
+* **A friend you invited** who gets far enough earns both of you one token. See [Inviting a Friend](/guides/inviting-a-friend/).
+* **The [Battle Pass](/guides/battle-pass/)** holds one on the free track and one with Premium, once its season has started.
 
-## How do I get a Boon?
+## Making it stronger
 
-Right-click a **Boon Token** to receive that Boon at Sequence 9.
+1. Build a **Sacrificial Altar**. No scroll exists for it, so build it by hand (see below).
+2. Right-click its middle block. The first click wakes it with lightning, the second one opens it.
+3. Lay ingredients or characteristics into the four places and click **Offer Sacrifice**.
+4. When the bar is full, your boon rises by itself.
 
-| Source | Which Boons | Details |
-|---|---|---|
-| [Outer Gods Anchors](/guides/outer-gods-anchors/) reward shop (`/oga rewards`) | All ten | 900 Contribution Points each, at most 1 of each Boon per month |
-| Battle Pass, free track | Second Law | Tier 41 of the current pass |
-| Battle Pass, premium track | Devouring | Tier 37 of the current pass |
-| Translator reward | Any | Accepted [Weblate translators](https://www.mysterria.net/en/news/multilanguage-support-weblate-translator-bounties) may pick a Boon |
+<Figure src={sacrificialAltarMenus} alt="The Sacrificial Altar window with two kinds of ingredients and a Beyonder Characteristic in the sockets, a green bar at 40 percent, and a tooltip reading 3150 / 7871, Target: Sequence 8." caption="Lay ingredients or Characteristics in the four sockets and press the green button to fill the bar." gui />
 
-Boon Token shards also exist. Ten shards combine into one token.
+Any pathway's pieces will do. They must be of the Sequence you are going **to**, or stronger. Weaker ones come back to you.
 
-<Figure src={boonShop} alt="The /oga rewards shop with the tooltip for the Aeon Boon Token, price 900, bought 0/1, refills on the 1st at 00:00 UTC" caption="A Boon Token in the /oga rewards shop, with its price and monthly limit." contain />
+## Good to know
 
-### What if I already have a Boon?
+* **Your own pathway comes first.** A boon is never stronger than your pathway. If its bar is full too early, it simply waits. Nothing is lost.
+* **Offerings are gone at once.** The altar doesn't ask again.
+* **Don't overpay.** Whatever goes over the bar is lost.
+* **It is safe.** Changing your pathway or going through an Ordeal doesn't touch it.
+* **A second token replaces the first boon for good.** The game asks twice.
 
-Using a second Boon Token opens a **Choose a Boon to Replace** screen, then **Confirm Boon Replacement**. The old Boon is **lost for good**, including its Sequence and sacrifice progress. You cannot use a token for the Boon you already have.
+## The ten boons
 
-## How do I advance my Boon?
+| Boon | In one line |
+|------|-------------|
+| [Eternal Aeon](https://www.mysterria.net/en/pathways/aeon) | Dances, contracts and games with fate. Slow, but very versatile |
+| [Chaos Primogenitor](https://www.mysterria.net/en/pathways/chaos) | The fighter's boon. Stronger and faster, later curses, servants and flight |
+| [Chaos Mist](https://www.mysterria.net/en/pathways/chaosmist) | The trader's boon. Safe deals, contracts and finding out what others need |
+| [Condenser](https://www.mysterria.net/en/pathways/condenser) | Stars and gravity. Fights from a distance in the middle, flies at the end |
+| [Tail-Devourer](https://www.mysterria.net/en/pathways/devouring) | Eating makes you stronger, cooking helps others, and in the end you eat abilities |
+| [Eternal Edict](https://www.mysterria.net/en/pathways/edict) | Senses danger, curses with songs, and survives a killing blow |
+| [Everlasting](https://www.mysterria.net/en/pathways/everlasting) | Voice and song that weaken whole groups |
+| [Patriarch](https://www.mysterria.net/en/pathways/patriarch) | Desires. Weakens others and protects you |
+| [Second Law](https://www.mysterria.net/en/pathways/secondlaw) | Disease and red tape. Poison, plagues and places where things are forbidden |
+| [Sublunary Eye](https://www.mysterria.net/en/pathways/sublunary) | Paintings and disguise. Hides, copies and flies |
 
-1. **Build a Sacrificial Altar.** Its blueprint comes from an Altar Scroll found in [loot](/magic/loot/). A looted blueprint is a brewing altar or a Sacrificial Altar with equal odds, and it is Crude 65% of the time, normal 25% and Grand 10%.
-2. **Open the altar** and put in Beyonder ingredients or Beyonder Characteristics.
-3. **Confirm the offering.** The value is added to your Boon's sacrifice bar.
-4. When the bar is full, the Outer God acknowledges your tribute and your Boon goes up one Sequence.
+## In depth
 
-<Figure src={altarMenu} alt="The Sacrificial Altar menu with its progress tooltip at 3148 of 7871, 39 percent, target Sequence 8" caption="The Sacrificial Altar menu. Hover over the bar at the top to see your progress." contain />
+### Tokens
 
-### What can I sacrifice?
+* A token costs **900 points** in the Reward Shop. You can buy one of each boon a month.
+* The shop uses short names: Aeon is Eternal Aeon, Chaos is Chaos Primogenitor, Edict is Eternal Edict, Devouring is Tail-Devourer.
+* From an invited friend you choose between Second Law and Eternal Edict, once in the whole epoch.
 
-Only items of the Sequence you are advancing **to**, or stronger. If your Boon is Sequence 9 and you are working towards Sequence 8, Sequence 9 ingredients are refused ("This ingredient is too weak for your current advancement"). Ingredients and Characteristics from **any** Pathway count.
+### Does it fit your pathway?
 
-Each item is worth a base value, plus **10% for every Sequence** it is stronger than your target:
+Nine of the ten fit everybody. **Eternal Edict** doesn't fit Door, Sun, Tyrant, Hanged Man, Twilight Giant, Demoness, Red Priest, Abyss, Chained, Black Emperor and Justiciar.
 
-| Item Sequence | Ingredient | Beyonder Characteristic |
-|---|---|---|
+You can take it anyway, but every step up then leaves scars: 2 for Sequence 8, 2 for 7, 4 for 6 and 4 for 5. The game warns you before you use the token, and a full bar then asks you again before every step. See [Madness](/magic/madness/).
+
+### Building the altar
+
+| Altar | How to build it | An offering is worth |
+|-------|-----------------|----------------------|
+| **Crude Sacrificial Altar** | One bone block on the ground, soul sand on each of its four sides | 70% |
+| **Sacrificial Altar** | Nine soul sand in a flat square, three by three. A lodestone on the middle one. Soul fire on the four corners: light the soul sand | 100% |
+
+<CardGrid min={200}>
+  <Figure src={crudeSacrificialAltar} alt="A bone block on the ground with soul sand on its four sides." caption="The Crude Sacrificial Altar: a bone block between four soul sand." gui />
+  <Figure src={sacrificialAltar} alt="Nine soul sand in a square, a lodestone on the middle one and soul fire burning on the four corners." caption="The Sacrificial Altar: soul sand, a lodestone, and soul fire on the corners." gui />
+</CardGrid>
+
+There is a grander one that gives 130%. How it is built is for you to find out.
+
+The crude one costs five blocks, but it throws away almost a third of everything. Build the second one before you offer more than a handful.
+
+After a server restart, wake the altar again with a click.
+
+### What an offering is worth
+
+| Sequence of the piece | Ingredient | Characteristic |
+|-----------------------|------------|----------------|
 | 8 | 100 | 400 |
 | 7 | 150 | 650 |
 | 6 | 200 | 800 |
 | 5 | 250 | 1,000 |
 | 4 | 300 | 1,200 |
-| 3 | 350 | 1,500 |
-| 2 | 400 | 1,800 |
-| 1 | 450 | 2,000 |
 
-### How many points does each Sequence need?
+Every Sequence stronger than the one you are going to adds a tenth.
 
-| Advance to | Sequence 8 | Sequence 7 | Sequence 6 | Sequence 5 |
-|---|---|---|---|---|
-| Points needed | 7,871 | 13,824 | 21,073 | 33,177 |
+| To reach | Points | That is, at a normal altar |
+|----------|--------|----------------------------|
+| Sequence 8 | 7,871 | 79 ingredients or 20 characteristics of Sequence 8 |
+| Sequence 7 | 13,824 | 93 ingredients or 22 characteristics of Sequence 7 |
+| Sequence 6 | 21,073 | 106 ingredients or 27 characteristics of Sequence 6 |
+| Sequence 5 | 33,177 | 133 ingredients or 34 characteristics of Sequence 5 |
 
-For example, going from Sequence 9 to 8 at a normal Sacrificial Altar takes about 79 Sequence 8 ingredients (100 each), or 48 Sequence 7 ingredients (150 x 1.1 = 165 each).
+**Example.** Your boon goes to Sequence 8. A Sequence 7 ingredient is worth 150 and a tenth more: 165. So 48 of them do what 79 of Sequence 8 do.
 
-### Which altar should I build?
+## Common questions
 
-| Altar | Points | Risk |
-|---|---|---|
-| Crude Sacrificial Altar | x0.7 | When the bar fills there is a **15% chance** the ritual falters. Everything you offered is gone and the bar resets to zero |
-| Sacrificial Altar | x1.0 | None |
-| Grand Sacrificial Altar | x1.3 | None |
+**Does acting help my boon?** No. Only offerings.
 
-Sacrificial Altars are only for Boons. You cannot brew potions in them.
+**Nothing happens when I click the altar.** The first click only wakes it. Click again. If it stays quiet, a block is wrong.
 
-:::danger[Your Boon cannot pass your main Pathway]
-Your Boon can never be a stronger Sequence than your main Pathway. If the bar fills but the new Boon Sequence would be stronger, the advance is refused **and the bar resets to zero**. Advance your main Pathway first.
-:::
+**My boon is full but doesn't rise.** Your own pathway has to reach that Sequence first. Then open the altar again and click **Complete the Rite**.
+
+**Can I get rid of it?** Only by replacing it with another one.

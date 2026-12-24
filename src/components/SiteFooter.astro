@@ -2,15 +2,14 @@
 /*
  * The main site's footer (mysteria-frontend src/components/layout/FooterItem.vue, the
  * "full" variant), with the same columns and wording. Every main-site link goes to
- * www.mysterria.net in the reader's language; the brand leads back to the main site's
+ * www.mysterria.net; the brand leads back to the main site's
  * home, and Wiki to this wiki's home. Its seam (the fade into the deeper ground) and edges
  * come from the copied arcana.css, as on the main site; the scoped rules below are
  * FooterItem.vue's own. Keep the two in step.
  */
 import logo from '../assets/brand/logo-128.webp';
-import {COMPANION_URL, DISCORD_URL, MAP_URL, SERVER_IP, mainUrl, wikiPath} from '../lib/site';
+import {COMPANION_URL, DISCORD_URL, MAP_URL, SERVER_IP, mainUrl} from '../lib/site';
 
-const {locale} = Astro.locals.starlightRoute;
 const {t} = Astro.locals;
 const year = new Date().getFullYear();
 ---
@@ -19,7 +18,7 @@ const year = new Date().getFullYear();
 	<div class="footer-shell">
 		<div class="footer-columns">
 			<div class="footer-identity">
-				<a href={mainUrl(locale, '')} class="footer-brand">
+				<a href={mainUrl()} class="footer-brand">
 					<img src={logo.src} alt="" width="34" height="34" decoding="async" loading="lazy"/>
 					<span>Mysterria</span>
 				</a>
@@ -28,26 +27,26 @@ const year = new Date().getFullYear();
 
 			<div class="footer-column footer-column--play">
 				<p class="footer-heading">{t('footer.playHeading')}</p>
-				<a href={mainUrl(locale, '/guide')}>{t('nav.guide')}</a>
-				<a href={mainUrl(locale, '/pathways')}>{t('nav.pathways')}</a>
-				<a href={mainUrl(locale, '/ascension')}>{t('footer.linkSeats')}</a>
-				<a href={mainUrl(locale, '/help')}>{t('footer.linkHelp')}</a>
-				<a href={mainUrl(locale, '/guide/lotm-in-minecraft')}>{t('footer.linkLotm')}</a>
+				<a href={mainUrl('/guide')}>{t('nav.guide')}</a>
+				<a href={mainUrl('/pathways')}>{t('nav.pathways')}</a>
+				<a href={mainUrl('/ascension')}>{t('footer.linkSeats')}</a>
+				<a href={mainUrl('/help')}>{t('footer.linkHelp')}</a>
+				<a href={mainUrl('/guide/lotm-in-minecraft')}>{t('footer.linkLotm')}</a>
 			</div>
 
 			<div class="footer-column footer-column--server">
 				<p class="footer-heading">{t('footer.serverHeading')}</p>
-				<a href={mainUrl(locale, '/news')}>{t('nav.news')}</a>
-				<a href={mainUrl(locale, '/news?type=changelog')}>{t('footer.changelog')}</a>
-				<a href={mainUrl(locale, '/rules')}>{t('nav.rules')}</a>
-				<a href={mainUrl(locale, '/staff')}>{t('footer.linkStaff')}</a>
-				<a href={mainUrl(locale, '/store')}>{t('nav.store')}</a>
+				<a href={mainUrl('/news')}>{t('nav.news')}</a>
+				<a href={mainUrl('/news?type=changelog')}>{t('footer.changelog')}</a>
+				<a href={mainUrl('/rules')}>{t('nav.rules')}</a>
+				<a href={mainUrl('/staff')}>{t('footer.linkStaff')}</a>
+				<a href={mainUrl('/store')}>{t('nav.store')}</a>
 			</div>
 
 			<div class="footer-column footer-column--community">
 				<p class="footer-heading">{t('footer.communityHeading')}</p>
 				<a href={DISCORD_URL} rel="noopener noreferrer">{t('services.discord')}</a>
-				<a href={wikiPath(locale)} aria-current="true">{t('nav.wiki')}</a>
+				<a href="/" aria-current="true">{t('nav.wiki')}</a>
 				<a href={MAP_URL} rel="noopener noreferrer">{t('services.map')}</a>
 				<a href={COMPANION_URL} rel="noopener noreferrer">{t('footer.linkCompanion')}</a>
 			</div>
@@ -56,9 +55,9 @@ const year = new Date().getFullYear();
 		<div class="footer-baseline">
 			<span class="footer-copy">© {year} Mysterria † {SERVER_IP}</span>
 			<nav class="footer-legal" aria-label={t('footer.legalLabel')}>
-				<a href={mainUrl(locale, '')}>{t('wiki.mainSite')}</a>
-				<a href={mainUrl(locale, '/terms')}>{t('footer.terms')}</a>
-				<a href={mainUrl(locale, '/privacy')}>{t('footer.privacy')}</a>
+				<a href={mainUrl()}>{t('wiki.mainSite')}</a>
+				<a href={mainUrl('/terms')}>{t('footer.terms')}</a>
+				<a href={mainUrl('/privacy')}>{t('footer.privacy')}</a>
 			</nav>
 		</div>
 	</div>

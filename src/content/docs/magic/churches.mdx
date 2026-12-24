@@ -1,160 +1,160 @@
 ---
-title: "Getting Started with Churches"
-description: "How to found or join a church on Mysterria, how to pray, what each church role does, and the commands you need. A Lord of the Mysteries (LOTM) religion guide."
-sidebar:
-  label: Getting Started
-  order: 33
+title: "Churches"
+description: "Prayer, rites, temples and ranks: how churches work on Mysterria and why joining one helps."
 ---
 
-import {Card, CardGrid, Notice, Figure} from '~/components/mdx';
-import churchStatus from '../../../assets/magic/church-status.webp';
-import corePlaced from '../../../assets/magic/church-core-placed.webp';
-import coreRecipe from '../../../assets/magic/church-core-recipe.webp';
+import {Figure} from '~/components/mdx';
+import churchTemple from '~/assets/menus/church-temple.png';
+import church from '~/assets/menus/church.png';
 
-A **church** is a player-run religion built around a leader, a Pathway, praying members and physical church sites. Its members get Acting and Madness bonuses that grow as the church stays active.
+**A church is a guild whose members keep each other sane.** It isn't only for the strong. A newcomer gets real help from joining one, and the church needs newcomers just as much.
 
-Running sites, branches and church wars is covered in [Church Management](/magic/church-management/), and the exact bonus numbers are in [Church Perks and Anchors](/magic/church-perks/).
+## Why join?
 
-## What does a church give its members?
+* **Prayer** calms your madness.
+* **Confession** heals lasting scars and can give you a clue about your acting method.
+* You gain **acting faster** (once you reach the rank of Believer) and **recover from strain faster**.
+* Other members are better at holding you together when you lose control.
+* The church's temples heal you when you are nearby and out of combat.
 
-- An **Acting bonus** on top of your normal Acting gains.
-- A **Madness recovery bonus** that helps recoverable Madness fall faster.
-- **Madness floor relief** for Sequence 4 and stronger (see [below](#madness-floor-relief)).
-- **Blessings** and **gifts** from church officers, for Madness, Tiredness and Spirituality support.
-- **Prayer effects** near church sites.
-- A shared **Church Vault** for [Sealed Artifacts](/magic/sealed-artifacts/).
-- **Danger alerts** that tell the leader, co-leaders, Angels and Head Deacons when a member is in trouble.
+## What members do
 
-None of these are flat. They grow with active members, recent prayer, site activity, Pathway match and other signs of a healthy church.
+**Pray.** The first prayer each day counts. Do it near one of your church's temples and it helps the temple too.
 
-## How do I found a church?
+<Figure src={church} alt="The church window of an ordinary member: standing, Pray, Settings and Worship are open, while People, Bless and Consecrate a temple have locks; the tooltip says the first prayer each day counts and the next day starts at 00:00 UTC." caption="The church window of an ordinary member. The locked cards belong to the clergy." gui />
 
-You need:
+**Attend Mass.** One of the clergy leads it and members gather. Everyone who stays leaves calmer.
 
-| Requirement | Value |
-|---|---|
-| Beyonder | Yes |
-| Sequence | **4 or stronger** |
-| Current church | You must not be a member, leader or co-leader of another church |
-| Cooldown | **14 days** after you last left, were removed from, or disbanded a church |
+**Give offerings.** Got ingredients you don't need? Offer them at a temple.
 
-Every church starts with a **Church Core**.
+That is all it takes. Keep coming back and your rank rises by itself: Novice, Believer, Faithful, Elder.
 
-1. Craft a Church Core (recipe below).
-2. Place it where your main church site should be.
-3. Type the church name in chat when asked.
-4. Manage the church by clicking the core or with `/coi church menu`.
+## How a church grows
 
-<Figure src={corePlaced} alt="A placed Church Core" caption="A placed Church Core." />
+A church gets stronger through **active** members, not through a long list of names. Ten people who pray are worth more than fifty who never log in. The stronger the church, the better the perks for everyone.
 
-### Church Core recipe
+## Temples and Sanctity
 
-<Figure src={coreRecipe} alt="Church Core crafting recipe" contain />
+A temple is like a campfire, and **Sanctity** is the fire. It burns down a little every day, and prayer, Mass, offerings and patronage feed it.
 
-| Row | Items |
-|---|---|
-| Top | Diamond Block, Nether Star, Diamond Block |
-| Middle | Beacon, Enchanting Table, Beacon |
-| Bottom | Netherite Block, Obsidian, Netherite Block |
+<Figure src={churchTemple} alt="The menu of a temple lectern with the buttons Offer held item, Restore Sanctity, Hold Mass, Confess, Reliquary and Unbinding, and a tooltip with the temple's church, state and Sanctity." caption="Right-click the lectern of your temple to open this menu. Point at the page to read all of it." gui />
 
-A Church Core is bound to the player who crafted or received it, so nobody else can place your core. Do not lose it.
+* **Dormant:** the fire is out, and the temple gives nobody anything.
+* **Kept:** members nearby heal slowly.
+* **Hallowed:** it reaches further, and members move faster too.
 
-## How do I join a church?
+## The reliquary
 
-- The church leader or a co-leader invites you with `/coi church add <player>`. Accept with `/coi church accept` within **5 minutes**.
-- If you chant the [Honorific Name](/magic/honorific-names/) of a church member, they can also offer you an invitation.
+A shared vault for powerful artifacts. Any member can put one in, and any member can ask for one. A keeper decides who gets it. If the church is ever disbanded, every item still inside goes back to whoever gave it.
 
-There is no member limit. Anyone can join, including players of other Pathways and non-Beyonders, but members of the church's own Pathway count for the most. The 14-day cooldown after leaving a church also applies to joining a new one.
+## Starting your own
 
-New members do not get full perks straight away. You start at **20%** and reach full value after **14 days** (21 days if you switched from another church).
+You need to be **Sequence 4 or stronger**, have written an honorific name that was accepted, have a few witnesses who agree, and bring some ingredients and money for the founding rite. Place a lectern, look at it and choose **Found a church here** in `/church`.
 
-### Leaving
+## Before you leave
 
-Use `/coi church leave`. A leader cannot leave. They must first hand the church to someone else with `/coi church ownership handoff <player> confirm`, or disband it with `/coi church disband` (you then have 45 seconds to type the exact church name in chat to confirm).
+If you leave, or are kicked, that same church can't take you back for **3 days**. Any other church can take you at once. Your rank starts over, though, so hopping around costs you more than it gains.
 
-## How do I pray?
+## Where to find it
 
-Prayer keeps church bonuses alive. A member stops counting toward the church after **14 days** without praying, or 14 days without logging in.
+Type `/church`. If you aren't in one, click **Churches of the world** to see every church, its leader and how many follow it.
 
-You can pray with:
+You join **by invitation**. Ask the leader or a co-leader, who can invite you from the church menu while you are online. Chanting the [honorific name](/magic/honorific-names/) of someone in the church also offers them a button to invite you.
 
-- `/coi church pray`
-- the prayer button in the church menu
-- chanting the complete [Honorific Name](/magic/honorific-names/) of any member of the church, line by line in chat (this counts as an outside prayer)
+## In depth
 
-| Prayer rule | Value |
-|---|---|
-| Full-strength range | Within **100 blocks** of an active church site |
-| Away from a site | Counts at **10%** strength |
-| Prayer connection lasts | **30 minutes** |
-| Prayer effects cooldown | **12 hours** |
+### Your rank
 
-The prayer message tells you exactly what you received. If your perks feel weak, the first fix is to get members praying near a church site.
+Rank comes from **worship days**. A day counts if you prayed, attended Mass, made an offering or went to Confession.
 
-## What do the church roles do?
+| Rank | Worship days |
+|------|--------------|
+| Novice | 0            |
+| Believer | 3            |
+| Faithful | 10           |
+| Elder | 25           |
 
-| Role | What it does |
-|---|---|
-| **Leader** | Owns the church and sets its Pathway. Places cores, manages members, sites and Angels. Does not count as an anchor for their own church |
-| **Co-leader** | Leader-like authority over most church systems. At most **2**. Can manage a Regional HQ. Does not count as a member anchor |
-| **Angel** | Needs **Sequence 3** or stronger. Strong blessings, gifts and vault rights. Slots: **3**, plus 1 per active branch. If there are more Angels than slots, Angel effects pause |
-| **Head Deacon** | Runs one church site and keeps it covered |
-| **Bishop** | Supports a site. At most **2** per site |
-| **Regional Manager** | Runs a Regional HQ |
-| **Follower** | Prays and adds anchor weight. Becomes Junior Follower after 3 days, Follower after 7 and Senior Follower after 14 |
+A higher rank recovers from strain faster. From Faithful on, you can be given an office.
 
-Site roles are explained in [Church Management](/magic/church-management/).
+### Offices
 
-## Church chat
+* **Leader:** founded the church or was handed it.
+* **Co-leader:** up to two. Can do almost everything the leader can.
+* **Deacon:** one for each tier of the church.
+* **Believer:** everyone else.
 
-Talk to your whole church with `/coi church chat <message>`, or start a normal chat message with `!c`, `!cc` or `!church`, for example `!c meet at the cathedral`.
+Leader, co-leaders and deacons are the **clergy**. Only they can lead rites and give Blessings.
 
-## Madness floor relief
+A leader can hand the church to another member, who must be online and Sequence 4 or stronger. If the leader has been away for **30 days**, a co-leader who is online and Sequence 4 or stronger can take over in the church settings. So keep at least one strong co-leader. Without one, nobody can take over.
 
-From Sequence 4, every Beyonder has a godhood Madness floor, which is Madness that recovery cannot remove. A healthy church lowers that floor for its members, most of all for leaders and co-leaders. A fresh god, for example, sits at about 30% until their congregation grows.
+### The church's tier
 
-The floors, the relief formula and the role caps are on [Church Perks and Anchors](/magic/church-perks/#madness-floor-relief). [Madness and Mutation](/magic/mutation/) explains Madness in general.
+A member is **active** with at least 3 worship days in the last two weeks. Only active members count.
 
-<Notice tone="info" title="Red Priest cohorts">
-A Red Priest's [Chain of Command cohort](/magic/sequence-zero/#red-priest-cohorts-instead-of-a-church) gives its own floor relief to members who have no active church. That is not a church role.
-</Notice>
+| Tier | Active members | Faster acting |
+|------|----------------|---------------|
+| 1    | any            | 2%            |
+| 2    | 5              | 3.5%          |
+| 3    | 10             | 5%            |
+| 4    | 16             | 6.5%          |
+| 5    | 24             | 8%            |
 
-## Churches and gods
+The leader's strength sets a ceiling: a Sequence 4 leader can reach tier 3, Sequence 3 can reach tier 4, and Sequence 2 can reach tier 5.
 
-A church matters a great deal on the road to [Sequence 0](/magic/sequence-zero/). A claimant needs their church to carry **20** anchors, and they must be its leader, co-leader or Angel. Attending **10** church services is one of the legendary deeds.
+Rising happens at once. Falling is slow, at most one tier a day, so one quiet weekend won't ruin you.
 
-Once a god sits a throne, church membership gives no stat bonus of its own. It only lets the god reach you with a **Behest**. Each member has a devotion toggle. Turning it off is instant, but turning it back on takes a week.
+### Rites
 
-## Where do I find the church menu?
+| Rite | Who leads | Needs | What it does |
+|------|-----------|-------|--------------|
+| **Mass** | Clergy    | 3 members for a minute | Everyone loses 4 strain, the temple gains Sanctity |
+| **Confession** | Clergy    | You and them for half a minute | Heals 5 scars and opens an acting clue. Once a week |
+| **Unbinding** | Clergy    | 2 members for a minute and a half | Halves the rest of a Sealed sentence, once per sentence. Open to outsiders too |
+| **Consecration** | Leader or co-leader | 2 members, 3 ingredients of your own pathway (Sequence 7 or 6), and 1 VerlDor for the second temple or 2 for the third | Creates another temple |
+| **Founding** | You       | Your honorific name, 3 witnesses for a minute, 6 ingredients of your own pathway (Sequence 6 or 5) and 2 VerlDor | Creates a church and its first temple |
 
-- `/coi church menu`, or click your Church Core
-- the church slot (a Beacon) in your character menu, `/coi menu character`
-- the Churches menu in the [Client Mod](/guides/client-mod/) (default key M)
+You must stay nearby for nearly the whole rite. If the one leading it walks off, logs out or gets into a fight, it is cancelled, and nothing is charged.
 
-<Figure src={churchStatus} alt="The church menu with the Church Status tooltip listing congregation, anchor strength, standing and stability" caption="The church menu. Hover over the first icon to see your church status." contain />
+To count at Mass you need to have been a member for 3 days and online for at least 10 minutes. Confession also asks for the 3 days. The same temple can hold Mass every 4 hours.
 
-## Commands for members
+Confession works even when you have no scars, so you can use it just for the clue.
 
-| Command | What it does |
-|---|---|
-| `/coi church menu` | Open the church menu |
-| `/coi church accept` | Accept the latest invite |
-| `/coi church leave` | Leave your church |
-| `/coi church pray` | Pray |
-| `/coi church chat <message>` | Church chat (or `!c <message>`) |
-| `/coi church info` | Your church's details |
-| `/coi church members` | The member list |
-| `/coi church status` | Church health at a glance |
-| `/coi church perks` | Your current perks and what limits them |
-| `/coi church acting` | Your church Acting bonus |
-| `/coi church pathway progress` | Support for your own Pathway |
-| `/coi church pathway <pathway> progress` | Support for another Pathway in your church |
-| `/coi church my-site` | Your assigned church site |
-| `/coi church cooldowns` | Your church cooldowns |
-| `/coi church top [pathway]` | The strongest churches, overall or for one Pathway |
-| `/coi church vault` | Open the Church Vault |
-| `/coi church artifacts list` | Artifacts stored by your church |
-| `/coi church artifact request <artifactId>` | Ask to borrow an artifact |
-| `/coi church artifact return` | Return a borrowed artifact |
+### Blessings
 
-Leader and manager commands are on [Church Management](/magic/church-management/#commands-for-leaders-and-managers).
+Clergy can bless a member standing close by, from the church menu or by sneaking and right-clicking them with an empty hand. A Blessing can ease strain, ease tiredness or restore some spirituality. Each kind works on the same person once an hour. Neither of you may be in a fight.
+
+### Keeping a temple alive
+
+Sanctity goes from 0 to 100 and falls by **5 every day**.
+
+| Source | Sanctity |
+|--------|----------|
+| A member's daily prayer within 32 blocks | 1        |
+| A Mass | 8, plus 1 per person |
+| Offerings | 1 to 5 per ingredient, up to 10 a day per person |
+| Patronage | up to 20 a week, 10 from any one patron |
+| **Restore Sanctity**, paid with money at the lectern | up to 25 a week, and only until the temple is Kept again |
+
+Ingredients from stronger Sequences are worth more, and so are those of the church's own pathway.
+
+**Kept** starts at 25 and **Hallowed** at 75. One well-attended Mass a day keeps a temple growing. With prayer alone you need at least five members praying there daily just to stand still.
+
+A small church can have one temple, a large one up to three. They must be well apart from each other.
+
+If the lectern is destroyed, the temple sleeps but isn't lost. Put a lectern back in the same spot and it wakes up.
+
+### The reliquary
+
+It holds from 2 to 8 artifacts, depending on the tier, and only strong, numbered ones. When a keeper approves your request, pick the item up at a temple within 3 days. It is then yours to carry. The church has no way to pull it back, so keepers should choose carefully.
+
+### Calling for help
+
+You can allow your church to see when you are in trouble. If you are badly hurt, close to madness, losing control or dead, the clergy are told the rough area. It is **off** until you turn it on.
+
+## Common questions
+
+**Do I need the same pathway as the church?** No. Members of any pathway are welcome.
+
+**I prayed twice and the second did nothing.** Only the first prayer each day counts. The message tells you when the next day starts.
+
+**Our tier is lower than our member list suggests.** Count who actually prayed in the last two weeks, and check the leader's ceiling. Alternate accounts don't count.

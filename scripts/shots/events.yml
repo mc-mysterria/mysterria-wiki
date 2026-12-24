@@ -1,0 +1,196 @@
+# Crimson Moon, Wild Beyonders, Bestiary, commissions, Weekly Coffer, Chronicle, ingredient items.
+# Windows: CircleOfImagination gui/ and gui/ledger/; example players Mira (Fool, Sequence 9 to 7).
+# CrimsonMoonGUI: on the Hunters, two elites (6), a guardian (3), three strikes (9)
+menus/crimson-moon:
+  rows: 6
+  glyphs: [coi_crimson_moon]
+  title: 'Crimson Moon'
+  title_color: '#f2e6cc'
+  items: {19: 'coi:gui/check', 25: 'coi:gui/lock', 45: sunflower, 53: 'coi:gui/check', 57: writable_book, 58: grass_block, 59: redstone}
+  bars:
+    - {slot: 46, length: 7, value: 0.72, color: '#b3202a'}
+  hover: 53
+  tooltip:
+    - '#ffaa00|Gift progress'
+    - '#ffaa00|---'
+    - '#aaaaaa|18 / 25 to the next roll'
+    - '#aaaaaa|Rolls earned: 1'
+    - '#aaaaaa|Be online at dawn.'
+    - '#aaaaaa|Coffer credit at 12 points.'
+  tooltip_style: coi:card_gold
+# WildBeyonderBarterGUI: Fool, Sequence 8, with a Fool stranger of Sequence 7; the recipe book (851 coppets) is too dear
+menus/barter:
+  rows: 6
+  glyphs: [coi_wb_barter]
+  title: 'Barter with Rogue Mystic'
+  title_color: '#f2e6cc'
+  items: {28: {item: 'circleofimagination:archetypes/root', tint: '#8f6a3a'}, 31: 'circleofimagination:recipes/fool', 34: compass, 37: 'coi:gui/on', 40: 'coi:gui/warn', 43: 'coi:gui/on'}
+  hover: 35
+  tooltip:
+    - '#ffffff|A whispered lead'
+    - '#ffaa00|---'
+    - '#aaaaaa|Where the nearest other'
+    - '#aaaaaa|stranger walks, how far, and'
+    - '#aaaaaa|their Sequence. One of your'
+    - '#aaaaaa|own pathway a step ahead of'
+    - '#aaaaaa|you is named first.'
+    - '#aaaaaa|Price: 28 coppet'
+    - '#ffffff| '
+    - '#ffff55|Click to trade'
+  tooltip_style: coi:card_gold
+# BestiaryGUI.strangersPage
+menus/strangers:
+  rows: 6
+  glyphs: [coi_bestiary_strangers]
+  title: 'Strangers'
+  title_color: '#f2e6cc'
+  items: {36: spyglass, 44: 'coi:gui/lock'}
+  bars:
+    - {slot: 37, length: 7, value: 0.62, color: '#b57edc'}
+  hover: 44
+  tooltip:
+    - '#ff55ff|The stranger of your path'
+    - '#ffaa00|---'
+    - '#aaaaaa|A stranger of your path is'
+    - '#aaaaaa|drawing closer.'
+    - '#aaaaaa|While you play on ground where'
+    - '#aaaaaa|your next Sequence walks, a'
+    - '#aaaaaa|stranger of your own pathway'
+    - '#aaaaaa|is drawn to you. Trading with it'
+    - '#aaaaaa|or fighting it starts the wait'
+    - '#aaaaaa|again.'
+  tooltip_style: coi:card_gold
+# BestiaryGUI.indexPage: Sequence 9, 7 of 20 met; the order of mobs.yml by key
+menus/bestiary:
+  rows: 6
+  glyphs: [coi_bestiary]
+  title: 'Bestiary · Sequence 9'
+  title_color: '#f2e6cc'
+  items: {1: {item: book, count: 9}, 2: {item: book, count: 8}, 3: {item: book, count: 7}, 5: {item: book, count: 6}, 6: {item: book, count: 5}, 7: {item: book, count: 4}, 10: zombie_villager_spawn_egg, 11: 'coi:gui/lock', 12: frog_spawn_egg, 13: zombie_spawn_egg, 14: 'coi:gui/lock', 15: 'coi:gui/lock', 16: 'coi:gui/lock', 19: horse_spawn_egg, 20: 'coi:gui/lock', 21: 'coi:gui/lock', 22: drowned_spawn_egg, 23: 'coi:gui/lock', 24: parrot_spawn_egg, 25: 'coi:gui/lock', 28: skeleton_spawn_egg, 29: 'coi:gui/lock', 30: 'coi:gui/lock', 32: 'coi:gui/lock', 33: 'coi:gui/lock', 34: 'coi:gui/lock', 45: writable_book, 53: 'coi:gui/lock'}
+  bars:
+    - {slot: 46, length: 7, value: 0.35, color: '#6e9a44'}
+  hover: 16
+  tooltip:
+    - '#555555|Unknown creature'
+    - '#ffaa00|---'
+    - '#aaaaaa|Common'
+    - '#aaaaaa|Seen in: Dark Forest, Taiga,'
+    - '#aaaaaa|Moonlight Valley, Bryce Canyon,'
+    - '#aaaaaa|Highlands (Wild lands,'
+    - '#aaaaaa|Wilderness, Unmapped lands)'
+    - '#aaaaaa|Share in its kill once to write it'
+    - '#aaaaaa|down.'
+  tooltip_style: coi:card_gold
+# BestiaryGUI.creaturePage: three drops at 30% per kill, sure on the 7th; misses 3, 1 and 5
+menus/bestiary-page:
+  rows: 6
+  glyphs: [coi_bestiary_page]
+  title: 'Black-Spotted Frog'
+  title_color: '#f2e6cc'
+  items: {4: frog_spawn_egg, 18: {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}, 27: {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}, 36: {item: 'circleofimagination:archetypes/flower', tint: '#d9739a'}}
+  bars:
+    - {slot: 19, length: 8, value: 0.5, color: '#6e9a44'}
+    - {slot: 28, length: 8, value: 0.16666666666666666, color: '#6e9a44'}
+    - {slot: 37, length: 8, value: 0.8333333333333334, color: '#6e9a44'}
+  hover: 26
+  tooltip:
+    - '#555555|Black Spotted Frog'
+    - '#ffaa00|---'
+    - '#aaaaaa|30.0% per kill'
+    - '#aaaaaa|Guaranteed within 4 more kills'
+    - '#aaaaaa|3 kills without it so far'
+    - '#aaaaaa|Every hunter who shares the'
+    - '#aaaaaa|kill rolls their own.'
+  tooltip_style: coi:card_gold
+# CommissionBoardGUI: Fool, Sequence 9, two takes, four stamps this week
+menus/commissions:
+  rows: 6
+  glyphs: [coi_board_fool]
+  title: 'Commission Board'
+  title_color: '#f2e6cc'
+  items: {10: spyglass, 13: amethyst_shard, 16: chest, 19: 'coi:gui/entry', 22: 'coi:gui/entry', 25: 'coi:gui/entry', 55: clock, 56: book, 57: bundle, 59: chest, 60: writable_book, 61: glow_berries, 63: ender_chest, 71: 'coi:gui/lock'}
+  bars:
+    - {slot: 64, length: 7, value: 0.26666666666666666, color: '#aa00aa'}
+  hover: 17
+  tooltip:
+    - '#ffaa00|Retrieval'
+    - '#ffaa00|---'
+    - '#aaaaaa|A notice on the board: A client'
+    - '#aaaaaa|needs materials gathered and'
+    - '#aaaaaa|delivered without questions.'
+    - '#ffffff|Retrieval notice'
+    - '#ffffff|Find and collect mineable'
+    - '#ffffff|ingredient nodes in the wild'
+    - '#ffffff|Pays you: +6.7% of your bar'
+    - '#ffffff|Also pays 30 coppet.'
+    - '#ffffff|Also: a Weekly Coffer stamp.'
+    - '#ffffff|Costs 1 of your 2 takes. Offer'
+    - '#ffffff|leaves in 9h 12m.'
+    - '#ffffff|Out of time: nothing is paid and'
+    - '#ffffff|the take comes back.'
+    - '#ffffff| '
+    - '#ffff55|Click to select'
+  tooltip_style: coi:card_gold
+# CofferGUI, first page: Fool, Sequence 9, 7 stamps (5 commissions, a Crimson Moon), the first reward still to choose
+menus/coffer:
+  rows: 6
+  glyphs: [coi_next_fool]
+  title: 'Weekly Coffer'
+  title_color: '#f2e6cc'
+  items: {0: ender_chest, 9: gold_ingot, 18: rabbit_foot, 27: brewing_stand, 36: amethyst_shard, 17: 'coi:gui/entry', 26: 'coi:gui/entry', 35: 'coi:gui/entry', 44: 'coi:gui/entry', 45: gold_nugget, 57: arrow, 59: arrow}
+  bars:
+    - {slot: 1, length: 7, value: 0.7, color: '#aa00aa'}
+    - {slot: 10, length: 7, value: 1, color: '#aa00aa'}
+    - {slot: 19, length: 7, value: 1, color: '#aa00aa'}
+    - {slot: 28, length: 7, value: 1, color: '#aa00aa'}
+    - {slot: 37, length: 7, value: 1, color: '#aa00aa'}
+    - {slot: 46, length: 7, value: 0.625, color: '#aa00aa'}
+  hover: 26
+  tooltip:
+    - '#ffaa00|Reward 1: choose one'
+    - '#ffaa00|---'
+    - '#aaaaaa|40 Inspiration'
+    - '#aaaaaa|Not chosen in time, it is paid as'
+    - '#aaaaaa|3 lick 8 coppet in money.'
+    - '#ffffff| '
+    - '#ffff55|Click to select'
+  tooltip_style: coi:card_gold
+# ChronicleGUI, first page: Fool, Sequence 7; the Faithful bar is full from its first entry on (7 / 5)
+menus/chronicle:
+  rows: 6
+  glyphs: [coi_next_fool]
+  title: 'Chronicle'
+  title_color: '#f2e6cc'
+  items: {0: written_book, 9: written_book, 18: written_book, 27: written_book, 36: written_book, 45: written_book, 56: arrow, 57: book, 59: barrier, 60: arrow}
+  bars:
+    - {slot: 1, length: 7, value: 0.6833333333333333, color: '#aa00aa'}
+    - {slot: 10, length: 7, value: 0.5454545454545454, color: '#aa00aa'}
+    - {slot: 19, length: 7, value: 0, color: '#aa00aa'}
+    - {slot: 28, length: 7, value: 0.6666666666666666, color: '#aa00aa'}
+    - {slot: 37, length: 7, value: 1, color: '#aa00aa'}
+    - {slot: 46, length: 7, value: 0.4, color: '#aa00aa'}
+  hover: 7
+  tooltip:
+    - '#ffaa00|Bestiary (41)'
+    - '#ffaa00|---'
+    - '#aaaaaa|Next milestone: 41 / 60 ·'
+    - '#aaaaaa|reward: Verdant aura'
+  tooltip_style: coi:card_gold
+# items/ingredients.yml: an ingredient is one of these shapes in its own colour
+items/ingredients:
+  cols: 7
+  grid:
+    - {item: 'circleofimagination:archetypes/vial', tint: '#a3162b'}
+    - {item: 'circleofimagination:archetypes/crystal', tint: '#5ad1e6'}
+    - {item: 'circleofimagination:archetypes/flower', tint: '#d9739a'}
+    - {item: 'circleofimagination:archetypes/herb', tint: '#6b8f3a'}
+    - {item: 'circleofimagination:archetypes/eye', tint: '#d9c24a'}
+    - {item: 'circleofimagination:archetypes/feather', tint: '#e8e2d0'}
+    - {item: 'circleofimagination:archetypes/horn', tint: '#cdbf9a'}
+    - {item: 'circleofimagination:archetypes/heart', tint: '#b01c2e'}
+    - {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}
+    - {item: 'circleofimagination:archetypes/dust', tint: '#b8a98a'}
+    - {item: 'circleofimagination:archetypes/relic', tint: '#9a8fb8'}
+    - {item: 'circleofimagination:archetypes/root', tint: '#8f6a3a'}
+    - {item: 'circleofimagination:archetypes/scroll', tint: '#d9c9a0'}
+    - {item: 'circleofimagination:archetypes/shell', tint: '#d9b8c8'}

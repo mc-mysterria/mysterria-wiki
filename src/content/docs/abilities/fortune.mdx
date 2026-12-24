@@ -1,0 +1,237 @@
+---
+title: "Wheel of Fortune Pathway"
+description: "Every ability of the Wheel of Fortune Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Wheel of Fortune"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/fortune.webp';
+
+<Figure src={sigil} alt="The emblem of the Wheel of Fortune Pathway" width={160} contain eager />
+
+**Gambler with fate. Luck, risk and favour, powerful but hard to read for newcomers.**
+
+Bad luck is your bank. Hard fights and mishaps earn you Luck, and you spend it on turns of fate. Curses pile Jinx on foes until the next blow lands far harder.
+
+| At a glance | |
+|--|--|
+| Difficulty | Demanding |
+| Good for | Solo, Support |
+| Mark | Jinx |
+| Neighbours | None |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Monster
+
+### Premonition
+
+* Passive. A line of light points to the nearest danger within 10 blocks, up to 20 at Sequence 4: hostile mobs, deadly blocks from Sequence 8 and sneaking players from Sequence 7.
+* Once every 30 seconds, a hit worth 15% of your health or more deals 30% less.
+
+### Foresight
+
+* **Danger:** names the nearest hostile mob within 32 blocks and outlines it if you see it.
+* **Divination:** opens the divination screen, from Sequence 8.
+* **Weather:** tells the next weather, from Sequence 7.
+* **Treasure:** names the best ore within 12 blocks but not where it is, from Sequence 6.
+* **Call Weather:** starts or stops rain after 10 seconds, from Sequence 4.
+* When a vision comes true, you get 2 extra hearts for 5 minutes.
+
+### Foreboding
+
+Throw an omen at the first foe within 24 blocks. It damages them and adds 1 Jinx for 12 seconds. At 3 Jinx, your next Wheel of Fortune hit deals 50% more damage and uses them up.
+
+### Bad Step
+
+Mark the ground where you aim within 12 blocks. After a short warning, it gives way. Foes within 2 blocks take damage, get 1 Jinx and are slowed for 1 second.
+
+### Luck Display
+
+* Passive. Shows your Luck, points you earn in hard fights and mishaps and spend on other abilities. Look at a player within 24 blocks to read their luck.
+* **Cast:** open the Wheel screen, where you bet Luck or swear an Ill Star.
+
+## Sequence 8: Robot
+
+### Calculation Mastery
+
+* Passive. Each hit you land adds 5 calculation, up to 100, and it drains slowly. Sneak on the ground for 4 seconds to pause it. Your next hit resumes it.
+* **From 30:** Speed I.
+* **From 60:** 5% more damage.
+* **From 80:** Speed II and 8% more damage.
+* From Sequence 4, you also take up to 20% less damage, but each hit you take removes 5.
+
+### Body Control
+
+Toggle, drains spirituality. You take 15% less damage, 25% at Sequence 6, and no fall damage. You dig faster and deal 5% to 15% more damage. Sneak in the air to hover, sprint to rush where you look. From Sequence 4, you can fly.
+
+### Calculated Shot
+
+Aim for 1.5 seconds, then shoot the first foe within 40 blocks. The steadier your aim, the more damage. It adds 1 Jinx. With 60 calculation or more, it bounces to another foe within 8 blocks for half damage.
+
+## Sequence 7: Lucky One
+
+### Luck Manipulation
+
+* **Bad Penny:** flick a coin at the first foe within 20 blocks. It damages them and adds 1 Jinx.
+* **Luck:** give the ally you look at, or yourself, the Luck effect for 60 seconds. Sneak to always pick yourself. If they have Lucky Break, 15 of your Luck also gives them back a charge.
+
+### Fortuitous Encounter
+
+Passive. You get Lucky Break, a charge that dodges one hit for 15 Luck and returns after 12 seconds. While your Luck is below 30%, you also gain 1 Luck every 2 minutes.
+
+### Misfortune Transfer
+
+Throw a shard at the first foe within 20 blocks. It damages them, adds 1 Jinx and gives them one bad effect of yours: a slow, root or blindness first, then your strongest harmful potion effect, then fire. Hold the spell to see what you would pass on.
+
+### Ill Star
+
+Swear an Ill Star in the Wheel screen. While it lasts, you cannot spend Luck, you find 20% less loot, mishaps hit you, and the Luck you earn is held back. After enough hardship and play time, you get it all back multiplied.
+
+## Sequence 6: Calamity Priest
+
+### Calamity Attraction
+
+* Call a calamity on the foe or block you look at within 30 blocks. After 1 second, it deals damage and adds 1 Jinx. Not in dungeons. If an Ill Star mishap is about to fall on you, this sends it there instead, for free.
+* **Lightning:** hits within 2.5 blocks.
+* **Lava Fountain:** hits within 3 blocks, slows and burns.
+* **Earthshake:** hits within 4 blocks, slows and throws foes up.
+
+### Psyche Storm
+
+Stand still for 1 second, then send out three rings, up to 12 blocks. Moving or a stun ends it. Each deals damage and adds 1 Jinx. All three stun for 0.75 seconds. From Sequence 5 they slow, from Sequence 4 they give players madness.
+
+### Calamity Foresight
+
+Passive. During an Ill Star, you are told each mishap 15 seconds before it hits. Step aside, take it for more Luck, or drop it on a foe with Calamity Attraction.
+
+## Sequence 5: Winner
+
+### Turn of the Wheel
+
+Spend 300 Luck. You heal 15% of your health and are freed from one stun, slow or similar effect. For 10 seconds, you deal 20% more damage and Lucky Break returns every 3 seconds. Foes within 16 blocks who hit you lately get 3 Jinx.
+
+### Curse of Misfortune
+
+Throw a hex at the first foe within 20 blocks. It damages them and adds 1 Jinx. For 20 seconds, every 4th attack they make deals half damage, and you both see the count.
+
+### Close Call
+
+* Passive. A killing blow costs you 250 Luck instead and leaves you at 15% health. Works once every 10 minutes, but not during an Ill Star, and costs 50 Reprieve, a meter that all your death saves share.
+* Lucky Break also holds 2 charges.
+
+## Sequence 4: Misfortune Mage
+
+### Fate Manipulation
+
+* **Link:** tie yourself to a player within 30 blocks. Whenever your Lucky Break dodges a hit, they get a Lucky Break charge too. It drains spirituality until you cast Link again.
+* **Gift:** give the ally you look at one paid bet for a book, page, ingredient or acting, also while linked. You pay twice its Luck price, up to 3 times a week. It also removes their Jinx and Curse of Misfortune.
+
+### Misfortune Field
+
+* Curse the area within 16 blocks of where you aim, up to 24 blocks away, for 30 seconds. Jinx does not fade there. Every 3rd attack a foe makes inside deals half damage and hurts them.
+* **Cast again:** drop debris inside for damage and 1 Jinx, once every 6 seconds.
+
+### Group Blessing
+
+Give each other ally within 20 blocks one Lucky Break charge, which dodges one hit, and the Luck effect for 60 seconds. It costs you 60 Luck per ally. If you cannot pay for all of them, the nearest are blessed.
+
+### Mercury Body
+
+Passive. You take 10% less damage, up to 15% at Sequence 1. Divination, prophecy and spirit senses fail on you, unless the Beyonder using them is stronger than you.
+
+### Absolute Perception
+
+Passive. You are warned when a stronger Beyonder or the holder of a Uniqueness is within 30 blocks, up to 70 at Sequence 0, but not who or where. Allies do not count. Look at a player within 30 blocks to read their Luck, Ill Star and Jinx.
+
+### Sudden Misfortune
+
+Mark the spot under the foe you look at, or the ground, within 30 blocks. After 1 second, foes within 2 blocks of it take damage and get 1 Jinx. If it catches nobody, half the cooldown comes back.
+
+## Sequence 3: Chaoswalker
+
+### Chaos Authority
+
+* Works within 20 blocks.
+* **Spirituality:** a player loses 8% of their maximum.
+* **Abilities:** silences for 3 seconds.
+* **Effects:** removes good potion effects and blocks new ones for 20 seconds.
+* **Seal:** take someone's harmful effects.
+* **Release:** put them on someone else.
+* **Bottle a Mishap:** store an Ill Star mishap.
+* **Uncork a Mishap:** drop it on a foe.
+* **Left-click:** release or uncork what you hold, in any mode.
+
+### Spiritual Baptism
+
+* Tie yourself to a Beyonder player within 10 blocks until you cast again (free) or run out of spirituality.
+* **Purify:** slowly lowers their madness and keeps Jinx, Curse of Misfortune and Misfortune Field off them. It gets weaker when repeated.
+* **Restore:** gives them the spirituality you spend.
+
+## Sequence 2: Soothsayer
+
+### Prophecy
+
+Right-click: bet 200 Luck that the player you aim at within 64 blocks dies within 60 seconds. Until then, they keep 3 Jinx and have Bad Luck, and you both see the time left. If they die, you get the Luck back. If they live or leave the server, it is lost.
+
+### Gift of Fate
+
+* Pick one for 60 seconds.
+* **Might:** 15% more damage.
+* **Bulwark:** 15% less damage taken.
+* **Swiftness:** Speed II and Jump Boost II.
+* **Renewal:** Regeneration I.
+* **Fortune:** the Luck effect, which does nothing in a fight.
+* **Spirit:** 50 spirituality every 2 seconds.
+* **Mishaps:** see your next 3 Ill Star mishaps and pick the first one.
+
+### World of Luck
+
+* Spend 100 Luck on the player you look at within 64 blocks.
+* **Luck:** gives one Lucky Break charge, which dodges one hit, and the Luck effect for 60 seconds.
+* **Misfortune:** adds 1 Jinx and gives the Bad Luck effect for 60 seconds.
+
+### Soothsayer's Mercury
+
+Passive. The first damage or hostile ability that reaches you is cancelled, and nothing can hurt you for 3 seconds. After that, you get 4 Lucky Break charges, one every 2 seconds. Ready again after 90 seconds.
+
+### Fate Bond
+
+* **Right-click:** pick an item, then what waits in it. It hits whoever picks it up or breaks it, or a player you name. A door, trapdoor or gate stays trapped for 5 minutes once placed, and hits whoever uses or breaks it.
+* **Ability:** attack and control abilities deal damage and give Bad Luck. Buffs and defences only give the Luck effect.
+* **Luck:** gives the Luck or Bad Luck effect, longer the more Luck you put in.
+* Nothing is paid until the trap is set.
+
+## Sequence 1: Snake of Mercury
+
+### Mercury Serpent
+
+* **Right-click:** strike the player you aim at within 100 blocks. If you aim at nobody, a list opens.
+* **Sneak and right-click:** always open the list.
+* You go to a dream arena and face a copy of them, while they stay where they are. Hit the copy within 40 seconds to damage the real player.
+
+### Reboot
+
+* **Checkpoint:** save the place, health and effects of you, friendly players and mobs within 30 blocks for 5 minutes.
+* **Reboot Destiny:** return everyone to it.
+* **Reboot Entity:** whoever you aim at within 20 blocks loses all effects. A player also loses madness, and an enemy cannot use abilities for 30 seconds. A friend loses only harmful effects.
+* **Sneak and right-click in Reboot Entity:** reboot yourself. You lose all effects and madness, and cannot use abilities for 30 seconds.
+* **Passive:** a killing blow leaves you at half health instead, once every 30 minutes, for 50 Reprieve.
+
+### Bound Fates
+
+* **Right-click:** bind every player within 50 blocks you are fighting, and the one you aim at. With nobody to bind, a list opens.
+* **Right-click again:** pay 150 Luck. After 10 seconds the chosen mode hits all of them, wherever they are. If you cannot pay, the loop ends.
+* **Sneak and right-click:** choose whom to bind from a list.
+* **Sneak and left-click:** end the loop.
+* **Spirituality:** they lose 10% of their maximum.
+* **Health:** they take damage, and so do you.
+* **Fate Bond:** damage and the Bad Luck effect.
+* **Sealed Chaos:** the effects you hold in Chaos Authority.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.
