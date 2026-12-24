@@ -46,7 +46,6 @@ const uiStrings = z
 		'wiki.mainSite': z.string(),
 		'wiki.search.placeholder': z.string(),
 		'wiki.search.empty': z.string(),
-		'wiki.search.more': z.string(),
 		'wiki.search.popular': z.string(),
 		'landing.popular': z.string(),
 	})

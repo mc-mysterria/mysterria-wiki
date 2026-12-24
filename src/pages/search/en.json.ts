@@ -1,14 +1,11 @@
 /*
- * The quick search index, one small JSON file (/search/en.json).
- *
- * It holds only what people type when they look for a page: each page's title, its section,
- * its description, its headings and the terms it puts in bold. The search box
- * (src/components/starlight/Search.astro) loads it on first use and ranks title matches
- * first, so "acting" opens the Acting page instead of every page that mentions acting.
- * Full text stays with Pagefind, as a second list under the quick results.
+ * The search box's index, one JSON file (/search/en.json): every page in the sidebar, cut into pieces
+ * (src/lib/search-index.ts), then the pathway pages of the main site by name. The box (src/components/starlight/Search.astro) loads it on first use.
  */
 import type {APIRoute} from 'astro';
 import {getCollection, render, type CollectionEntry} from 'astro:content';
+import {piecesOf, type Page} from '../../lib/search-index';
+import {BOONS, PATHWAYS, PATHWAYS_URL} from '../../lib/pathways';
 import {sidebar} from '../../lib/sidebar.mjs';
 
 type Group = {label: string; items: (string | Group)[]};
@@ -20,26 +17,29 @@ function pagesOf(groups: Group[]): {id: string; section: string}[] {
 	return groups.flatMap(group => walk(group.items, group.label));
 }
 
-const boldTerms = (body: string | undefined) =>
-	[...new Set([...(body ?? '').matchAll(/\*\*([^*\n]{2,60})\*\*/g)].map(m => m[1].trim()))].slice(0, 40);
-
 export const GET: APIRoute = async () => {
 	const docs = new Map((await getCollection('docs')).map(entry => [entry.id, entry] as [string, CollectionEntry<'docs'>]));
 
-	const pages = [];
+	const pages: Page[] = [];
 	for (const {id, section} of pagesOf(sidebar as Group[])) {
 		const entry = docs.get(id);
 		if (!entry) continue;
 		const {headings} = await render(entry);
 		pages.push({
-			t: entry.data.title,
-			u: `/${id}/`,
-			s: section,
-			d: entry.data.description ?? '',
-			h: headings.filter(h => h.depth === 2 || h.depth === 3).map(h => [h.text, h.slug]),
-			k: boldTerms(entry.body),
+			title: entry.data.title,
+			url: `/${id}/`,
+			section,
+			description: entry.data.description ?? '',
+			pieces: piecesOf(entry.body ?? '', headings.filter(h => h.depth === 2 || h.depth === 3)),
 		});
 	}
+
+	const elsewhere = (title: string, section: string, url: string): Page => ({title, url, section, description: '', pieces: [['', '', '']]});
+	pages.push(
+		elsewhere('Pathways', 'Main site', PATHWAYS_URL),
+		...Object.entries(PATHWAYS).map(([id, name]) => elsewhere(name, 'Pathway on the main site', `${PATHWAYS_URL}/${id}`)),
+		...Object.entries(BOONS).map(([id, name]) => elsewhere(name, 'Boon on the main site', `${PATHWAYS_URL}/${id}`)),
+	);
 
 	return new Response(JSON.stringify(pages), {headers: {'Content-Type': 'application/json; charset=utf-8'}});
 };
