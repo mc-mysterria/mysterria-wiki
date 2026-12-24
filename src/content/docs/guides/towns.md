@@ -13,7 +13,7 @@ Leave the city and stand where the middle of your land should be. Then type `/la
 
 Later you can add more chunks, but each new one has to touch the land you already have. A Homestead can grow to 16 chunks. For all 16 you pay about 270 coppets in total.
 
-If the game doesn't let you claim, look at where you are standing. You can't claim in a city or close to one, on ground that is kept for a future city, at sea, or anywhere PvP is allowed. You also can't claim right next to another land, unless its owner lets you. All of this only works in the Overworld.
+If the game doesn't let you claim, look at where you are standing. You can't claim in a city or close to one, on ground that is kept for a future city, out at sea, or anywhere PvP is allowed. The water close to the shore is fine. You also can't claim right next to another land, unless its owner lets you. All of this only works in the Overworld.
 
 `/lands` opens the menu for almost everything else, with your land, the map, members, roles and invitations. You can't teleport to your land, because that is switched off on purpose. If you get stuck in somebody else's land, type `/lands unstuck`.
 
