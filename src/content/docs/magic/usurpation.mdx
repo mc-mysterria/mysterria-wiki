@@ -1,119 +1,88 @@
 ---
 title: "Seats and Contests"
-description: "From Sequence 3 on, every Pathway on Mysterria has only a few seats: how many, and how to win one in a War Week."
+description: "From Sequence 3 on, every pathway on Mysterria has only a few seats: how many there are, and how to win one in a War Week."
 ---
 
-import {Figure} from '~/components/mdx';
-import seat from '~/assets/menus/seat.png';
+From Sequence 3 on, only a certain number of players can have the same Sequence on one pathway. These places are called seats. If there is a free seat, you drink your potion as always. If all seats are taken, the game refuses the potion and you keep it. Then you have to win a seat from somebody who has one.
 
-**From Sequence 3 on, there are only a few seats on each pathway. If they are all taken, you have to win one.** Think of a small theatre: buying a ticket is easy while there are empty chairs. When it is full, somebody has to give up theirs.
-
-You won't need this page in the first weeks. Nobody starts anywhere near Sequence 3.
+You don't need this page in the first weeks, because everybody starts far below Sequence 3.
 
 ## How many seats there are
 
-| Sequence | Seats on each pathway |
-|----------|-----------------------|
-| 4 and weaker | no limit |
-| 3 | 18 |
-| 2 | 9 |
-| 1 | 3 |
-| 0 | 1, the throne. It works differently, see [Sequence 0](/magic/sequence-zero/) |
+Every pathway has 18 seats at Sequence 3, 9 at Sequence 2 and 3 at Sequence 1. Sequence 4 and everything weaker has no limit. Sequence 0 is a single throne with [its own rules](/magic/sequence-zero/).
 
-Every holder counts, online or not. Seats belong to a pathway, so a full Sequence 3 on the Fool doesn't matter to a Sun.
+Each pathway counts its own seats, so a full Sequence 3 on the Fool changes nothing for a Sun. Players who are offline keep their seats.
 
-**A free seat needs no contest.** Drink your potion as always. If the Sequence is full, the game refuses the potion and you lose nothing.
+To see if there is room, open the grimoire and go to **Pathway**, then **Pathways**. Choose a pathway and look at **Free seats**.
 
-## How a contest goes
+## What you need for a contest
 
-1. **You declare.** You stake a good piece of your saved overflow and your next potion. The whole server hears your name.
-2. **Two days pass.** Others who are ready may bid for the same chance. The highest bid goes on, everyone else gets everything back.
-3. **The game names your opponent.** You don't choose. It picks the holder whose seat is defended worst.
-4. **A War Week.** For seven days you both simply play and act. Whoever gets more done wins. Nobody has to meet or fight.
+You can only contest a seat at the Sequence directly above yours, and only when all seats there are taken. Your acting has to be at 100%, your rituals have to be complete, and the next potion has to be in your inventory. You also need enough [overflow](/magic/overflow/) for a bid. Overflow is the acting you earned while your bar was full.
 
-If you win, you drink into the seat. If you lose, you get your potion back and part of your stake.
+Open the grimoire and go to **Beyond**, then **Contest a Seat**, or type `/coi usurp seat` and your pathway. The window has two pages of requirements, and all of them have to be green.
 
-## Good to know
+<details>
+<summary>The other requirements in the window</summary>
 
-* **A tie after seven full days keeps the seat.** The challenger has to be better, not equal.
-* **Being stronger doesn't help.** Points are measured against your own bar, so everyone climbs the same hill.
-* **An absent holder loses by default.** If the game names someone who has been gone for about a month and a half, there is no War Week and the seat is simply taken.
-* **Losing a seat is not the end.** You drop one Sequence, arrive with an almost full bar, and may come back at half price.
-* **Change of heart?** You can withdraw for free in the first quarter of an hour. After that it costs half your bid, and once the War Week has begun you can't step back at all, unless the holder stays away.
+| Waiting time | How long |
+|-------------|----------|
+| If you came to this pathway by switching | 30 days on it |
+| Since the last result of a contest for these seats | 14 days |
+| Since you withdrew from these seats yourself | 6 hours |
 
-## Where to find it
+You can only be in one contest at a time.
 
-Grimoire → **Beyond** → **Contest a Seat**, or `/coi usurp seat` and your pathway. The card opens when the Sequence above you is full. To see how full a pathway is, open the grimoire → **Pathway** → **Pathways**, choose one, and look at **Free seats**.
+</details>
 
-## In depth
+## Your bid
 
-### The checklist
+You pay with overflow, and the smallest bid is 1.75 times your own bar. If you want to bid more, click **Raise the bid** before you declare. Each click adds a tenth of your bar. **After you declare, you can't change the bid any more.**
 
-The window shows these lines, and all of them must be green:
+When you declare, the game takes your bid and your potion and keeps them, and the whole server hears your name. For two days other players can bid for the same chance. The player with the highest bid gets the contest. If two bids are the same, the earlier one wins. Everybody else gets their bid and potion back.
 
-* every seat at your next Sequence is taken
-* your acting is at 100%
-* all your rituals are complete
-* the next potion is in your inventory
-* you have been on this pathway for at least 30 days, if you came to it by switching
-* the seats are not protected: 14 days must have passed since the last verdict there
-* you didn't withdraw from these seats in the last 6 hours
-* you have enough overflow for the bid
+You can withdraw for free in the first 15 minutes. Later it costs half of your bid, and once the War Week has begun you can't withdraw, unless the holder stays away. The potion doesn't get older while the game keeps it, and you get it back in every case, unless you win the seat.
 
-<Figure src={seat} alt="The checklist for a Sequence 3 seat: five green rows with check marks and one empty row with a red cross, whose tooltip says the Sequence 3 potion of the pathway is missing from the inventory." caption="Everything is ready except the potion. This is the first page, two more requirements follow on the next one." gui />
+<details>
+<summary>The smallest bids in numbers</summary>
 
-You always contest the Sequence directly above yours, and only one contest at a time.
-
-### The bid
-
-Overflow is acting you earned past a full bar. See [Overflow and Patronage](/magic/overflow/).
-
-| You are | Your bar | Smallest bid | Seat |
-|---------|----------|--------------|------|
+| You are | Your bar | Smallest bid | For a seat at |
+|---------|----------|--------------|---------------|
 | Sequence 4 | 27,648 | 48,384 | Sequence 3 |
 | Sequence 3 | 35,942 | 62,899 | Sequence 2 |
 | Sequence 2 | 47,001 | 82,252 | Sequence 1 |
 
-That is one and three quarters of your own bar.
+Every contest you lost in the last 60 days makes the smallest bid 50% higher. If you lost your own seat in the last 60 days, you pay half.
 
-* Every contest you **lost** in the last 60 days makes the smallest bid one and a half times as high.
-* If you lost your **own seat** in the last 60 days, you pay half.
-* **Raise the bid** adds a tenth of your bar each time. Do it **before** you declare: afterwards you can't change your bid any more. Only the highest bid goes on, and a tie goes to the earlier one.
+</details>
 
-Your potion is held together with the bid. It doesn't age in the meantime, and it comes back fresh in every case except victory.
+## Who you play against
 
-### The War Week
+You don't choose your opponent. The game takes the holder who defends their seat worst. This way friends can't trade seats, and nobody can go after one person.
 
-* It takes **seven days on which the holder is really there**. A day counts once the holder was online for 20 minutes.
-* **One War Point is one percent of your own bar.** There is no daily limit.
-* Your acting method, commissions, creatures and events count fully. Stolen acting counts half. Acting from bottles and from a god counts nothing.
-* Your own bonuses help here, for example the one from your church. A Festival doesn't.
-* Commissions, creatures and events stop giving points when they have reached their limit for your bar and the bar isn't full yet. Your acting method always counts.
-* From the second day on, the server hears the standings once a day.
-* After 21 days it ends in any case, on the points as they are. Then a tie goes to the challenger, and a holder who never turned up loses the seat.
-* If the holder hasn't shown up for two days, the challenger may walk away for free. A war that is being fought can't be abandoned.
+If that holder has been away for about a month and a half, there is no War Week and you get the seat.
 
-### What happens at the end
+If you have a seat yourself, only players one Sequence below you can take it. Keep playing, use your powers, and stay in a strong, active [church](/magic/churches/). Holders who do this are chosen last.
 
-| | The winner | The loser |
-|--|--------|-----------|
-| **The challenger wins** | takes the seat. The bid is spent. You must log in within 48 hours, with acting and rituals still complete, or it counts as a loss | drops one Sequence with 95% of the bar, receives the **Beyonder Characteristic** of the lost seat, and may bid at half price for 60 days |
-| **The holder wins** | keeps everything | gets half the bid and the potion back |
+## The War Week
 
-After a verdict nobody can contest these seats for 14 days.
+For seven days you both play and act, and the one with more points wins. You don't have to meet or fight. One point is 1% of your own bar, so a stronger player has no advantage. There is no limit per day.
 
-If a seat opens by itself in the middle of a contest, there is no verdict: every bid and potion goes back.
+Your acting method, commissions, creatures and events give full points. Stolen acting gives half, and acting from bottles or from a god gives nothing. Bonuses like the one from your church help you here, but a Festival doesn't.
 
-### An example
+If your bar isn't full, commissions, creatures and events stop giving points when they reach their limit for your bar. Your [acting method](/magic/acting/) always counts.
 
-Anna is a Sequence 4 Sun with a full bar, finished rituals and her potion. All 18 seats at Sequence 3 are taken. The smallest bid is 48,384, but she raises it once before she declares, to a little over 51,000. Boris bids 48,384 the next day. Anna's bid is higher, so Boris gets everything back.
+From the second day on, the server hears the score once a day. If you have the same number of points after seven full days, the holder keeps the seat.
 
-The game names Clara. Over seven days Clara gets 210 points and Anna gets 240. Anna logs in the next evening and becomes Sequence 3. Clara falls to Sequence 4 with a nearly full bar and Anna's old problem, but at half the price.
+A day only counts if the holder was online for 20 minutes, so the War Week can take longer than a week. If the holder hasn't shown up for two days, the challenger may leave for free. After 21 days it ends in any case, with the points as they are. Then a tie goes to the challenger, and a holder who never came loses the seat.
 
-## Common questions
+## If the challenger wins
 
-**Can I choose whom I fight?** No. That keeps friends from trading seats and enemies from hunting one person.
+**The challenger has to log in within 48 hours**, with acting and rituals still complete. Otherwise it counts as a loss. The challenger takes the seat, and the whole bid is used up.
 
-**How do I protect my seat?** Keep playing. Holders who really use their powers and belong to a strong, active church are the last to be named.
+The old holder drops one Sequence, but arrives there with 95% of the bar. They also get the **Beyonder Characteristic** of the lost seat, an item that replaces the main ingredients when you [brew a potion](/magic/brewing/). For the next 60 days they can bid for a seat at half price.
 
-**Can a Sequence 9 take my seat?** No. Only somebody directly below you can.
+## If the holder wins
+
+The holder keeps everything. The challenger gets the potion and half of the bid back.
+
+After either result, nobody can contest these seats for 14 days. If a seat becomes free during a contest, the contest ends without a result, and every bid and potion goes back.

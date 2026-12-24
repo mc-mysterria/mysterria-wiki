@@ -1146,9 +1146,8 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
 /* tables: the main site's (arcana.css .arc-table): hairline rows in a rounded frame, quiet heads */
 .sl-markdown-content table:not(:where(.not-content *)) {
     display: block;
-    /* as wide as its content, but text wraps before the table scrolls */
-    width: fit-content;
-    max-width: 100%;
+    /* every table ends where the text ends; a wider one scrolls sideways */
+    width: 100%;
     overflow-x: auto;
     border-collapse: separate;
     border-spacing: 0;
@@ -1191,6 +1190,37 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     color: var(--arc-muted);
     font-size: var(--arc-fs-caption);
     font-weight: 600;
+}
+
+/* a block (which can scroll) does not stretch its columns: where there is room it is a real table again */
+@media (min-width: 50rem) {
+    .sl-markdown-content table:not(:where(.not-content *)) {
+        display: table;
+    }
+}
+
+/* exact numbers, folded away under the paragraph they belong to */
+.sl-markdown-content details:not(:where(.not-content *)) {
+    margin-block: 1.6em;
+    padding-inline: 0;
+    border: 0 solid var(--arc-line);
+    border-block-width: var(--arc-bw);
+}
+.sl-markdown-content details + details:not(:where(.not-content *)) {
+    margin-top: calc(-1.6em - 1px);
+}
+.sl-markdown-content summary:not(:where(.not-content *)) {
+    margin-inline: 0;
+    padding: 14px 0;
+    color: var(--arc-ink);
+    font-weight: 600;
+    cursor: pointer;
+}
+.sl-markdown-content summary:not(:where(.not-content *)):hover {
+    color: var(--acc-ink);
+}
+.sl-markdown-content details[open]:not(:where(.not-content *)) {
+    padding-bottom: 20px;
 }
 
 /* asides: the main site's notice (Folio's slip): a tinted panel, its kind in small caps with an icon */
@@ -1785,6 +1815,22 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 8px;
+}
+
+/* the text under the landing page's hero (index.md): short chapters in two columns, never split */
+:root[data-has-hero] .sl-markdown-content {
+    margin-top: var(--arc-block-gap);
+    columns: 2 26rem;
+    column-gap: clamp(32px, 5vw, 72px);
+}
+:root[data-has-hero] .sl-markdown-content > :is(h2, .sl-heading-wrapper) {
+    margin-top: 0;
+    font-size: 21px;
+    break-after: avoid;
+}
+:root[data-has-hero] .sl-markdown-content > p {
+    margin-bottom: 2.4em;
+    break-inside: avoid;
 }
 
 /* columns, not a grid: the sections are 4 to 22 pages long, and a grid would leave holes beside the long ones */

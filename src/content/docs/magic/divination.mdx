@@ -1,112 +1,110 @@
 ---
 title: "Divination and Keeping Secrets"
-description: "How to find others on Mysterria, and how not to be found."
+description: "How to find players, creatures and ingredients with divination on Mysterria, and how to stay hidden from people who look for you."
 sidebar:
   badge: "New!"
 ---
 
-import {Figure} from '~/components/mdx';
-import divination from '~/assets/menus/divination.png';
+With divination you can find out where another player is, where an ingredient grows, or what your acting role wants from you. Other players can use it on you too, and sometimes you will notice it and sometimes you won't. This page explains both sides.
 
-**Divination is peeking through a keyhole. Sometimes you see the room. Sometimes something looks back.**
+## Who can use it
 
-## Who can do it
+Only some pathways have divination, such as the Fool, and some of them get it later than Sequence 9. It is an ability, so you cast it like any other. That opens a menu with seven methods, and everybody who can open the menu gets all seven. A green bar means that a method is ready, and an orange bar means you still have to wait.
 
-Pathways with a gift for it, such as the Fool. Your ability opens a menu with the things you can ask about: where ingredients grow, where a certain ingredient is found, where a person is, or what your own acting role wants.
+<details>
+<summary>Which pathways can open the menu, and from when</summary>
 
-<Figure src={divination} alt="The Divination window with a spirituality bar on top and seven methods below, all ready in green except one half-filled orange bar, and the tooltip of Ingredient Reading, which costs 9 spirit." caption="A green bar means the method is ready, an orange one is still resting." gui />
+| Pathway | From Sequence | Condition |
+|---------|---------------|-----------|
+| Fool | 9 | none |
+| Hanged Man | 9 | none |
+| Hermit | 9 | none |
+| White Tower | 9 | with Minor Ritual |
+| Darkness | 9 | only at night |
+| Wheel of Fortune | 8 | with Foresight |
+| Door | 7 | none |
+| Demoness | 7 | none |
+| Chained | 5 | none |
+
+</details>
+
+## What you can ask
+
+Use **Danger Premonition** when you think somebody is near. Hostile creatures and people within 50 blocks light up. **Entity Dowsing** shows you where the nearest creature of one kind is, up to 200 blocks away, and **Wild Beyonder Divination** tells you roughly where the nearest [Wild Beyonder](/magic/wild-beyonders/) walks.
+
+If you need ingredients, **Vein Divination** gives you the direction and rough distance of the nearest place where they grow. **Ingredient Reading** tells you where a certain ingredient is found. If the ingredient is far above your level, you only get a part of the answer. Read the same one again after ten minutes and you get the rest.
+
+**Divine Your Role** gives you a clue about your [acting method](/magic/acting/). And with **Dream Traversal** you look for a person, which is the difficult one.
+
+<details>
+<summary>How often you can use each method</summary>
+
+| Method | How often |
+|--------|-----------|
+| Danger Premonition | every half minute |
+| Entity Dowsing | every minute |
+| Wild Beyonder Divination | every minute |
+| Vein Divination | every five minutes |
+| Ingredient Reading | any time |
+| Divine Your Role | every 12 hours |
+| Dream Traversal | every 20 seconds, the same person every half hour |
+
+Each one costs a little spirituality. Dream Traversal costs the most, about a seventh of your maximum.
+
+</details>
 
 ## Looking for a person
 
-You fall into a short trance and, if it works, get a vision: what kind of place they are in, roughly how far and in which direction, and whether they are alone. You can't move during the trance, and being hit breaks it.
+When you use **Dream Traversal** to look for a player, luck doesn't matter. The game compares how well you see with how well the other person hides. Before you start, every name in the list is marked, so you know what to expect. **Safe** means you can read them. **Uncertain** means you will only see fog.
 
-It isn't a dice roll. It is a contest: **your sight against their secrecy**. Before you start, every name on the list is marked:
+**Don't try a name that is marked Perilous.** That person is far beyond you, and looking at them costs you spirituality and health and gives you [madness](/magic/madness/). It can even kill you. The game warns you and asks before it starts.
 
-* **Safe:** you can read them.
-* **Uncertain:** you will only see fog.
-* **Perilous:** don't. They are far beyond you, and it will *hurt*. It can even kill you. The game warns you and asks first.
+When you choose a name, you fall into a trance and stand still for about three seconds. You can't do it in combat. If something hits you, the trance breaks, but you don't pay anything for it.
 
-When you read someone clearly, you see details. When you barely manage it, you get a blur.
+If you see much better than the other person hides, you learn a lot: the place, the land or building they are in, the rough distance, the direction, whether they sleep and who is near them. If the vision is very clear, you can also **look closer** and see a tiny model of the place where they stand. If the two of you are about even, the vision is blurred. You get the kind of area, near or far, and a rough direction.
 
-## What if someone looks for me?
+Some abilities show you a false picture. So be careful when a vision looks too good to be true.
 
-You may **feel** it: a faint sense of being watched, or sometimes more than that.
+## If you feel that somebody is watching
 
-How well you are hidden depends on:
+When someone looks for you, you may feel it. What you feel also tells you how strong they are.
 
-* **your Sequence:** the stronger you are, the harder you are to read
-* **your pathway:** some are born to hide
-* **where you are and which powers you have active:** some places, such as dungeons, and some abilities hide you
+If you only read *"A chill passes over you"*, be careful, because that person is far better at this than you. If you are about even, you also feel which direction the gaze came from. If you hide better than they see, you may even learn their name and their direction. This is one more reason not to look for people who are much stronger than you.
 
-Your close allies can always read you.
+## How to be harder to find
+
+First, it depends on your Sequence. Every step makes you harder to read, and it also makes you better at reading others. The jumps to Sequence 4, 2 and 0 are the biggest. Your pathway matters too, because some pathways are made for hiding and some for seeing.
+
+Some abilities hide you while they are active, and some places do it as well, for example dungeons. Special powers like the Fool's grey fog can add a lot more. No item hides you just because you carry it. When you sleep, you are easier to read.
+
+Your party members and other allies who are bound to you can always read you, and you can't turn that off.
+
+<details>
+<summary>Which pathways hide better, and which see better</summary>
+
+The number is the Sequence at which the advantage starts.
+
+| Pathway | Hides better from | Sees better from |
+|---------|-------------------|------------------|
+| Fool | 7 | 9 |
+| Door | 7 | 7 |
+| Wheel of Fortune | 8 | 9 |
+| Chained | 8 | 5 |
+| Darkness | 4 | 9 |
+| Abyss | 7 | no |
+| Error | 5 | no |
+| Paragon | 5 | no |
+| Twilight Giant | 4 | no |
+| Visionary | 3 | no |
+| Hanged Man | no | 9 |
+| Hermit | no | 9 |
+| White Tower | no | 9 |
+| Demoness | no | 7 |
+
+</details>
 
 ## Hiding from the live map
 
-You can ask to be hidden from the server map, but it only works if you are good enough at hiding. If not, you are shown, and the game tells you so.
+The server has a live map that shows where players are. To hide from it, open the grimoire and click the **map** item. This only works if you are good enough at hiding. If you aren't, the map still shows you, and the game tells you so.
 
-## Where to find it
-
-Divination is an ability, so you cast it like any other. To hide from the live map, open the grimoire and click the **map** item.
-
-## In depth
-
-### What you can ask
-
-| Method | What you learn | How often |
-|--------|----------------|-----------|
-| Danger Premonition | Hostile creatures and people within 50 blocks light up | every half minute |
-| Entity Dowsing | Where the nearest creature of a kind is, within 200 blocks | every minute |
-| Wild Beyonder Divination | Roughly where the nearest stranger walks | every minute |
-| Vein Divination | Direction and rough distance of the nearest ingredient node | every five minutes |
-| Ingredient Reading | Where an ingredient is found | any time  |
-| Divine Your Role | A clue about your acting method | every 12 hours |
-| Dream Traversal | Where a person is | every 20 seconds, the same person every half hour |
-
-Each costs a little spirituality. Dream Traversal costs the most, about a seventh of your maximum. Everyone who can open the menu gets all seven. You can open it from Sequence 9 as Fool, Hanged Man, Hermit, White Tower (with Minor Ritual) or Darkness (only at night), from Sequence 8 as Wheel of Fortune (with Foresight), from Sequence 7 as Door or Demoness, and from Sequence 5 as Chained.
-
-Reading an ingredient far above your level gives a partial answer. Try the same one again after ten minutes and you get the rest.
-
-### Sight against secrecy
-
-Both sides start with a value from their Sequence. Each step matters, and the jumps into Sequence 4, 2 and 0 are the biggest. Then come the gifts:
-
-**Better at hiding:** Door, Fool and Abyss from Sequence 7, Wheel of Fortune and Chained from Sequence 8, Error and Paragon from Sequence 5, Darkness and Twilight Giant from Sequence 4, Visionary from Sequence 3.
-
-**Better at seeing:** Fool, Darkness, Wheel of Fortune, Hanged Man, Hermit and White Tower from the start, Door and Demoness from Sequence 7, Chained from Sequence 5.
-
-Special powers, such as the Fool's grey fog, can add a lot more. No item hides you just because you carry it.
-
-**A sleeping player is easier to read.**
-
-### The four results
-
-| Result | When | What you get |
-|--------|------|--------------|
-| Clear  | You see clearly better | Place, land or building, rough distance, direction, whether they sleep, who is near |
-| Blurred | About even | Kind of area, near or far, rough direction |
-| Fog    | They hide better | Nothing      |
-| Backlash | Far beyond you | You are hurt: spirituality, madness and health |
-
-If your reading is *very* clear, you can also **look closer** and see a tiny model of the place they are standing in.
-
-Some powers feed you a false picture. If a vision seems too good to be true, it may be.
-
-### Being watched
-
-The person you look for may feel it:
-
-* **You are far better than them:** just a chill, *"A chill passes over you."*
-* **About even:** they feel a gaze and the direction it came from.
-* **They are better than you:** they may learn **your name** and the direction you are in.
-
-So reading somebody much stronger doesn't only hurt. It may tell them who tried. And if you only felt a chill, whoever looked at you is someone to worry about.
-
-### Moving and being hit
-
-You stand still for about three seconds. If you are hit, it breaks and **nothing is spent**. You can't do this in combat.
-
-## Common questions
-
-**Can I turn my allies' view of me off?** No. Party members and others bound to you always read you.
-
-**I'm hidden from the map but people still found me.** The map and divination are separate. Hiding from one doesn't hide you from the other, though the same secrecy helps with both.
+The map and divination are two separate things. If you are hidden from the map, somebody can still find you with divination.

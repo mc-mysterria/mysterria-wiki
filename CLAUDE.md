@@ -16,7 +16,6 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 | `npm run preview` | Preview build locally before deploying |
 | `npm run astro ...` | Run Astro CLI commands |
 | `npm run shots` | Redraw every menu, item and map picture from the resource pack and the live map (see Pictures) |
-| `npm run abilities` | Rewrite the pathway and boon pages in `src/content/docs/abilities/` from the plugin's texts |
 
 ## Architecture
 
@@ -27,7 +26,7 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Site URL**: https://wiki.mysterria.net
 
 ### Key Directories
-- `src/content/docs/` - All pages, English only, in five folders (`general/`, `magic/`, `guides/`, `firearms/`, `abilities/`)
+- `src/content/docs/` - All pages, English only, in four folders (`general/`, `magic/`, `guides/`, `firearms/`)
 - `src/content/i18n/en.json` - UI strings that are not page content (header, footer, landing)
 - `src/assets/` - Images and media files organized by content category
 - `src/components/` - Custom Astro components
@@ -39,16 +38,21 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Sidebar Navigation**: an explicit list in `src/lib/sidebar.mjs` (see Development Notes)
 - **Frontmatter**: Standard Starlight frontmatter for metadata and page configuration
 - **Source of the text**: the Outline collection "Player Guide" (docs.mysterria.net, staff only). Correct a page there
-  first, then make the same change here; Outline has no pictures, the wiki adds them. The skill `player-guide` has the style rules
-- **Generated pages**: `src/content/docs/abilities/*.mdx` come from CircleOfImagination's lang file and pathway classes
-  (`scripts/abilities.py`, plus our own lines in `scripts/pathways.yml`). Never edit them by hand; pull CircleOfImagination
-  (`development`) and run `npm run abilities`
+  first, then make the same change here; the wording is the same in both
+- **How pages are written** (owner, 2026-12-24; newer than the skill `player-guide`): connected paragraphs of two to five plain
+  sentences, in the order a player meets things. No bullet or numbered lists, only `##` headings that say what the reader gets,
+  no fixed page skeleton. Exact numbers go into a `<details>` under the paragraph they belong to. No idioms, jokes or clever
+  endings, "50% more" instead of "half as much again", serious warnings first and in bold. Models: `guides/dungeons.mdx`,
+  `magic/acting.mdx`, `firearms/index.mdx`
+- **Pathways, boons and their abilities** are on the main site only (owner, 2026-12-24): link to `https://www.mysterria.net/en/pathways`
 - **Not on the wiki on purpose**: the Factions plugin while its testzone hides it, how the Grand Altar and the Grand
   Sacrificial Altar are built, the exact Defense Score weights, coordinates of market doors, relic riddles and Vortex conditions
 - **Old languages**: the seven translations were removed on 2026-12-24. Every old address (`/uk/...`, `/de/...`) redirects to
   the English page
 
 ### Pictures
+- **No page shows pictures at the moment** (owner, 2026-12-24: the text first, pictures later). The specs and the drawn files
+  stay for that. When they come back, give them all the width of the text
 - Menu, item and tooltip pictures are **drawn from the resource pack, never screenshots**: each is an entry in
   `scripts/shots/*.yml` (named after its file under `src/assets/`), and `npm run shots` redraws them all. **After any change to
   pack art or a menu, pull `mysterria-resources`, run it, look at the changed PNGs in `git diff --stat`, commit.** One picture:
@@ -74,7 +78,8 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
   ThemeSelect, MobileMenuFooter, Hero, Footer, Search, and TableOfContents and
   MobileTableOfContents wrapped in TocGate), registered in `astro.config.mjs`.
   Search is the wiki's own, with no Pagefind: `src/pages/search/en.json.ts` indexes every section, `src/lib/search.ts` ranks them,
-  and `src/lib/search-words.ts` maps players' words to the wiki's. Add a line there when a search misses.
+  `src/lib/pathways.ts` lists the main site's pathway pages, and `src/lib/search-words.ts` maps players' words to the wiki's.
+  Add a line to that last one when a search misses.
   Smart search asks John Mysterria (`src/lib/ask-john.ts`) through `worker/index.ts`, which needs the secret `ASSISTANT_PROXY_KEY`
 - **Footer**: `src/components/SiteFooter.astro`, the main site's footer
 - **MDX components**: `src/components/mdx/` (Card, CardGrid, Notice, SequenceTable, Figure)
@@ -86,7 +91,9 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Sitemap**: Automatic sitemap generation
 
 ### Deployment
-- **Platform**: Cloudflare Worker `mysterria-wiki`, static assets plus `worker/index.ts` for `/assistant/ask`. `npm run deploy` builds and runs
+- **Every push to `main` goes live** within about two minutes (Cloudflare Workers Builds; the result is a check on the
+  commit). Show unfinished work locally, and push only what may be public
+- **Platform**: Cloudflare Worker `mysterria-wiki`, static assets plus `worker/index.ts` for `/assistant/ask`. By hand, `npm run deploy` builds and runs
   `wrangler deploy`, which also attaches the `wiki.mysterria.net/*` route (live since 2026-11-06)
 - **Redirects and headers**: `public/_redirects` and `public/_headers`. The redirects in it, and `nginx.conf`'s,
   are written by `scripts/redirects.mjs` from `src/lib/moved.mjs`

@@ -1,90 +1,58 @@
 ---
 title: "The Market"
-description: "The Underground Market of Mysterria, once called the Agora: how to find a way in, sell, buy and rent a stall."
+description: "The Underground Market of Mysterria, also called the Agora: how to get in, how to sell and buy, and how to rent a stall."
 ---
 
-import {Figure} from '~/components/mdx';
-import market from '~/assets/menus/market.png';
-
-**The Underground Market is a hidden hall where you buy and sell without ever learning who is on the other side.** Older players call it the Agora.
-
-There is no public door. You need a **Secret Entrance**, and somebody has to build one.
+The Underground Market is the place where players sell things to each other. Older players call it the Agora. `/shop` won't open it, and there is no public door. You get in through a **Secret Entrance**. You can build one yourself, or use one that somebody else has built.
 
 ## Getting in
 
-1. Craft a **Secret Entrance**: obsidian in the four corners, echo shards on the four sides, a dark oak door in the middle.
-2. Place it on claimed land where you are trusted. It needs two free blocks above the ground, and each town or homestead can have only one.
-3. Right-click the door, stay beside it while the world goes dark, and you are down there.
-4. To leave, right-click the exit door close to where you arrived. You come back where you went in.
+To craft a Secret Entrance, put a dark oak door in the middle of the crafting grid, echo shards on the four sides and obsidian in the four corners. Place it on claimed land where you are trusted. It needs two free blocks above the ground, and a town or homestead can only have one.
 
-**Anyone who finds your door can use it.** So hide it well, or share it on purpose. You can break it and take it with you. So can anyone who is trusted on that land.
+Then right-click the door and stay next to it while the world goes dark. A moment later you are in the Market. To leave, right-click the exit door close to where you arrived, and you come out where you went in.
 
-## Selling
+**Anyone who finds your door can use it**, so hide it well if you want it for yourself. Everybody who is trusted on that land can also break it and take it with them. If your door is gone, that is what happened, or the land it stood on isn't claimed any more.
 
-1. Talk to **The Fence** and click the thing in your bag.
-2. He names a fair price. Change it as you like and press **List it**.
-3. When it sells, **fetch your money yourself** from the **Ledger Keeper**. It waits there for as long as you want.
+Nobody can hurt you in the Market, and abilities don't work there.
 
-## Buying
+## Selling something
 
-The **Bazaar Clerk** has everything, and **The Informant** has goods for Beyonders, sorted by pathway. Ingredients have a shelf of their own. You pay the price you see. What you buy waits with the Ledger Keeper.
+Go to **The Fence** and click the item in your bag. He suggests a fair price. You can change it, and then you press **List it**. A price can look like `3v 10l 5c`, which means 3 VerlDors, 10 licks and 5 coppets. [Money](/guides/economy/) explains the coins.
 
-<Figure src={market} alt="The Underground Market window: a row of category tabs with search and sorting on top, offers from other players below, and a tooltip that shows twelve diamonds for 5 licks, expiring in 2 days and 14 hours." caption="The Bazaar Clerk's shelves. Point at an offer to see its price and how long it stays." gui />
+You pay 1% of the price right away, at least 1 coppet, and **you don't get this back if nobody buys**. When it sells, another 5% goes away as tax. So if you ask for 500 coppets, you pay 5 now and 25 later, and you keep 470.
 
-Leave a **Horn of Summoning** at the **Courier Post**, and what you buy from other players' offers is flown to you for 8 coppets each. It arrives after you have left the Market. You still have to come down here to buy. See [Couriers](/guides/couriers/).
+The money doesn't come to you by itself. Fetch it from the **Ledger Keeper**, who keeps it as long as you want. If nobody buys your item in 72 hours, it waits there too. You can also take an offer back earlier at The Fence.
 
-## Good to know
+You can list 5 new things a day and have 15 open at the same time. You can't sell anything that has other items inside, or anything that is bound to you, like the things you bought from the Chemist or with Inspiration.
 
-* **It is safe down there.** Nobody can hurt you, and abilities don't work.
-* **The fee is gone either way.** You pay it when you list, whether it sells or not.
-* **Some things can't be sold:** anything with other things inside, and anything that is bound to you, such as what you bought from the Chemist or with Inspiration.
+## Buying something
 
-## In depth
+The **Bazaar Clerk** has the offers of all players. **The Informant** has the goods for Beyonders, sorted by pathway, with a separate shelf for ingredients. You pay the price you see, and then you pick up your item at the Ledger Keeper. You don't learn who sold it, and the seller doesn't learn who you are.
 
-### Offers
+If you don't want to carry things, leave a **Horn of Summoning** at the **Courier Post**. From then on, what you buy from other players is delivered to you for 8 coppets each, after you have left the Market. You still have to come down here to buy. [Couriers](/guides/couriers/) tells you how to get a horn.
 
-| Rule | Value |
-|------|-------|
-| Fee when you list | 1% of the price, at least 1 coppet |
-| Tax when it sells | 5% |
-| New offers a day | 5 |
-| Open at the same time | 15 |
-| How long one stays | 72 hours, then it waits for you at the Ledger Keeper |
+For building blocks, go to the **Quartermaster**. He sells up to 3,456 at a time, but he never buys. He doesn't have obsidian, chests, workbenches, or blocks of iron, gold, diamond, emerald or netherite.
 
-**Example.** You ask 500 coppets. You pay 5 now and 25 when it sells, so you keep 470.
+You can pay for most of his building blocks with [Energy Shards](/guides/energy-shards/) too, one for every 5 coppets of the ordinary price. TNT, pistons and other machines cost coppets only. His prices slowly follow how rich the whole server is, but the price in shards stays the same. When his prices are low, it is better to pay with coppets.
 
-You can type a price such as `3v 10l 5c`: VerlDors, licks and coppets. See [Money](/guides/economy/).
+<details>
+<summary>What the Quartermaster charges on an ordinary day</summary>
 
-### The Quartermaster
+| Block | Coppets each |
+|-------|--------------|
+| Planks, stone bricks | 1 |
+| Wool, concrete | 2 |
+| Glass, lanterns | 3 |
+| Logs | 4 |
 
-He sells building blocks, up to 3,456 at a time, and never buys. His prices follow the wealth of the whole server, slowly. With an ordinary index a plank or a stone brick costs 1 coppet, wool and concrete 2, glass and lanterns 3, logs 4. Most building blocks can also be paid for with [Energy Shards](/guides/energy-shards/), one for every 5 coppets of the ordinary price. When his prices are low, coppets are the better deal. TNT, pistons and other machines cost coppets only.
+</details>
 
-He doesn't sell blocks of iron, gold, diamond, emerald or netherite, obsidian, chests or workbenches.
+## A stall of your own
 
-### A stall of your own
+There are seven stalls in the Market. The **Plot Warden** rents them out for 2,048 coppets a week, and you can't have more than one.
 
-* Seven stalls exist. One costs **2,048 coppets a week** from the **Plot Warden**, and each player can have one.
-* **Nothing is taken by itself.** Press **pay upkeep** before the week is over. You can pay ahead.
-* If you forget, you have two more days. Then the stall is gone. What lies in your chests and hangs in your frames goes to the Ledger Keeper. **The blocks you placed are lost**, chests included.
-* **Selling from a chest:** fill the chest with your goods and put a sign on it: `[Market]` in the first line, the price in the second, and in the third how many pieces the buyer gets for that price. Then right-click the sign with one of the goods in your hand, so it knows what to sell. You pay no fee, only the 5% tax.
-* The sign shows **your name**. Only the counters of the hall keep you anonymous.
+**You have to pay again every week, and the game doesn't do it for you.** Press **pay upkeep** at the Plot Warden before the week is over. You can also pay ahead. If you forget, you have two more days, and then you lose the stall. What was in your chests and item frames goes to the Ledger Keeper, but **all blocks you placed are gone**, and the chests too.
 
-### Who is who
+To sell from your stall, fill a chest with your goods and put a sign on it. Write `[Market]` in the first line, the price in the second, and in the third how many pieces the buyer gets for that price. Then take one of the goods in your hand and right-click the sign, so it knows what you are selling.
 
-| Name | Go there to |
-|------|-------------|
-| The Fence | sell, or take an offer back |
-| Bazaar Clerk | browse and buy |
-| The Informant | buy goods for Beyonders |
-| Ledger Keeper | fetch your purchases and your money |
-| Quartermaster | buy building blocks |
-| Plot Warden | rent a stall |
-| Courier Post | have purchases delivered, 8 coppets each |
-
-## Common questions
-
-**It sold, but I have no money.** Go to the Ledger Keeper.
-
-**`/shop` doesn't open anything.** It only tells you that the market has gone underground.
-
-**My door is gone.** Either the land it stood on is no longer claimed, or somebody who is trusted there broke it and has it now.
+You pay no fee for this, only the 5% tax. But the sign shows your name, so people know that it is you.

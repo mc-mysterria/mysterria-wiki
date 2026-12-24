@@ -1,10 +1,11 @@
 /*
  * The search box's index, one JSON file (/search/en.json): every page in the sidebar, cut into pieces
- * (src/lib/search-index.ts). The box (src/components/starlight/Search.astro) loads it on first use.
+ * (src/lib/search-index.ts), then the pathway pages of the main site by name. The box (src/components/starlight/Search.astro) loads it on first use.
  */
 import type {APIRoute} from 'astro';
 import {getCollection, render, type CollectionEntry} from 'astro:content';
 import {piecesOf, type Page} from '../../lib/search-index';
+import {BOONS, PATHWAYS, PATHWAYS_URL} from '../../lib/pathways';
 import {sidebar} from '../../lib/sidebar.mjs';
 
 type Group = {label: string; items: (string | Group)[]};
@@ -32,6 +33,13 @@ export const GET: APIRoute = async () => {
 			pieces: piecesOf(entry.body ?? '', headings.filter(h => h.depth === 2 || h.depth === 3)),
 		});
 	}
+
+	const elsewhere = (title: string, section: string, url: string): Page => ({title, url, section, description: '', pieces: [['', '', '']]});
+	pages.push(
+		elsewhere('Pathways', 'Main site', PATHWAYS_URL),
+		...Object.entries(PATHWAYS).map(([id, name]) => elsewhere(name, 'Pathway on the main site', `${PATHWAYS_URL}/${id}`)),
+		...Object.entries(BOONS).map(([id, name]) => elsewhere(name, 'Boon on the main site', `${PATHWAYS_URL}/${id}`)),
+	);
 
 	return new Response(JSON.stringify(pages), {headers: {'Content-Type': 'application/json; charset=utf-8'}});
 };
