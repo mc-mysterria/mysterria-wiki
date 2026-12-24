@@ -88,7 +88,9 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Sitemap**: Automatic sitemap generation
 
 ### Deployment
-- **Platform**: Cloudflare Worker `mysterria-wiki`, static assets only. `npm run deploy` builds and runs
+- **Every push to `main` goes live** within about two minutes (Cloudflare Workers Builds; the result is a check on the
+  commit). Show unfinished work locally, and push only what may be public
+- **Platform**: Cloudflare Worker `mysterria-wiki`, static assets only. By hand, `npm run deploy` builds and runs
   `wrangler deploy`, which also attaches the `wiki.mysterria.net/*` route (live since 2026-11-06)
 - **Redirects and headers**: `public/_redirects` and `public/_headers`. The redirects in it, and `nginx.conf`'s,
   are written by `scripts/redirects.mjs` from `src/lib/moved.mjs`
