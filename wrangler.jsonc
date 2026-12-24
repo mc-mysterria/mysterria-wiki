@@ -11,7 +11,7 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/assistant/*", "/search-trial"]
+    "run_worker_first": ["/assistant/*", "/search-trial", "/search-trial/winner"]
   },
   // Smart search. Its key is a secret in the dashboard, ASSISTANT_PROXY_KEY, which deploys keep
   "vars": {

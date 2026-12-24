@@ -88,11 +88,15 @@ const strings = {
 			});
 			const open = () => {
 				if (dialog.open) return;
-				smart.checked = opensSmart();
 				dialog.showModal();
 				document.body.toggleAttribute('data-search-modal-open', true);
 				input.select();
 				this.#render(input.value);
+				opensSmart().then(on => {
+					if (smart.checked === on) return;
+					smart.checked = on;
+					this.#render(input.value);
+				});
 			};
 			const close = () => {
 				dialog.close();

@@ -1,14 +1,12 @@
 /*
  * Which search serves players better, the normal one or Smart search? For a month every new searcher begins with
  * one of the two by chance, and may switch at any time. Each visit to the search box is counted as one row
- * (worker/search-trial.ts); the results are at /search-trial. What was typed and who typed it are never sent.
+ * (worker/search-trial.ts). What was typed and who typed it are never sent.
  *
- * When the month is over nothing is counted any more. Then set SMART_BY_DEFAULT to the winner: everybody who never
- * touched the switch follows it, and a choice somebody made themselves stays.
+ * When the month is over nothing is counted any more, and the winner becomes the default for everybody who never
+ * touched the switch. A choice somebody made themselves stays.
  */
-const FROM = Date.parse('2027-01-01T00:00:00Z');
-const TO = Date.parse('2027-02-01T00:00:00Z');
-const SMART_BY_DEFAULT = false;
+import {FROM, TO} from './search-trial-dates';
 
 /** What the player chose with the switch: on | off. */
 const CHOICE = 'wiki-smart-search';
@@ -21,11 +19,13 @@ const AT_ONCE = 2 * 60 * 1000;
 export const trialRuns = () => Date.now() >= FROM && Date.now() < TO;
 
 /** Whether the box opens in Smart search. */
-export function opensSmart() {
+export async function opensSmart() {
 	const choice = localStorage.getItem(CHOICE);
-	if (trialRuns() && !choice && !localStorage.getItem(GIVEN)) localStorage.setItem(GIVEN, `${Math.random() < 0.5 ? 'smart' : 'normal'} new`);
 	if (choice) return choice === 'on';
-	return trialRuns() ? localStorage.getItem(GIVEN)!.startsWith('smart') : SMART_BY_DEFAULT;
+	if (Date.now() < FROM) return false;
+	if (Date.now() >= TO) return await fetch('/search-trial/winner').then(r => r.ok && r.text()).catch(() => '') === 'smart';
+	if (!localStorage.getItem(GIVEN)) localStorage.setItem(GIVEN, `${Math.random() < 0.5 ? 'smart' : 'normal'} new`);
+	return localStorage.getItem(GIVEN)!.startsWith('smart');
 }
 
 export const remember = (smart: boolean) => localStorage.setItem(CHOICE, smart ? 'on' : 'off');

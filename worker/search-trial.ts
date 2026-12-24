@@ -1,7 +1,12 @@
 /*
- * Counts the month-long comparison of the wiki's two searches (src/lib/search-trial.ts) and shows its results at
- * /search-trial. One row per visit to the search box. No address, account, browser id or typed text is kept.
+ * Counts the month-long comparison of the wiki's two searches (src/lib/search-trial.ts). One row per visit to the
+ * search box. No address, account, browser id or typed text is kept. The results are at /search-trial?key=, for whoever
+ * has the key, and /search-trial/winner tells the search box the default once the month is over.
  */
+import {FROM, TO} from '../src/lib/search-trial-dates';
+
+/** SHA-256 of the key, so the key itself is not in this public repository. */
+const KEY_HASH = 'bd00000abe20f0547429585f498afc10d45c6de7ffb211aca9c1fa6ecfbd78f0';
 type Value = string | number | null;
 type Row = Record<string, Value>;
 interface State {
@@ -23,6 +28,11 @@ const ALLOWED: Record<string, RegExp> = {
 const FLAGS = ['first', 'switched', 'asked', 'failed'];
 /** So that one busy reader, or a script, can't decide the result. */
 const PER_READER_A_DAY = 30;
+/** Smart search needs this many searches on each side, and a clear lead, to become the default. */
+const ENOUGH = 200;
+
+const WORKED = 'SUM(CASE WHEN helped IS NOT NULL THEN helped WHEN failed OR switched OR again THEN 0 ELSE 1 END)';
+const COMPARED = "given != 'own' AND kind != 'none'";
 
 export class SearchTrial {
 	#sql: State['storage']['sql'];
@@ -37,8 +47,14 @@ export class SearchTrial {
 
 	async fetch(request: Request) {
 		if (request.method === 'GET') {
+			const {pathname, searchParams} = new URL(request.url);
+			if (pathname === '/search-trial/winner') return this.#winner();
+			const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(searchParams.get('key') ?? ''));
+			if ([...new Uint8Array(hash)].map(byte => byte.toString(16).padStart(2, '0')).join('') !== KEY_HASH) return new Response(null, {status: 404});
 			return new Response(this.#report(), {headers: {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex'}});
 		}
+		// a late row can't change a result that is already in use
+		if (Date.now() < FROM || Date.now() >= TO) return new Response(null, {status: 403});
 		const row = await request.json().catch(() => null) as Record<string, unknown> | null;
 		return new Response(null, {status: row && this.#count(row, request.headers.get('x-reader') ?? '') ? 204 : 400});
 	}
@@ -67,6 +83,14 @@ export class SearchTrial {
 		return true;
 	}
 
+	/** Smart search only if it is clearly ahead: the normal search is faster and costs nothing, so it keeps a draw. */
+	#winner() {
+		if (Date.now() < TO) return new Response('undecided', {headers: {'Cache-Control': 'no-store'}});
+		const [smart, normal] = ['smart', 'normal'].map(given => this.#sql.exec(`SELECT COUNT(*) AS searches, ${WORKED} AS worked FROM searches WHERE ${COMPARED} AND given = ?`, given).toArray()[0]);
+		const lead = compare(smart, normal, ENOUGH);
+		return new Response(lead && lead.gap > lead.margin ? 'smart' : 'normal', {headers: {'Cache-Control': 'public, max-age=86400'}});
+	}
+
 	/*
 	 * People are compared by the search chance gave them, whatever they used later. Comparing by the search used would
 	 * only show what kind of person likes which.
@@ -92,9 +116,9 @@ export class SearchTrial {
 		};
 		const tables = groups.map(([title, column, names]) => {
 			const rows = this.#sql.exec(`SELECT ${column} AS part, given, COUNT(*) AS searches, SUM(first) AS people,
-					SUM(CASE WHEN helped IS NOT NULL THEN helped WHEN failed OR switched OR again THEN 0 ELSE 1 END) AS worked,
+					${WORKED} AS worked,
 					SUM(helped) AS yes, COUNT(helped) AS votes, SUM(outcome = 'opened') AS opened, SUM(again) AS again, SUM(asked) AS asked, SUM(switched) AS switched
-				FROM searches WHERE given != 'own' AND kind != 'none' GROUP BY part, given`).toArray();
+				FROM searches WHERE ${COMPARED} GROUP BY part, given`).toArray();
 			const parts = [...new Set(rows.map(row => String(row.part)))].map(part => {
 				const [smart, normal] = ['smart', 'normal'].map(given => rows.find(row => row.part === part && row.given === given));
 				return {part, smart, normal, size: Number(smart?.searches ?? 0) + Number(normal?.searches ?? 0)};
@@ -110,12 +134,16 @@ export class SearchTrial {
 	}
 }
 
-/** The gap in "Worked" with its 95% margin, or that there is no telling yet. */
-function verdict(smart?: Row, normal?: Row) {
+/** How far Smart search is ahead in "Worked", in points, with the 95% margin. Undefined while either side has too few searches. */
+function compare(smart: Row | undefined, normal: Row | undefined, enough: number) {
 	const [a, b] = [Number(smart?.searches ?? 0), Number(normal?.searches ?? 0)];
-	if (a < 30 || b < 30) return 'Too few searches';
+	if (a < enough || b < enough) return;
 	const [p, q] = [Number(smart!.worked) / a, Number(normal!.worked) / b];
-	const gap = Math.round(100 * (p - q));
-	const margin = Math.ceil(196 * Math.sqrt(p * (1 - p) / a + q * (1 - q) / b));
-	return Math.abs(gap) <= margin ? 'Too close to call' : `${gap > 0 ? 'Smart' : 'Normal'} by ${Math.abs(gap)} points (±${margin})`;
+	return {gap: Math.round(100 * (p - q)), margin: Math.ceil(196 * Math.sqrt(p * (1 - p) / a + q * (1 - q) / b))};
+}
+
+function verdict(smart?: Row, normal?: Row) {
+	const lead = compare(smart, normal, 30);
+	if (!lead) return 'Too few searches';
+	return Math.abs(lead.gap) <= lead.margin ? 'Too close to call' : `${lead.gap > 0 ? 'Smart' : 'Normal'} by ${Math.abs(lead.gap)} points (±${lead.margin})`;
 }

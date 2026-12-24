@@ -18,7 +18,7 @@ const noStore = {'Cache-Control': 'no-store'};
 export default {
 	async fetch(request: Request, env: Env): Promise<Response> {
 		const {pathname, origin} = new URL(request.url);
-		if (pathname === '/search-trial') {
+		if (pathname === '/search-trial' || pathname === '/search-trial/winner') {
 			const posted = request.method === 'POST';
 			if (posted ? request.headers.get('origin') !== origin : request.method !== 'GET') return new Response(null, {status: 403, headers: noStore});
 			return env.SEARCH_TRIAL.get(env.SEARCH_TRIAL.idFromName('all')).fetch(new Request(request.url, {
