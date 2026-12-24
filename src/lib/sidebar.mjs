@@ -24,6 +24,7 @@ export const sidebar = [
             'magic/loot',
             'magic/changing-pathways',
             'magic/boons',
+            'magic/borrowed-powers',
         ],
     },
     {

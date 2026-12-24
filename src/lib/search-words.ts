@@ -57,6 +57,15 @@ export const PLAYER_WORDS: Record<string, string> = {
 	nether: 'spirit world',
 	end: 'astral world',
 	boat: 'ship',
+	// powers of other pathways
+	copy: 'borrowed powers',
+	copied: 'borrowed powers',
+	copying: 'borrowed powers',
+	graze: 'borrowed powers soul',
+	grazing: 'borrowed powers soul',
+	imitation: 'borrowed powers',
+	blacklist: 'borrowed powers',
+	blacklisted: 'borrowed powers',
 	// people
 	clan: 'order town',
 	guild: 'order town',

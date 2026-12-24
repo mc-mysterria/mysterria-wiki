@@ -29,6 +29,7 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/acting` | Your Acting Journal |
 | `/ritual` | The ritual for your next step |
 | `/magic abilities` | Your abilities. Click one to take its item |
+| `/magic borrowed` | The abilities of other pathways you hold. Click one to give it up |
 | `/magic gimmemyabilities` | Gives back ability items you lost |
 | `/bounty coffer` | The Weekly Coffer |
 | `/bestiary` | The creatures you have met |
