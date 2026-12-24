@@ -1,302 +1,147 @@
 ---
 title: "Pathways"
-description: "All 22 Lord of the Mysteries Pathways on Mysterria: Sequence 9 and Sequence 0 names, neighbours, ranks, seats and how to switch Pathways."
-sidebar:
-  label: Pathways
-  order: 2
+description: "All 22 Lord of the Mysteries Pathways on Mysterria in Epoch III: how each one plays, how hard it is, its Sequence names and its neighbours."
 ---
 
-import {SequenceTable, Notice, Figure} from '~/components/mdx';
-import leadImage from '~/assets/heroes/pathways.jpg';
-
-<Figure src={leadImage} eager alt="The 22 Pathway emblems" />
-
-A **Pathway** is the road of power you walk as a Beyonder. Mysterria has all **22 Pathways** from Lord of the Mysteries (LOTM), each climbing from **Sequence 9**, the weakest, to **Sequence 0**, a god.
-
-You join a Pathway by drinking its Sequence 9 potion, and every potion after that moves you one Sequence up the same road. Every Pathway's abilities are listed on the [main site's Pathway pages](https://www.mysterria.net/en/pathways).
-
-## All 22 Pathways
-
-<SequenceTable caption="The 22 Pathways, from Sequence 9 to Sequence 0">
-
-| Pathway | Sequence 9 | Sequence 0 | Neighbours |
-|---|---|---|---|
-| [Abyss](https://www.mysterria.net/en/pathways/abyss) | Criminal | Abyss | Chained |
-| [Black Emperor](https://www.mysterria.net/en/pathways/emperor) | Lawyer | Black Emperor | Justiciar |
-| [Chained](https://www.mysterria.net/en/pathways/chained) | Prisoner | Chained God | Abyss |
-| [Darkness](https://www.mysterria.net/en/pathways/darkness) | Shadow Wanderer | Darkness | Death, Twilight Giant |
-| [Death](https://www.mysterria.net/en/pathways/death) | Corpse Collector | Death | Darkness, Twilight Giant |
-| [Demoness](https://www.mysterria.net/en/pathways/demoness) | Assassin | Demoness | Red Priest |
-| [Door](https://www.mysterria.net/en/pathways/door) | Apprentice | Door | Fool, Error |
-| [Error](https://www.mysterria.net/en/pathways/error) | Marauder | Error | Fool, Door |
-| [Fool](https://www.mysterria.net/en/pathways/fool) | Seer | Fool | Error, Door |
-| [Hanged Man](https://www.mysterria.net/en/pathways/hanged) | Secrets Supplicant | Hanged Man | Sun, Visionary, Tyrant, White Tower |
-| [Hermit](https://www.mysterria.net/en/pathways/hermit) | Mystery Pryer | Hermit | Paragon |
-| [Justiciar](https://www.mysterria.net/en/pathways/justiciar) | Arbiter | Justiciar | Black Emperor |
-| [Moon](https://www.mysterria.net/en/pathways/moon) | Apothecary | Moon | Mother |
-| [Mother](https://www.mysterria.net/en/pathways/mother) | Planter | Mother | Moon |
-| [Paragon](https://www.mysterria.net/en/pathways/paragon) | Savant | Paragon | Hermit |
-| [Red Priest](https://www.mysterria.net/en/pathways/priest) | Hunter | Red Priest | Demoness |
-| [Sun](https://www.mysterria.net/en/pathways/sun) | Bard | Sun | Visionary, Tyrant, White Tower, Hanged Man |
-| [Twilight Giant](https://www.mysterria.net/en/pathways/giant) | Warrior | Twilight Giant | Darkness, Death |
-| [Tyrant](https://www.mysterria.net/en/pathways/tyrant) | Sailor | Tyrant | Sun, Visionary, White Tower, Hanged Man |
-| [Visionary](https://www.mysterria.net/en/pathways/visionary) | Spectator | Visionary | Sun, Tyrant, White Tower, Hanged Man |
-| [Wheel of Fortune](https://www.mysterria.net/en/pathways/fortune) | Monster | Wheel of Fortune | None |
-| [White Tower](https://www.mysterria.net/en/pathways/tower) | Reader | White Tower | Sun, Visionary, Tyrant, Hanged Man |
-
-</SequenceTable>
-
-There are also 10 [Boons](/magic/boons/), Outer God Pathways that only reach Sequence 5 and grow beside your own Pathway.
-
-## Sequences and ranks
-
-Every Pathway has ten Sequences. A lower number is stronger. From Sequence 4 up, each step has a rank name:
-
-| Sequence | Rank | Seats per Pathway |
-|---|---|---|
-| 9 to 5 | (no rank) | No limit |
-| 4 | Demigod | No limit |
-| 3 | Saint | 18 |
-| 2 | Angel | 9 |
-| 1 | Archangel | 3 |
-| 0 | Deity | 1 |
-
-Seats are counted **per Pathway**, so 18 Fool Saints do not block a Sun Beyonder. When a Sequence is full, nobody else can drink into it until a seat opens. The [Ascension page](https://www.mysterria.net/en/ascension) shows who holds each seat, and seats can be challenged through [Usurpation](/magic/usurpation/). [Sequence 0](/magic/sequence-zero/) is not an ordinary potion step but a full ascension.
-
-## Neighbouring Pathways
-
-Pathways in the same group are **neighbours**. Neighbours decide how risky a Pathway switch is and which [Wild Beyonders](/magic/wild-beyonders/) will trade with you.
-
-| Group | Pathways |
-|---|---|
-| 1 | Sun, Visionary, Tyrant, White Tower, Hanged Man |
-| 2 | Fool, Error, Door (the "Lord of Mysteries" group) |
-| 3 | Red Priest, Demoness |
-| 4 | Darkness, Death, Twilight Giant |
-| 5 | Paragon, Hermit |
-| 6 | Mother, Moon |
-| 7 | Abyss, Chained |
-| 8 | Black Emperor, Justiciar |
-| None | Wheel of Fortune has no neighbours |
-
-## Choosing your first Pathway
-
-The Pathway you click in the newbie menu only aims your [starter bonus](/general/start/#4-choose-your-starter-bonus). Your real Pathway is decided by the recipe or potion you find, so stay flexible early on. [Loot Focus](/magic/loot/#loot-focus-pity) helps you get recipes.
-
-Read a Pathway's abilities on the main site before you commit. The server's abilities are its own and often differ from the novel.
-
-## Can I change Pathways?
-
-Yes, but a switch is also an advancement, and it can be dangerous.
-
-1. The new potion must be **exactly one Sequence stronger** than your current Sequence. You cannot switch sideways at the same Sequence with a potion.
-2. You need at least **95% Acting** on your current Pathway, as with any advancement. See [Acting](/magic/acting/).
-3. Your [ritual](/magic/rituals/) for the new Sequence counts as usual.
-
-A switch is **safe**, with no switch penalty, only when the new Pathway is a **neighbour**, the new potion is **Sequence 4 or stronger** (Sequence 3 or stronger if either Pathway is Fool, Error or Door), and your ritual is **complete**.
-
-Every other switch has a cost and a survival roll:
-
-| Switch | Temporary Madness | Permanent Madness | Survival chance |
-|---|---|---|---|
-| To a neighbour, before the safe Sequence | 25% | 10% | 75% |
-| To a Pathway that is not a neighbour | 45% | 15% | 35% |
-| To or from Fool, Error or Door | 55% | 20% | 20% |
-
-These come on top of the normal Acting and ritual Madness, and the confirmation screen shows the exact cost before you drink. Failing the survival roll means you **lose control**, which starts an [Ordeal](/magic/ordeals/) or, for weaker Beyonders, wipes your character.
-
-<Notice tone="warn" title="Permanent Madness">
-  Permanent Madness does not fade with time, and ordinary cures cannot remove it. See [Madness and Mutation](/magic/mutation/).
-</Notice>
-
-### Pathway Transfer Token
-
-A **Pathway Transfer Token** moves you sideways to another Pathway. You keep your Sequence and Acting progress and gain no switch Madness. The token is single use. You lose your banked Overflow on the old Pathway, and for some days you cannot contest seats on the new one. Buy it in the Outer Gods Anchors shop (`/oga rewards`) for 1,200 points, at most once a month.
-
-## Can I go back down a Sequence?
-
-Yes, in a few ways.
-
-- **Beyonder Characteristic Purification** (Sun, Sequence 4). The Sun Beyonder must keep you within 5 blocks for 150 seconds. You lose one Sequence and drop your Beyonder Characteristic. Used on a Sequence 9, it turns them back into an ordinary human. A Sequence 0 cannot be purified.
-- **Beyonder Characteristic Theft** (Error, Sequence 2) takes one Sequence from a willing target.
-- **Ordeals** after a loss of control regress you. See [Ordeals](/magic/ordeals/).
-- Dying in the Death zone of a [Cosmos Incursion](/guides/cosmos-incursions/) can cost a Sequence at Sequence 4 and stronger.
-
-## Every Pathway, Sequence by Sequence
-
-### Abyss Pathway
-
-Weapon mastery, poisonous flames and curses, devil pacts and desire.
-
-**Sequences:** 9 Criminal, 8 Unwinged Angel, 7 Serial Killer, 6 Devil, 5 Desire Apostle, 4 Demon, 3 Blatherer, 2 Bloody Archduke, 1 Filthy Monarch, 0 Abyss.
-
-**Neighbours:** [Chained](#chained-pathway). [All Abyss abilities](https://www.mysterria.net/en/pathways/abyss)
-
-### Black Emperor Pathway
-
-Law and persuasion, bribery, corruption and disorder, exploiting rules, entropy.
-
-**Sequences:** 9 Lawyer, 8 Barbarian, 7 Briber, 6 Baron of Corruption, 5 Mentor of Disorder, 4 Earl of the Fallen, 3 Frenzied Mage, 2 Duke of Entropy, 1 Prince of Abolition, 0 Black Emperor.
-
-**Neighbours:** [Justiciar](#justiciar-pathway). [All Black Emperor abilities](https://www.mysterria.net/en/pathways/emperor)
-
-### Chained Pathway
-
-Escape and binding, curses, werewolf and zombie bodies, wraiths and puppets.
-
-**Sequences:** 9 Prisoner, 8 Lunatic, 7 Werewolf, 6 Zombie, 5 Wraith, 4 Puppet, 3 Disciple of Silence, 2 Ancient Bane, 1 Abomination, 0 Chained God.
-
-**Neighbours:** [Abyss](#abyss-pathway). [All Chained abilities](https://www.mysterria.net/en/pathways/chained)
-
-### Darkness Pathway
-
-Night, spirit vision and divination, nightmares and sleep, concealment and misfortune.
-
-**Sequences:** 9 Shadow Wanderer, 8 Night Singer, 7 Nightmare Weaver, 6 Keeper of Souls, 5 Lord of Spirits, 4 Harbinger of Twilight, 3 Endless Night, 2 Eternal Darkness, 1 Lord of the Void, 0 Darkness.
-
-**Neighbours:** [Death](#death-pathway), [Twilight Giant](#twilight-giant-pathway). [All Darkness abilities](https://www.mysterria.net/en/pathways/darkness)
-
-### Death Pathway
-
-Spirits of the dead, frost, the Underworld, undead servants and soul control.
-
-**Sequences:** 9 Corpse Collector, 8 Gravedigger, 7 Spirit Medium, 6 Spirit Guide, 5 Gatekeeper, 4 Undying, 3 Ferryman, 2 Death Consul, 1 Pale Emperor, 0 Death.
-
-**Neighbours:** [Darkness](#darkness-pathway), [Twilight Giant](#twilight-giant-pathway). [All Death abilities](https://www.mysterria.net/en/pathways/death)
-
-### Demoness Pathway
-
-Stealth and assassination, black flames, mirrors, charm, disease and disasters.
-
-**Sequences:** 9 Assassin, 8 Instigator, 7 Witch, 6 Pleasure, 5 Affliction, 4 Despair, 3 Unaging, 2 Catastrophe, 1 Apocalypse, 0 Demoness.
-
-**Neighbours:** [Red Priest](#red-priest-pathway). [All Demoness abilities](https://www.mysterria.net/en/pathways/demoness)
-
-### Door Pathway
-
-Doors and teleportation, tricks, astrology, recording spells, space itself.
-
-**Sequences:** 9 Apprentice, 8 Trickmaster, 7 Astrologer, 6 Scribe, 5 Traveler, 4 Secrets Sorcerer, 3 Wanderer, 2 Planeswalker, 1 Key of Stars, 0 Door.
-
-**Neighbours:** [Fool](#fool-pathway), [Error](#error-pathway). [All Door abilities](https://www.mysterria.net/en/pathways/door)
-
-### Error Pathway
-
-Theft of items, abilities and more, deception, dreams, avatars and parasitism, time.
-
-**Sequences:** 9 Marauder, 8 Swindler, 7 Cryptologist, 6 Prometheus, 5 Dream Thief, 4 Parasite, 3 Mentor of Deceit, 2 Trojan Horse of Destiny, 1 Worm of Time, 0 Error.
-
-**Neighbours:** [Fool](#fool-pathway), [Door](#door-pathway). [All Error abilities](https://www.mysterria.net/en/pathways/error)
-
-### Fool Pathway
-
-Divination, paper figurines and illusions, shapeshifting, marionettes, history and miracles.
-
-**Sequences:** 9 Seer, 8 Clown, 7 Magician, 6 Faceless, 5 Marionettist, 4 Bizarro Sorcerer, 3 Scholar of Yore, 2 Miracle Invoker, 1 Attendant of Mysteries, 0 Fool.
-
-**Neighbours:** [Error](#error-pathway), [Door](#door-pathway). [All Fool abilities](https://www.mysterria.net/en/pathways/fool)
-
-### Hanged Man Pathway
-
-Secrets and whispers, shadows, flesh and blood magic, grazing souls, corruption.
-
-**Sequences:** 9 Secrets Supplicant, 8 Listener, 7 Shadow Ascetic, 6 Bishop of Roses, 5 Shepherd, 4 Black Knight, 3 Trinity Templar, 2 Profane Presbyter, 1 Dark Angel, 0 Hanged Man.
-
-**Neighbours:** [Sun](#sun-pathway), [Visionary](#visionary-pathway), [Tyrant](#tyrant-pathway), [White Tower](#white-tower-pathway). [All Hanged Man abilities](https://www.mysterria.net/en/pathways/hanged)
-
-### Hermit Pathway
-
-Mystery prying, ritual and scroll magic, star spells, knowledge and information.
-
-**Sequences:** 9 Mystery Pryer, 8 Melee Scholar, 7 Warlock, 6 Scrolls Professor, 5 Constellations Master, 4 Mysticologist, 3 Clairvoyant, 2 Sage, 1 Knowledge Emperor, 0 Hermit.
-
-**Neighbours:** [Paragon](#paragon-pathway). [All Hermit abilities](https://www.mysterria.net/en/pathways/hermit)
-
-### Justiciar Pathway
-
-Authority and jurisdiction, verdicts and prohibitions, laws, balance and order.
-
-**Sequences:** 9 Arbiter, 8 Sheriff, 7 Interrogator, 6 Judge, 5 Disciplinary Paladin, 4 Imperative Mage, 3 Chaos Hunter, 2 Balancer, 1 Hand of Order, 0 Justiciar.
-
-**Neighbours:** [Black Emperor](#black-emperor-pathway). [All Justiciar abilities](https://www.mysterria.net/en/pathways/justiciar)
-
-### Moon Pathway
-
-Potions and herbal healing, beast taming, vampire powers, summoning and life.
-
-**Sequences:** 9 Apothecary, 8 Beast Tamer, 7 Vampire, 6 Potions Professor, 5 Scarlet Scholar, 4 Shaman King, 3 High Summoner, 2 Life-Giver, 1 Beauty Goddess, 0 Moon.
-
-**Neighbours:** [Mother](#mother-pathway). [All Moon abilities](https://www.mysterria.net/en/pathways/moon)
-
-### Mother Pathway
-
-Plants and harvests, healing, genetics, nature and beast forms, life and decay.
-
-**Sequences:** 9 Planter, 8 Doctor, 7 Harvest Priest, 6 Biologist, 5 Druid, 4 Ancient Alchemist, 3 Pallbearer, 2 Desolate Matriarch, 1 Naturewalker, 0 Mother.
-
-**Neighbours:** [Moon](#moon-pathway). [All Mother abilities](https://www.mysterria.net/en/pathways/mother)
-
-### Paragon Pathway
-
-Crafting and appraisal, artifacts, stars, alchemy and mechanical creations.
-
-**Sequences:** 9 Savant, 8 Archeologist, 7 Appraiser, 6 Artisan, 5 Astronomer, 4 Alchemist, 3 Arcane Scholar, 2 Knowledge Magister, 1 Illuminator, 0 Paragon.
-
-**Neighbours:** [Hermit](#hermit-pathway). [All Paragon abilities](https://www.mysterria.net/en/pathways/paragon)
-
-### Red Priest Pathway
-
-Traps and hunting, provocation, fire, conspiracy, war, command and weather.
-
-**Sequences:** 9 Hunter, 8 Provoker, 7 Pyromaniac, 6 Conspirer, 5 Reaper, 4 Iron-bloodied Knight, 3 War Bishop, 2 Weather Warlock, 1 Conqueror, 0 Red Priest.
-
-**Neighbours:** [Demoness](#demoness-pathway). [All Red Priest abilities](https://www.mysterria.net/en/pathways/priest)
-
-### Sun Pathway
-
-Songs and blessings, holy light and purification, contracts, justice.
-
-**Sequences:** 9 Bard, 8 Light Supplicant, 7 Solar High Priest, 6 Notary, 5 Priest of Light, 4 Unshadowed, 3 Justice Mentor, 2 Lightseeker, 1 White Angel, 0 Sun.
-
-**Neighbours:** [Visionary](#visionary-pathway), [Tyrant](#tyrant-pathway), [White Tower](#white-tower-pathway), [Hanged Man](#hanged-man-pathway). [All Sun abilities](https://www.mysterria.net/en/pathways/sun)
-
-### Twilight Giant Pathway
-
-Weapon combat, the light of dawn, protection, demon hunting and silver.
-
-**Sequences:** 9 Warrior, 8 Pugilist, 7 Weapon Master, 6 Dawn Paladin, 5 Guardian, 4 Demon Hunter, 3 Silver Knight, 2 Glory, 1 Hand of God, 0 Twilight Giant.
-
-**Neighbours:** [Darkness](#darkness-pathway), [Death](#death-pathway). [All Twilight Giant abilities](https://www.mysterria.net/en/pathways/giant)
-
-### Tyrant Pathway
-
-Water and the sea, rage, wind, lightning and storms.
-
-**Sequences:** 9 Sailor, 8 Folk of Rage, 7 Seafarer, 6 Wind Blessed, 5 Ocean Songster, 4 Cataclysmic Interrer, 3 Sea King, 2 Calamity, 1 Thunder God, 0 Tyrant.
-
-**Neighbours:** [Sun](#sun-pathway), [Visionary](#visionary-pathway), [White Tower](#white-tower-pathway), [Hanged Man](#hanged-man-pathway). [All Tyrant abilities](https://www.mysterria.net/en/pathways/tyrant)
-
-### Visionary Pathway
-
-Reading people, telepathy, psychiatry, hypnosis, dreams and minds.
-
-**Sequences:** 9 Spectator, 8 Telepathist, 7 Psychiatrist, 6 Hypnotist, 5 Dreamwalker, 4 Manipulator, 3 Dream Weaver, 2 Discerner, 1 Author, 0 Visionary.
-
-**Neighbours:** [Sun](#sun-pathway), [Tyrant](#tyrant-pathway), [White Tower](#white-tower-pathway), [Hanged Man](#hanged-man-pathway). [All Visionary abilities](https://www.mysterria.net/en/pathways/visionary)
-
-### Wheel of Fortune Pathway
-
-Danger premonition, luck and misfortune, calamities, fate and mercury.
-
-**Sequences:** 9 Monster, 8 Robot, 7 Lucky One, 6 Priest of Calamities, 5 Winner, 4 Calamity Sorcerer, 3 Chaoswalker, 2 Soothsayer, 1 Mercury Serpent, 0 Wheel of Fortune.
-
-**Neighbours:** none. [All Wheel of Fortune abilities](https://www.mysterria.net/en/pathways/fortune)
-
-### White Tower Pathway
-
-Reading and analysis, ritual magic, tracing clues, imitation, prophecy and wisdom.
-
-**Sequences:** 9 Reader, 8 Student of Ratiocination, 7 Detective, 6 Polymath, 5 Mysticism Magister, 4 Prophet, 3 Cognizer, 2 Wisdom Angel, 1 Omniscient Eye, 0 White Tower.
-
-**Neighbours:** [Sun](#sun-pathway), [Visionary](#visionary-pathway), [Tyrant](#tyrant-pathway), [Hanged Man](#hanged-man-pathway). [All White Tower abilities](https://www.mysterria.net/en/pathways/tower)
-
+import {Figure} from '~/components/mdx';
+import pathwayPage from '~/assets/menus/pathway-page.png';
+import pathways from '~/assets/heroes/pathways.jpg';
+
+**A pathway is your class, and there are twenty-two of them.** You join one by drinking its Sequence 9 potion, and every potion after that takes you one step further down the same road.
+
+<Figure src={pathways} alt="A black creature with many golden eyes sits on a tower and holds up the books of several pathways." />
+
+Every kit has been rebuilt for this epoch. **Click a name for all of its abilities**, in the words of the game.
+
+## Which one is for you?
+
+* **New here?** Take **Sun**, **Twilight Giant** or **Mother**. They forgive mistakes.
+* **You play in a group:** Sun, Mother, Moon, Black Emperor.
+* **You like duels:** Tyrant, Twilight Giant, Red Priest, Demoness, Justiciar.
+* **You like to outsmart people:** Fool, Error, Door, Visionary, Hermit.
+* **You want the cheapest start:** Door has the smallest first recipe.
+
+You can **try any of them for free**, at any Sequence. See [Becoming a Beyonder](/magic/becoming-a-beyonder/). And while you are Sequence 9, you can still change your mind.
+
+## All twenty-two
+
+| Pathway | Difficulty | How it plays |
+|---------|------------|--------------|
+| [Fool](/abilities/fool/) | Demanding | A trickster who never fights fair. You tie threads to foes with omens and paper daggers, slip away behind paper figurines, and from Sequence 5 turn a foe into a puppet that fights for you. |
+| [Error](/abilities/error/) | Demanding | A thief in a fight. Every strike takes something: the item in their hand, a creature's drop before it dies, later their spell or even an organ. |
+| [Door](/abilities/door/) | Demanding | Always somewhere else. You step through walls or behind a foe and hit harder right after each step. From Sequence 6 you record other people's abilities, and from 5 you take friends along through a door. |
+| [Sun](/abilities/sun/) | Easy to learn | A light caster who protects a group. Your circles of light burn foes where they stand, songs and halos help allies, and undead and unholy pathways suffer most. |
+| [Visionary](/abilities/visionary/) | Moderate | You read a foe first and break them second. Looking and light attacks build Insight, then you spend it to slow, silence, root or stun. |
+| [Tyrant](/abilities/tyrant/) | Moderate | Sea, wind and lightning with a temper. Hits, given and taken, build Rage, and your big blows let it out as thunderbolts. You are strongest near water and in rain, and you fly from Sequence 6. |
+| [White Tower](/abilities/tower/) | Moderate | A scholar who wins by study. You cast from enchanted books and read your targets, and from Sequence 6 you turn spells you have seen into your own Mystic Arts. |
+| [Hanged Man](/abilities/hanged/) | Demanding | Shadows first, flesh later. Shadow spells leave Stains and flesh spells eat them for damage, often at the price of your own health. From Sequence 5 you use the souls of Beyonders you killed. |
+| [Darkness](/abilities/darkness/) | Moderate | A hunter of the night. You sing foes to sleep, frighten and silence them, and hit harder in the dark. From Sequence 5 spirits work for you. |
+| [Death](/abilities/death/) | Moderate | Patient and cold. Frost and spirits ring Tolls on a foe so that it heals less, then a reaping blow finishes it. Undead ignore you, and from Sequence 6 they rise for you. |
+| [Twilight Giant](/abilities/giant/) | Easy to learn | A warrior with real weapons. Good sword hits build Valor and your finishers spend it. From Sequence 6 you wear armour of dawn, and from 5 you kneel to shield everybody around you. |
+| [Red Priest](/abilities/priest/) | Moderate | Traps, taunts and fire. Small flames leave Scorch on a foe, and a spear or a giant fireball sets it all off. From Sequence 6 your plots stun whole groups. |
+| [Demoness](/abilities/demoness/) | Moderate | An assassin who becomes a witch. You strike from the shadows and dash through foes, then add black flame, ice, mirrors and at Sequence 5 disease. Foes you have charmed hurt you less. |
+| [Hermit](/abilities/hermit/) | Demanding | A mage who prepares. You write Glyphs on foes and spend them, build your own spells from Sequence 7, and make scrolls for the whole group from Sequence 6. |
+| [Paragon](/abilities/paragon/) | Moderate | An engineer. Your attacks fill a boiler with Steam that powers the big ones. You throw flasks, place a turret and craft artifacts from Sequence 6, and call down stars at 5. |
+| [Mother](/abilities/mother/) | Easy to learn | A healer with thorns. Seeds and vines grow Overgrowth on foes, and harvesting it hurts them and heals your friends. You also feed a farm, and at Sequence 5 you become a bear. |
+| [Moon](/abilities/moon/) | Moderate | First a chemist and beast tamer, from Sequence 7 a vampire. Vials and claws leave Bloodmarks, your bite drinks them to heal you, and tamed beasts fight beside you. |
+| [Abyss](/abilities/abyss/) | Demanding | A dirty fighter who becomes a devil. Your fire sticks to a foe, stops it from hiding and cuts its healing. Pacts give power at a price, and from Sequence 6 you change into a devil. |
+| [Chained](/abilities/chained/) | Demanding | A monster on a chain. Bound, you slow and hold foes with chains, ice and curses. Let loose, you become a werewolf at Sequence 7, a zombie at 6 or a wraith at 5 for some seconds. |
+| [Black Emperor](/abilities/emperor/) | Moderate | A lawyer who cheats. Every attack finds a Debt in the foe, and your big blows collect them. You talk creatures onto your side, bribe foes to hit softer and turn their attacks aside. |
+| [Justiciar](/abilities/justiciar/) | Moderate | You lay down the law. Foes may break your orders, but each time they do they are hurt and gain an Offence, and your verdicts punish every Offence at once. |
+| [Wheel of Fortune](/abilities/fortune/) | Demanding | Bad luck is your bank. Hard fights and mishaps earn you Luck, and you spend it on turns of fate. Curses pile Jinx on foes until the next blow lands far harder. |
+
+## What they have in common
+
+* **From Sequence 9 on, everybody has an attack.** One click casts it.
+* **Your attacks don't roll dice.** If a spell hits, it does what it says. Only stuns and other control get shorter on a stronger foe or when you repeat them. See [Conditions](/magic/conditions/).
+* **Most kits build something up and then spend it.** The game calls it a mark: Strung, Toll, Bloodmark and so on. Small spells leave marks on a foe, and big ones use them up for more.
+
+## Where to find it
+
+Grimoire → **Pathways**, or for a Beyonder grimoire → **Pathway** → **Pathways**. Each page shows the Sequence 9 kit, how hard it is, how many players walk it and how many seats are free.
+
+<Figure src={pathwayPage} alt="The page of the Sun pathway with its sigil, six fact icons, three Sequence 9 abilities, four neighbouring pathways and nine potions that start a trial from Sequence 9 to 1; the Difficulty icon is hovered and reads Easy to learn." caption="Every pathway has a page like this one, and the row of potions lets you try it before you drink." gui />
+
+## In depth
+
+### Families
+
+Pathways of one family are **neighbours**. That matters for [changing pathways](/magic/changing-pathways/), for trading with [Wild Beyonders](/magic/wild-beyonders/), for [charms](/magic/charms/) and for [artifacts](/magic/sealed-artifacts/).
+
+| Family |
+|--------|
+| Fool, Error, Door |
+| Sun, Visionary, Tyrant, White Tower, Hanged Man |
+| Darkness, Death, Twilight Giant |
+| Red Priest, Demoness |
+| Hermit, Paragon |
+| Mother, Moon |
+| Abyss, Chained |
+| Black Emperor, Justiciar |
+| Wheel of Fortune, without neighbours |
+
+### The names of the Sequences, 9 to 5
+
+| Pathway | 9 | 8 | 7 | 6 | 5 |
+|---------|---|---|---|---|---|
+| [Fool](/abilities/fool/) | Seer | Clown | Magician | Faceless | Marionettist |
+| [Error](/abilities/error/) | Marauder | Swindler | Cryptologist | Prometheus | Dream Stealer |
+| [Door](/abilities/door/) | Apprentice | Trickmaster | Astrologer | Scribe | Traveler |
+| [Sun](/abilities/sun/) | Bard | Light Suppliant | Solar High Priest | Notary | Priest of Light |
+| [Visionary](/abilities/visionary/) | Spectator | Telepathist | Psychiatrist | Hypnotist | Dreamwalker |
+| [Tyrant](/abilities/tyrant/) | Sailor | Folk of Rage | Seafarer | Wind-blessed | Ocean Songster |
+| [White Tower](/abilities/tower/) | Reader | Student of Ratiocination | Detective | Polymath | Mysticism Magister |
+| [Hanged Man](/abilities/hanged/) | Secrets Suppliant | Listener | Shadow Ascetic | Rose Bishop | Shepherd |
+| [Darkness](/abilities/darkness/) | Sleepless | Midnight Poet | Nightmare | Soul Assurer | Spirit Warlock |
+| [Death](/abilities/death/) | Corpse Collector | Gravedigger | Spirit Medium | Spirit Guide | Gatekeeper |
+| [Twilight Giant](/abilities/giant/) | Warrior | Pugilist | Weapon Master | Dawn Paladin | Guardian |
+| [Red Priest](/abilities/priest/) | Hunter | Provoker | Pyromaniac | Conspirer | Reaper |
+| [Demoness](/abilities/demoness/) | Assassin | Instigator | Witch | Pleasure | Affliction |
+| [Hermit](/abilities/hermit/) | Mystery Pryer | Melee Scholar | Warlock | Scrolls Professor | Constellations Master |
+| [Paragon](/abilities/paragon/) | Savant | Archaeologist | Appraiser | Artisan | Astronomer |
+| [Mother](/abilities/mother/) | Planter | Doctor | Harvest Priest | Biologist | Druid |
+| [Moon](/abilities/moon/) | Apothecary | Beast Tamer | Vampire | Potions Professor | Scarlet Scholar |
+| [Abyss](/abilities/abyss/) | Criminal | Unwinged Angel | Serial Killer | Devil | Desire Apostle |
+| [Chained](/abilities/chained/) | Prisoner | Lunatic | Werewolf | Zombie | Wraith |
+| [Black Emperor](/abilities/emperor/) | Lawyer | Barbarian | Briber | Baron of Corruption | Mentor of Disorder |
+| [Justiciar](/abilities/justiciar/) | Arbiter | Sheriff | Interrogator | Judge | Disciplinary Paladin |
+| [Wheel of Fortune](/abilities/fortune/) | Monster | Robot | Lucky One | Calamity Priest | Winner |
+
+### The names of the Sequences, 4 to 0
+
+Sequence 4 and 3 are called **Saints**, 2 and 1 **Angels**, and 0 is a **god**. From Sequence 3 on there are only a few seats. See [Seats and Contests](/magic/usurpation/).
+
+| Pathway | 4 | 3 | 2 | 1 | 0 |
+|---------|---|---|---|---|---|
+| [Fool](/abilities/fool/) | Bizarro Sorcerer | Scholar of Yore | Miracle Invoker | Attendant of Mysteries | Fool |
+| [Error](/abilities/error/) | Parasite | Mentor of Deceit | Trojan Horse of Destiny | Worm of Time | Error |
+| [Door](/abilities/door/) | Secrets Sorcerer | Wanderer | Planeswalker | Key of Stars | Door |
+| [Sun](/abilities/sun/) | Unshadowed | Justice Mentor | Lightseeker | White Angel | Sun |
+| [Visionary](/abilities/visionary/) | Manipulator | Dream Weaver | Discerner | Author | Visionary |
+| [Tyrant](/abilities/tyrant/) | Cataclysmic Interrer | Sea King | Calamity | Thunder God | Tyrant |
+| [White Tower](/abilities/tower/) | Prophet | Cognizer | Wisdom Angel | Omniscient Eye | White Tower |
+| [Hanged Man](/abilities/hanged/) | Black Knight | Trinity Templar | Profane Presbyter | Dark Angel | Hanged Man |
+| [Darkness](/abilities/darkness/) | Nightwatcher | Horror Bishop | Servant of Concealment | Knight of Misfortune | Darkness |
+| [Death](/abilities/death/) | Undying | Ferryman | Death Consul | Pale Emperor | Death |
+| [Twilight Giant](/abilities/giant/) | Demon Hunter | Silver Knight | Glory | Hand of God | Twilight Giant |
+| [Red Priest](/abilities/priest/) | Iron-blooded Knight | War Bishop | Weather Warlock | Conqueror | Red Priest |
+| [Demoness](/abilities/demoness/) | Despair | Unaging | Catastrophe | Apocalypse | Demoness |
+| [Hermit](/abilities/hermit/) | Mysticologist | Clairvoyant | Sage | Knowledge Emperor | Hermit |
+| [Paragon](/abilities/paragon/) | Alchemist | Arcane Scholar | Knowledge Magister | Illuminator | Paragon |
+| [Mother](/abilities/mother/) | Ancient Alchemist | Pallbearer | Desolate Matriarch | Naturewalker | Mother |
+| [Moon](/abilities/moon/) | Shaman King | High Summoner | Life-Giver | Beauty Goddess | Moon |
+| [Abyss](/abilities/abyss/) | Demon | Blatherer | Bloody Archduke | Filthy Monarch | Abyss |
+| [Chained](/abilities/chained/) | Puppet | Disciple of Silence | Ancient Bane | Abomination | Chained God |
+| [Black Emperor](/abilities/emperor/) | Earl of the Fallen | Frenzied Mage | Duke of Entropy | Prince of Abolition | Black Emperor |
+| [Justiciar](/abilities/justiciar/) | Imperative Mage | Chaos Hunter | Balancer | Hand of Order | Justiciar |
+| [Wheel of Fortune](/abilities/fortune/) | Misfortune Mage | Chaoswalker | Soothsayer | Snake of Mercury | Wheel of Fortune |
+
+### Boons
+
+Ten smaller pathways come from the Outer Gods. You hold one beside your own. See [Boons](/magic/boons/).
+
+## Common questions
+
+**Which pathway is the strongest?** None is meant to be. Some are easier to play well.
+
+**Are the abilities the same as in the novel?** They follow it, but they are made for this server.

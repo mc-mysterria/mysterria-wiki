@@ -1,0 +1,208 @@
+# Beyond, churches, seats, thrones, names, artifacts, titles and charms (CircleOfImagination, mysterria-titles)
+menus/beyond:
+  rows: 6
+  glyphs: [coi_beyond_sun]
+  title: Beyond
+  title_color: '#f2e6cc'
+  items: {64: 'coi:gui/lock'}
+  hover: 16
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#ffaa00|Honorific Name'
+    - '#ffaa00|---'
+    - '#aaaaaa|Edit your supernatural title'
+    - ''
+    - '#ffff55|Click to select'
+menus/church:
+  rows: 6
+  glyphs: [coi_church_fool]
+  title: Church of Silent Harbour
+  title_color: '#f2e6cc'
+  items: {47: 'coi:gui/lock', 67: 'coi:gui/lock', 70: 'coi:gui/lock'}
+  hover: 16
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#ffaa00|Pray'
+    - '#ffaa00|---'
+    - '#aaaaaa|Your first prayer each day'
+    - '#aaaaaa|counts. The next day starts at'
+    - '#aaaaaa|00:00 UTC.'
+    - ''
+    - '#ffff55|Click to select'
+menus/church-temple:
+  rows: 6
+  glyphs: [coi_prompt_6_6]
+  title: Harbour Chapel
+  title_color: '#f2e6cc'
+  items: {}
+  lines:
+    - {x: 31, y: 24, text: 'Church: Silent Harbour', color: '#4a2a16'}
+    - {x: 50, y: 36, text: 'State: Dormant...', color: '#4a2a16'}
+    - {x: 29, y: 51, text: Point here to read it all, color: '#851010'}
+    - {x: 51, y: 77, text: Offer held item, color: '#fbeed0'}
+    - {x: 47, y: 95, text: Restore Sanctity, color: '#fbeed0'}
+    - {x: 64, y: 113, text: Hold Mass, color: '#fbeed0'}
+    - {x: 68, y: 144, text: Confess, color: '#fbeed0'}
+    - {x: 65, y: 162, text: Reliquary, color: '#fbeed0'}
+    - {x: 66, y: 180, text: Unbinding, color: '#fbeed0'}
+  hover: 17
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#ffaa00|Harbour Chapel'
+    - '#ffaa00|---'
+    - '#aaaaaa|Church: Silent Harbour'
+    - '#aaaaaa|State: Dormant'
+    - '#aaaaaa|Sanctity: 12 of 100'
+    - '#aaaaaa|Sanctity falls by 5 at the daily'
+    - '#aaaaaa|reset (00:00 UTC).'
+    - '#aaaaaa|Dormant: no beam and no aura.'
+    - '#aaaaaa|Rites and offerings revive it.'
+    - '#aaaaaa|Hold an ingredient to offer it'
+    - '#aaaaaa|(today 0/10).'
+menus/uniqueness:
+  rows: 6
+  glyphs: [coi_uniqueness_board]
+  title: Uniqueness Contest
+  title_color: '#f2e6cc'
+  items: {27: player_head, 35: 'coi:gui/check', 36: player_head, 44: 'coi:gui/entry', 45: player_head, 53: 'coi:gui/entry', 57: amethyst_shard, 58: player_head,
+     59: compass}
+  bars:
+    - {slot: 28, value: 1.0, color: '#e0b040'}
+    - {slot: 37, value: 0.768, color: '#a070e0'}
+    - {slot: 46, value: 0.349, color: '#a070e0'}
+  hover: 44
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#ff55ff|Mira'
+    - '#ffaa00|---'
+    - '#aaaaaa|Rank 2 of 3'
+    - '#aaaaaa|Score: 24.2'
+    - '#aaaaaa|Loyalty weight: x1.06'
+    - '#aaaaaa|This is you'
+menus/seat:
+  rows: 6
+  glyphs: [coi_next_sun]
+  title: Sequence 3 seat
+  title_color: '#f2e6cc'
+  items: {0: lectern, 8: 'coi:gui/check', 9: experience_bottle, 17: 'coi:gui/check', 18: enchanted_book, 26: 'coi:gui/check', 27: potion, 35: 'coi:gui/cross', 36: compass,
+     44: 'coi:gui/check', 45: clock, 53: 'coi:gui/check', 54: arrow, 55: book, 56: writable_book, 57: shield, 58: red_dye, 59: gold_block, 60: lime_dye, 61: barrier,
+     62: arrow}
+  bars:
+    - {slot: 1, value: 1, color: '#55c25a'}
+    - {slot: 10, value: 1, color: '#55c25a'}
+    - {slot: 19, value: 1, color: '#55c25a'}
+    - {slot: 28, value: 0, color: '#d04040'}
+    - {slot: 37, value: 1, color: '#55c25a'}
+    - {slot: 46, value: 1, color: '#55c25a'}
+  hover: 35
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#ff5555|Next-sequence potion in'
+    - '#ff5555|inventory'
+    - '#ffaa00|---'
+    - '#aaaaaa|You need the S3 potion of this'
+    - '#aaaaaa|pathway in your inventory.'
+menus/throne:
+  rows: 6
+  glyphs: [coi_next_sun]
+  title: The Road to Sequence 0
+  title_color: '#ffffff'
+  items: {18: barrier, 26: 'coi:gui/lock', 27: paper, 35: 'coi:gui/cross', 57: book, 58: shield, 59: gold_ingot}
+  bars:
+    - {slot: 19, value: 0, color: '#7a7a7a'}
+    - {slot: 28, value: 0, color: '#d04040'}
+  hover: 26
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#aaaaaa|The road is not open to you'
+    - '#aaaaaa|yet'
+    - '#ffaa00|---'
+    - '#aaaaaa|Read it anyway. Nothing below is'
+    - '#aaaaaa|a secret, and all of it takes'
+    - '#aaaaaa|months.'
+menus/pantheon:
+  rows: 6
+  glyphs: [coi_next_sun]
+  title: Thrones of the Twenty-Two
+  title_color: '#ffffff'
+  items: {0: gray_stained_glass_pane, 8: 'coi:gui/lock', 9: gray_stained_glass_pane, 17: 'coi:gui/lock', 18: gray_stained_glass_pane, 26: 'coi:gui/lock', 27: gray_stained_glass_pane,
+     35: 'coi:gui/lock', 36: gray_stained_glass_pane, 44: 'coi:gui/lock', 45: gray_stained_glass_pane, 53: 'coi:gui/lock', 57: arrow, 58: nether_star, 59: arrow}
+  bars:
+    - {slot: 1, value: 0, color: '#7a7a7a'}
+    - {slot: 10, value: 0, color: '#7a7a7a'}
+    - {slot: 19, value: 0, color: '#7a7a7a'}
+    - {slot: 28, value: 0, color: '#7a7a7a'}
+    - {slot: 37, value: 0, color: '#7a7a7a'}
+    - {slot: 46, value: 0, color: '#7a7a7a'}
+  hover: 8
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#aaaaaa|Sun  Empty'
+    - '#ffaa00|---'
+    - '#555555|No god, and no one keeping a'
+    - '#555555|vigil for it.'
+menus/honorific:
+  rows: 6
+  glyphs: [coi_next_sun]
+  title: Honorific Name
+  title_color: '#f2e6cc'
+  items: {0: writable_book, 8: 'coi:gui/check', 9: writable_book, 17: 'coi:gui/check', 18: writable_book, 26: 'coi:gui/check', 27: writable_book, 35: 'coi:gui/check',
+     36: writable_book, 44: 'coi:gui/check', 45: name_tag, 53: 'coi:gui/check', 57: book, 59: knowledge_book}
+  bars:
+    - {slot: 1, value: 1, color: '#55c25a'}
+    - {slot: 10, value: 1, color: '#55c25a'}
+    - {slot: 19, value: 1, color: '#55c25a'}
+    - {slot: 28, value: 1, color: '#55c25a'}
+    - {slot: 37, value: 1, color: '#55c25a'}
+    - {slot: 46, value: 1, color: '#55c25a'}
+  hover: 8
+  tooltip_style: coi:card_gold
+  tooltip:
+    - '#55ff55|Line 1'
+    - '#ffaa00|---'
+    - '#aaaaaa|Anna who walks before the'
+    - '#aaaaaa|dawn'
+    - ''
+    - '#ffff55|Click to select'
+menus/titles:
+  rows: 6
+  glyphs: [titles_hall]
+  title: Titles
+  title_color: '#f0e3b8'
+  items: {0: ender_eye, 1: name_tag, 2: rabbit_foot, 3: spyglass, 4: 'titles:gui/lock', 5: 'titles:gui/lock', 6: 'titles:gui/lock', 7: 'titles:gui/lock', 8: 'titles:gui/lock',
+     9: 'titles:gui/lock', 10: 'titles:gui/lock', 11: 'titles:gui/lock', 12: 'titles:gui/lock', 13: 'titles:gui/lock', 14: 'titles:gui/lock', 15: 'titles:gui/lock',
+     16: 'titles:gui/lock', 17: 'titles:gui/lock', 18: 'titles:gui/lock', 19: 'titles:gui/lock', 20: 'titles:gui/lock', 21: 'titles:gui/lock', 22: 'titles:gui/lock',
+     23: 'titles:gui/lock', 24: 'titles:gui/lock', 25: 'titles:gui/lock', 26: 'titles:gui/lock', 27: 'titles:gui/lock', 28: 'titles:gui/lock', 29: 'titles:gui/lock',
+     30: 'titles:gui/lock', 31: 'titles:gui/lock', 32: 'titles:gui/lock', 33: 'titles:gui/lock', 34: 'titles:gui/lock', 35: 'titles:gui/lock', 36: 'titles:gui/lock',
+     37: 'titles:gui/lock', 38: 'titles:gui/lock', 39: 'titles:gui/lock', 40: 'titles:gui/lock', 41: 'titles:gui/lock', 42: 'titles:gui/lock', 43: 'titles:gui/lock',
+     44: 'titles:gui/lock', 45: 'titles:gui/lock', 46: 'titles:gui/lock', 47: 'titles:gui/lock', 48: 'titles:gui/lock', 49: 'titles:gui/lock', 50: 'titles:gui/lock',
+     51: 'titles:gui/lock', 52: 'titles:gui/lock', 53: 'titles:gui/lock', 58: rabbit_foot}
+  hover: 8
+  tooltip_style: titles:hall
+  tooltip:
+    - '#2BE4F6|Saint'
+    - '#aaaaaa|Devotion made manifest.'
+    - '#555555|Automatically granted at'
+    - '#555555|Sequence 3 or higher.'
+    - ''
+    - '#00aaaa|When equipped: -3% Less Madness'
+    - '#00aaaa|Gained'
+    - ''
+    - [['#ff5555', Locked], ['#aaaaaa', ' · Unlocks on its own']]
+    - '#aaaaaa|through play'
+menus/artifact:
+  tooltip_style: coi:card_tyrant
+  tooltip:
+    - [['#5555ff', Sealed Artifact]]
+    - [['#5555ff', , card], ['#5555ff', , card], ['#e8e2f0', ᴛʏʀᴀɴᴛ, flat], ['#5555ff', , card], ['#463e50', , card], ['#463e50', , card], ['#e8e2f0', ɢʀᴀᴅᴇ 2, flat], ['#463e50', , card], ['#ffffff', , card]]
+    - ''
+    - [['#5555ff', Wind Blade], ['#ffffff', , card], ['#ffff55', , card], ['#ffff55', Right-click]]
+    - [['#5555ff', '---']]
+    - [['#aaaaaa', , card], ['#aaaaaa', Cast at], ['#ffffff', , card], ['#ffff55', Sequence 7 (your limit)]]
+    - [['#ff5555', , card], ['#aaaaaa', Each use], ['#ffffff', , card], ['#ff5555', , card], ['#ff5555', Foreign · +2.8 madness]]
+    - [['#ffaa00', , card], ['#ffaa00', 'Quirk: lightning follows a use in rain']]
+    - [['#5555ff', '---']]
+    - [['#555555', , card], ['#555555', 'Break down: Sequence 6 or a Paragon']]
+items/charms:
+  cols: 5
+  grid: [trial_key, recovery_compass, goat_horn, feather, dried_kelp, raw_copper, cocoa_beans, soul_lantern, eye_armor_trim_smithing_template, gold_nugget]

@@ -1,0 +1,213 @@
+---
+title: "White Tower Pathway"
+description: "Every ability of the White Tower Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "White Tower"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/tower.webp';
+
+<Figure src={sigil} alt="The emblem of the White Tower Pathway" width={160} contain eager />
+
+**Keeper of knowledge and mental order. Precise, magical and demanding of those who wield it.**
+
+A scholar who wins by study. You cast from enchanted books and read your targets, and from Sequence 6 you turn spells you have seen into your own Mystic Arts.
+
+| At a glance | |
+|--|--|
+| Difficulty | Moderate |
+| Good for | Solo, Damage, Control |
+| Mark | Read |
+| Neighbours | [Sun](/abilities/sun/), [Visionary](/abilities/visionary/), [Tyrant](/abilities/tyrant/), [Hanged Man](/abilities/hanged/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Reader
+
+### Enhanced Cognition
+
+Passive. Every 7.5 seconds, you regain 1% of your maximum spirituality on top of the normal amount, even in combat.
+
+### Minor Ritual
+
+* Pick one of three rituals. Each has its own 25 second wait.
+* **Divination:** opens the divination menu.
+* **Defense:** gives you 4 absorption hearts for 60 seconds.
+* **Knowledge Addiction:** for 10 minutes, books you study with Reading at Sequence 9, and your White Tower acting after that, give 5% more acting.
+
+### Reading
+
+* Passive. Sneak and right-click a text, and keep sneaking for 5 to 15 seconds to study it. At Sequence 9, a new one gives acting: a recipe page or book, one enchanted book a day, or a long book by another player, once per author a day.
+* **From Sequence 4:** when you are below 30% health, the next hit on you does nothing, once every 45 seconds.
+
+### Annotated Bolt
+
+Throw a dart at the first foe within 24 blocks. It damages them and marks them as Read for 8 seconds, so your Combat Analysis picks them first.
+
+## Sequence 8: Student of Ratiocination
+
+### Enchanted Book Casting
+
+* Passive. Right-click with an enchanted book. Its highest enchantment decides the spell.
+* **Sharpness, Smite, Bane of Arthropods:** a bolt.
+* **Fire Aspect, Flame:** a burning bolt.
+* **Channeling, Riptide:** lightning after a moment on the foe you look at.
+* **Piercing, Power:** a beam through every foe.
+* **Knockback, Punch:** damages one foe and pushes them away.
+
+### Analytical Mind
+
+Passive. Darkness, Nausea and Blindness end much faster on you, and even faster at higher Sequences.
+
+### Enhanced Ritual Magic
+
+* **Barrier:** for 5 seconds, you take 35% less damage, and foes within 4 blocks are pushed out.
+* **Laser:** a beam that damages the first foe within 30 blocks.
+* **Binding:** roots the foe you look at within 10 blocks for 1.5 seconds.
+
+## Sequence 7: Detective
+
+### Trace Recognition
+
+Passive. Each ability a player uses within 32 blocks leaves a trace for 2 minutes. You keep the latest 6 and view them with Trace Reconstruction. Traces of players at Sequence 2 or higher cannot be read.
+
+### Trace Reconstruction
+
+Open the traces you have from Trace Recognition, each with its ability and Pathway. Click one to see an image of whoever cast it, where they stood.
+
+### Trace Back
+
+* See what players did within 32 blocks in the last hour, up to 4 hours from Sequence 4: who, what, when and where. Click an entry for a trail to the place.
+* **Container Interactions:** items put into or taken out of containers.
+* **Broken Blocks:** blocks they broke.
+
+### Combat Analysis
+
+Damage up to three foes in a wide cone, within 25 blocks. Those marked Read by Annotated Bolt come first. Your next hit on each of them within 10 seconds deals 20% more damage.
+
+### Athletic Enhancement
+
+Passive. You have Speed I, or Speed II while sprinting, attack 25% faster, walk up full blocks without jumping and take no damage from long falls.
+
+## Sequence 6: Polymath
+
+### Analysis
+
+* Passive. Look at a player within 20 blocks to see their Sequence, Pathway and spirituality.
+* Abilities used within 32 blocks that are new to you become notes. Studying one takes 20 minutes online and raises your Axioms, the knowledge that unlocks Mystic Arts.
+* **Cast:** open your Axioms.
+
+### Mystic Arts
+
+* Open your book and pick the Mystic Arts and passive Tenets you carry: 2 Arts at Sequence 6, 8 at Sequence 5 and up to 14 at Sequence 1. You can have one Art of each form, two from Sequence 5. To change them, stand still for 10 seconds outside combat.
+* After an Art, the others wait 1 to 3 seconds. Arts deal 15% more damage to foes of their own element.
+* From Sequence 5, Base Spells such as Fireball and Haste are always in your book and count toward these limits.
+
+## Sequence 5: Mysticism Magister
+
+### Bibliophagic Apotheosis
+
+* Passive. Standing within 4 blocks of bookshelves or carpets slowly fills a knowledge reserve, which drains when you leave.
+* **From 30%:** Resistance, and Haste as it fills.
+* **From 50%:** hits deal 10% to 15% less damage to you, but drain it.
+* **From Sequence 4:** also Speed from 70% and Regeneration from 85%.
+
+## Sequence 4: Prophet
+
+### Prophecy
+
+* **Each mode remembers its prophecy:** one of 12 effects, coming true after 30 seconds, 2 minutes or 6 minutes. The later, the stronger. You can have 3 waiting.
+* **Right-click:** seal it. The first time you choose it.
+* **Sneak + right-click:** choose another.
+* **Personal:** on you.
+* **Targeted:** on the player you look at within 25 blocks.
+* **Group:** on you and every player within 20 blocks, good or bad.
+* Bad effects on others fail if you are offline by then.
+
+### Astral Arts
+
+* **Enuma Elish:** chant for 4 seconds in the air, then damage foes within 6 blocks of the point you marked. A stun breaks it.
+* **Void Pulse:** damages foes within 8 blocks and roots those at its edge.
+* **Valley of Knowledge:** for 30 seconds, bolts hit foes within 20 blocks.
+* **Astral Cleanse:** you and allies within 10 blocks lose harmful effects. For 30 seconds, you gain no madness and can each survive one killing blow for 50 Reprieve.
+
+### Blood Analysis
+
+* Pick a blood vial you carry and answer 3 quick sums, 7 from Sequence 3, to learn its owner's Pathway and Sequence, from Sequence 3 also their abilities. Every answer right: study one of their passives to unlock Tenets, once per vial.
+* Your Reach Arts can also hit the owner of a vial you carry, for 15 minutes after the first time.
+
+## Sequence 3: Cognizer
+
+### Cognizing
+
+* **Right-click someone within 50 blocks:** see their live health for 10 seconds, plus a player's Pathway, Sequence and spirituality or a mob's armor.
+* **Sneak + right-click them:** open their full page with items and effects.
+* **Right-click at nobody:** list creatures within 50 blocks and players within 500, 2,000 from Sequence 2, any distance from Sequence 1.
+* Shift-click a player in the list and win a minigame to see their abilities, acting and madness for 15 minutes. They are told.
+
+### Leverage
+
+* Each mode lasts 12 seconds.
+* **Damage:** your next hit deals 10% more damage.
+* **Destruction:** each block you break takes the 5 by 5 layer around it with it.
+* **Sickness:** foes within 16 blocks get Poison I, Weakness II and Slowness.
+* **Spirituality:** within 20 blocks, abilities cost foes 25% more and you and allies 25% less.
+* Sickness and Spirituality replace each other.
+
+### Law
+
+* **Attraction:** pull the foe you aim at or fight within 20 blocks toward you.
+* **Repulsion:** push everyone within 30 blocks away.
+* **Gravity:** launch yourself up and forward.
+* Allies are not moved.
+
+### Adaptive Night Vision
+
+Passive. You have Night Vision where the block light is 7 or less. Sunlight does not count, so you have it outside by day too.
+
+### Madness Leverage
+
+Challenge the player you look at within 30 blocks. If they use an ability of an element you know within 20 seconds, or log out, they gain 12 madness, or 20 from Sequence 1. It works once. You are told if you do not know their element: then it is only a bluff.
+
+## Sequence 2: Wisdom Angel
+
+### Wisdom
+
+* Passive. Foes whose element you know at Axiom rank II deal 25% less damage to you, and their stuns, slows and similar effects last half as long.
+* Within 40 blocks, you see invisible and vanished players, are warned of Beyonders at Sequence 2 or higher, and see the name of every ability players use.
+
+### Learning
+
+* Toggle for 8 spirituality a second. It reaches Beyonders within 25 blocks.
+* **Right-click:** you and allies gain acting 40% faster.
+* **Left-click:** foes gain acting 50% slower.
+
+### Weakness Analysis
+
+Passive. Your White Tower abilities, except Mystic Arts, deal 10% more damage to foes whose element you know at Axiom rank III.
+
+### Redefine
+
+* For 1 minute, change what is true within 50 blocks of you, wherever you go.
+* **Water:** everyone in water breathes and swims faster.
+* **Light:** foes standing in any light burn.
+* **Corruption:** enemy players who are not under the open sky gain madness and Nausea.
+* **Thought:** foes are slowed, and players also get Nausea.
+* **Sneak + left-click:** end it early.
+
+## Sequence 1: Omniscient Eye
+
+### Omniscient Eye
+
+Passive. You see hidden players within 50 blocks, unless their concealment is stronger than yours. The first hit from a foe whose element you know at Axiom rank III does nothing, once every 20 seconds per foe.
+
+### Awareness
+
+For 20 seconds, your Omniscient Eye sees hidden players within 200 blocks, unless their concealment is stronger than yours. Omniscient Eye must be on. The bar counts them and points to the nearest.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

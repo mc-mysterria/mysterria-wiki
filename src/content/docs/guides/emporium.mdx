@@ -1,132 +1,145 @@
 ---
-title: "Brilliant Emporium and Daily Rewards"
-description: "The Brilliant Emporium on Mysterria: how to earn Emporium points from daily rewards and voting, what the daily shop sells, prices, stock and Mystery Boxes."
-sidebar:
-    label: Emporium and Daily Rewards
-    order: 22
+title: "Emporium and Daily Rewards"
+description: "Points for playing, voting and logging in on Mysterria, and what the Emporium sells for them."
 ---
 
-import {Card, CardGrid, Notice, Figure} from '~/components/mdx';
-import dailyLogin from '../../../assets/daily/daily.png';
-import hourly from '../../../assets/daily/hourly.png';
-import emporiumMain from '../../../assets/emporium/emporium-main.webp';
-import emporiumIngredients from '../../../assets/emporium/emporium-ingredients.webp';
+import {Figure} from '~/components/mdx';
+import mysteryBoxes from '~/assets/menus/mystery-boxes.png';
+import emporiumIngredients from '~/assets/menus/emporium-ingredients.png';
+import daily from '~/assets/menus/daily.png';
+import emporium from '~/assets/menus/emporium.png';
 
-The **Brilliant Emporium** is a daily shop that sells Beyonder ingredients, potions, recipes, enchanted books and Mystery Boxes for **Emporium points**. Open it with `/emporium`.
+**Playing every day earns you points, and the Emporium is the shop where you spend them.** It works like a bakery with a stamp card: you get a stamp for coming in, the shelves are filled fresh each morning, and popular things sell out.
 
-<Figure src={emporiumMain} alt="The Emporium main menu with six category icons on two shelves" caption="The Emporium main menu. Each icon on the shelves opens a category or your daily rewards." contain />
+**Emporium points** are not money and not items. You can't lose them when you die, and you can't give them to anyone.
 
-Emporium points are a separate balance from money. You cannot buy them with Coppets, and they only work in the Emporium. Check your points with `/emporium balance`.
+## What changed
 
-## How do I get Emporium points?
+* **Missing a day no longer costs you anything.** Your count of days played never goes back.
+* Everything is easier to find. You can filter by pathway and Sequence, and search.
+* Mystery boxes always give two rewards, and they lean towards your own pathway.
 
-| Source | Points |
-|---|---|
-| [Daily Rewards](#daily-rewards) (`/daily`) | Up to 180 a day |
-| [Voting](#voting) (`/vote`) | 30 a day for voting on both sites |
-| [Battle Pass](/guides/battle-pass/) tiers | 500 to 3,000 per reward tier |
-| **Emporium Points Bundle** item | The amount written on it. Right-click to redeem |
-| A bug you reported gets fixed | Given by staff |
-| Events | Varies |
+## How you earn points
 
-## Daily Rewards
+Type `/daily`. There are three rewards every day:
 
-Open `/daily`, or click **Daily Rewards** in the Emporium main menu. There are three rewards each day:
+* one for **showing up**
+* one for playing **an hour**
+* one for playing **three hours**
 
-| Reward | How to unlock it | Points |
-|---|---|---|
-| **Daily Login Reward** | Join the server | 10 + 2 per streak day |
-| **1 Hour Playtime Reward** | Play 1 hour today, not AFK | 10 + 1 per streak day |
-| **3 Hour Playtime Reward** | Play 3 hours today, not AFK | 10 + 1 per streak day |
+<Figure src={daily} alt="The Daily Rewards window with three cards: the login reward of 40 points is claimed, the 1 hour reward of 25 points is ready, and the 3 hour reward of 25 points is locked with 1 hour 24 minutes played so far." caption="Daily Rewards, opened with /daily. The bright card is ready to claim, and a locked one shows how long you have played today." gui />
 
-The streak bonus stops growing at **+50** per reward. The login reward reaches its maximum of 60 points at a 25-day streak, and each playtime reward reaches 60 at a 50-day streak. With all three at the maximum you get **180 points a day**.
+Click each one when it is ready. The more days you have played, the more they give, up to a limit.
 
-<CardGrid min={280}>
-  <Figure src={dailyLogin} alt="The Daily Login Reward tooltip: 14 points, streak bonus +2 per day, ready to claim" caption="Login reward on a 2-day streak: 10 + 2 x 2 = 14 points." />
-  <Figure src={hourly} alt="The 1 Hour Playtime Reward tooltip: 12 points, streak bonus +1 per day, ready to claim" caption="1 hour reward on a 2-day streak: 10 + 1 x 2 = 12 points." />
-</CardGrid>
+You also get points for inviting friends. See [Inviting a Friend](/guides/inviting-a-friend/).
 
-### How does the login streak work?
+## How you spend them
 
-- Your streak goes up by 1 for each calendar day in a row that you join.
-- Miss a day and it starts again at 1.
-- Days follow the server's date.
+Type `/emporium` and pick a section:
 
-### Claiming rewards
+* **Ingredients**, sold piece by piece
+* **Magic Recipes**, whole recipe books
+* **Potions**, ready to drink
+* **Enchantments**, enchanted books
+* **Mystery Boxes**, a gamble
 
-- **Claim before the day ends.** Unclaimed rewards do not carry over to tomorrow.
-- AFK time does not count toward the 1 hour and 3 hour rewards.
-- You get a reminder 5 minutes after joining if your login reward is waiting, and a chat line when you have unclaimed rewards.
+<Figure src={emporium} alt="The Brilliant Emporium main page: six green cards for Potions, Magic Recipes, Ingredients, Mystery Boxes, Enchantments and Seasonal Events, a wide Daily Rewards button under them, and the player's points at the bottom left." caption="The Emporium, opened with /emporium. The three small signs beside the calendar show today's daily rewards: claimed, ready and still locked." gui />
 
-## Voting
+Look for the line **"→ Your next Sequence"**. It marks the things your own next potion needs.
 
-Type `/vote` to see the voting sites. Each site can be voted on once every 24 hours.
+The shelves change once a day. If what you need isn't there, come back tomorrow. Nothing stays away for more than two weeks.
 
-| Site | Points per vote |
-|---|---|
-| PlanetMinecraft | 20 |
-| crafty.gg | 10 |
+## Good to know
 
-## What does the Emporium sell?
+* **Claim every day.** Rewards you didn't collect don't carry over.
+* **Standing around doesn't count.** Time spent away from the keyboard is not playing time.
+* **The stock is shared by everyone.** "Sold out" means somebody was faster.
+* **A ready potion spoils.** Its clock starts when you buy it, so buy it when you can drink it.
+* **Make room first.** With a full inventory your purchase drops at your feet, where anybody can take it.
+* **Missing one exact thing? Don't gamble.** Wait for it on the shelf instead of buying a box.
 
-The shop has five categories. Every day at the server's midnight it picks a new set of items from each category's pool, with new prices. Chat announces it: *"The Emporium has refreshed with new items!"*
+## Where to find it
 
-| Category | Items on sale each day | Stock per item | Daily price change |
-|---|---|---|---|
-| Ingredients | 90 | 5 | up to 15% either way |
-| Potions | 30 | 2 | up to 10% either way |
-| Magic Recipes | 25 | 2 | up to 10% either way |
-| Enchantments | 20 | 2 | up to 20% either way |
-| Mystery Boxes | 4 | 10 | up to 20% either way |
+`/daily` for the rewards, `/emporium` for the shop.
 
-**Stock is shared by everyone.** The menu shows one copy of an item for each unit in stock. Every copy someone buys turns into a **SOLD OUT** slot for all players until the next day.
+## In depth
 
-<Figure src={emporiumIngredients} alt="The Emporium Ingredients page with a tooltip for a Reality Fragment priced at 1061 points" caption="The Ingredients page. Hover over an item to see its price in points." contain />
+### Daily rewards
 
-### How much do things cost?
+The day ends at **midnight UTC**. Your shop profile shows a countdown to it.
 
-Each item has its own base price. The price you see is the base price moved up or down by that day's change. Ingredients, potions and recipes go up to Sequence 4 and cost more the stronger the Sequence:
+What you can earn in one day, by how many days you have played:
 
-| Sequence | Ingredient | Magic Recipe | Potion |
-|---|---|---|---|
-| 9 | 100 | 400 | 600 |
-| 8 | 200 | 650 | 1,200 |
-| 7 | 300 | 1,000 | 1,800 |
-| 6 | 380 | 1,800 | 2,600 |
-| 5 | 500 | 2,500 | 3,500 |
-| 4 | 1,000 | 5,000 | 7,000 |
+| Days played | Just show up | Play 1 hour | Play 3 hours |
+|-------------|--------------|-------------|--------------|
+| 1           | 12           | 23          | 34           |
+| 7           | 24           | 41          | 58           |
+| 14          | 38           | 62          | 86           |
+| 25          | 60           | 95          | 130          |
+| 50 and more | 60           | 120         | 180          |
 
-Enchanted books cost 25 to 40 points before the daily change. They include Mending, Protection IV, Sharpness V, Efficiency V, Fortune III, Unbreaking III and others.
+The hours don't have to be in one go. The game adds up everything you play that day and leaves out the minutes you were away. You count as away after three minutes without breaking or placing a block, using a chest or a menu, writing in chat or typing a command. Walking, sailing and fighting alone do not count as playing.
 
-Stronger items appear less often in the daily pick.
+The menu calls it a **login streak**. It is really the number of days you have played, and it never falls.
 
-## What are Mystery Boxes?
+### What is on the shelves
 
-A Mystery Box gives random Beyonder items from one Sequence range. Right-click it in the air or on a block to open it. Right-click a box in the shop to preview what it can contain.
+| Section | Sequences | Copies of each |
+|---------|-----------|----------------|
+| Ingredients | 9 to 4    | 5              |
+| Magic Recipes | 9 to 4    | 2              |
+| Potions | 9 to 6    | 2              |
+| Enchantments |           | 2              |
+| Mystery Boxes | 9 to 4    | 10             |
 
-| Box | Base price | Rewards | Contents |
-|---|---|---|---|
-| Basic Mystery Box | 250 | 1 to 2 | Sequence 9 |
-| Rare Mystery Box | 500 | 1 to 2 | Sequences 8 and 7 |
-| Epic Mystery Box | 1,000 | 1 to 3 | Sequences 6 and 5 |
-| Legendary Mystery Box | 2,000 | 1 to 4 | Sequence 4 |
+<Figure src={emporiumIngredients} alt="The Ingredients shelves of the Emporium: six shelves of ingredients, under them the buttons for pathway, Sequence, search and clear filters, and at the bottom back, page arrows, the player's points and close." caption="The Ingredients shelves. The signpost picks a pathway, the stairs a Sequence, the magnifier searches by name and the broom clears it all." gui />
 
-Each box can drop ingredients, recipes, Beyonder Characteristics and potions of any of the 22 Pathways in its range. Ingredients are the most common result and potions the rarest.
+Ingredients come in whole sets. If one ingredient of a potion is on the shelf, all of them are. You still buy them one by one.
 
-## What are Emporium fragments?
+### Prices
 
-Some rewards come in pieces. A **Shard of Boon Token** or **Shard of Acting Bottle** is a fragment that says how many you need. Put that many into a crafting grid to make the full item:
+These are the middle prices. Everything except boxes moves up or down a little each day.
 
-| Fragment | You need | Makes |
-|---|---|---|
-| Shard of Boon Token | 10 | A Boon Token (see [Boons](/magic/boons/)) |
-| Shard of Acting Bottle | 2 | An Acting Bottle (10,000 Acting points) |
+The ingredient price is for the whole set and is split evenly between its pieces. A set has two to five pieces, mostly three or four. So one Sequence 9 ingredient costs about 25 to 35 points, and one Sequence 4 ingredient about 500 to 670.
 
-These fragments were handed out in seasonal Emporium shops and events. They are not Energy Shards.
+| Sequence | All ingredients of one potion | Recipe book | Ready potion |
+|----------|----------------|-------------|--------------|
+| 9        | 100            | 400         | 600          |
+| 8        | 200            | 650         | 1,200        |
+| 7        | 300            | 1,000       | 1,800        |
+| 6        | 380            | 1,800       | 2,600        |
+| 5        | 750            | 3,500       | not sold     |
+| 4        | 2,000          | 8,000       | not sold     |
 
-## Related pages
+### Mystery boxes
 
-<CardGrid>
-  <Card title="Battle Pass" text="Tiers that pay up to 3,000 Emporium points at once." icon="scroll" href="/guides/battle-pass/" />
-  <Card title="Money and Wallet" text="Coppets, Licks, Verl Dors and Energy Shards." icon="coin" href="/guides/economy/" />
-</CardGrid>
+| Box | Price | Inside |
+|-----|-------|--------|
+| Basic | 500   | Sequence 9 |
+| Rare | 1,000 | mostly Sequence 8, sometimes 7 |
+| Epic | 2,400 | mostly Sequence 6, sometimes 5 |
+| Legendary | 8,800 | Sequence 4 |
+
+<Figure src={mysteryBoxes} alt="The Mystery Boxes page: four boxes, Basic for 500 points, Rare for 1000, Epic for 2400 and Legendary for 8800, each with a magnifier under it that shows what is inside." caption="The four mystery boxes and their prices in points. Click the magnifier under a box to see every possible reward and its chance." gui />
+
+A box gives **two rewards**. Each is a set of ingredients, a recipe book, a characteristic or, except in the Legendary box, a potion. A set of ingredients counts as one reward, which is why a box can look like it gave you eight things.
+
+About a third of the picks are made only among your own pathways. Click the magnifying glass under a box in the shop to see what it can hold. To open one you own, hold it and right-click.
+
+### An example
+
+A new Fool plays three hours a day. After a week they have 322 points, and on day 12 they can afford a Sequence 9 potion.
+
+There is a faster way. If they already found the recipe book in a chest, all three ingredients together cost about 100 points, and they have 114 on day 3. A single missing ingredient costs about 34, so even day 1 or 2 is enough. Points are best at filling the one gap you can't close yourself.
+
+## Common questions
+
+**When does the shop change?** At midnight UTC, for everybody at once.
+
+**I missed three days. Is my streak gone?** No. It counts the days you played and stays where it was.
+
+**Can I send points to a friend?** No. You can buy something and hand it over.
+
+**I got nothing for my own pathway from a box.** That happens often. A box only leans towards your pathway, it doesn't promise it.
+
+**Is there anything for Sequence 3 or stronger?** No. The shop stops at Sequence 4.

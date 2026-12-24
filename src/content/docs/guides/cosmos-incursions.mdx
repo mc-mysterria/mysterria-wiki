@@ -1,120 +1,162 @@
 ---
-title: "Cosmos Incursions"
-description: "Cosmos Incursions on Mysterria, the LOTM Minecraft server: when they start, zone colours and death rules, Spirit Beacons, town rewards and extraction zones."
-sidebar:
-  order: 37
+title: "Incursions and Marks"
+description: "Town against town on Mysterria: when incursions run, how to score, extractions, and what Marks buy."
 ---
 
 import {Figure} from '~/components/mdx';
-import cosmosShop from '../../../assets/cosmos/cosmos-shop.webp';
+import marksShop from '~/assets/menus/marks-shop.png';
+import zonesGuide from '~/assets/menus/zones-guide.png';
 
-Cosmos Incursions are the server's PvP events, where coloured zones open in the world and towns fight over the **Spirit Beacons** inside them. Outside the events, permanent **extraction zones** let you gather resources for your town while other players hunt you.
+**Three evenings a week a piece of land turns into a battlefield for half an hour, and towns fight over the beacon in its middle.** It is king of the hill: the side with more people on the hill moves the flag.
 
-## When does an Incursion start?
+## What changed
 
-An Incursion starts on its own when **25 players** are online:
+* Incursions have **fixed times** now. They no longer start by themselves when enough players are online.
+* They pay **Beyonder Marks** to you, not gold to your town. You can buy acting with them.
+* **A nation scores together**, not every town for itself.
+* Capturing and killing give no acting directly.
 
-| Rule | Value |
-|---|---|
-| Countdown | 3 minutes after the player count is reached |
-| Length | 30 minutes |
-| Cooldown | At least 2 hours before the next one |
-| Zones | 2 at 25 to 32 players online, 3 at 33 to 40, 4 at 41 or more |
-| Zone size | Radius 150 blocks, at least 500 blocks apart, at least 50 blocks from any town claim |
+## How to join
 
-Zones are marked by walls of coloured particles. The start is also announced on Discord, and `/cosmos status` shows what is running.
+1. **Read the chat.** It announces the incursion a day before and again shortly before the start.
+2. **Go to the place.** The chat gives the coordinates and the colour only at the moment it opens, and from then on the web map shows it too. There is no teleport.
+3. **Walk in.** A small window lists the rules. There is nothing to sign up for.
+4. **Stand near the beacon with your people, or fight those who do.**
 
-## How dangerous is each zone?
+At the end everyone gets one message with what they earned.
 
-Zone colours are given out in the order Green, Yellow, Red, Death. With 2 zones you get Green and Yellow, with 3 a Red zone is added, and a Death zone only opens when 41 or more players are online. A consent screen explains the rules before you enter.
+## Who can earn
 
-| Zone | When you die | PvP balancing |
-|---|---|---|
-| **Green** | You keep all your items | Damage is evened out by HP pools, Mythical Form is blocked, Madness from others is cancelled |
-| **Yellow** | Each item has a **33%** chance to drop | Damage is half evened out, Mythical Form is blocked, Madness from others is halved |
-| **Red** | **All** items drop | None |
-| **Death** | **All** items drop, plus the Sequence penalty below | None |
+You must be a Beyonder and you need a **town**. It must have at least three members and be about a week old. If your town belongs to a nation, one such town in the nation is enough. Without one you can fight, but you earn nothing. If you own a Homestead and are also in a town, you count for the bigger of the two.
 
-Green and Yellow zones are the place to learn Incursion PvP, because a Demigod cannot simply delete a fresh Beyonder there.
+## What you risk
 
-### What happens if I die in a Death zone?
+The zone has a colour, and the colour decides what a player who kills you gets. See [Ground, Danger and PvP](/general/world-and-safety/). The smallest incursions are **Green**: other players can't take your things there.
 
-Beyonders at **Sequence 4 or stronger** face this on **any** death in a Death zone, whoever or whatever killed them:
+<Figure src={zonesGuide} alt="The Incursions page of the ground guide with four coloured strips, green, yellow, red and black, one for each danger level an incursion zone can have." caption="The Incursions page of /mmap guide. Hover over a colour to read what that zone allows and what you can lose." gui />
 
-- If you have **at least 50%** of your Acting bar, you lose that 50% and keep your Sequence.
-- If you have **less than 50%**, you drop **one Sequence**. You start the new Sequence with 99% of its Acting bar, and your Beyonder Characteristic drops where you died.
-- After a penalty you are safe from another one for **20 seconds**.
+**One thing surprises everyone.** If a creature kills you, or you fall, that is an ordinary death, even on Green. Your things stay in a grave inside the zone, and after any death you can't go back in for ten minutes. The grave lasts a little longer than that, so be quick.
 
-Sequence 5 and weaker Beyonders only risk their items.
+## Beyonder Marks
 
-:::caution[Arm a Paper Angel]
-A **Paper Angel** protects your Sequence. Right-click it to arm it. It then absorbs one Death-zone penalty and is used up. It comes from events and staff.
-:::
+Marks are the money of PvP. They go straight to your balance, and you can't lose them by dying. Spend them in `/mmap shop` on acting and rare materials.
 
-### What is Spirit Weight?
+You earn them in incursions, and by killing a real opponent on dangerous ground, which mostly means at sea.
 
-Beyonders at Sequence 4 and stronger carry **Spirit Weight** inside a zone. They glow so they cannot hide, and they take 1 damage every 5 seconds.
+## Good to know
 
-### What if I log out in a zone?
+* **No flying, no elytra, no riptide** inside.
+* **Your newcomer shield doesn't help here**, and it breaks if you stay.
+* **Fighting nobody pays badly.** If no rival comes, you get less than half.
+* **Logging out in a fight** leaves your body behind.
 
-A body called "Hollow \<your name\>" stays behind for **5 minutes**. If someone kills it, you suffer the full death rules.
+## Where to find it
 
-## How do towns win an Incursion?
+`/mmap events` for the next incursion, `/mmap shop` for the shop, `/mmap balance` for your Marks, `/mmap leaderboard` for the ranking.
 
-Every zone has **Spirit Beacons**. Stand within 20 blocks of a beacon to capture it for your town. More players capture faster, and an empty beacon slowly decays back. Towns score for **holding**, **holding under attack** (worth double) and **capturing** beacons. Deadlier zones count for more (Yellow x1.25, Red x1.5, Death x2).
+## In depth
 
-When the Incursion ends:
+### Times
 
-| Reward | Who gets it |
-|---|---|
-| **+10% Acting speed for 3 hours** | The town in 1st place. Winning again in a row adds +2% per win, up to +6% |
-| **+5% Acting speed for 2 hours** | The town in 2nd place |
-| **Resources** (Gold, Silver, Gems) | Split between all towns that scored at least 5% of the winner's score, by how much they fought. Towns from the same nation that all take part get up to +30% |
-| **MVP reward** | The top 3 players get Acting and money, whatever their town's place |
-| Acting | Everyone present when their town captures a beacon |
+| Day | Start, Kyiv time |
+|-----|------------------|
+| Wednesday | 20:00            |
+| Friday | 20:00            |
+| Sunday | 17:00            |
 
-PvP kills inside zones also give Acting, more in deadlier zones. A repeat kill of the same player gives no Acting for 20 minutes.
+An incursion lasts 30 minutes and needs **15 players online**. If there are fewer, it waits up to ten minutes and is then called off.
 
-### Do I get loot for killing players?
+### How many zones
 
-You get a **PvP crate** only when your kill triggers a Death-zone penalty. That means the victim was Sequence 4 or stronger, had no Paper Angel and was not on penalty cooldown.
+| Players online | Zones |
+|----------------|-------|
+| 15 to 34       | one Green |
+| 35 to 54       | Green and Yellow |
+| 55 to 74       | Green, Yellow and Red |
+| 75 to 94       | all four colours |
+| 95 or more     | all four and a second Green |
 
-:::caution[Do not hunt the weak]
-Killing 3 players who are 3 or more Sequences weaker than you within 10 minutes makes you a **Corrupted Monster** for 15 minutes, and griefing kills give no crate.
-:::
+Each zone is a circle of 150 blocks around one beacon. They open on the Northern and Southern Continents, never on the Rorsted islands.
 
-## What are extraction zones?
+**Green zones pay only Sequence 9 to 5.** Stronger players may come, but earn nothing there.
 
-Extraction zones are **permanent** PvP areas drawn on the map, marked by dark red particle walls. PvP is always on inside.
+### Taking the beacon
 
-1. **Gather** at a **Point of Interest**, a beam of light with a floating resource. Stand within 8 blocks to collect Gold, Silver or Gems. The longer you stay, the faster you collect. Points of Interest move every 15 minutes.
-2. **Extract** at an **extraction point** near the edge. Stand inside its ring for 10 seconds. Moving out cancels it, taking damage does not. Extraction points move every 30 minutes.
-3. Your resources go into your **town's balance** and you are teleported safely outside.
+Stand within 20 blocks of it. The side with more people moves it. The bigger the difference, the faster it goes, and at most five people of a side count.
 
-If you die before extracting, you lose everything in your buffer. Zones come in three tiers:
+| Who stands there | Time to take a free beacon |
+|------------------|----------------------------|
+| You alone        | 100 seconds                |
+| Five of you      | 20 seconds                 |
 
-| Tier | Item drops on death | Resources |
-|---|---|---|
-| Safe | None | Gold and Silver |
-| Medium | 33% per item | Gold, Silver and some Gems |
-| Hard | All items | The most of each, including Gems |
+Taking it from a rival takes twice as long, because you first have to wash away their colour. With equal numbers nothing moves. Standing there without touching your keyboard for five minutes doesn't count.
 
-Each zone has a daily resource budget, so the best Points of Interest run dry if many players farm them.
+### What it pays
 
-### What can my town buy?
+* **8 Marks for every minute** you spend at a beacon or fighting a rival.
+* **A share of the prize.** The prizes of all open zones are added together, then split by how the nations placed over the whole incursion and by how long each member was active, no matter in which zone.
 
-Your town spends Gold, Silver and Gems in `/cosmos shop`. `/cosmos balance` shows what your town has.
+| Zone | Prize to share |
+|------|----------------|
+| Green | 150            |
+| Yellow | 300            |
+| Red  | 600            |
+| Black | 1,200          |
 
-<Figure src={cosmosShop} alt="The Zone Shop menu from /cosmos shop with three rows of items for sale" caption="The /cosmos shop menu." contain />
+* **50 Marks** for each of the three best players.
+* All of it is multiplied by how many nations really fought: 40% with no rival, 100% with two, 115% with three or more. A nation counts when at least two of its members did real damage to rivals.
+* Your town's treasury gets a fifth of your earnings **on top**. It isn't taken from you.
+* The winner's towns act a tenth faster for a day. Second place gets half of that for half a day.
 
-## Which commands are there?
+The final minutes count double for the ranking, so an incursion is never over early.
 
-| Command | What it does |
-|---|---|
-| `/cosmos guide` | The in-game guide |
-| `/cosmos status` | The current Incursion and its zones |
-| `/cosmos leaderboard` | Town scores after an event |
-| `/cosmos balance` | Your town's Gold, Silver and Gems |
-| `/cosmos shop` | Spend your town's resources |
+### Marks for a kill outside incursions
 
-The in-game `/cosmos guide` still shows some old numbers (24-hour buffs and a Sequence 6 regression rule). Trust the numbers here instead.
+| Green | Yellow | Red | Black |
+|-------|--------|-----|-------|
+| 5     | 10     | 15  | 25    |
+
+Your opponent must be a Beyonder from another town or nation who fought back and isn't three or more Sequences weaker than you. The same person pays once an hour, and you get paid for at most six kills an hour.
+
+If you kill three much weaker players within ten minutes, you become a **Corrupted Monster** for a quarter of an hour. Your kills pay nothing, and the web map shows where it happened.
+
+### The shop
+
+| Item | Marks |
+|------|-------|
+| Acting, small / large | 10 / 50 |
+| Nether goods: blaze rods, nether wart, ghast tears, magma cream | 20 to 40 |
+| Glowstone, quartz, ender pearls, chorus fruit | 15 to 20 |
+| Dragon's breath, shulker shells | 60, 120 |
+| Ancient debris, wither skeleton skull, netherite template | 150 to 250 |
+| Elytra | 2,500 |
+
+<Figure src={marksShop} alt="The Marks Shop window with two acting bottles, then blaze rods, nether wart, ghast tears and other materials in stacks, and the Shulker Shell tooltip with a price of 120 Marks for a player who has 145." caption="The Marks Shop opens with /mmap shop. The price is green when you can pay it." gui />
+
+You can only buy acting with your own Marks, and only up to a limit for each Sequence. The window shows how much room is left. A town's owner can pay for other things from the town treasury.
+
+### Thin mind
+
+Beyonders of **Sequence 5 and 4** glow inside a zone and slowly lose health. The game calls it Astral Weight. In a week called **Fog of the Grey** they don't glow, but they still lose health.
+
+### An example
+
+20 players are online, so one Green zone opens. Two nations fight. Mira, Sequence 7, is active for 20 minutes and her town of four wins.
+
+* 20 minutes at 8 Marks: 160
+* her share of the prize: 23
+* she is one of the three best: 50
+
+That makes **233 Marks**. Had nobody come to fight them, it would have been 99.
+
+## Common questions
+
+**When is the next one?** `/mmap events`.
+
+**When do I get paid?** At the end, in one message. You get it even if you logged out early.
+
+**I fought and got nothing.** You are not a Beyonder yet, you had no town, your town is too young or too small, or you are Sequence 4 or stronger in a Green zone.
+
+**Why can't I go back in?** You died there. The zones stay closed to you for ten minutes.
+
+**Are Beyonder Marks the marks of the website shop?** No, they only share the name.

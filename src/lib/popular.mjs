@@ -1,14 +1,14 @@
 /*
- * The pages readers open most (Search Console, wiki.mysterria.net, last 16 months to 2026-11-03),
- * shown on the landing page and in the empty search box. Ids are sidebar ids.
+ * Shown on the landing page and in the empty search box. Ids are sidebar ids. Chosen for the start of Epoch III
+ * (what changed, the first hour, the new kits, the map); go back to the most opened pages once Search Console has some.
  */
 export const POPULAR = [
+    'general/start-here',
     'general/start',
     'magic/pathways',
-    'magic/introduction',
-    'magic/crimson-moon',
+    'magic/acting',
+    'guides/kingdoms-and-cities',
     'guides/dungeons',
-    'firearms/crafting',
-    'guides/economy',
-    'guides/towns',
+    'firearms',
+    'guides/swords',
 ];

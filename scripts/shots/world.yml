@@ -1,0 +1,271 @@
+# The world and its cities, from the public live map (map.mysterria.net)
+world/overview:
+  map:
+    {x: 0, z: 0, width: 60000, height: 30000, zoom: 0, shrink: 4, labels: [
+      {x: -1000, z: -8300, text: Northern Continent, area: true}, {x: 3700, z: 2600, text: Southern Continent, area: true},
+      {x: -23700, z: -7600, text: Western Continent, area: true}, {x: 22000, z: -7000, text: Forsaken Land, area: true},
+      {x: 7063, z: -3339, text: Rorsted Archipelago}, {x: -13510, z: -4931, text: Primitive Island, left: true}, {x: 5804, z: -9041, text: Sonia Island},
+      {x: -14000, z: 1500, text: Fog Sea, area: true, color: '#a9d8ff'}, {x: -2500, z: -1300, text: Berserk Sea, area: true, color: '#a9d8ff'},
+      {x: 13000, z: 6500, text: Sea of Ruins, area: true, color: '#a9d8ff'}, {x: 3000, z: 10300, text: Polar Sea, area: true, color: '#a9d8ff'},
+      {x: 11300, z: -12300, text: North Sea, area: true, color: '#a9d8ff'}]}
+world/heartland:
+  map:
+    {x: 1250, z: -4000, width: 24000, height: 19000, zoom: 0, shrink: 2, labels: [
+      {x: -873, z: -11900, text: Feysac Empire, area: true, color: '#ffe08a'}, {x: -7000, z: -9000, text: Intis Republic, area: true, color: '#ffe08a'},
+      {x: 2300, z: -8300, text: Loen Kingdom, area: true, color: '#ffe08a'}, {x: -300, z: -5700, text: Masin, area: true, color: '#ffe08a'},
+      {x: -2106, z: -4100, text: Feynapotter, area: true, color: '#ffe08a'}, {x: 5600, z: -300, text: Highlands Kingdom, area: true, color: '#ffe08a'},
+      {x: 2300, z: 4600, text: West Balam, area: true, color: '#ffe08a'}, {x: 7300, z: 2100, text: East Balam, area: true, color: '#ffe08a'},
+      {x: 3259, z: -6146, text: Backlund}, {x: 7206, z: -3433, text: Bayam}, {x: 4227, z: 2965, text: Raklev},
+      {x: -5238, z: -10095, text: Trier}, {x: -2556, z: -6973, text: Azshara, left: true}, {x: 1326, z: 737, text: Cookawa, left: true},
+      {x: -4640, z: -5050, text: Segar, left: true}]}
+world/backlund:
+  map: {x: 3259, z: -6146, width: 480, height: 300, grow: 3}
+world/bayam:
+  map: {x: 7206, z: -3433, width: 480, height: 300, grow: 3}
+world/raklev:
+  map: {x: 4227, z: 2965, width: 480, height: 300, grow: 3}
+world/trier:
+  map: {x: -5238, z: -10095, width: 480, height: 300, grow: 3}
+
+# Dungeons, rifts, anchors, Marks, ships and travel: the windows as the plugins fill them (24 December 2026)
+menus/dungeons:
+  rows: 6
+  glyphs:
+    - vots_dungeons
+    - {id: vots_card_the_shivering_hollow_0, shift: 0}
+    - {id: vots_card_embers_resurgence_0, shift: 90}
+    - {id: vots_card_root_of_the_canopy_3, shift: 0}
+    - {id: vots_card_the_dust_citadel_3, shift: 90}
+  title: Ventures To The Subspace
+  title_color: '#dcf0f4'
+  items: {21: 'venturetothesubspace:gui/cards', 26: 'venturetothesubspace:gui/ready', 48: 'venturetothesubspace:gui/ready', 53: 'venturetothesubspace:gui/ready'}
+  hover: 8
+  tooltip_style: venturetothesubspace:dungeon
+  tooltip:
+    - [['#a6d6dd', Embers Resurgence, bold]]
+    - '#9aa8b8|A volcanic stronghold reborn with'
+    - '#9aa8b8|primordial fire.'
+    - ''
+    - [['#9aa8b8', 'Your loot: '], ['#6bd07a', 'ready, 3 of 3 tries left today']]
+    - [['#9aa8b8', 'Loot for Sequences: '], ['#f0ece0', '7-6']]
+    - [['#9aa8b8', 'Sequence needed: '], ['#ef7a6c', '7 (yours is 9)']]
+    - [['#9aa8b8', 'Party: '], ['#f0ece0', up to 5 players]]
+    - [['#9aa8b8', 'Entrances: '], ['#f0ece0', '3']]
+    - ''
+    - '#8fd0f0|Left-click to see the entrances'
+    - '#8fd0f0|Right-click to see the loot'
+menus/dungeon-difficulty:
+  rows: 4
+  glyphs:
+    - vots_difficulty
+    - {id: vots_band_the_shivering_hollow_4, shift: 0}
+    - {id: vots_barred_master, shift: 90}
+    - {id: vots_barred_grandmaster, shift: 126}
+  title: Choose Difficulty
+  title_color: '#dcf0f4'
+  items: {28: player_head, 30: player_head, 32: player_head, 34: player_head}
+  hover: 8
+  tooltip_style: venturetothesubspace:dungeon
+  tooltip:
+    - [['#a6d6dd', Grandmaster, bold]]
+    - [['#9aa8b8', 'Sequence needed: '], ['#ef7a6c', '3 (yours is 8)']]
+    - [['#9aa8b8', 'Damage you deal: '], ['#f0ece0', '36%']]
+    - [['#9aa8b8', 'Damage you take: '], ['#f0ece0', '196%']]
+    - [['#9aa8b8', 'Cards on a card run: '], ['#f0ece0', '6']]
+    - ''
+    - [['#9aa8b8', 'Too weak: '], ['#ef7a6c', 'Anna, Mira, Tom, Leo']]
+    - ''
+    - '#8fd0f0|Right-click to see its loot'
+menus/dungeon-class:
+  rows: 6
+  glyphs:
+    - vots_classes
+    - {id: vots_hall_the_shivering_hollow_6, shift: 0}
+    - {id: vots_class_tank_0, shift: 0}
+    - {id: vots_class_warrior_0, shift: 54}
+    - {id: vots_class_archer_0, shift: 108}
+    - {id: vots_class_mage_3, shift: 0}
+    - {id: vots_class_support_3, shift: 108}
+  title: Choose a Class
+  title_color: '#dcf0f4'
+  hover: 8
+  tooltip_style: venturetothesubspace:dungeon
+  tooltip:
+    - [['#a6d6dd', Archer, bold]]
+    - '#9aa8b8|Ranged specialist — weak in melee, deadly'
+    - '#9aa8b8|with bow or crossbow'
+    - ''
+    - '#9aa8b8|Gear:'
+    - '#9aa8b8|Archer Hood, Archer Tunic, Archer Pants,'
+    - '#9aa8b8|Archer Boots, Archer Bow, Arrow x64,'
+    - '#9aa8b8|Archer Dagger, Cooked Chicken x16'
+    - ''
+    - '#9aa8b8|Effects:'
+    - '#9aa8b8|Speed'
+    - ''
+    - '#8fd0f0|Left-click to play this class'
+menus/rift-journal:
+  rows: 6
+  glyphs: [rs_journal]
+  title: Rift Journal
+  title_color: '#efe2c4'
+  hover: 80
+  tooltip_style: raidstorm:rift
+  tooltip:
+    - [['#d7ab4c', Coming rifts, bold]]
+    - '#efe2c4|Sat 18:00'
+    - '#efe2c4|Sat 21:00'
+    - '#efe2c4|Sun 18:00'
+    - '#efe2c4|Sun 21:00'
+    - '#efe2c4|Mon 18:00'
+    - '#9a9ca4|Server time, Europe/Kyiv'
+menus/rift-spoils:
+  rows: 4
+  glyphs: [rs_spoils]
+  title: Spoils of the Rift
+  title_color: '#efe2c4'
+  items:
+    19: raidstorm:gui/sword
+    21: raidstorm:gui/shield
+    23: raidstorm:gui/heart
+    25: raidstorm:gui/skull
+    27: {item: 'circleofimagination:archetypes/crystal', count: 2, tint: '#5ad1e6'}  # Crystal of Meteorite
+    28: {item: 'circleofimagination:archetypes/essence', tint: '#8fd1e8'}  # Pouch of the Spirit Eater
+  hover: 8
+  tooltip_style: raidstorm:rift
+  tooltip:
+    - [['#d7ab4c', Your tally, bold]]
+    - '#efe2c4|Damage 2480'
+    - '#efe2c4|Defiance 146'
+    - '#efe2c4|Tanked 93'
+    - '#9a9ca4|812s in the arena'
+menus/anchor-shop:
+  rows: 6
+  glyphs: [oga_shop]
+  title: Reward Shop
+  title_color: '#f3e2c0'
+  lines: [{x: 118, y: 6, text: '340', color: '#7ec8e3'}, {x: 136, y: 6, text: ' points', color: '#9370bb'}]
+  hover: 80
+  tooltip_style: oga:shop
+  tooltip:
+    - '#c0a8e0|Anchor Tools'
+    - '#9370bb|Censers and warding pylons'
+    - '#9370bb|for the fight at an anchor.'
+    - ''
+    - [['#7ec8e3', '2'], ['#9370bb', ' rewards']]
+    - [['#7ec8e3', Click], ['#9370bb', ' to browse']]
+menus/marks-shop:
+  rows: 6
+  glyphs: [mmap_shop]
+  title: Marks Shop
+  title_color: '#f3e2c0'
+  items:
+    0: experience_bottle
+    1: experience_bottle
+    2: {item: blaze_rod, count: 4}
+    3: {item: nether_wart, count: 8}
+    4: {item: ghast_tear, count: 2}
+    5: {item: magma_cream, count: 4}
+    6: {item: glowstone_dust, count: 16}
+    7: {item: quartz, count: 16}
+    8: {item: ender_pearl, count: 4}
+    9: {item: chorus_fruit, count: 16}
+    10: {item: dragon_breath, count: 4}
+    11: {item: shulker_shell, count: 2}
+    13: ancient_debris
+    14: netherite_upgrade_smithing_template
+    15: elytra
+    47: amethyst_shard
+    49: oak_sign
+    51: book
+  hover: 11  # the tooltip covers slot 12, a wither_skeleton_skull: shot.py draws every skull as the default player's head
+  tooltip:
+    - Shulker Shell
+    - ''
+    - [['#55ff55', 120 Marks], ['#555555', ' (your Marks: 145)']]
+menus/zones-guide:
+  rows: 6
+  glyphs: [mmap_guide_incursions]
+  title: Incursions
+  title_color: '#f3e2c0'
+  title_x: 62
+  items: {1: lime_dye, 3: yellow_dye, 5: red_dye, 7: black_dye, 49: 'mysterriamap:gui/back'}
+menus/zones-guide-black:  # the Black strip's tooltip, too wide to stand beside the window
+  tooltip:
+    - [['#c62828', ☠ Black], ['#ffffff', ' zone']]
+    - [['#ff5555', '✘ '], ['#aaaaaa', Safe from other players]]
+    - [['#ff5555', '✘ '], ['#aaaaaa', Keep your items if a player kills you]]
+    - [['#ff5555', '✘ '], ['#aaaaaa', Keep your acting and Sequence if a player kills you]]
+    - '#555555|   Sequence 6 and stronger only'
+    - [['#ff5555', '✘ '], ['#aaaaaa', 'Fly, glide or riptide']]
+    - [['#55ff55', '✔ '], ['#aaaaaa', Place and break blocks]]
+    - [['#55ff55', '✔ '], ['#aaaaaa', Walk in freely]]
+    - ''
+    - '#ffffff|Incursion'
+    - '#aaaaaa|An incursion. Hold a beacon or fight here to earn Marks.'
+    - '#aaaaaa|Sequence 5 and 4 glow here and slowly lose health.'
+    - '#aaaaaa|Sequence 6 and stronger can lose a Sequence on death.'
+    - ''
+    - '#555555|Incursion'
+menus/ship-dock:
+  rows: 3
+  glyphs: [{id: nv_dock, shift: -16}]
+  title: Shipwright's Dock
+  title_color: '#f6e7c4'
+  title_x: 46
+  items:
+    4: filled_map
+    10: nexusveil:part/ship_keel_section
+    11: nexusveil:part/ship_sailcloth
+    12: nexusveil:part/ship_mast_spar
+    13: nexusveil:part/ship_rudder_assembly
+    14: oak_planks
+    19: anvil
+  hover: 19
+  tooltip_style: nexusveil:dock
+  tooltip:
+    - '#55ff55|Build The Wren'
+    - '#aaaaaa|Takes the materials above and gives you'
+    - '#aaaaaa|her deed. Right-click open water with it.'
+    - ''
+    - '#aaaaaa|She cannot be rebuilt or edited afterwards.'
+menus/travel:
+  rows: 6
+  glyphs: [mmap_travel]
+  title: 'Travel from '
+  title_color: '#f3e2c0'
+  lines: [{x: 72, y: 6, text: Backlund, color: '#ffffff'}]
+  items: {20: filled_map, 22: filled_map, 24: filled_map, 49: 'mysterriamap:gui/close'}
+  hover: 24
+  tooltip:
+    - '#ffaa00|Trier'
+    - '#aaaaaa|Capital'
+    - [['#aaaaaa', 'Fare '], ['#ffffff', '1,613 coppets']]
+    - '#ffff55|Click to travel'
+items/ship-parts:
+  cols: 6
+  grid:
+    - nexusveil:part/ship_iron_fitting
+    - nexusveil:part/ship_copper_rivets
+    - nexusveil:part/ship_tarred_cordage
+    - nexusveil:part/ship_dressed_planking
+    - nexusveil:part/ship_pitch
+    - nexusveil:part/ship_keel_section
+    - nexusveil:part/ship_sailcloth
+    - nexusveil:part/ship_wheel_core
+    - nexusveil:part/ship_strake_bundle
+    - nexusveil:part/ship_mast_spar
+    - nexusveil:part/ship_rudder_assembly
+    - nexusveil:part/ship_great_keel
+    - nexusveil:part/ship_masted_rig
+    - nexusveil:part/ship_capstan_assembly
+    - nexusveil:part/ship_gun_deck_frame
+    - nexusveil:part/ship_carrack_frame
+    - nexusveil:part/ship_brig_frame
+    - nexusveil:part/ship_admiralty_warrant
+build/shipwrights-dock:
+  recipe:
+    - ['nexusveil:part/ship_keel_section', 'nexusveil:part/ship_wheel_core', 'nexusveil:part/ship_keel_section']
+    - [oak_planks, copper_block, oak_planks]
+    - ['nexusveil:part/ship_keel_section', oak_planks, 'nexusveil:part/ship_keel_section']
+  result: nexusveil:dock_station

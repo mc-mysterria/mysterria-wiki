@@ -1,128 +1,143 @@
 ---
 title: "Outer Gods Anchors"
-description: "Outer Gods Anchors on Mysterria, the LOTM Minecraft server: how the co-op event works, Corruption Pressure, Contribution Points and the /oga rewards shop."
-sidebar:
-  order: 38
+description: "How to tear out an Outer God's anchor on Mysterria as a group, stage by stage, and what the points buy."
 ---
 
 import {Figure} from '~/components/mdx';
-import rewardShop from '../../../assets/oga/reward-shop.webp';
+import anchorShop from '~/assets/menus/anchor-shop.png';
 
-Outer Gods Anchors (OGA) is a server-wide co-op event where players fight back an Outer God's corruption and break its Heart. The **Contribution Points** you earn buy rewards in `/oga rewards`, the only shop that sells every Boon Token.
+**Sometimes an Outer God takes root in our world, the land around it rots, and everyone has to tear it out together.** Think of a giant weed: cutting the leaves slows it down, but it is only over when the root is gone.
 
-Other players cannot hurt you inside an anchor and you cannot die there, so it is safe for every Sequence.
+Players call it **OGA**. It has nothing to do with the believers that anchor a high Beyonder. That is on the page [Anchors and the Burden](/magic/anchors/).
 
-## Which Outer Gods can appear?
+## What changed
 
-Each anchor belongs to one of five Outer Gods. Each god has its own look, debuff and growth speed:
+* Anchors appear **near towns** now, no longer in the empty middle of the world.
+* The land they take is much smaller, but it never touches your claims.
+* **World Rifts pay the same points.** You can save up without waiting for an Anchor.
+* The strongest rewards cost more than before.
 
-- Circle of Inevitability
-- Monarch of Decay (grows slowest)
-- Mother Goddess of Depravity
-- Mother Tree of Desire (grows fast)
-- Primordial Hunger (grows fastest)
+## How to join
 
-## When does an anchor appear?
+1. **Rumours come first.** For about a day the chat whispers that something stirs. You learn the place an hour before it wakes, so set off then.
+2. **It wakes.** The chat gives the coordinates again. `/oga where` tells you how far it is and in which direction.
+3. **Walk in.** There is nothing to sign up for. The game explains the rest while you fight.
 
-The server tries to plant a new anchor about **every 3 days** (give or take 12 hours), and only when at least **5 players** are online. No attempts start between 02:00 and 08:00 server time.
+There is no fixed timetable. `/oga when` tells you if something is on its way.
 
-| Rule | Value |
-|---|---|
-| Where | Overworld only, 300 to 3,000 blocks from 0, 0, never in oceans or rivers |
-| Distance from towns | 80 to 160 blocks from the nearest claim |
-| How many | At most 3 anchors at once |
+## What to do there
 
-### Phase 1: Incubation
+The Anchor has one health bar for everybody. You bring it down by:
 
-For about **24 hours** the seed is hidden. Every 30 minutes the chat carries a rumour that names the god and how long is left, with a short countdown bar. Players within 40 blocks of the seed hear its ambient sound.
+* **killing its defenders**, which keep coming,
+* **breaking the five Nexuses**, blocks of crying obsidian on the ground around the heart. Each one you break stops the rot in that direction for good,
+* **breaking the heart** when it finally lies open. You have to be quick, because it closes again.
 
-### Phase 2: The anchor awakens
+**Part of what you did stays done.** When everybody leaves, the Anchor heals, but only back up to where its last stage began. So stop for the night just after you reached a new stage, not just before the next one. Broken Nexuses stay broken.
 
-When incubation ends, the chat announces the god and the **coordinates**. The seed becomes a **Heart**, a Magma block inside a Bedrock shell. Corruption spreads from it in tendrils, up to 400 blocks out, and defenders spawn: [Wild Beyonders](/magic/wild-beyonders/), hostile NPCs and, from stage 2, mini-bosses.
+## Good to know
 
-`/oga where` lists every active anchor with its coordinates, integrity, stage and direction from you.
+* **Players can't hurt each other inside.** This is a truce for everyone.
+* **You can't really die there.** At zero health you are **Downed**. A friend sneaks next to you for a few seconds and you are up again.
+* **Don't stay too long.** A pressure bar fills while you are inside, faster if you are weaker. When it is full, you are thrown out with a bit of madness. Step out in time and it empties.
+* **Your claims are safe.** Everything outside of them is eaten and grows back when it is over.
+* **You are paid at the end**, not during the fight. If you did almost nothing, you get nothing.
 
-## How do we defeat an anchor?
+## The Reward Shop
 
-The anchor has an **Integrity** bar, shown as a boss bar with its stage from 1 to 5. You cannot hit the Heart while it is shielded, so you wear Integrity down from the outside:
+`/oga rewards` works anywhere and at any time. You choose from boons, recipes, potions, ingredients, acting bottles and tools. **One click buys, and nobody asks twice.** Points never run out, but you can't send them to a friend.
 
-| Action | Integrity damage |
-|---|---|
-| Kill a defender | 0.1 |
-| Kill an NPC | 0.5 |
-| Kill a mini-boss | 3 |
-| Destroy a sector Nexus | 5 |
+<Figure src={anchorShop} alt="The Reward Shop window with 340 points in the header, six painted shelves for boons, recipes, potions, ingredients, acting and utility, and the Anchor Tools button with its tooltip about censers and warding pylons." caption="The Reward Shop opens with /oga rewards. Your points stand in the top right corner." gui />
 
-If nobody fights, the anchor slowly heals, but never above the best stage players have pushed it to. Progress carries over between evenings.
+The prices of the most wanted things stand on the page [Special Items](/guides/special-items/), the boons on [Boons](/magic/boons/).
 
-### Phase 3: Heart Raid
+## Where to find it
 
-Below **10% Integrity** the shell cracks open with lava breaches. Break the Magma Heart within **45 minutes**. If you fail, the Heart shields itself for 2 minutes, regains 15 Integrity and grows faster for a while.
+`/oga when`, `/oga where`, `/oga rewards`.
 
-When the Heart breaks, the defenders vanish and the land restores itself over the next 24 hours.
+## In depth
 
-:::note[Your buildings are safe]
-The corruption never enters land claims and never touches containers, signs, beds or similar blocks. Unclaimed builds can be overgrown, but everything is restored after the anchor is defeated.
-:::
+### From rumour to end
 
-### What happens to an anchor nobody fights?
+| Stage | What happens |
+|-------|--------------|
+| Rumours | 24 hours. A line in chat every half hour names the god and the time left. In the last hour you also get the coordinates |
+| Awakening | Coordinates in chat again. The field starts tiny and grows by about a block a minute |
+| The fight | The Nexuses show up after about ten to twenty-five minutes, depending on the god |
+| Heart Raid | At a tenth of its health the shell opens. You have 45 minutes to break the heart |
+| The end | The land heals over 24 hours |
 
-After 72 hours with nobody fighting it, the god starves. It stops healing, loses Integrity and finally collapses on its own. Contributors then get only **half** of what a victory would have paid.
+If the Heart Raid fails, the Anchor closes, heals a bit and grows faster for a while. Bring it down again and the heart opens again.
 
-## Which tools help against the corruption?
+If nobody fights it for three days, it starves by itself. Then your work pays only half.
 
-| Tool | How it works |
-|---|---|
-| **Nexus** | The field is split into 5 sectors, each with a Nexus (a crying obsidian block) near the fight. Mine it (several hits) to stop growth in that direction for good and damage the anchor |
-| **Ritual** | 3 or more players stand within 6 blocks of a Nexus for 20 seconds. Growth slows to 40% for 10 minutes. Each Nexus can host one every 15 minutes |
-| **Warding Pylon** | Place a **Lodestone** inside the field, then right-click it with **Glowstone Dust** to fuel it (1 minute per dust, up to 30 minutes). A fuelled Pylon holds the corruption back in its direction, keeps defenders from spawning within 24 blocks, and drains your Corruption Pressure. Up to 3 per anchor |
-| **Censer** | Bought in `/oga rewards`. Right-click a corrupted block to turn the ground back to normal in a small radius. 5 charges, 15 seconds apart. Enough cleansing pushes the edge back |
+### The five gods
 
-Pylons and Censers also earn Contribution Points, so you can help without fighting.
+| God | You recognise it by | From half pressure you suffer | It spreads |
+|-----|---------------------|-------------------------------|------------|
+| Circle of Inevitability | purple amethyst rings | blindness | normally |
+| Monarch of Decay | sculk and moss in a spiral | hunger | slowly |
+| Mother Goddess of Depravity | pink petals | slowness | normally |
+| Mother Tree of Desire | crimson roots | hunger and slowness | fast |
+| Primordial Hunger | a yellow maw of honey and froglight | hunger and weakness | fastest |
 
-## What is Corruption Pressure?
+### What your work is worth
 
-Inside the field a **Corruption Pressure** bar fills up. Weaker Sequences fill it faster, so a Sequence 9 Beyonder fills it about ten times as fast as a Sequence 0.
+| What you do | Effect on the Anchor | Score |
+|-------------|----------------------|-------|
+| Kill a defender | tiny                 | 1     |
+| Kill a stronger servant | small                | 2     |
+| Kill a mini-boss | 3%. With more than five of you inside, every kill does less | 25    |
+| Break a Nexus | 5%                   | 15 for the last hit |
+| Break the heart | ends it              | 5 for the last hit |
+| Stay in the fight |                      | 2 a minute |
+| Revive someone |                      | 5     |
+| Hold a ritual |                      | 8     |
 
-- Kills relieve pressure, and standing by a fuelled Pylon drains it.
-- Above 50% the god's own debuff starts to affect you, getting stronger as the bar fills.
-- At 100% you take 1 damage per second (never lethal). After 8 seconds you are thrown 15 blocks outside the field with a little Madness (never pushing you above 95), and your pressure resets.
+* Kills are shared by the damage each player did, so the last hit is worth nothing extra.
+* Time counts only while you really fight: within a minute of your last hit on a defender, and near that spot.
+* Weaker Sequences get a little more for the same work.
+* Helping (reviving, cleansing, rituals, feeding Pylons) counts up to 100 for each Anchor.
+* At the end 1 score is 1 point, and a win adds 50. Nobody gets more than 400 points for one Anchor.
+* Below a score of 30 you get nothing. Helping can cover only half of that, the rest has to come from fighting.
+* You are paid even if you are offline at the end.
 
-Step outside for 30 seconds to let it drain.
+### Tools
 
-## What happens if I fall in battle?
+| Tool | How | What it does |
+|------|-----|--------------|
+| **Ritual** | Three or more of you stand by a Nexus for 20 seconds | The rot of the whole Anchor grows much slower for ten minutes |
+| **Warding Pylon** | Place a lodestone inside and right-click it with glowstone dust. One dust lasts a minute | No new defenders appear within 24 blocks of it, but others can still walk up. The pressure of everyone near it falls. Up to three for each Anchor |
+| **Censer** | Buy it in the shop, right-click rotten ground | Cleans a patch and pushes the edge back |
 
-Fatal damage inside an anchor leaves you **Downed** instead of dead. You cannot move or cast, and you glow. An ally who sneaks next to you for 5 seconds revives you with 10 health. If nobody revives you within 45 seconds, you are put outside the field with a short debuff and lose 15% of your score for that anchor. You keep your items.
+You don't need the Pylon kit from the shop. Any lodestone works.
 
-## How do Contribution Points work?
+### Pressure
 
-You earn Contribution Points for kills, mini-bosses, breaking a Nexus, rituals, fuelling Pylons, cleansing, reviving allies and holding ground, with a big bonus for breaking the Heart. Holding ground only counts if you have fought in the last 3 minutes.
+Without fighting, the bar is full after almost five minutes at Sequence 9, a little over five at Sequence 7 and almost eight at Sequence 4. Every kill takes a piece off, and near a burning Pylon it falls by itself.
 
-Weaker Sequences earn more for the same work, from x1.3 at Sequence 9 down to x0.85 at Sequence 0. You need at least 10 points on an anchor to be paid. Points are saved between anchors, so you can save up.
+When it is full you lose health, and after a few seconds you are thrown out with 10 madness. **If you are Sequence 9 to 7, fight next to a Pylon and step out before the bar is full.**
 
-## What can I buy in /oga rewards?
+From half on, the god's own curse sets in: blindness, slowness, hunger or weakness, depending on who it is.
 
-| Reward | Price | Limit |
-|---|---|---|
-| Boon Token, one for each of the ten [Boons](/magic/boons/) | 900 | 1 of each per month |
-| [Pathway Transfer Token](/guides/special-items/) | 1,200 | 1 per month |
-| [Anti-Control Charm](/guides/special-items/) | 200 | 1 per week |
-| Recipe Token (Sequence 9+ / 7+ / 5+ / 4+) | 50 / 110 / 220 / 380 | 4 / 3 / 2 / 1 per week |
-| Recipe Token (Sequence 3+) | 650 | 1 per month |
-| Recipe Sheet Token (Sequence 7+ / 5+) | 140 / 300 | 2 / 1 per week |
-| Potion Token (Sequence 9+ / 7+ / 5+ / 4+) | 40 / 90 / 180 / 320 | 4 / 3 / 2 / 1 per week |
-| Ingredient Token | 45 | 6 per week |
-| Acting Bottle 500 | 15 | No limit |
-| Acting Bottle 1,000 / 5,000 / 10,000 | 28 / 130 / 240 | 8 / 3 / 2 per week |
-| Ritual Book (Tier I / Tier II) | 160 / 300 | 2 / 1 per week |
-| Ritual Book (Tier III), skips the whole ritual | 550 | 1 per month |
-| Censer | 60 | No limit |
-| Warding Pylon Kit (Lodestone and 8 Glowstone Dust) | 40 | No limit |
+### Powers of theft
 
-A token's Sequence is the strongest you can pick. A "Sequence 5+" token lets you choose anything from Sequence 9 to 5. Weekly limits refill on Monday at 00:00 UTC, monthly ones on the 1st.
+Abilities that steal don't work inside an Anchor, not even on its defenders. This mostly concerns the Error pathway.
 
-<Figure src={rewardShop} alt="The Reward Shop menu from /oga rewards, with a row of Boon Tokens followed by tokens, potions, books and other rewards" caption="The /oga rewards shop." contain />
+### An example
 
-## Rules
+Mira, Sequence 7, fights for an hour beside four friends. Time gives her 138, half the damage on forty defenders gives 23, and a ritual and three revives give 23. That is a score of 184. They win, so she gets **234 points**. That is enough for two Recipe Tokens of up to Sequence 7.
 
-PvP, stealing and griefing during the event are against the [Rules](https://www.mysterria.net/en/rules). Friendly fire is off inside the corrupted area anyway, and Madness from other players' abilities is blocked.
+### Alone or in a small group
+
+Alone it is work for a Saint. Five people of Sequence 9 to 7 need several evenings, and each evening should end just below a stage line, because it never heals above the line you crossed. The lines are at 80, 60 and 40%.
+
+## Common questions
+
+**When is the next OGA?** `/oga when`. If it says nothing is stirring, nothing is planned.
+
+**Why did I get no points?** The Anchor isn't finished yet, or you did very little.
+
+**Can we put our points together?** No, but you can trade most of what you buy.
+
+**Do the prices or limits reset?** Weekly limits start again on Monday, monthly ones on the first day of the month. Your points stay.

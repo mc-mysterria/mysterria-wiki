@@ -1,109 +1,201 @@
 ---
-title: "Firearms"
-description: "Guns on Mysterria, the LOTM Minecraft server: Klein's Repeater, Deathknell and Steam Rifle stats, controls, reloading, accuracy and how to get started."
+title: "Guns"
+description: "All ten guns of Mysterria: notes, blueprints, parts, ammunition, attachments, grades and care."
 sidebar:
-    label: Overview
-    order: 1
+  label: "Guns"
 ---
 
-import {Card, CardGrid, Notice, Figure} from '~/components/mdx';
-import actionBar from '../../../assets/firearms/action-bar.webp';
+import {CardGrid, Figure} from '~/components/mdx';
+import kleinsRepeater from '~/assets/guns/kleins-repeater.png';
+import deathknell from '~/assets/guns/deathknell.png';
+import mysticalShotgun from '~/assets/guns/mystical-shotgun.png';
+import steamRifle from '~/assets/guns/steam-rifle.png';
+import leMatCarbine from '~/assets/guns/le-mat-carbine.png';
+import steamChatterbox from '~/assets/guns/steam-chatterbox.png';
+import mondragonMarksman from '~/assets/guns/mondragon-marksman.png';
+import winterIsComing from '~/assets/guns/winter-is-coming.png';
+import cannonGun from '~/assets/guns/cannon-gun.png';
+import inevitableGun from '~/assets/guns/inevitable-gun.png';
+import weaponsmithBlueprints from '~/assets/menus/weaponsmith-blueprints.png';
+import weaponsmith from '~/assets/menus/weaponsmith.png';
 
-Mysterria has three guns: **Klein's Repeater**, the **Deathknell** and the **Steam Rifle**. You build them from parts at a **Weaponsmith Table** and load them with crafted rounds.
+**You build your gun yourself, piece by piece, and anyone can fire it, Beyonder or not.** Think of a good pocket watch: you find the drawings, make the parts, put it together, and then you have to keep it clean.
 
-## How do I get my first gun?
+## What changed
 
-1. Craft a [Weaponsmith Table](/firearms/crafting/#the-weaponsmith-table) and place it.
-2. Craft the four parts of **Klein's Repeater** from iron, lapis, redstone and a dark oak log. It is the only gun whose parts you can craft.
-3. Carry the parts, right-click the table, then **Shift + right-click** to build the gun.
-4. Craft Brass, then cartridge cases, cores and [Klein Rounds](/firearms/ammunition/).
+* There are ten guns now, up from three.
+* Chests no longer hold loose gun parts. They hold **Gunsmith's Notes**, and you turn notes into a blueprint.
+* Attachments have no levels. Every one is a trade: better at one thing, worse at another.
+* Guns share their ammunition.
 
-**Deathknell** and **Steam Rifle** parts cannot be crafted. Each time a chest in a vanilla Overworld structure generates its loot, there is a 25% chance it also holds one random part from either gun. You can also trade for them.
+## How to shoot
 
-## Weapon stats
+| Do this | To  |
+|---------|-----|
+| Right-click | fire. Hold it for the Steam Chatterbox |
+| Left-click | reload |
+| Sneak   | aim |
+| F       | use the special of the gun if it has one, otherwise look the gun over |
+| Sneak and Q | swap attachments |
 
-Damage is in health points per hit, before armour. Range is in blocks.
+Stand still when you shoot. Walking spoils your aim, and jumping ruins it. You don't need any mod.
 
-| Weapon | Damage | Magazine | Range | Between shots | Reload |
-|---|---|---|---|---|---|
-| [Klein's Repeater](/firearms/kleins-repeater/) | 7 | 6 | 40 | 0.55 s | 2.8 s (all at once) |
-| [Deathknell](/firearms/deathknell-revolver/) | 12 | 6 | 60 | 0.6 s | 0.7 s per round |
-| [Steam Rifle](/firearms/steam-rifle/) | 20 | 5 | 100 | 1.2 s | 3.0 s from empty |
+## How to get your first gun
 
-A full Deathknell reload takes 4.2 seconds. The Steam Rifle reloads all 5 rounds at once from empty, but when topping up it loads the first round after 1 second and then one every 0.75 seconds.
+1. **Build a Weaponsmith Table**: a smithing table in the middle, iron blocks on its four sides, redstone blocks in the corners. It is two blocks wide, so leave room to its right.
+2. **Open chests** in villages, ships, temples and the other places listed below. Each gives you a page of Gunsmith's Notes the first time. Lone towers, camps, ruined cabins and walled villages hold none.
+3. **Draft a blueprint** at the table with a dozen notes.
+4. **Forge the parts.** The materials are mostly iron, copper, gold and a lot of coal, some Blaze Powder, and a few Breeze Rods from a trial chamber. If you are too weak for the Spirit World, you find blazes at Thin Places. See [Cities and Travel](/guides/cities-and-travel/).
+5. **Assemble.** Now the blueprint is used up and the gun is yours.
 
-### Damage by ammo type
+<Figure src={weaponsmith} alt="First page of the Weaponsmith Table: four cards named Blueprints, Ammunition, Workshop and Upgrade, below them the wide button for drafting, the locked Vortex card, a red cross and the button for the assembly bench." caption="The first page of the Weaponsmith Table, with the mouse on Ammunition." gui />
 
-Special rounds change the damage. [Ammunition](/firearms/ammunition/) explains what each effect does.
+Forging is a short game of skill. If you do it well, your gun gets a nicer name, but it never shoots better. If you walk away, nothing is lost. Right-click any Weaponsmith Table and go on.
 
-| Ammo | Multiplier | Klein's Repeater | Deathknell | Steam Rifle |
-|---|---|---|---|---|
-| Standard rounds | 100% | 7 | 12 | 20 |
-| Fire, Poison, Aging, Spirit Control, Deceiving, Deprivation, Rotten, Weakening | 85% | 5.95 | 10.2 | 17 |
-| Armor Piercing | 90% | 6.3 | 10.8 | 18 |
-| Implosive | 125% | 8.75 | 15 | 25 |
-| Exorcist against undead mobs | 250% | 17.5 | 30 | 50 |
-| Demon Hunter against Beyonder Creatures | 250% | 17.5 | 30 | 50 |
+## Good to know
 
-Exorcist and Demon Hunter rounds deal 100% against everything else.
+* **Guns are loud.** Monsters that hear a shot come looking for you, and so do players.
+* **Guns get dirty.** A dirty gun misses more and can jam. Click a **Cleaning Kit** onto it in your inventory.
+* **A closed door is not cover.** Bullets go through doors, leaves and glass and lose a little force.
+* **Against Beyonders a plain gun is weak.** You can upgrade it with Beyonder ingredients until it matches your Sequence.
+* **A bullet can only hurt a player where you may fight them.** In a city it does nothing to a Beyonder, and a mortal is hurt but not killed. The Watcher notices who shot first.
+* **When you die**, your guns follow the same rules as your other things, and they come back dirty.
 
-## Controls
+## Where to find it
 
-| Action | How |
-|---|---|
-| Fire | Right-click |
-| Reload | Left-click |
-| Cancel a reload | Switch to another hotbar slot |
-| Scope in (Steam Rifle only) | Hold Sneak |
+Right-click a Weaponsmith Table. The four cards on top are **Blueprints** (forge the parts), **Ammunition**, **Workshop** (attachments) and **Upgrade**. The wide button under them is **Draft a blueprint**, and the one at the very bottom with gun parts and an arrow is the **Assembly bench**. `/mwbounties` shows your gun jobs, `/mwskin` your skins, and `/mwsettings` turns the hit markers and numbers on or off.
 
-You **cannot fire while a reload is running**, and the chat says "Weapon is reloading!". To shoot, switch hotbar slots to cancel the reload, then switch back:
+Three pages go deeper: [Building a Gun](/firearms/crafting/) is the shopping list, [Ammunition](/firearms/ammunition/) has every round, and [Attachments](/firearms/attachments/) shows what each part changes.
 
-- **Klein's Repeater** loads nothing if you cancel.
-- **Deathknell** keeps every round it has already loaded.
-- **Steam Rifle** keeps the rounds already loaded when topping up. A reload from empty loads nothing if you cancel it before the 3 seconds are up.
+## In depth
 
-Guns cannot be enchanted, used in an anvil or moved to your offhand.
+### The ten guns
 
-## The action bar
+| Gun | Tier | Magazine | Range | Rounds | What makes it special |
+|-----|------|----------|-------|--------|-----------------------|
+| Klein's Repeater | I    | 6        | 40    | Pistol | Fast and simple. A good first gun |
+| Deathknell | I    | 6        | 60    | Revolver | F flips a coin. Shoot your own coin and the bullet jumps to the enemy, stronger |
+| Mystical Shotgun | I    | 6        | 18    | Shotgun Shells | Terrible up close, useless far away |
+| Steam Rifle | II   | 5        | 100   | Rifle  | One slow, heavy shot  |
+| Le Mat Carbine | II   | 9 and 1  | 50    | Pistol, Shells | F switches to one barrel of buckshot |
+| Steam Chatterbox | II   | 30       | 40    | Pistol | Fires as long as you hold it, then has to vent |
+| Mondragón Marksman | II   | 10       | 80    | Rifle  | Shoot in rhythm and it hits harder |
+| Winter is Coming | III  | 6        | 70    | Revolver | Each bullet bends to its target or carries a deadly curse. F switches |
+| Cannon Gun | III  | 5        | 45    | Heavy  | Throws the target back. Weak shooters hurt their wrist |
+| Inevitable Gun |      | 5        | 55    | Heavy  | Nobody can forge it. See below |
 
-While you hold a gun, the bar above your hotbar shows:
-
-- the round type and how many are loaded, for example "Klein Rounds 4/6"
-- a yellow **Reloading...** while it reloads
-- a red **No ammo!** when the magazine is empty
-
-<Figure src={actionBar} alt="The action bar above the hotbar reading Klein Rounds 6/6 while holding a loaded Klein's Repeater" caption="The action bar while holding a loaded Klein's Repeater." contain />
-
-## Accuracy
-
-| You are | Bullet spread |
-|---|---|
-| Standing still | 0 degrees (perfectly accurate) |
-| Moving (any movement in the last 0.3 seconds) | 4 degrees |
-| In the air | 8 degrees |
-
-Stand still for important shots. Sneaking does not tighten the spread.
-
-## What bullets go through
-
-Bullets pass through leaves, grass, flowers, crops, sugar cane, bamboo and glass. Each block they pass through takes 10% off the damage, down to a minimum of 1. Glass and glass panes that a bullet passes through break.
-
-Each shot leaves a coloured trail, and players within 10 blocks of a passing bullet hear it crack by.
-
-## Which ammo does the gun load?
-
-Klein Rounds only fit Klein's Repeater, Deathknell Rounds only fit the Deathknell, and Rifle Rounds only fit the Steam Rifle. Special rounds keep the gun type they were made from.
-
-- With an **empty magazine**, the reload takes the first stack of matching rounds in your inventory, standard or special.
-- When **partly loaded**, you can only top up with the same kind of round that is already in the gun.
-- To **switch ammo type**, fire the magazine empty, then reload with the new rounds first in your inventory.
-
-## Firearms pages
-
-<CardGrid>
-  <Card title="Weaponsmith Table and Gun Crafting" text="The table, Brass, and every gun part." href="/firearms/crafting/" />
-  <Card title="Ammunition" text="Cases, cores, rounds and the 12 special effects." href="/firearms/ammunition/" />
-  <Card title="Klein's Repeater" text="The gun you can craft from scratch." href="/firearms/kleins-repeater/" />
-  <Card title="Deathknell" text="A heavy revolver that reloads round by round." href="/firearms/deathknell-revolver/" />
-  <Card title="Steam Rifle" text="Long range, high damage, with a scope." href="/firearms/steam-rifle/" />
+<CardGrid min={200}>
+  <Figure src={kleinsRepeater} alt="Klein's Repeater, a dark steel revolver with brass fittings, blue glowing runes and a wooden grip." caption="Klein's Repeater" gui />
+  <Figure src={deathknell} alt="Deathknell, a long black revolver with a pale grip." caption="Deathknell" gui />
+  <Figure src={mysticalShotgun} alt="Mystical Shotgun, a pump shotgun of blued steel and walnut." caption="Mystical Shotgun" gui />
+  <Figure src={steamRifle} alt="Steam Rifle, a heavy rifle covered in brass pipes, with its built-in scope." caption="Steam Rifle" gui />
+  <Figure src={leMatCarbine} alt="Le Mat Carbine, a slim carbine with a carved wooden stock and two barrels." caption="Le Mat Carbine" gui />
+  <Figure src={steamChatterbox} alt="Steam Chatterbox, an automatic gun with two wooden grips and a round brass drum." caption="Steam Chatterbox" gui />
+  <Figure src={mondragonMarksman} alt="Mondragón Marksman, a long wooden rifle with brass bands and a small magazine." caption="Mondragón Marksman" gui />
+  <Figure src={winterIsComing} alt="Winter is Coming, a black heavy revolver with glowing green lines and brass gears." caption="Winter is Coming" gui />
+  <Figure src={cannonGun} alt="Cannon Gun, a huge brass hand cannon with a red wrapped grip." caption="Cannon Gun" gui />
+  <Figure src={inevitableGun} alt="Inevitable Gun, a Cannon Gun overgrown with green corrosion and glowing marks." caption="Inevitable Gun" gui />
 </CardGrid>
+
+### Notes and blueprints
+
+| Notes | Where | A blueprint needs |
+|-------|-------|-------------------|
+| I     | villages, ruined portals, igloos, ruins under water, shipwrecks, outposts, temples | 12                |
+| II    | mineshafts, strongholds, mansions, buried treasure, old rooms with a monster spawner, trial vaults, some Beyonder creatures | 20                |
+| III   | ancient cities, end cities, bastions, the Inverted Mausoleum in the Spirit World, ominous vaults, strong Beyonder creatures | 30                |
+
+<Figure src={weaponsmithBlueprints} alt="Blueprints page with nine guns as sheets in tiers I to III; the two carried blueprints are drawn in colour on paper, the others are white lines on blue." caption="The Blueprints page: a gun in colour is a blueprint you carry, and clicking it opens the part forge." gui />
+
+A higher note pays for a lower blueprint. Now and then a chest holds a whole blueprint. `/mwblueprints` counts your notes.
+
+### What the parts cost
+
+Each part needs this. A gun has three to five parts.
+
+| Material | Tier I | Tier II | Tier III |
+|----------|--------|---------|----------|
+| Tempered Steel | 6      | 9       | 16       |
+| Precision Gear | 6      | 9       | 16       |
+| Coiled Spring | 3      | 5       | 8        |
+| Gunsmith's Oil | 2      | 3       | 6        |
+| Brass    | 9      | 12      | 24       |
+| Breeze Rod | 1      | 3       |          |
+| Aether Filament |        | 3       | 8        |
+| Volatile Essence |        | 4       | 9        |
+| Resonant Core, Echo Shard |        |         | 1 each   |
+| Netherite Ingot |        |         | 2        |
+
+Winter is Coming and the Cannon Gun also take one **Heavy Core** when you assemble them.
+
+You make most of these at a crafting table. **Volatile Essence** only drops in fights: from ghasts, evokers, wither skeletons and Beyonder creatures, never from a spawner.
+
+### Ammunition
+
+Five kinds feed all guns: Pistol, Revolver, Rifle and Heavy Rounds, and Shotgun Shells. You can craft them on a normal grid, but the **Cartridge press** in the Weaponsmith Table makes half as many again from the same material.
+
+**Special rounds** are plain rounds with something added:
+
+| Kind | You add | What it does |
+|------|---------|--------------|
+| Armor Piercing | Iron Ingot | goes through part of a mortal player's armour and half of a Beyonder's shield. Weaker against ordinary creatures |
+| Exorcist | Glowstone Dust | much stronger against the undead |
+| Demon Hunter | Volatile Essence | much stronger against Beyonder creatures |
+| Implosive | Breeze Rod | pulls everything nearby to the target |
+| Deprivation | Phantom Membrane | removes good effects |
+| Aging | Wither Rose | withers and weakens |
+| Deceiving | Eye of Ender | turns the target around |
+| Spirit Control | Ghast Tear | blinds and slows |
+
+An **Ammo Pouch** holds 256 rounds in one slot.
+
+### Against Beyonders
+
+* A plain gun shoots as if you were **two Sequences weaker** than you are.
+* **Upgrade with Beyonder ingredients** gives it a grade: first 6, then 5, then 4 and so on. Each step takes two ingredients of that Sequence, from any pathway. A graded gun shoots at your own Sequence, up to its grade.
+* Mortals shoot like a Sequence 9.
+* A headshot does half as much again. With the shotgun, only the pellets that hit the head count.
+* Armour doesn't help a Beyonder against bullets. Dodging and guarding do.
+
+A gun is a sidearm. Between equals, a full cylinder of a plain Klein's Repeater takes about a third of the other's health.
+
+### Attachments
+
+Craft a part once at the **Workshop** page and that gun keeps it for good. After that you swap parts for free, anywhere, except in a fight. A **Suppressor** makes the gun very quiet, but shortens its range and makes it dirty faster. The screen shows every trade as bars.
+
+### Resonance
+
+Lay the main ingredient of a pathway next to the parts when you assemble, and every few hits the gun adds a small effect of that pathway. The Sun burns, Darkness blinds, Death heals you.
+
+### Paragons
+
+Paragons are the gunsmiths. They have it easier in the skill games, only they can make a **Masterwork**, and a gun from their hands is a little better for whoever holds it. Only their first gun of the day comes out better, or up to four at a high Sequence. After that they still make guns, but ordinary ones, so ask before you pay.
+
+### The table of a demigod
+
+Right-click a table with a potion of Sequence 4 or stronger. The potion is gone, and the table is a **Demigod Weaponsmith Table** for good. Winter is Coming, the Cannon Gun and the highest grades need one.
+
+It also has a page called **The Vortex**. The **Inevitable Gun** begins there, with a Cannon Gun and a strong Beyonder. The table speaks in riddles, everyone gets their own, and it costs sanity. That is all we will say.
+
+### Bounties and the weekly challenge
+
+* `/mwbounties` gives you three jobs a day and two a week, always ones you can do. Collect the reward at a **Bounty Board** before the day or the week ends, or it is gone. You can craft a board from a lectern, two sticks and three paper. You can swap a job you don't like.
+* `/mwweekly` is one goal for the whole server. It changes on Monday, and the ten best win materials.
+* Every gun has its own **mastery**, ten levels. You get steadier and it jams less.
+* Monsters from spawners never count.
+
+### An example: a first Klein's Repeater
+
+Twelve chests in villages and ships give you twelve notes and the blueprint. The four parts take 24 steel, 24 gears, 12 springs, 8 oil, 36 brass and 4 Breeze Rods. In raw materials that is 84 iron ingots, 63 copper ingots, 21 gold ingots, 42 Blocks of Coal and 21 Blaze Powder, plus a little string, slime, ink and glass bottles.
+
+## Common questions
+
+**I have all the parts. What now?** Open the table and click the button at the very bottom, the one with gun parts and an arrow. That is the **Assembly bench**. Lay the parts in the frame and press the button. You need the blueprint in your inventory too.
+
+**Do I have to be a Paragon?** No. Paragons only get a bonus.
+
+**Do I need a mod?** No.
+
+**Why does my gun do so little to a Beyonder?** It has no grade yet. Upgrade it at the table.
+
+**Q doesn't drop my gun.** Sneak and Q swaps attachments. Q alone drops it.

@@ -1,0 +1,150 @@
+---
+title: "Commissions and the Coffer"
+description: "Daily jobs and the Weekly Coffer on Mysterria: what they pay and how to fill the stamps."
+sidebar:
+  badge: "New!"
+---
+
+import {Figure} from '~/components/mdx';
+import coffer from '~/assets/menus/coffer.png';
+import commissions from '~/assets/menus/commissions.png';
+
+**Commissions are your daily to-do list. The Weekly Coffer is the bonus for getting things done.**
+
+## Commissions
+
+Every day, three new jobs are pinned to your board: hunt something, investigate a place, fetch an item, perform an act. Finish one and you get acting for your current potion and a little money.
+
+<Figure src={commissions} alt="The Commission Board, a cork board with three notices, the third one open: a retrieval job that pays 6.7% of the bar, 30 coppets and a Weekly Coffer stamp and costs one of two takes." caption="Point at a notice to see what it asks, what it pays and what it costs." gui />
+
+**You can't do them all.** Every job uses up one **take**. You get a few new takes each day, and unused ones are saved up, so missing a day or two is fine. There is a limit to how many you can save.
+
+A few more rules:
+
+* You can have two jobs at once.
+* Jobs you didn't take disappear at the daily reset.
+* Don't like a job you took, or ran out of time? You get nothing for it, but **the take comes back**.
+
+Sometimes there is a fourth card: a **duel** with a rival close to your strength. It only happens if they agree. If you never want these, type `/bounty duels`.
+
+## Odd jobs
+
+Simple work for simple money: fish, harvest, mine, or deliver a parcel. They give no acting. **You need to be a Beyonder**, so drink your first potion before you look for them.
+
+## The Weekly Coffer
+
+Think of a stamp card in a café. During the week, the things you do put **stamps** on it:
+
+* commissions
+* beating Wild Beyonders of about your own strength
+* scoring well under a Crimson Moon
+* incursions, dungeons and Outer Gods Anchors
+
+<Figure src={coffer} alt="The Weekly Coffer window with bars for stamps from different sources and the first reward open for a choice." caption="Five stamps open the first reward, and you pick one of the choices." gui />
+
+Each of these can only give so many stamps per week, so a mix works best.
+
+Three times a week the card reaches a mark, and **you get a reward right then**. You choose **one** thing: money, Inspiration, an ingredient for your next potion, or a colour for your Chronicle if you still lack one. Every Monday you start a new card.
+
+If you forget to choose, the reward turns into money after another week.
+
+## Where to find it
+
+Type `/bounty`. The board also has buttons for odd jobs, the Coffer, the Chronicle and Patronage.
+
+## In depth
+
+### Takes
+
+* You gain **2 takes a day** and can save up to **8**, which is four days' worth.
+* So if you play every day, you can finish about fourteen commissions a week. There are only three cards a day, so after a break you use up saved takes bit by bit, not all at once.
+* You can swap each card for another one **once a day for free**. Two more swaps of the same card cost Energy Shards. Look at all three before you start swapping.
+
+### The kinds of commission
+
+* **Hunt:** kill certain ordinary monsters, such as zombies or spiders. From Sequence 7 it may ask for tougher ones, such as endermen or witches, and from Sequence 8 for a Wild Beyonder of a certain Sequence or stronger.
+* **Investigation:** go to a marked place and look around, or use one of your abilities there.
+* **Retrieval:** go to a marked place and drop the items it asks for on the ground, or collect from a node. Dropped items are used up.
+* **Performance:** hit a few different creatures of a certain kind with a certain ability. Each creature counts once, and casting into the air doesn't count.
+
+Each pathway has three kinds of its own, and those are the ones on your board. You get one of each a day. You only see jobs you can really do now.
+
+| Your three kinds | Pathways |
+|------------------|----------|
+| Hunt, Investigation, Performance | Sun, Visionary, Hanged Man, Darkness, Death, Demoness, Abyss, Justiciar |
+| Hunt, Investigation, Retrieval | Error |
+| Hunt, Performance, Retrieval | Tyrant, Twilight Giant, Red Priest, Mother, Moon, Chained |
+| Investigation, Performance, Retrieval | Fool, Door, White Tower, Hermit, Paragon, Wheel of Fortune, Black Emperor |
+
+### How far, how long
+
+Distances grow with you, always measured from where you stand:
+
+| Your Sequence | At most |
+|---------------|---------|
+| 9             | 250 blocks |
+| 8             | 500     |
+| 7             | 1,000   |
+| 6             | 2,000   |
+| 5             | 3,500   |
+| 4             | 6,000   |
+| 3 and stronger | 7,500   |
+
+Only a node you have to collect from can be further away, up to about 1,200 blocks.
+
+You have from one to eight hours, shown on the card.
+
+### When the creatures don't come
+
+Some hunts name creatures that rarely stand at the marked place. Go to the mark and stay there for twenty seconds, then take a step. Chat now offers a **Spawn Now** button that calls them for you. That halves the acting you get.
+
+### The reward
+
+The card shows what the job pays you right now. That amount is fixed when you accept it, but it gets smaller if you advance to the next Sequence before you finish. On top of it, a commission pays **30 coppets**, for the first two of a day at Sequence 9 and 8, the first three at 7 and 6, and the first five from Sequence 5 on.
+
+Commissions can fill only a part of each bar: about a third at the weaker Sequences, and about half at the strongest. After that they pay only money and stamps, until you advance. The clock on the board shows how much is left.
+
+### Duels
+
+From Sequence 7 a duel card may appear once a day.
+
+* Your rival is at your Sequence or up to two weaker, and must accept within a minute. If they don't, you get your take back.
+* The winner is paid a quarter more than for a normal commission. The loser still gets a quarter of the winner's acting, but no money. A draw pays nothing and returns the take.
+* You can't meet the same rival again for six hours.
+* Leaving the fight or giving up counts as losing.
+
+### Odd jobs
+
+One a day, up to three saved. Accounts on the same internet connection share them. Each job pays **120 coppets**, so pick the one you like:
+
+* **Fish:** catch a few fish. Junk doesn't count.
+* **Harvest:** only fully grown crops.
+* **Mine:** only ore that was there naturally. Ore you placed yourself doesn't count.
+* **Courier:** reach a point a few hundred blocks away.
+
+### The Coffer, exactly
+
+You get a reward at **5**, **10** and **15** stamps. So three rewards a week at most.
+
+| Activity | Stamps each | Most per week |
+|----------|-------------|---------------|
+| Commission | 1           | 8             |
+| Wild Beyonder near your strength | 1           | 3             |
+| Crimson Moon with a good score | 2           | 4             |
+| Incursion | 2           | 6             |
+| Winning against an Outer Gods Anchor | 2           | 6             |
+| Dungeon  | 3           | 6             |
+
+**Example.** Eight commissions, two strangers and one good Crimson Moon make 12 stamps: two rewards, without a single group activity. The first one came with the fifth stamp.
+
+Each time you are offered three things and take one. While you lack one of the six Chronicle colours, a colour is offered as a fourth. The offers are fixed, so logging out won't change them. Mortals are only offered money.
+
+## Common questions
+
+**My commission vanished.** Switching pathway cancels commissions from the old one and returns the take.
+
+**Can two people share a commission?** No. Each needs their own, and every kill counts for only one of you, the one who lands it. If you hunt together, take turns with the last hit.
+
+**Do odd jobs count for the Coffer?** No.
+
+**I know commissions from the last epoch, and they were far away and useless.** They are close now, they pay acting, and you only get jobs you can do.

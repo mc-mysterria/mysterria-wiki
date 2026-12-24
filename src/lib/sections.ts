@@ -1,6 +1,6 @@
 /*
  * The wiki's sections, read from Starlight's sidebar (src/lib/sidebar.mjs), for the landing
- * page and the folder hubs (/magic/, /uk/guides/ and so on: components/mdx/SectionIndex.astro).
+ * page and the folder hubs (/magic/, /guides/ and so on: components/mdx/SectionIndex.astro).
  */
 import type {StarlightRouteData} from '@astrojs/starlight/route-data';
 
@@ -12,9 +12,8 @@ export function links(group: SidebarGroup): SidebarLink[] {
   return group.entries.flatMap(entry => (entry.type === 'link' ? [entry] : links(entry)));
 }
 
-/** A page's id without the language: /uk/magic/acting/ -> magic/acting. */
-export const pageId = (href: string, locale: string | undefined) =>
-  href.split('/').filter(Boolean).filter((part, i) => !(i === 0 && part === locale)).join('/');
+/** A page's id: /magic/acting/ -> magic/acting. */
+export const pageId = (href: string) => href.split('/').filter(Boolean).join('/');
 
 /**
  * Sidebar labels carry a leading emoji (set in each page's frontmatter); the landing page's

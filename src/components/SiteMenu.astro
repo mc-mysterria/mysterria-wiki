@@ -10,9 +10,8 @@
 import StdChip from './std/StdChip.vue';
 import SiteNavList from './SiteNavList.astro';
 import logo from '../assets/brand/logo-128.webp';
-import {wikiPath} from '../lib/site';
 
-const {locale} = Astro.locals.starlightRoute;
+
 const {t} = Astro.locals;
 ---
 
@@ -21,7 +20,7 @@ const {t} = Astro.locals;
 </button>
 <div id="site-menu" popover class="mobile-nav site-menu" aria-label={t('header.navLabel')}>
 	<div class="mobile-nav-header">
-		<a href={wikiPath(locale)} class="brand compact">
+		<a href="/" class="brand compact">
 			<img src={logo.src} alt="" class="brand-mark" width="30" height="30" decoding="async"/>
 			<span class="brand-name">Mysterria</span>
 		</a>

@@ -1,0 +1,155 @@
+# The grimoire (CircleOfImagination, dev/ua/ikeepcalm/coi/gui) and the homeland window (mysterria-map, ContinentMenu).
+# One example player runs through it: Mira, a Fool at Sequence 8. Cards painted in the art have no item here.
+
+# BeyonderGUI, hovering the Next Sequence card. The \uE01x characters are the coi:tip spaces that push the values right
+menus/grimoire:
+  rows: 6
+  glyphs: [coi_hub_fool]
+  title: Grimoire
+  title_color: '#f2e6cc'
+  items: {38: 'coi:gui/head_large', 54: filled_map, 55: writable_book, 56: 'circleofimagination:fool/divination', 57: 'mysterria:attack/low',
+    61: golden_helmet, 62: diamond_pickaxe, 65: 'coi:gui/commands', 66: paper, 68: spider_eye, 69: amethyst_shard}
+  hover: 16
+  tooltip_style: coi:card_fool
+  tooltip:
+    - '#aa00aa|Next Sequence'
+    - [['#55ff55', '✔ '], ['#aaaaaa', Digestion], ['#ffffff', "\uE01C\uE014\uE012\uE010", card], ['#55ff55', '100%']]
+    - [['#55ff55', '✔ '], ['#aaaaaa', Rituals], ['#ffffff', "\uE01C\uE018\uE016", card], ['#55ff55', '7/7']]
+    - [['#55ff55', '✔ '], ['#aaaaaa', Madness], ['#ffffff', "\uE01C\uE014\uE010", card], ['#55ff55', '6 → 6']]
+    - [['#55ff55', '✔ '], ['#aaaaaa', Potion], ['#ffffff', "\uE01C\uE01A\uE014\uE012", card], ['#55ff55', '✔']]
+    - '#aa00aa|---'
+    - '#ffff55|Every requirement is met.'
+    - '#aaaaaa|Right-click: Acting Journal'
+
+# MortalHubGUI, hovering Becoming a Beyonder
+menus/grimoire-mortal:
+  rows: 6
+  glyphs: [coi_hub_mortal]
+  title: Grimoire
+  title_color: '#f2e6cc'
+  items: {38: 'coi:gui/head_large', 51: 'coi:gui/lock', 54: filled_map, 57: chest, 58: 'coi:gui/commands', 59: amethyst_shard,
+    62: diamond_pickaxe, 88: 'coi:gui/lock'}
+  hover: 16
+  tooltip_style: coi:card_gold
+  tooltip: ['#ffaa00|Becoming a Beyonder', '#ffaa00|---', '#aaaaaa|How a mortal finds, brews and', '#aaaaaa|drinks a first potion.', '',
+    '#ffff55|Click to select']
+
+# AwakeningGUI, hovering the third step
+menus/becoming-a-beyonder:
+  rows: 6
+  glyphs: [coi_awakening]
+  title: Becoming a Beyonder
+  title_color: '#f2e6cc'
+  hover: 17
+  tooltip_style: coi:card_gold
+  tooltip: ['#ffaa00|3. Inspiration', '#ffaa00|---', '#aaaaaa|A chest with nothing for you', '#aaaaaa|leaves Inspiration. Spend it on',
+    '#aaaaaa|a Sequence 9 recipe book and', '#aaaaaa|its ingredients.', '', '#ffff55|Click to open Inspiration']
+
+# PathwayInfoGUI
+menus/pathway-page:
+  rows: 6
+  glyphs: [coi_pathinfo_sun]
+  title: Sun
+  title_color: '#f2e6cc'
+  items: {5: writable_book, 6: compass, 7: anvil, 23: armor_stand, 24: lectern, 25: potion,
+    37: 'circleofimagination:sun/bardsong', 38: enchanted_book, 39: 'mysterria:attack/low',
+    41: 'circleofimagination:shortcuts/visionary', 42: 'circleofimagination:shortcuts/tyrant', 43: 'circleofimagination:shortcuts/tower',
+    51: 'circleofimagination:shortcuts/hanged',
+    54: {item: potion, count: 9}, 55: {item: potion, count: 8}, 56: {item: potion, count: 7}, 57: {item: potion, count: 6},
+    58: {item: potion, count: 5}, 59: {item: potion, count: 4}, 60: {item: potion, count: 3}, 61: {item: potion, count: 2}, 62: potion}
+  hover: 7
+  tooltip_style: coi:card_gold
+  tooltip: ['#ffaa00|Difficulty', '#ffaa00|---', '#55ff55|Easy to learn']
+
+# ActingJournalGUI: no act done yet, so clues are still being found. The clue texts stay out of the picture (they are
+# the game's secrets); the tooltip is the Charge bar's.
+menus/acting-journal:
+  rows: 6
+  glyphs: [coi_journal_fool]
+  title: Acting Journal
+  title_color: '#f2e6cc'
+  items: {5: clock, 14: experience_bottle, 23: nether_star, 32: writable_book, 41: zombie_head, 50: bundle,
+    57: compass, 58: experience_bottle, 59: book}
+  bars:
+    - {slot: 6, length: 3, value: .6667, color: '#aa00aa'}
+    - {slot: 15, length: 3, value: 0, color: '#55c25a'}
+    - {slot: 24, length: 3, value: 0, color: '#55c25a'}
+    - {slot: 33, length: 3, value: .6, color: '#55c25a'}
+    - {slot: 42, length: 3, value: .21, color: '#55c25a'}
+  hover: 8
+  tooltip_style: coi:card_gold
+  tooltip: ['#ffaa00|Charge  2/3', '#ffaa00|---', '#aaaaaa|next charge in 14h 20m']
+
+# AdvancementGUI: nothing missing
+menus/advancement:
+  rows: 6
+  glyphs: [coi_next_fool]
+  title: Advancement
+  title_color: '#ffaa00'
+  items: {9: experience_bottle, 18: enchanted_book, 27: fermented_spider_eye, 17: 'coi:gui/check', 26: 'coi:gui/check', 35: 'coi:gui/check',
+    58: lime_concrete}
+  bars:
+    - {slot: 10, value: 1, color: '#55c25a'}
+    - {slot: 19, value: 1, color: '#55c25a'}
+    - {slot: 28, value: .06, color: '#55c25a'}
+  hover: 35
+  tooltip_style: coi:card_gold
+  tooltip: ['#55ff55|Madness  6% > 6%', '#ffaa00|---', '#aaaaaa|Madness: 6 now, 6 after', '#aaaaaa|drinking.']
+
+# RitualGUI: Travelling Merchant, What Does The Fox Say? and Screaming Milk
+menus/ritual:
+  rows: 6
+  glyphs: [coi_next_fool]
+  title: Ritual for Sequence 7
+  title_color: '#f2e6cc'
+  items: {9: blue_dye, 18: fox_spawn_egg, 27: milk_bucket, 17: 'coi:gui/check', 26: 'coi:gui/check', 35: 'coi:gui/entry',
+    57: enchanted_book, 59: totem_of_undying}
+  bars:
+    - {slot: 10, value: 1, color: '#55c25a'}
+    - {slot: 19, value: 1, color: '#55c25a'}
+    - {slot: 28, value: 0, color: '#aa00aa'}
+  hover: 35
+  tooltip_style: coi:card_gold
+  tooltip: ['#ffaa00|Screaming Milk  0/1', '#ffaa00|---', '#aaaaaa|Milk a screaming Goat', '#aaaaaa|Click an open feat to replace it: 1 free',
+    '#aaaaaa|replacements left.']
+
+# MyPathGUI of a Bard (Sun, Sequence 9): Re-pick is open, the other two are locked
+menus/my-path:
+  rows: 6
+  glyphs: [coi_mypath_sun]
+  title: My path
+  title_color: '#f2e6cc'
+  items: {49: 'coi:gui/lock', 52: 'coi:gui/lock'}
+  hover: 16
+  tooltip_style: coi:card_gold
+  tooltip: ['#ffaa00|Loyalty points: 0', '#ffaa00|---', '#aaaaaa|Acting bonus: +0%']
+
+# NextSequenceGUI, hovering the Digestion line
+menus/next-sequence:
+  rows: 6
+  glyphs: [coi_next_fool]
+  title: 'Sequence 7: Magician'
+  title_color: '#f2e6cc'
+  items: {9: experience_bottle, 18: enchanted_book, 27: fermented_spider_eye, 36: potion,
+    17: 'coi:gui/check', 26: 'coi:gui/warn', 35: 'coi:gui/warn', 44: 'coi:gui/cross', 57: enchanted_book, 58: writable_book, 59: amethyst_shard}
+  bars:
+    - {slot: 10, value: 1, color: '#55c25a'}
+    - {slot: 19, value: .5714, color: '#e0a030'}
+    - {slot: 28, value: .11, color: '#9b59d0'}
+    - {slot: 37, value: .6667, color: '#d04040'}
+  hover: 17
+  tooltip_style: coi:card_gold
+  tooltip: ['#55ff55|Digestion  100%', '#ffaa00|---', '#aaaaaa|Drinkable from 95% digestion.', '#55ff55|Fully digested.']
+
+# mysterria-map ContinentMenu; its title starts 24 pixels further right
+menus/homeland:
+  rows: 5
+  glyphs: [mmap_chooser]
+  title: Choose your homeland
+  title_color: '#f3e2c0'
+  title_x: 32
+  items: {40: writable_book}
+  hover: 40
+  tooltip: ['#ffff55|Choose carefully', '#aaaaaa|Your homeland is permanent.', '#aaaaaa|You wake in its main city, and wake', '#aaaaaa|there again',
+    '#aaaaaa|when you die with no bed, anchor', '#aaaaaa|or apartment.', '#aaaaaa|Fast travel never crosses the', '#aaaaaa|sea.',
+    '#555555|This window stays until you', '#555555|choose.']

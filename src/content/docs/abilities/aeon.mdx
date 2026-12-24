@@ -1,0 +1,105 @@
+---
+title: "Eternal Aeon Boon"
+description: "Every ability of the Eternal Aeon Boon on Mysterria in Epoch III, Sequence 9 to 5, in the words of the game."
+sidebar:
+  label: "Eternal Aeon"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/aeon.webp';
+
+<Figure src={sigil} alt="The emblem of the Eternal Aeon Boon" width={160} contain eager />
+
+**Dances, borrowed abilities and games with fate. Slow to use, but very versatile.**
+
+A boon is a second, smaller pathway. How to get one and make it stronger stands on the page [Boons](/magic/boons/).
+
+## Sequence 9: Dancer
+
+### Wall of Spirituality
+
+Channel for 15 seconds to raise a wall for 2 minutes. Any damage while you channel cancels it. The wall cuts magic damage by 55% and breaks after about 6 magic hits. Monsters ignore you the whole time. It drains spirituality while you channel.
+
+### Summoning Dance
+
+* **Dance and Seal:** keep the rhythm for 20 seconds near a creature, then choose a spirit from those within 20 blocks. Damage or walking away stops the dance.
+* **Combine:** right-click to take the spirit's buffs and drawbacks, right-click again to part. It drains spirituality, and you lose the spirit if you run out or die.
+* **Exile:** remove the spirit. This hurts you if you are combined with it.
+
+### Enigmatic Dance
+
+Keep the rhythm for 10 seconds to give monsters within 12 blocks Weakness II and Slowness II for at least 10 seconds. A good streak makes it stronger and reaches up to 24 blocks. Damage stops the dance. Outside the Overworld it is stronger and deals damage.
+
+### Physical Enhancement
+
+Passive. You always have Speed I, and falls of up to 8 blocks do not hurt. You dodge one physical attack from a player every 13 seconds.
+
+## Sequence 8: Alms Monk
+
+### Alms of Knowledge
+
+* **Prophecy:** near a player who just died, learn who killed them or get a random buff.
+* **Luck Enhancement:** marks your offhand item. Whoever picks it up speeds up your spirituality.
+* **Substitution:** for 10 minutes, the Beyonder you look at or choose within 50 blocks takes 45% of your damage for you.
+* **Exorcism:** damages undead within 15 blocks, 25 from Sequence 7.
+* **Animal Creation:** right-click a player within 6 blocks to mark them, then right-click them again within 30 seconds to turn them into an animal for 10 seconds. Leather, wool or pork you carry picks which.
+
+### Luck Intuition
+
+Passive. Look at a player within 15 blocks for 10 seconds to see their luck. If they pick up an Object of Fate from Alms of Knowledge within 3 minutes, they later get good or bad effects that match that luck.
+
+### Endurance
+
+Passive. You always have Resistance I, Wither passes twice as fast, and burning gives you Fire Resistance. From Sequence 7, fire cannot hurt you, and Weakness and Poison pass faster. From Sequence 5, you cannot be weakened and you breathe underwater. Lava always hurts.
+
+## Sequence 7: Contractee
+
+### Contracts
+
+* Borrow one ability in exchange for lasting drawbacks. You can hold 4 contracts, up to 8 at Sequence 5.
+* **Beyonder:** a player within 20 blocks agrees to lend you theirs. They lose it while you are online, and it works only while they are.
+* **Creature:** a Wild Beyonder within 20 blocks, or a spirit you reach through a minigame. It ends after 48 hours.
+
+## Sequence 6: Ascetic
+
+### Compression
+
+* Choose what to compress, one at a time.
+* **Right-click:** start or stop. Strength pauses and goes on.
+* **Mental:** removes harmful effects but adds madness, also from pressure left after you stop. When full, it bursts with Nausea, Blindness and more madness. Kills lower it. You cannot stop it for 5 minutes, unless your spirituality is almost gone.
+* **Strength:** weakens you while it fills for about 100 seconds.
+* Sneak + right-click, then keep sneaking for 5 seconds: become a giant with Strength, Speed and Resistance for 1 to 2 minutes, then Weakness and Slowness.
+* **Ritualistic:** fills in about 100 seconds and makes your next Exorcism stronger and your next Compelling Fate 10 seconds longer.
+
+## Sequence 5: Fate Appropriator
+
+### Fate Observation
+
+Right-click: see the deaths, health, potion effects, Pathway, Sequence, contracts and madness of the player you look at within 30 blocks. Look at nobody to choose from the players nearby. Pathway and Sequence stay hidden for players at Sequence 3 or higher.
+
+### Fate Appropriation
+
+* **Right-click a creature within 4 blocks:** drain its fate for up to 10 seconds. It is slowed and weakened. A hit on you or more than 15 blocks between you stops the drain. You get Luck and fate points, 20 for a player. Every 50 points give a Fate Fragment. Right-click again to stop.
+* **Sneak + right-click:** take 1 point from a mob that died within 15 blocks in the last 30 seconds, but it can curse you.
+
+### Fate Exchange
+
+* **Fate Mark:** for 5 minutes, you and the player you look at within 20 blocks swap all potion effects every 30 seconds. Right-click again to stop.
+* **Fate Lock:** right-click to use a Fate Fragment. A menu opens only when you hold different ones. A Lethal one blocks the next heavy hit, the others give their buff at once.
+
+### Compelling Fate
+
+Right-click: the player you look at within 16 blocks gets a random potion effect for 20 seconds. Half the time it helps them. Hitting them or a second right-click ends it. Each use either removes 5 of your madness or fills your hunger.
+
+### Fragments of Fate
+
+* **Draw:** take a Fate Fragment from the player you look at within 20 blocks, or from your surroundings. You can hold 9.
+* **Life-saving:** heals or shields you when a hit leaves you under 20% health.
+* **Lethal and Repeatable:** use them with Fate Exchange.
+* **View:** see your fragments.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

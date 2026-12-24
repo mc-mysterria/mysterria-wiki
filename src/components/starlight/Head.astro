@@ -1,33 +1,28 @@
 ---
 /*
- * Starlight's head (title, description, canonical, hreflang alternates, Open Graph and
- * Twitter basics, sitemap link), plus what the wiki adds:
- *   - the Commissioner faces preloaded, as on the main site, so text is set in its real face
- *     from the first paint (Cyrillic too on the Ukrainian pages, latin-ext on the Romanian ones,
- *     the only text that needs it; the footer's dagger has a one-glyph face of its own, inlined
- *     in the CSS, see wiki.css);
+ * Starlight's head (title, description, canonical, Open Graph and Twitter basics, sitemap link),
+ * plus what the wiki adds:
+ *   - the Commissioner face preloaded, as on the main site, so text is set in its real face
+ *     from the first paint;
  *   - theme-color for the browser chrome (ThemeProvider.astro keeps it in step);
- *   - an x-default alternate (the English page), og:locale in Open Graph's form with its
- *     alternates, the Open Graph image and Twitter tags;
+ *   - og:locale in Open Graph's form, the Open Graph image and Twitter tags;
  *   - a link back to the main site, and JSON-LD: the wiki as a WebSite published by the
  *     main site's Organization (the same @id its own JSON-LD declares), this page as a
  *     WebPage, and its BreadcrumbList, which follows the URL: wiki home > the folder's hub
- *     (/magic/, /uk/magic/) > page. Every crumb carries its URL, as Google requires.
+ *     (/magic/) > page. Every crumb carries its URL, as Google requires.
  */
 import Default from '@astrojs/starlight/components/Head.astro';
 import latin from '../../styles/fonts/commissioner/commissioner-latin.woff2?url';
-import latinExt from '../../styles/fonts/commissioner/commissioner-latin-ext.woff2?url';
-import cyrillic from '../../styles/fonts/commissioner/commissioner-cyrillic.woff2?url';
-import {MAIN_SITE, LOCALES, mainUrl, wikiPath} from '../../lib/site';
+import {MAIN_SITE, mainUrl} from '../../lib/site';
 import {getEntry} from 'astro:content';
 import {plainLabel} from '../../lib/sections';
 
 const route = Astro.locals.starlightRoute;
-const {entry, locale, lang, entryMeta, id} = route;
+const {entry, entryMeta, id} = route;
 const site = Astro.site ?? new URL('https://wiki.mysterria.net');
 const pageUrl = new URL(Astro.url.pathname, site).href;
-const homeUrl = new URL(wikiPath(locale), site).href;
-const isHome = id === '' || id === locale;
+const homeUrl = new URL('/', site).href;
+const isHome = id === '';
 const isNotFound = id === '404' || id.endsWith('/404');
 
 /* The home page is the site, not an article: og:type website (Starlight says article on every page). */
@@ -38,8 +33,8 @@ if (isHome) {
 }
 
 /*
- * The 404 page is served at any missing URL and kept out of the index, so it names no canonical and no
- * translations (Starlight's would point at /404/ and /uk/404/, which are not pages).
+ * The 404 page is served at any missing URL and kept out of the index, so it names no canonical
+ * (Starlight's would point at /404/, which is not a page).
  */
 if (isNotFound) {
 	for (let i = route.head.length - 1; i >= 0; i--) {
@@ -48,24 +43,10 @@ if (isNotFound) {
 	}
 }
 
-/*
- * Open Graph wants language_TERRITORY (en_US, zh_TW), and Starlight writes the bare lang (en, zh-TW).
- * Each locale's usual territory, then the other seven as og:locale:alternate.
- */
-const OG_LOCALES: Record<string, string> = {
-	en: 'en_US', uk: 'uk_UA', ro: 'ro_RO', de: 'de_DE', es: 'es_ES', fr: 'fr_FR', 'zh-CN': 'zh_CN', 'zh-TW': 'zh_TW',
-};
-let ogLocale = OG_LOCALES[lang] ?? lang;
+/* Open Graph wants language_TERRITORY (en_US), and Starlight writes the bare lang (en). */
 for (const tag of route.head) {
-	if (tag.tag === 'meta' && tag.attrs?.property === 'og:locale') {
-		ogLocale = OG_LOCALES[String(tag.attrs.content)] ?? String(tag.attrs.content);
-		tag.attrs.content = ogLocale;
-	}
+	if (tag.tag === 'meta' && tag.attrs?.property === 'og:locale') tag.attrs.content = 'en_US';
 }
-const ogAlternates = Object.values(OG_LOCALES).filter(code => code !== ogLocale);
-
-const pathWithoutLocale = locale ? Astro.url.pathname.replace(new RegExp(`^/${locale}(?=/)`), '') : Astro.url.pathname;
-const xDefault = new URL(pathWithoutLocale, site).href;
 
 const ogImage = new URL('/og-image.jpg', site).href;
 const description = entry.data.description;
@@ -74,15 +55,14 @@ const WEBSITE_ID = `${site.origin}/#website`;
 const ORG_ID = `${MAIN_SITE}/#organization`;
 
 /*
- * wiki home > the folder's hub, named by its title in this language (or the English one it
- * falls back to) > this page. A hub itself is wiki home > hub.
+ * wiki home > the folder's hub, named by its title > this page. A hub itself is wiki home > hub.
  */
 const crumbs: {name: string; item: string}[] = [{name: 'Mysterria Wiki', item: homeUrl}];
 if (!isHome) {
-	const [folder, ...rest] = pathWithoutLocale.split('/').filter(Boolean);
+	const [folder, ...rest] = Astro.url.pathname.split('/').filter(Boolean);
 	if (folder && rest.length > 0) {
-		const hub = (locale && (await getEntry('docs', `${locale}/${folder}`))) || (await getEntry('docs', folder));
-		if (hub) crumbs.push({name: plainLabel(hub.data.title), item: new URL(wikiPath(locale, `/${folder}/`), site).href});
+		const hub = await getEntry('docs', folder);
+		if (hub) crumbs.push({name: plainLabel(hub.data.title), item: new URL(`/${folder}/`, site).href});
 	}
 	crumbs.push({name: plainLabel(entry.data.title), item: pageUrl});
 }
@@ -93,7 +73,7 @@ const graph: Record<string, unknown>[] = [
 		'@id': WEBSITE_ID,
 		url: `${site.origin}/`,
 		name: 'Mysterria Wiki',
-		inLanguage: LOCALES.map(l => (l.key ? (l.key === 'zh-cn' ? 'zh-CN' : l.key === 'zh-tw' ? 'zh-TW' : l.key) : 'en')),
+		inLanguage: 'en',
 		publisher: {'@id': ORG_ID},
 		isPartOf: {'@id': `${MAIN_SITE}/#website`},
 	},
@@ -158,11 +138,7 @@ const jsonLd = JSON.stringify({'@context': 'https://schema.org', '@graph': graph
 {/* let Google show a page's pictures large in results; the 404 page stays out of the index */}
 <meta name="robots" content={isNotFound ? 'noindex, follow' : 'max-image-preview:large'}/>
 <link rel="preload" href={latin} as="font" type="font/woff2" crossorigin/>
-{lang === 'ro' && <link rel="preload" href={latinExt} as="font" type="font/woff2" crossorigin/>}
-{lang === 'uk' && <link rel="preload" href={cyrillic} as="font" type="font/woff2" crossorigin/>}
-{!isNotFound && <link rel="alternate" hreflang="x-default" href={xDefault}/>}
-<link rel="home" href={mainUrl(locale, '')} title="Mysterria"/>
-{ogAlternates.map(code => <meta property="og:locale:alternate" content={code}/>)}
+<link rel="home" href={mainUrl()} title="Mysterria"/>
 <meta property="og:image" content={ogImage}/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>

@@ -39,12 +39,6 @@
     --acc-fill: #676052;
 }
 
-/* the Chinese stacks: Traditional gets its own faces, as the main site does for zh-Hant */
-:root:lang(zh-TW),
-:root:lang(zh-TW) body {
-    --arc-cjk: 'PingFang TC', 'Hiragino Sans CNS', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC';
-}
-
 /* main.css tokens the copied pieces still read */
 :root {
     --myst-header-height: 68px;
@@ -480,42 +474,6 @@ h1#_top:not(.landing-hero__title) {
     display: none;
 }
 
-/* the language menu: the std menu surface under its chip */
-.lang-menu {
-    position: relative;
-}
-
-.lang-menu > summary {
-    list-style: none;
-}
-
-.lang-menu > summary::-webkit-details-marker {
-    display: none;
-}
-
-.lang-menu[open] .std-chip__caret {
-    transform: rotate(180deg);
-}
-
-.lang-menu .lang-menu__pop {
-    position: absolute;
-    top: calc(100% + 6px);
-    right: 0;
-    left: auto;
-    min-width: 210px;
-}
-
-.lang-menu .std-pop__item:hover,
-.lang-menu .std-pop__item:focus-visible {
-    background: var(--q-t2, color-mix(in oklab, var(--arc-ink) 8%, transparent));
-    color: var(--arc-ink);
-}
-
-.lang-menu .std-pop__item:focus-visible {
-    text-decoration: underline 1.5px currentColor;
-    text-underline-offset: 4px;
-}
-
 /* Starlight's menu button (docs pages, below 50rem): the main site's hamburger chip */
 starlight-menu-button button {
     top: calc((var(--sl-nav-height) - var(--sl-menu-button-size)) / 2);
@@ -603,19 +561,9 @@ starlight-menu-button button svg {
         width: 40px;
         height: 40px;
     }
-
-    .lang-menu > summary {
-        height: 40px;
-    }
 }
 
-/* the narrowest phones: the languages move into the menu, and below 360px the wordmark goes too */
-@media (max-width: 440px) {
-    .header-lang {
-        display: none;
-    }
-}
-
+/* below 360px the wordmark goes */
 @media (max-width: 359px) {
     .header-grid .brand:not(.compact) .brand-words {
         display: none;
@@ -718,8 +666,7 @@ starlight-menu-button button svg {
 }
 
 .mobile-nav-link:focus-visible,
-.mobile-service-link:focus-visible,
-.lang-list__item:focus-visible {
+.mobile-service-link:focus-visible {
     outline: none;
     color: var(--acc-ink);
     background: color-mix(in oklab, var(--arc-ink) 11%, transparent);
@@ -778,49 +725,6 @@ starlight-menu-button button svg {
 .mobile-service-link small {
     color: var(--arc-muted);
     font-size: 12.5px;
-}
-
-.site-nav-list__langs {
-    margin-top: 14px;
-    padding-top: 14px;
-    border-top: 1px solid var(--arc-line);
-}
-
-.lang-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2px;
-}
-
-.lang-list__item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 44px;
-    padding: 0 12px;
-    border-radius: var(--std-r-ctl);
-    color: var(--arc-muted);
-    font-size: 14px;
-    font-weight: 500;
-    text-decoration: none;
-}
-
-.lang-list__item:hover {
-    color: var(--arc-ink);
-    background: color-mix(in oklab, var(--arc-ink) 5%, transparent);
-}
-
-.lang-list__item[aria-current="page"] {
-    color: var(--arc-ink);
-    background: color-mix(in oklab, var(--arc-ink) 8%, transparent);
-    font-weight: 600;
-}
-
-.lang-list__code {
-    min-width: 2ch;
-    color: var(--arc-muted);
-    font-size: 12px;
-    font-weight: 700;
 }
 
 /* ---------- 3d. the sidebar: the main site's contents column (ArcToc) ---------- */
@@ -1781,11 +1685,15 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     margin-top: 8px;
 }
 
+/* columns, not a grid: the sections are 4 to 22 pages long, and a grid would leave holes beside the long ones */
 .landing-index {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
-    gap: var(--arc-head-gap) var(--arc-grid-gap);
-    align-items: start;
+    columns: 340px;
+    column-gap: var(--arc-grid-gap);
+}
+
+.landing-index > .landing-group {
+    margin-bottom: var(--arc-head-gap);
+    break-inside: avoid;
 }
 
 .landing-links {
@@ -1941,6 +1849,11 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     margin-inline: auto;
 }
 
+/* pixel art keeps its own corners */
+.wiki-figure.is-gui img {
+    border-radius: 0;
+}
+
 /* a picture narrower than the column is centred, and so is its caption, so the two line up */
 .wiki-figure.is-contain figcaption {
     text-align: center;
@@ -1951,6 +1864,27 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     color: var(--arc-muted);
     font-size: var(--arc-fs-caption);
     line-height: 1.5;
+}
+
+/* the line under every page that asks for feedback (starlight/Footer.astro) */
+.page-feedback {
+    margin: 2.5rem 0 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--arc-line);
+    color: var(--arc-muted);
+    font-size: var(--arc-fs-caption);
+    line-height: 1.6;
+}
+
+/* pictures in a grid: each keeps its own size, the captions line up at the bottom */
+.card-grid > .wiki-figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-grid > .wiki-figure.is-contain figcaption {
+    margin-inline: auto;
 }
 
 /* the Pathway and Sequence table (SequenceTable.astro): full width, the first column is the Sequence */

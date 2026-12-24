@@ -1,121 +1,138 @@
 ---
-title: "Quick Start: server IP and how to join"
-description: "How to join Mysterria, the Lord of the Mysteries Minecraft server: server address, resource pack, verification, starter bonus and your first potion."
-sidebar:
-  label: Quick Start
-  order: 1
+title: "Your First Hour"
+description: "How to join Mysterria, the Lord of the Mysteries Minecraft server, play the prologue, choose a homeland and brew your first potion."
 ---
 
-import {Figure, Notice, CardGrid, Card} from '~/components/mdx';
-import banner from '../../../assets/start/banner.png';
-import ipPreview from '../../../assets/start/ip-preview.png';
-import generate from '../../../assets/start/generate.png';
-import code from '../../../assets/start/code.png';
-import pathways from '../../../assets/start/pathways.png';
-import dossier from '../../../assets/start/beyonder-dossier.webp';
+import {Figure} from '~/components/mdx';
+import grimoireMortal from '~/assets/menus/grimoire-mortal.png';
+import crudeAltar from '~/assets/build/crude-altar.png';
+import homeland from '~/assets/menus/homeland.png';
 
-<Figure src={banner} alt="A Mysterria Beyonder flying above the world" />
+**You start as an ordinary person with empty pockets, and your first goal is one potion.** Think of moving to a new city: first you find your way around, then you find work, and only then you make a career.
 
-Mysterria is a **Lord of the Mysteries (LOTM) Minecraft server**. The Beyonder system runs in a server plugin, so you join with an ordinary Minecraft client and no mods.
+## Before you join
 
-## 1. Connect to the server
+* Join **play.mysterria.net** with Minecraft Java **26.4**. A few older versions work too, but miss some scenes.
+* **Accept the resource pack.** All menus and items are drawn with it, so you can't play without.
+* You need no mods. If you want to talk, install Simple Voice Chat.
 
-| What | Details |
-|---|---|
-| **Server address** | `mc.mysterria.net` |
-| **Edition** | Java Edition. Bedrock can join through Geyser, with some custom menus and icons drawn wrong |
-| **Version** | The [player guide](https://www.mysterria.net/en/guide/connect) recommends Minecraft Java **26.2** |
-| **Mods** | None needed. The optional [Client Mod](/guides/client-mod/) adds native menus and a small Acting bonus |
+In the lobby, right-click the **Server Selector** and choose **Magic**.
 
-<Figure src={ipPreview} alt="The Edit Server Info screen with mc.mysterria.net as the server address" caption="Add mc.mysterria.net in Multiplayer." />
+## The prologue
 
-1. Open **Multiplayer**, add `mc.mysterria.net` and join.
-2. **Accept the server resource pack** when Minecraft asks.
-3. In the lobby server selector, choose **Mysteries**.
-4. Read what the lobby NPC says before you leave.
+You play a short story alone. It lends you a potion, a sword and a gun, and takes everything back at the end. **You can't fail and you can't lose anything**, so try things out. A card on your screen always says what to do next.
 
-<Notice tone="warn" title="Everything looks like plain Minecraft?">
-  Then the resource pack did not load. Edit the server entry, set **Server Resource Packs** to **Enabled**, and reconnect. If it still fails, update your Java client. More fixes are in the main site's [troubleshooting guide](https://www.mysterria.net/en/guide/troubleshooting).
-</Notice>
+Two keys to remember: **hold Shift and press F** to open your grimoire. If that does nothing, type `/menu`.
 
-## 2. Register (offline accounts only)
+## Choose your homeland
 
-Official (premium) Minecraft accounts log in automatically and skip this step.
+At the end you choose where you were born. **This is for ever.** If you came with friends, agree on it now. If you are not sure, take the **Northern Continent**. The Rorsted Archipelago is a small island group and a hard start for someone alone. See [Cities and Travel](/guides/cities-and-travel/).
 
-Offline accounts type `/register <password> <password>` on the first visit and `/login <password>` on every visit after that. Remember your password.
+<Figure src={homeland} alt="The window Choose your homeland with three picture cards, North, South and Rorsted, above a map table; the book below the cards is hovered and warns that your homeland is permanent." caption="Take your time here, because your homeland cannot be changed later." gui />
 
-## 3. Verify your account
+## Your first potion
 
-Verifying links your Minecraft account to your Discord account and your mysterria.net profile. Verified players get exclusive Discord channels, a unique chat prefix and role, and full store access.
+You wake up in a city as a mortal, and nobody hands you a potion. Here is the way:
 
-1. Sign in on [mysterria.net](https://www.mysterria.net/en/profile) and open your **profile**.
-2. Under **Link your Minecraft account**, click **Get a code**.
-3. In game, type `/verify` and enter the 8-character code in the window that opens. You can also type `/verify <code>`.
+1. **Leave the city and open chests** in villages, ruins, ships and other old places. If a chest holds nothing for you, you get **Inspiration** instead. An empty chest is never wasted.
+2. **Buy a recipe with Inspiration.** Open your grimoire, then **Inspiration**. After seven to ten empty chests you can afford a recipe of Sequence 9 and its ingredients. Any pathway, your choice.
+3. **Build an altar outside the city.** Put nine cobblestone in a flat square, three by three, and a crafting table on the middle one. Right-click the table.
+4. **Brew.** Pay the small fee and hold the ring steady. If it fails, some of it is lost and you try again.
+5. **Drink it within two days**, or it goes bad.
 
-<Figure src={generate} alt="The Link your Minecraft account box on the website profile, with a Get a code button and the /verify command" caption="Get the code on your website profile." />
+<Figure src={crudeAltar} alt="Nine cobblestone in a flat square with a crafting table on the middle one." caption="The Crude Altar: nine cobblestone and a crafting table." gui />
 
-<Figure src={code} alt="The in-game verification window asking for the code" caption="Then enter it in game." contain />
+Now you are a Beyonder of Sequence 9. Continue with [Becoming a Beyonder](/magic/becoming-a-beyonder/).
 
-If the code does not work, generate a fresh one or open a ticket on Discord.
+**Faster:** ask people. Many towns help newcomers to a first potion.
 
-## 4. Choose your starter bonus
+## Your first money
 
-Soon after you join, a menu shows all 22 Pathways. Pick one, then choose one of two starter bonuses.
+Odd jobs open once you have drunk your first potion. Then type `/bounty` and click **Odd Jobs**. Take **courier** first: you walk to a spot, and that is all. You need no tools. See [Money](/guides/economy/).
 
-<Figure src={pathways} alt="The Choose Your Path menu with the 22 Pathway emblems" caption="The Pathway menu you see as a new player." />
+## Good to know
 
-| | Path of Shortcut | Path of Resolve |
-|---|---|---|
-| **You get** | Sequence 9 of the chosen Pathway, right away | Your recipe guarantee starts one chest away |
-| **Permanent cost** | Your maximum Spirituality is **10% lower forever**, at every Sequence | None |
-| **Best for** | Playing with abilities today | Learning brewing and keeping full power |
+* **Put a bed where you live.** Without one, you wake up in your homeland city after every death.
+* **When you die**, your things wait in a grave for a quarter of an hour. `/graves list` shows where.
+* **You can't chop trees or mine in the city.** Everything grows back and gives nothing.
+* **You are protected at first.** On Green and Yellow ground players can't attack you for your first hours. On most land they can't attack you at all.
+* **Try before you choose.** In the grimoire under **Pathways** you can play any pathway for ten minutes, even at high Sequences.
+* **Picked the wrong pathway?** At Sequence 9 you can still change it for free.
 
-To claim Path of Resolve, open `/magic`, click **Loot Focus**, choose **Recipes** and keep **Any Sequence**. Your next loot chest then gives you a recipe for **any Pathway and Sequence**, so it may not match the Pathway you clicked. More on this in [Loot Focus](/magic/loot/#loot-focus-pity).
+## Where to find it
 
-<Notice tone="info" title="The Pathway you click does not lock you in">
-  You join the Pathway of the first Sequence 9 potion you drink. If the menu said Fool but you drink a Door potion, you are Door. The starter bonus cannot be picked again, but staff sometimes give a reset for a genuine new-player mistake. Open a ticket on Discord to ask.
-</Notice>
+`/menu` is the one command to remember. The card **Becoming a Beyonder** explains every step. The page Commands lists what you can type.
 
-## 5. Brew and drink your first potion
+## In depth
 
-Sequence 9 needs a **recipe**, a **Magic Cauldron** (a Crude, Ritual or Grand Altar) and the recipe's **ingredients**, then a successful brew. It needs no Acting or ritual and costs no Madness. Brewed potions expire after 48 hours, so brew when you are ready to drink.
+### If you can't get in
 
-<CardGrid>
-  <Card title="Brewing and Potions" text="Cauldrons, recipes, the brewing minigame and what a failed brew costs." href="/magic/brewing/" />
-  <Card title="Loot and Loot Focus" text="Where recipes and ingredients come from, and the pity counter." href="/magic/loot/" />
-  <Card title="Pathways" text="All 22 Pathways, their Sequences and neighbours." href="/magic/pathways/" />
-</CardGrid>
+* **The resource pack didn't load.** In your server list, select Mysterria, click **Edit**, set **Server Resource Packs** to **Enabled** and join again.
+* **Your version is too old.** Minecraft 26.1 is the oldest that may join.
+* **You play Bedrock.** Welcome! You skip the rooms of the prologue and choose your homeland right away. There is no Shift and F for you, so remember `/menu`.
 
-## 6. Check your character
+### Linking your Discord
 
-Your Sequence, Acting, Health, Spirituality and Madness are on your character screen. Open your **inventory**, click the **Pathway icon** in the top-left corner and hover over your character's head. You can also type `/coi menu character`. With the [Client Mod](/guides/client-mod/) the inventory icon is gone, and you press **M** instead.
+1. Sign in with Discord on [mysterria.net](https://www.mysterria.net), open your profile and click **Get a code**.
+2. In the **lobby**, type `/verify` and the code. If you are already in the world, type `/hub` first.
 
-<Figure src={dossier} alt="The Client Mod's Beyonder Dossier for a Fool Sequence 9 player, with Health, Spirituality, Madness, Tiredness and acting progress" caption="The Beyonder Dossier that the Client Mod opens with M." />
+You get a prefix in chat, a daily bonus on the website and a role on Discord. You also need it for the rewards of [Inviting a Friend](/guides/inviting-a-friend/).
 
-## Useful commands
+### What Sequence 9 costs
 
-| Command | What it does |
-|---|---|
-| `/magic` | Newbie guide, with Loot Focus |
-| `/guide`, `/faq`, `/hints` | In-game guide book, common questions, hints |
-| `/bounty` | Acting bounties |
-| `/subspace` | Dungeons, their entrances and your cooldowns |
-| `/emporium`, `/daily`, `/vote` | Brilliant Emporium, daily rewards, voting |
-| `/wallet` | Your money |
-| `/lands` | Create or manage a town |
-| `/msg <player>`, `/r` | Private messages |
+| Inspiration | Pathways |
+|-------------|----------|
+| 26          | Door     |
+| 29          | Darkness, Demoness, Red Priest, Tyrant |
+| 34          | Abyss, Black Emperor, Fool, Hanged Man, Paragon, White Tower, Wheel of Fortune |
+| 37          | Chained, Death, Error, Hermit, Justiciar, Moon, Mother, Sun, Twilight Giant, Visionary |
 
-There is **no** `/home`, `/sethome`, `/spawn`, `/tpa`, `/rtp` or `/back`. The full list is on [Commands](/general/commands/).
+<Figure src={grimoireMortal} alt="The grimoire of a mortal: Pathways, your head and Becoming a Beyonder are open, Abilities and Beyond carry a lock, and the tooltip on Becoming a Beyonder says it explains how a mortal finds, brews and drinks a first potion." caption="Before your first potion the grimoire is mostly a guide, and the locked cards open once you drink one." gui />
 
-## Before you settle
+An empty chest gives 4. A Beyonder creature without a useful drop gives a little too, but they are dangerous for a mortal.
 
-- With no teleport commands, pick your base with care or join a town.
-- PvP is off in most of the world, and griefing is against the rules.
-- Every chest in a generated structure is a Beyonder loot chest, and each one pays **you** once.
-- The world resets between epochs. Epoch II began on 1 May 2026.
+### Which chests count
 
-The details are on [World and Safety](/general/world-and-safety/). Read the [server rules](https://www.mysterria.net/en/rules) before you play.
+Chests that belong to a structure of the world. Chests that players placed don't count. **Every chest is yours as well:** if someone was there before you, it fills up again after a while. You can loot the same chest only once.
 
-## Need help?
+A chest can also hold the real thing: about one in a hundred holds a ready potion, and one in a hundred a whole recipe. Your first potion comes within your first hundred chests at the latest. After that, never more than 199 chests lie between two.
 
-Ask in chat or on the [Mysterria Discord](https://discord.com/invite/jc7GSxBWgb). The [player guide](https://www.mysterria.net/en/guide) answers the most common questions.
+### Brewing on the simple altar
+
+The cobblestone altar makes brewing a little harder. Better altars come from scrolls you find in chests, and you don't need one for your first potion.
+
+You start with enough coppets for one try. If the brew fails, you lose the recipe, the small ingredients and the fee. The main ingredients melt into one **Beyonder Characteristic**. Keep it: next time it goes in their place.
+
+### Your protection
+
+It lasts for eight hours of play or until Sequence 7. It doesn't work on Red or Black ground, in an incursion or in an extraction, and 30 seconds there in all end it. **Attacking a player ends it too:** the first blow only warns you, the next one costs you the protection for good. `/mmap shield` shows how much is left. See [Ground, Danger and PvP](/general/world-and-safety/).
+
+### An example
+
+Mira chooses the north and wants Darkness.
+
+1. She walks out of the city, makes a pickaxe and collects cobblestone and wood on the way.
+2. She opens eight chests without luck and has 32 Inspiration.
+3. She buys the Darkness recipe and its ingredients for 29.
+4. She builds the altar outside Backlund, pays 16 coppets and brews.
+5. She drinks. Sequence 9, and this time nobody takes it back.
+
+This takes an evening rather than an hour, and that is normal.
+
+### Did a friend invite you?
+
+Type `/refer` and their name within your first three days. Both of you get something. See [Inviting a Friend](/guides/inviting-a-friend/).
+
+## Common questions
+
+**What do I do now?** Open chests until you can buy a recipe.
+
+**My potion from the prologue is gone.** It was borrowed. The real one is ahead of you.
+
+**All chests near me are empty.** Someone was faster. They fill again, so walk further and come back later.
+
+**My first potion was the wrong one.** Open the grimoire, then **Pathway**, **My path** and **Re-pick**. At Sequence 9 the change is free.
+
+**Do I need a mod?** No. The old Mysterria client mod does nothing in this epoch. Everything it showed is now part of the game itself.
+
+**Can I skip the prologue?** No, but if you lose the connection you go on in the same room.

@@ -1,0 +1,141 @@
+---
+title: "Fighting"
+description: "How fights work on Mysterria: casting, wind-ups, control, healing, tonics and what a Sequence gap means."
+---
+
+import {Figure} from '~/components/mdx';
+import tonics from '~/assets/items/tonics.png';
+
+**A fight should go back and forth. Nobody should win by pressing one button.** These are the rules that keep it that way.
+
+## Casting
+
+After each spell there is a short breath before the next one. Press a little early and the game remembers it, so you don't have to hammer the key.
+
+Big spells have a **wind-up**: a marking appears on the ground before they hit. If it is under you, move. If it's yours, remember that a stun can interrupt it.
+
+## Aiming
+
+You don't need to be pixel-perfect. Spells you cast by looking at someone forgive a near miss, more so at a distance. Spells that *fly* still have to be aimed, and they can be dodged.
+
+## Stuns and other control
+
+You can't be stunned forever. Each stun in a row is shorter than the last, and then you are immune for a while.
+
+Strength matters too. Control on a stronger player lasts less, and if they are far above you, it doesn't work at all.
+
+Everything that can be done to you, with its name and its limits, stands on the page [Conditions](/magic/conditions/).
+
+## Healing
+
+Healing in a fight gets weaker each time you repeat it quickly. One well-timed heal beats five panicked ones.
+
+Your natural recovery also has a ceiling during a fight: it can bring you back *a bit*, but not from nearly dead to full. Beyond that you need a real heal, or a tonic.
+
+## Tonics
+
+Small bottles for emergencies:
+
+* **Vitality tonics** restore health.
+* **Spirit tonics** restore spirituality, at the cost of a little madness. Only Beyonders can drink them.
+
+<Figure src={tonics} alt="The six tonics side by side: three round red flasks that get darker from Vitality Tonic I to III, then three narrow blue vials that get darker from Spirit Tonic I to III." caption="Vitality Tonic I, II and III, then Spirit Tonic I, II and III." gui />
+
+All tonics share one cooldown, so you can't drink them one after another. The Chemist sells the basic ones, and players of the Moon pathway brew better ones.
+
+## When something doesn't work
+
+Watch the spot just under your crosshair. On Bedrock it is the line above your hotbar. When a spell is refused, it tells you why: still on cooldown, out of range, target immune, not allowed here. If your spells pass over a player, look at them, and the reason appears under your crosshair.
+
+## In combat
+
+While you are in a fight, some things are locked, such as meditating, changing your pathway and fast travel. Wait a little after the last hit.
+
+## In depth
+
+### Getting your abilities into your hand
+
+Open the grimoire and click **Abilities**. Click an ability to get its item, put it in your hotbar and right-click to cast. Passive abilities work by themselves, and you can switch them on or off there.
+
+Ability items stay with you when you die, can't be put into chests, and disappear if you drop them. You can always take a new one.
+
+Hover over an ability to see what it costs, how long it rests and how far it reaches at full strength.
+
+### How long should a fight last?
+
+Between equals, around 15 to 20 seconds of real fighting. The game protects that on purpose:
+
+* **No instant kills.** If you are close to full health, no burst can take you below a tenth of it.
+* **No single spell decides it.** An ordinary instant spell from an equal can't take more than about a seventh of your health, a wound-up one about a quarter. One hit with a weapon, a bow or an explosion is limited to about a seventh too.
+* **Spamming one spell** on the same target stops being worth it. Mix your spells.
+
+If your spell takes less than you hoped, it was probably one of these limits.
+
+### What a Sequence gap means
+
+| Your opponent is | What changes |
+|------------------|--------------|
+| Weaker than you  | Their hits are held back more |
+| Equal            | The normal limits |
+| One Sequence stronger | Their hits may take bigger pieces, and your control lasts about two thirds as long on them |
+| Two stronger     | Most limits on their damage are gone, and your control lasts half as long |
+| Three or more stronger | You can't control them at all |
+
+The biggest jumps in raw power are the steps into Sequence 4 and into Sequence 2. A Sequence 5 and a Sequence 4 are much further apart than a Sequence 7 and a Sequence 6.
+
+Death, Black Emperor, Tyrant and Justiciar players are sensitive to rank. Between two players of the same one of these pathways, the target counts as one Sequence stronger than they are, so even an equal shakes off a third of the control.
+
+### Control in detail
+
+* A stun or sleep lasts at most 3 seconds. Being rooted, silenced or blinded lasts at most 4.
+* The second in a row lasts half as long, the third a quarter, and the fourth doesn't work.
+* After 18 seconds without one, you start fresh.
+* Slows get shorter too, but you never become immune to them.
+* **Any real damage wakes a sleeping target.** Don't hit someone your friend just put to sleep.
+
+### Wind-ups
+
+A wind-up can take from half a second up to several seconds for the greatest spells. If you are stunned, put to sleep or silenced during one, the spell is lost, and you need about two seconds before starting another.
+
+### Healing in detail
+
+* The first heal works fully, the second at about 60%, and every one after that at about a third.
+* Four seconds without any healing resets this.
+* One **big** heal, a fifth of your health or more, weakens everything after it for six seconds.
+* Natural recovery climbs back at most a fifth of your health above the lowest point of the fight. Food, potions and beacons count as natural recovery.
+* Some enemies can wound you, which weakens all healing.
+
+### Tonics
+
+| Tier | Restores | Rest |
+|------|----------|------|
+| I    | 15%      | 45 seconds |
+| II   | 25%      | 40 seconds |
+| III  | 35%      | 35 seconds |
+
+Half comes at once, the rest over a few seconds if it is a Vitality tonic. Spirit tonics work at once. Tonics ignore the healing rules above, so they are best when your other heals are already weakened. You can drink them mid-fight, and the rest period continues if you log out.
+
+### Vanishing and being untouchable
+
+* While vanished you can't attack or cast, and you take less damage. Enough damage reveals you.
+* Being invulnerable in a fight lasts at most 3 seconds, and you can't be so again for 20.
+
+### Freezing and pressure
+
+Cold and mental attacks fill a bar on you instead of working at once. The fuller it is, the worse it gets: first slower, then worse. A full freeze stuns you for a moment, and heavy pressure mixes up your controls, darkens your sight and finally silences you. Get away for five seconds and the bar starts to fall.
+
+### Range
+
+Most spells lose strength with distance. The ability's description tells you up to where it hits fully. If your hits feel weak, step closer.
+
+### Who you can't hit
+
+Your party and people bound to you are never hurt by your spells. Area spells also spare your town, nation and church. Type `/relation` and a name to see how the game sees the two of you.
+
+## Common questions
+
+**My spell hit but did almost nothing.** Usually you were too far away, repeated the same spell, or your opponent was protected. If they can't be hurt at all, look at them and the reason appears under your crosshair.
+
+**I was stunned and it lasted no time at all.** You had already been stunned recently, or they are weaker than you.
+
+**How long am I "in combat"?** 30 seconds after the last blow between you and another player, on ground where players can attack each other. Creatures don't count: against them your healing and natural recovery work as usual.

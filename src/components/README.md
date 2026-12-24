@@ -6,9 +6,9 @@ The wiki uses the main site's design system (www.mysterria.net, repo `mysteria-f
 
 - `std/` holds copies of the main site's std Vue components (`StdButton`, `StdCard`, `StdTag`, `StdSectionHead`, `StdChip`, `StdIcon`) and their two style sheets (`std.css`, `std-gas.css`). They are rendered to HTML at build time by `@astrojs/vue` and send no JavaScript to the page. Each file starts with a comment saying which main-site file it copies and what was changed (`vue-router` and the per-component CSS imports were removed; the two sheets are loaded once, globally, before `wiki.css`). To sync them, copy the files over from the main site again and re-apply those small changes.
 - `../styles/arcana.css` and `../styles/fonts/commissioner/` hold the main site's tokens, Commissioner font and its metric-matched fallback, and the dark and parchment themes, also copied. `../styles/wiki.css` is the wiki's own: it maps Starlight onto those tokens.
-- `starlight/` holds the Starlight overrides (set in `astro.config.mjs` under `components`): the main site's header, footer, theme switch (the `myst-theme` key, `dark` or `parchment`), language menu, the landing page (`Hero.astro`) and the extra SEO tags (`Head.astro`).
+- `starlight/` holds the Starlight overrides (set in `astro.config.mjs` under `components`): the main site's header, footer, theme switch (the `myst-theme` key, `dark` or `parchment`), the landing page (`Hero.astro`) and the extra SEO tags (`Head.astro`).
 - `mdx/` holds the components MDX pages can use, listed below.
-- The header and footer text comes from `src/content/i18n/<lang>.json`. Most of it is copied from the main site by `node scripts/sync-main-site-strings.mjs <path to mysteria-frontend>/src/locales`.
+- The header and footer text comes from `src/content/i18n/en.json`. Most of it is copied from the main site by `node scripts/sync-main-site-strings.mjs <path to mysteria-frontend>/src/locales`.
 
 ## Using components in MDX
 
@@ -33,7 +33,7 @@ The icons are the std set's own icons, listed in `std/icons.ts`. Some examples a
 
 ### SectionIndex
 
-The list on a folder's hub page (`magic/index.mdx` and its translations): every page in that folder, under the sidebar's section names, in the reader's language. It takes no props and is read from `src/lib/sidebar.mjs`, so it stays in step with the sidebar.
+The list on a folder's hub page (`magic/index.mdx`): every page in that folder, under the sidebar's section names. It takes no props and is read from `src/lib/sidebar.mjs`, so it stays in step with the sidebar.
 
 ```mdx
 import {SectionIndex} from '~/components/mdx';
@@ -43,7 +43,7 @@ import {SectionIndex} from '~/components/mdx';
 
 ### Notice
 
-A callout box. The tones are `info` (the default), `ok`, `warn`, `bad` and `acc`. The small label above the text defaults to Note, Tip, Caution or Danger, in the reader's language. You can change it with `kind`.
+A callout box. The tones are `info` (the default), `ok`, `warn`, `bad` and `acc`. The small label above the text defaults to Note, Tip, Caution or Danger. You can change it with `kind`.
 
 ```mdx
 <Notice tone="warn" title="Mind the Crimson Moon">
@@ -85,6 +85,8 @@ import shard from '~/assets/shards/shard.png';
 
 <Figure src={shard} alt="An energy shard" caption="An energy shard, as found in the world." contain />
 ```
+
+For a picture drawn by `npm run shots`, add `gui`: it is served as it is, so the pixels stay sharp.
 
 For a remote image, give its size: `<Figure src="https://..." width={1200} height={630} alt="..." />`.
 

@@ -1,81 +1,119 @@
 ---
 title: "Sealed Artifacts"
-description: "Sealed Artifacts on Mysterria, the Lord of the Mysteries Minecraft server: how to get one, how to use it, artifact grades and their drawbacks."
-sidebar:
-  order: 41
+description: "Borrowed power at a price: how sealed artifacts are made, used and paid for on Mysterria."
 ---
 
 import {Figure} from '~/components/mdx';
-import artifactTooltip from '../../../assets/magic/sealed-artifact-tooltip.webp';
+import artifact from '~/assets/menus/artifact.png';
 
-A Sealed Artifact is an item that holds a Beyonder ability, usable by anyone, even a non-Beyonder or a Beyonder of another Pathway. In return every artifact carries **drawbacks** that hurt the person using it.
+**A sealed artifact is someone else's power frozen inside an object.** It works for you, but every use costs you a bit of your sanity.
 
-## How do I get a Sealed Artifact?
+## What they do
 
-| Source | How it works |
-|---|---|
-| **Expired potion** | A Sequence potion that is not drunk within **48 hours** turns into a Sealed Artifact of the same Pathway and Sequence. The ability inside is random. If no artifact can be made for it, you get a Beyonder Characteristic instead, and failing that a Ruined Potion |
-| **Paragon crafting** | Paragon Beyonders make them on purpose (see below) |
-| **Wild Beyonders** | A naturally spawned [Wild Beyonder](/magic/wild-beyonders/) drops one 5% of the time at Sequence 6 and 10% at Sequence 5 |
-| **Church vault** | A [church](/magic/churches/) can store artifacts in its Church Vault, and members can request to borrow one |
-| **Other players** | Artifacts are ordinary items, so you can trade for them |
+An artifact holds one or two abilities from some pathway. Anyone can use them, even a mortal. Hold it and right-click. If it has two abilities, sneak and left-click uses the second.
 
-Potions held as a stake in a Usurpation do not expire.
+There are four grades. Grade 3 is the mildest, and Grade 0 is the most dangerous.
 
-### How does the Paragon Pathway craft artifacts?
+## The catch
 
-Only the [Paragon Pathway](https://www.mysterria.net/en/pathways/paragon) can craft Sealed Artifacts:
+**It is never stronger than you are.** Give a legendary artifact to a beginner and it works like a beginner's tool.
 
-| Sequence | Ability | What it does |
-|---|---|---|
-| 6 | Artifact Crafting | Combine a Beyonder Characteristic with ingredients to make an artifact. Better materials give a better result. A failed craft uses up the Characteristic and every ingredient |
-| 3 | Dual Artifact Crafting | Put **two** abilities into one artifact, with double the base success chance. Right-click uses the first ability, left-click the second |
-| 2 | Manufacturing Authority | Make a temporary artifact from any Pathway or Sequence that has no drawbacks and lasts 18 minutes |
+<Figure src={artifact} alt="Tooltip of a grade 2 Tyrant Sealed Artifact with the ability Wind Blade on right-click, cast at Sequence 7 as your limit, 2.8 madness for each use, the quirk that lightning follows a use in rain, and break down for Sequence 6 or a Paragon." caption="The tooltip shows your own numbers: how strong it casts for you, what each use costs and its quirk." gui />
 
-## How do I use a Sealed Artifact?
+**Using it adds madness.** How much depends on:
 
-Hold it and right-click to use its ability. Left-click uses the second ability on a dual artifact.
+* how well it fits you: your own pathway is cheap, a neighbour costs more, a foreign one costs the most
+* how far above you it is: the bigger the gap, the worse it gets
 
-- **Cooldowns are shared.** Using an artifact puts every artifact with the same ability on cooldown, not just the one in your hand.
-- **Beyonders pay Spirituality** to use one, as for their own abilities. Non-Beyonders pay nothing.
-- **Toggled abilities cost [Madness](/magic/mutation/).** While an artifact's toggled ability is switched on, you gain 0.05 Madness every second.
+**Carrying a strong one weighs on you** even if you never use it. Put it away and the weight lifts.
 
-### Which abilities can be sealed into an artifact?
+**Some have a quirk.** One may keep you from sleeping. Another may attract lightning. Read the description.
 
-Most active abilities. Passive abilities, Contracts and Deity Authority can never be sealed. The Door Pathway's **Recording** can copy a spell from an artifact you hold in your offhand, but with half its usual chance of success.
+Pick an artifact up and its card shows what a use costs *you*, and how strong it is in your hands. If a use would push you into dangerous madness, the game asks if you are sure.
 
-## What are the drawbacks?
+## Mortals
 
-Every artifact has a **grade** set by the Sequence of its ability. The stronger the ability, the worse the drawbacks:
+You can use artifacts too, but your mind is fragile. A meter shows how close you are to collapsing. If it fills up, you pass out, and you can't use artifacts for a while.
 
-| Grade | Ability Sequence | Drawbacks |
-|---|---|---|
-| Grade 3 | 9 to 8 | 1 light |
-| Grade 2 | 7 to 6 | 1 medium |
-| Grade 1 | 5 to 4 | 1 medium and 2 light |
-| Grade 0 | 3 to 0 | 2 severe and 2 medium |
+## Where they come from
 
-The first number on the **Artifact** line of its description is its grade, so **Artifact: 2-990025** is Grade 2. The description also lists its drawbacks. There are dozens of drawbacks, most themed on the artifact's Pathway.
+* a potion that was left too long
+* Wild Beyonders, if you are lucky
+* players of the **Paragon** pathway, who can craft them
 
-<Figure src={artifactTooltip} alt="Tooltip of a sealed artifact with its ID, the Prohibition ability and the Law Restriction drawback" caption="An artifact's tooltip names its ability and lists its drawbacks." />
+## Breaking one open
 
-Drawbacks come in two kinds:
+You can destroy an artifact to get the **characteristic** inside, which replaces the main ingredients of a potion. Hold it, sneak and right-click. You must stand still for a moment, and it costs money and some madness. You also have to be at least as strong as the power inside, unless you are a Paragon.
 
-- **One-shot** drawbacks trigger **every time** you use the ability.
-- **Permanent** drawbacks keep ticking for as long as an activated artifact is in your inventory. They stop when it leaves your inventory.
+## Keeping them safe
 
-:::danger[Read the drawbacks first]
-A Grade 0 artifact can be deadly to its own user. Check the drawback list in the item description before you use an artifact in a fight.
-:::
+Strong artifacts are numbered, and the world remembers who has them. A church can store them in its reliquary. See [Churches](/magic/churches/).
 
-### How can I reduce the drawbacks?
+## In depth
 
-| Pathway | Sequence | Ability | Effect |
-|---|---|---|---|
-| [Twilight Giant](https://www.mysterria.net/en/pathways/giant) | 7 | Artifact Mastery | 25% chance to cancel each drawback |
-| Paragon | 7 | Mastery Shield | A personal shield that reduces or blocks drawbacks, depending on their danger |
-| Paragon | 3 | Arcane Scholar Complete Mastery | Immune to Grade 3, 2 and 1 drawbacks, partly resistant to Grade 0 |
-| [Death](https://www.mysterria.net/en/pathways/death) | 4 | Artifact Sealing | Seals one artifact's drawbacks for up to 24 hours |
-| [Tyrant](https://www.mysterria.net/en/pathways/tyrant) | 4 | Artifact Sealing | Suppresses drawbacks of all nearby artifacts for 30 seconds, or seals their abilities |
+### Grades
 
-The [Sun Pathway's](https://www.mysterria.net/en/pathways/sun) Sequence 4 **Beyonder Characteristic Purification** can also dissolve an artifact you hold in your offhand back into its Beyonder Characteristic.
+| Grade | Holds the power of | Carrying it |
+|-------|--------------------|-------------|
+| 3     | Sequence 9 or 8    | free        |
+| 2     | Sequence 7 to 5    | free        |
+| 1     | Sequence 4 or 3    | about 4 madness while you carry it |
+| 0     | Sequence 2 and stronger | about 8 madness while you carry it |
+
+The weight changes with how well the artifact fits you, in the same way as the cost of using it below: less for your own pathway, more for a foreign one or one far above you. An artifact whose power is always on weighs on you too, whatever its grade. Several at once add up.
+
+### What one use costs
+
+Each grade costs far more than the one before: a Grade 3 is barely noticeable, a Grade 0 costs a tenth of your whole madness bar, before anything else is counted. Then:
+
+* **Your own pathway:** half price.
+* **A neighbour:** normal price.
+* **Foreign:** half again as much.
+* **Above your level:** a quarter more for every Sequence between you and the power, up to three times the price.
+
+**Example.** A Grade 1 from your own pathway costs about 2 madness per use if you are strong enough for it. The same item used by a foreign Sequence 7 costs about 10, and on top of that works only as strongly as a Sequence 7 could manage.
+
+That is why a modest artifact that fits you beats a famous one that doesn't.
+
+Some Giant and Paragon abilities make artifacts cheaper to use, but never below half.
+
+### Mortals
+
+You pay **at least twice** as much as a Beyonder. Every artifact is foreign to you, you count as weaker than a Sequence 9, and the sum is doubled. Your meter goes from 0 to 100:
+
+* at 75 you get a warning
+* at 100 you collapse for 20 seconds, and can't use artifacts for 10 minutes
+* it empties by 10 an hour, even while you are away
+
+If you become a Beyonder, part of that meter comes with you as madness.
+
+### Breaking one open
+
+* You need to be **at least as strong as the power inside**. Paragons can open anything.
+* Stand still for 10 seconds. Moving or being hit stops it, and nothing is charged.
+* It costs half of what crafting would cost, plus 2 to 20 madness depending on the grade.
+* You get a characteristic of that pathway and Sequence.
+
+This is the hidden use of a bad artifact: it may be exactly the main half of a potion you or a friend needs.
+
+### Crafting (Paragon only)
+
+| Your Sequence | Strongest grade |
+|---------------|-----------------|
+| 6 or 5        | 2               |
+| 4 or 3        | 1               |
+| 2 and stronger | 0               |
+
+You need a characteristic, a few ingredients of the same family and a fee. Then you copy three rune patterns, and you need two right. If you fail, the characteristic and the fee come back, but the ingredients are gone. From Sequence 3 you can put two abilities into one item.
+
+Paragons can also craft **Creeping Hunger**, a shield that devours souls, from a Hanged Man characteristic of Sequence 5 or stronger.
+
+### Sealing
+
+Some pathways can seal an artifact for a while, their own or another player's. There are two kinds of seal. One shuts it off: it can't be used until the seal ends, and it weighs nothing. The other only halves what it costs you, and you can go on using it.
+
+## Common questions
+
+**Why does my artifact feel weak?** It works at your Sequence, not its own. It will grow with you until it reaches its own limit.
+
+**It asked me to confirm.** That use would take your madness to 75 or more. If you confirm, the artifact is used at once, so be ready before you click. The game asks so that you don't drive yourself mad by accident.

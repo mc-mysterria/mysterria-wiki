@@ -1,18 +1,11 @@
 // @ts-check
 import {defineConfig} from 'astro/config';
 import {sidebar} from './src/lib/sidebar.mjs';
+import {MOVED, OLD_PATHWAYS} from './src/lib/moved.mjs';
 import {remarkLeadFigure} from './src/lib/remark-lead-figure.mjs';
 import starlight from '@astrojs/starlight';
 import sitemap from '@astrojs/sitemap';
 import vue from '@astrojs/vue';
-
-/* The old wiki's per-Pathway pages, which now live on the main site (redirects below). */
-const OLD_PATHWAYS = [
-    'abyss', 'chained', 'darkness', 'death', 'demoness', 'door', 'emperor', 'error',
-    'fool', 'fortune', 'giant', 'hanged', 'hermit', 'justiciar', 'moon', 'mother',
-    'paragon', 'priest', 'sun', 'tower', 'tyrant', 'visionary', 'aeon', 'chaos',
-    'chaosmist', 'condenser', 'devouring', 'edict', 'everlasting', 'patriarch', 'secondlaw', 'sublunary',
-];
 
 export default defineConfig({
     output: 'static',
@@ -29,128 +22,21 @@ export default defineConfig({
     markdown: {
         remarkPlugins: [remarkLeadFigure],
     },
-    /*
-     * Pages merged or removed in the Epoch II rewrite. A locale that still has its own copy of
-     * the old page keeps serving it until that translation is redone.
-     */
+    // meta-refresh pages for hosts without redirect rules; the live site answers with real 301s (public/_redirects)
     redirects: {
-        // Old wiki URLs Google still shows (Search Console, 2026-11-04): the /en/ prefix from
-        // before English moved to the root, per-Pathway pages (now on the main site), old pages.
-        '/en': '/',
-        '/en/[...slug]': '/[...slug]',
-        '/support/about': '/',
-        '/en/support/about': '/',
-        '/promoters/application': '/',
-        '/guides/archive': '/',
-        '/guides/silkroad': '/',
-        '/uk/guides/archive': '/uk/',
-        '/uk/guides/silkroad': '/uk/',
-        // Old per-Pathway pages (English, and the Ukrainian ones Google still shows), now on the main site.
-        ...Object.fromEntries(OLD_PATHWAYS.flatMap(name => [
-            [`/pathways/${name}`, `https://www.mysterria.net/en/pathways/${name}`],
-            [`/en/pathways/${name}`, `https://www.mysterria.net/en/pathways/${name}`],
-            [`/uk/pathways/${name}`, `https://www.mysterria.net/uk/pathways/${name}`],
-        ])),
-        '/guides/shards': '/guides/economy/#energy-shards',
-        '/guides/daily': '/guides/emporium/#daily-rewards',
-        '/guides/tperks': '/guides/towns/#town-perks',
-        '/misc/creator-program': '/',
-        '/uk/misc/creator-program': '/uk/',
-        '/uk/guides/shards': '/uk/guides/economy/#energy-shards',
-        '/uk/guides/daily': '/uk/guides/emporium/#daily-rewards',
-        '/uk/guides/tperks': '/uk/guides/towns/#town-perks',
-        '/ro/guides/shards': '/ro/guides/economy/#energy-shards',
-        '/ro/guides/daily': '/ro/guides/emporium/#daily-rewards',
-        '/ro/guides/tperks': '/ro/guides/towns/#town-perks',
-        '/ro/misc/creator-program': '/ro/',
-        '/de/guides/shards': '/de/guides/economy/#energy-shards',
-        '/de/guides/daily': '/de/guides/emporium/#daily-rewards',
-        '/de/guides/tperks': '/de/guides/towns/#town-perks',
-        '/de/misc/creator-program': '/de/',
-        '/es/guides/shards': '/es/guides/economy/#energy-shards',
-        '/es/guides/daily': '/es/guides/emporium/#daily-rewards',
-        '/es/guides/tperks': '/es/guides/towns/#town-perks',
-        '/es/misc/creator-program': '/es/',
-        '/fr/guides/shards': '/fr/guides/economy/#energy-shards',
-        '/fr/guides/daily': '/fr/guides/emporium/#daily-rewards',
-        '/fr/guides/tperks': '/fr/guides/towns/#town-perks',
-        '/fr/misc/creator-program': '/fr/',
-        '/zh-cn/guides/shards': '/zh-cn/guides/economy/#energy-shards',
-        '/zh-cn/guides/daily': '/zh-cn/guides/emporium/#daily-rewards',
-        '/zh-cn/guides/tperks': '/zh-cn/guides/towns/#town-perks',
-        '/zh-cn/misc/creator-program': '/zh-cn/',
-        '/zh-tw/guides/shards': '/zh-tw/guides/economy/#energy-shards',
-        '/zh-tw/guides/daily': '/zh-tw/guides/emporium/#daily-rewards',
-        '/zh-tw/guides/tperks': '/zh-tw/guides/towns/#town-perks',
-        '/zh-tw/misc/creator-program': '/zh-tw/',
+        ...Object.fromEntries(Object.entries(MOVED).map(([from, to]) => [`/${from}`, to])),
+        ...Object.fromEntries(OLD_PATHWAYS.map(name => [`/pathways/${name}`, `https://www.mysterria.net/en/pathways/${name}`])),
     },
     integrations: [
         // the main site's std components (src/components/std), rendered to HTML at build time: no client JS
         vue(),
-        sitemap({
-            // hreflang alternates in the sitemap too, the same eight as the pages' <link rel="alternate">
-            i18n: {
-                defaultLocale: 'en',
-                locales: {
-                    en: 'en', uk: 'uk', ro: 'ro', de: 'de', es: 'es', fr: 'fr', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN',
-                },
-            },
-        }),
+        sitemap(),
         starlight({
             title: 'Mysterria Wiki',
             defaultLocale: 'root',
-            /*
-             * The same eight locales the main site serves, in the same picker
-             * order, labelled with the same endonyms as its language selector
-             * (see src/assets/sources/locales.json in mysteria-frontend) so a
-             * reader crossing between the two sees one consistent list.
-             *
-             * A page missing from a locale falls back to the English page, with
-             * Starlight's built-in "content is not available in your language yet"
-             * notice, which it already ships translated for all eight - the same
-             * behaviour the main site's ContentLanguageNotice provides. Adding a
-             * translated page is just dropping the file into src/content/docs/<locale>/.
-             *
-             * The Chinese locale keys are lowercase because Astro lowercases
-             * content-collection ids: src/content/docs/zh-CN/ is emitted at
-             * /zh-cn/, which then no longer matches a 'zh-CN' key and silently
-             * drops the locale. The i18n files stay zh-CN.json / zh-TW.json -
-             * that collection is keyed by real file path, not by id.
-             *
-             * `lang` is pinned to zh-CN/zh-TW rather than the frontend's
-             * zh-Hans/zh-Hant: Starlight resolves its own UI strings by looking
-             * up translations/<lang>.json, and the script subtags have no file
-             * there. The frontend needs the script subtags for hreflang; this
-             * needs the file names.
-             */
+            // English only since Epoch III; the old languages' addresses redirect to the English pages (public/_redirects)
             locales: {
-                root: {
-                    label: 'English',
-                    lang: 'en',
-                },
-                uk: {
-                    label: 'Українська',
-                },
-                ro: {
-                    label: 'Română',
-                },
-                de: {
-                    label: 'Deutsch',
-                },
-                es: {
-                    label: 'Español',
-                },
-                fr: {
-                    label: 'Français',
-                },
-                'zh-tw': {
-                    label: '繁體中文',
-                    lang: 'zh-TW',
-                },
-                'zh-cn': {
-                    label: '简体中文',
-                    lang: 'zh-CN',
-                },
+                root: {label: 'English', lang: 'en'},
             },
             /*
              * The main site's design system, then the wiki's mapping of Starlight onto it.
@@ -185,8 +71,8 @@ export default defineConfig({
             ],
 
             /*
-             * The main site's chrome over Starlight's: its header, footer, theme switch and
-             * language menu, the landing page, and the head's SEO additions. Starlight's
+             * The main site's chrome over Starlight's: its header, footer, theme switch,
+             * the landing page, and the head's SEO additions. Starlight's
              * sidebar, table of contents and pagination stay its own (restyled in wiki.css; the two contents
              * are wrapped by TocGate.astro so the hidden one skips its script). Search is the wiki's own (Search.astro).
              */
@@ -196,9 +82,9 @@ export default defineConfig({
                 PageFrame: './src/components/starlight/PageFrame.astro',
                 Header: './src/components/starlight/Header.astro',
                 ThemeSelect: './src/components/starlight/ThemeSelect.astro',
-                LanguageSelect: './src/components/starlight/LanguageSelect.astro',
                 MobileMenuFooter: './src/components/starlight/MobileMenuFooter.astro',
                 Hero: './src/components/starlight/Hero.astro',
+                Footer: './src/components/starlight/Footer.astro',
                 Search: './src/components/starlight/Search.astro',
                 TableOfContents: './src/components/starlight/TableOfContents.astro',
                 MobileTableOfContents: './src/components/starlight/MobileTableOfContents.astro',

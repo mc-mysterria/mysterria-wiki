@@ -1,93 +1,103 @@
 ---
-title: "Spirituality"
-description: "How Spirituality works on Mysterria: maximum Spirituality by Sequence and Pathway, regeneration, what Madness and Tiredness do to it, and running out."
-sidebar:
-  label: Spirituality
-  order: 7
+title: "Spirituality and Health"
+description: "The bars on your screen on Mysterria: health and spirituality at every Sequence, Sanity, and how to refill them."
 ---
 
-**Spirituality** is the energy your abilities spend, and it refills on its own over time. Running out does not kill you, but it can drive you towards Madness.
+**Health keeps your body alive, spirituality feeds your powers.** One is your blood, the other is your fuel. Both refill by themselves, and there is a quick way to refill each.
 
-It shows on the blue bar at the top of your screen (or the movable bar of the [Client Mod](/guides/client-mod/)) and on your character screen (`/coi menu character`).
+## What you see on your screen
 
-## How much Spirituality do I have?
+* **Hearts** on the left above your hotbar, with the exact number beside them.
+* **Blue spirals** on the right: your spirituality, also with its number.
+* **Sanity**, a bar at the top left. It is the opposite of madness: a full bar means a calm mind, an empty one means trouble. See [Madness](/magic/madness/).
 
-Your maximum Spirituality is worked out like this:
+On Bedrock you see your hearts as usual, and a bar at the top of the screen shows your spirituality while it isn't full. For the exact health and your madness, open the grimoire there. On Java, `/hud` switches parts of the display on and off.
 
-**Maximum = base for your Sequence × (0.5 + 0.5 × your Acting progress) × your Pathway's multiplier**
+## Your hearts are a percentage
 
-Right after you advance, with 0% Acting, you have **half** of your full maximum. It grows as you act and reaches the full value at 100% Acting. At Sequence 0 it always counts as full.
+Everybody has the same row of hearts, but a strong Beyonder's hearts hold far more. A spell that takes almost half of a beginner's hearts only scratches a demigod.
 
-| Sequence | Base |
-|---|---:|
-| 9 | 100 |
-| 8 | 250 |
-| 7 | 500 |
-| 6 | 1,000 |
-| 5 | 2,500 |
-| 4 | 5,000 |
-| 3 | 10,000 |
-| 2 | 25,000 |
-| 1 | 70,000 |
-| 0 | 100,000 |
+Creatures, fire and lava also hurt you less the stronger you become. Falling doesn't care how strong you are.
 
-### Pathway multipliers
+## Spirituality is fuel
 
-Pathways not listed here use x1.0.
+Every spell costs some. When a spell costs more than you have, **it still goes off, and you pay the rest with madness**. The game stops you before that gets out of hand.
 
-| Pathway | Multiplier by Sequence |
-|---|---|
-| Fool | x1.1 at 9, x1.15 at 8, x1.2 at 7, x1.25 at 6 to 5, x1.4 at 4 to 3, x1.6 at 2 to 0 |
-| Moon | x1.08 at 9 to 3, x1.7 at 2, x1.8 at 1, x1.89 at 0 |
-| Door | x1.0 at 9 to 8, x1.2 at 7 to 5, x1.35 at 4 to 3, x1.5 at 2, x1.65 at 1 to 0 |
-| Red Priest | x1.02 at 9, x1.08 at 8, x1.15 at 7, x1.25 at 6, x1.3 at 5 to 4, x1.4 at 3, x1.55 at 2 to 0 |
-| Wheel of Fortune | x1.1 at 9, x1.15 at 8 to 7, x1.4 at 6, x1.45 at 5 to 0 |
-| Darkness | x1.15 at 9 to 7, x1.3 at 6 to 0 |
-| Death | x1.1 at 9, x1.15 at 8, x1.2 at 7 to 0 |
-| Hanged Man | x1.05 at 9, x1.12 at 8 to 0 |
-| Twilight Giant | x1.0 at 9 to 5, x1.2 at 4 to 0 |
+To refill quickly, stand still and meditate. In a little over two minutes you are full again. See [Rest and Meditation](/magic/rest-and-meditation/).
 
-A Moon Deity has about 189,000 Spirituality, and a Sequence 9 Seer with full Acting has 110.
+## Good to know
 
-### What else changes my maximum?
+* **Being low costs nothing.** Only forcing a spell does.
+* **Madness doesn't slow your recovery.** Being Exhausted does.
+* **In a fight with a player**, food and healing potions don't heal you. You recover slowly by yourself, but only a little. For more you need a real heal or a tonic. See [Fighting](/magic/fighting/).
 
-- [Boons](/magic/boons/) add their own share on top of your Pathway.
-- **Path of Shortcut** (a starter bonus) lowers your maximum by **10% forever**, at every Sequence. See [Quick Start](/general/start/#4-choose-your-starter-bonus).
-- Breaking a Sun **Notarization** contract can be punished with **Spiritual Binding**, which also lowers your maximum by 10%.
-- A **Uniqueness** and some passive abilities raise it. A Darkness Beyonder's Nocturnality raises it at night.
+## Where to find it
 
-## How fast does it come back?
+Open the grimoire and hover over your head for all your numbers. **Click the head** for the second page: everything that affects you right now.
 
-Every second you regain **1/400 of your maximum, plus 1**. A Sequence 9 Beyonder with 100 Spirituality regains about 1 a second, and a Sequence 4 with 5,000 regains about 13. An empty bar refills in under 7 minutes when nothing slows it down.
+## In depth
 
-Madness and Tiredness slow it down, and the two stack.
+### Health
 
-| Madness | Regeneration speed |
-|---|---|
-| Below 25% | Full |
-| 25% or more | 80% |
-| 50% or more | 60% |
-| 75% or more | 30% |
+| Sequence | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+|--|--|--|--|--|--|--|--|--|--|
+| Health | 100 | 120 | 145 | 175 | 210 | 420 | 500 | 900 | 1,080 |
 
-| Tiredness | Regeneration speed |
-|---|---|
-| Below 65 | Full |
-| 65 or more | 85% |
-| 85 or more | 70% |
+A full acting bar adds up to 5% more. If you walk several pathways, the strongest one counts.
 
-At 75% Madness and 85 Tiredness together you regenerate at only 21% speed.
+**Example.** A spell of 40 takes two fifths of a Sequence 9's hearts, but less than a tenth of a Sequence 4's.
 
-### Ways to refill faster
+**Creatures and accidents** do this much of their normal damage to you:
 
-- **Spiritualism** (Fool and Darkness, Sequence 9) adds 1% of your maximum every 5 seconds.
-- You can only have **one** Spirituality regeneration passive switched on at a time, even if you own several.
-- **Spirituality potions** restore part of your Spirituality at once. They are in the Helping Card exchanges of the [dungeons](/guides/dungeons/).
-- A church can give the **Spirituality Restore** gift. See [Churches](/magic/churches/).
+| Sequence | 9 and 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+|--|--|--|--|--|--|--|--|--|
+| Damage | 88% | 75% | 60% | 45% | 32% | 20% | 12% | 7% |
 
-## What happens when I run low?
+**Grey hearts** are what your slow natural recovery can still bring back in this fight. **Dark hearts** only return with a heal or a tonic.
 
-- Every 2.5 minutes you stay **below 10%** adds **1% Madness**.
-- If you lack Spirituality for a cast, the game lets you pay the missing part in Madness, at **0.2% Madness per missing point**. It refuses if that would take you to 90% Madness or more, and the refusal also switches off all your toggled abilities.
-- **At 0**, every toggled ability switches off.
+### Spirituality
 
-At high Sequences a single cast can cost thousands. See [Madness and Mutation](/magic/mutation/) for what Madness does, and [Conditions](/magic/conditions/) for Tiredness.
+| Sequence | After advancing | With a full bar |
+|----------|-----------------|-----------------|
+| 9 | 100 | 125 |
+| 8 | 250 | 312 |
+| 7 | 500 | 625 |
+| 6 | 1,000 | 1,250 |
+| 5 | 2,500 | 3,125 |
+| 4 | 5,000 | 6,250 |
+| 3 | 10,000 | 12,500 |
+| 2 | 25,000 | 31,250 |
+| 1 | 70,000 | 87,500 |
+
+Some pathways hold more than others: **Fool, Door, Wheel of Fortune, Darkness, Death, Moon and Red Priest** above all, and Hanged Man, White Tower and Twilight Giant a little, some of them only later.
+
+Left alone, an empty pool is full again in about two minutes at Sequence 9 and in four to seven minutes later on.
+
+### Faster ways to refill
+
+| What | Gives |
+|------|-------|
+| Meditation | about 45% a minute, out of combat |
+| Spirit Tonic I, II, III | 15%, 25%, 35%, and 2 madness |
+| Spirituality Potion, medium or large | 50%, whatever the label says |
+| Spirituality Regen Booster | two or three times the recovery for 10 to 30 minutes |
+| A blessing from a deacon | 15%, once an hour |
+| Being Well-Rested | recovery 15% faster |
+
+Potions and boosters come from [Dungeons](/guides/dungeons/). Only one ability that restores spirituality can run at a time.
+
+### Forcing a spell
+
+The game compares what is missing with the number of your Sequence under "After advancing" in the table above. Every percent of that becomes 1 strain.
+
+**Example.** You are Sequence 7, where the number is 500, and a spell costs 60 more than you have. That is 12%, so you gain 12 strain.
+
+The game refuses if that would bring you to 90 madness, and it switches off the abilities that are still running.
+
+## Common questions
+
+**My Sanity bar is almost empty, but I'm healthy.** That bar is your mind, not your body. Go and meditate.
+
+**My hearts don't refill while I eat.** You are fighting a player. Food doesn't heal then. You recover slowly by yourself, up to a fifth of your health above your lowest point. For more, use a heal or a tonic.
+
+**Did I lose spirituality by advancing?** No, your pool grew. It just isn't full yet.

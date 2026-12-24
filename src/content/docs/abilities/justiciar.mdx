@@ -1,0 +1,214 @@
+---
+title: "Justiciar Pathway"
+description: "Every ability of the Justiciar Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Justiciar"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/justiciar.webp';
+
+<Figure src={sigil} alt="The emblem of the Justiciar Pathway" width={160} contain eager />
+
+**Judge of rules and law. Sets terms on a fight and punishes those who break them.**
+
+You lay down the law. Foes may break your orders, but each time they do they are hurt and gain an Offence, and your verdicts punish every Offence at once.
+
+| At a glance | |
+|--|--|
+| Difficulty | Moderate |
+| Good for | PvP, Control |
+| Mark | Offence |
+| Neighbours | [Black Emperor](/abilities/emperor/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Arbiter
+
+### Gavel
+
+Drop a gavel where you look within 5 blocks, or on your nearest foe with full Offences within 8. It lands a moment later, damages one foe and uses up your Offences on them for more damage.
+
+### Coercion
+
+Order the foe you look at within 15 blocks to stop. They are slowed for 2 seconds. If they attack you in the next 5 seconds, they take damage and get an Offence. Mobs flee from you for 4 seconds instead.
+
+### Authority
+
+Passive. Foes who break your laws get Offences, up to 3 for 10 seconds. They deal 5% less damage to you for each one. Gavel and some later abilities use Offences up for more damage.
+
+### Physical Enhancement
+
+Passive. You have Speed I, and Speed II from Sequence 7. You also get Strength I from Sequence 8, Strength II from Sequence 5 and Resistance I from Sequence 6.
+
+## Sequence 8: Sheriff
+
+### Area of Jurisdiction
+
+Claim the area within 20 blocks of where you stand, 32 from Sequence 4, for 90 seconds. Inside, you take 8% less damage, and Offences on foes last 6 seconds longer.
+
+### Recognition
+
+Damage the foe you look at within 30 blocks and add 1 Offence. They are outlined for you alone for 20 seconds, and you learn a Beyonder's Pathway and Sequence, or a mob's health.
+
+### Supernatural Intuition
+
+* Outline everyone within 40 blocks for you alone for 10 seconds.
+* **Yellow and green:** a weaker Beyonder.
+* **White:** your equal.
+* **Gold and red:** a stronger Beyonder.
+* **Gray:** a mob or a player with no Pathway.
+
+## Sequence 7: Interrogator
+
+### Whip of Pain
+
+Lash the first foe in sight within 8 blocks. They take damage, are stunned for 1.5 seconds and get 1 Offence.
+
+### Psychic Piercing
+
+Shoot lightning from your eyes at the first foe in sight within 10 blocks. It hits at once and damages them.
+
+### Brand of Restraint
+
+Brand a foe within 3.5 blocks. They take damage, are slowed and cannot fly for 3 seconds. If a player uses a movement ability, teleports or flies within 6 seconds, they take damage, get an Offence and are rooted for 1 second.
+
+### Psychic Lashing
+
+Your next 3 fully charged melee hits within 8 seconds deal extra damage. It does not work on sweep hits, projectiles or abilities, and only one weapon coating works per swing.
+
+## Sequence 6: Judge
+
+### Verdict: Exile
+
+After a short warning, damage every foe in an 8-block cone in front of you and hurl them back. You can only cast it with a foe in the cone.
+
+### Verdict: Confinement
+
+Close a cell, 6 blocks in radius, around the foe you look at within 20 blocks for 6 seconds. Foes can walk through its wall, but each time they take damage, get an Offence and are slowed for 2 seconds.
+
+### Verdict: Imprison
+
+Mark the foe you look at within 20 blocks. After half a second, they are rooted for 2 seconds, then slowed for 2 more. Cast again while they are rooted to let them go early.
+
+### Verdict: Death
+
+Dash into the foe you look at within 12 blocks, or into the nearest foe in sight with full Offences. It damages them and uses up their Offences for more. You climb one-block steps; walls, roots and stuns stop you.
+
+### Prohibition
+
+* Forbid one thing within 8 blocks of you for 12 seconds, further at higher Sequences. Enemy players who do it take damage and get an Offence.
+* Abilities.
+* Teleportation.
+* **Flight:** they also cannot fly for 2 seconds.
+* **Substitution and Marionette Interchange:** from Sequence 4.
+* **Concealment:** from Sequence 3, also reveals them.
+
+## Sequence 5: Disciplinary Paladin
+
+### Punishment
+
+Damage the foe you look at within 20 blocks and sentence them for 10 seconds. You deal 12% more damage to them. When they hit you, they take damage and get an Offence, at most every 2 seconds.
+
+### Enhanced Mental Attributes
+
+Passive. Effects that darken your sight or invert your controls end 30% sooner on you.
+
+### Give Order
+
+* Command the foe you look at within 12 blocks. Repeated orders get shorter and soon fail.
+* **Kneel:** rooted for 1.5 seconds.
+* **Disarm:** a player cannot use, swap or drop the item they hold for 1.5 seconds, but can still hit with it. Not on mobs.
+
+## Sequence 4: Imperative Mage
+
+### Deprivation
+
+The Beyonder player you look at within 20 blocks cannot use the last ability they cast for 6 seconds. It uses up your Offences on them for half a second more each, up to 8 seconds. While you look at them, you see which ability it would take.
+
+### Law: Teleportation
+
+Blink to the point you look at within 20 blocks, or 40 if you stand in your own Area of Jurisdiction. If there is no room, you arrive a little closer.
+
+### Law: Defense
+
+Passive. After 8 seconds without being hit, the next hit you take deals 40% less damage.
+
+### Law
+
+* Declare a law within 12 blocks of where you stand for 15 seconds. Cast the same law again to end it early.
+* **Weaken Mysticism:** everyone inside, you too, deals 25% less damage with spells and 25% more with weapons.
+* **Weaken Reality:** the other way round.
+* **Eternal Peace:** undead mobs take damage every second.
+
+### Contracts
+
+* Bind yourself and the foe you look at within 8 blocks for 8 seconds. The first to break the contract takes damage, you too, and it ends.
+* **No abilities:** only with a player.
+* **No melee:** with anyone.
+
+### Verdict: Execution
+
+Mark a circle, 4 blocks in radius, where you aim within 30 blocks. After 1 second, foes inside take damage, and it uses up their Offences for more.
+
+### Enhanced Authority
+
+Passive. A foe can hold up to 4 of your Offences instead of 3, and they last 4 seconds longer.
+
+## Sequence 3: Chaos Hunter
+
+### Balancing
+
+Draw a line through where you stand that splits the field within 16 blocks for 8 seconds. Foes on the side you face take 15% more damage from you. You and allies on your own side take 10% less.
+
+### Disorder Sense
+
+Passive. Enemy players within 40 blocks who carry your Offences are outlined for you alone, even when invisible or concealed.
+
+### Sword of Judgment
+
+* Leap to the foe with your Offences closest to your crosshair, within 30 blocks. It damages them and uses the Offences up for more.
+* **Sneak and cast:** end your own sleep or stun, or else a Deprivation lock, transfiguration, curse or dread.
+
+### Form of the Sovereign Arbiter
+
+For 20 seconds, you deal 15% more damage, foes cannot stop you from flying, and each foe can carry 1 more Offence. The cooldown starts when it ends.
+
+## Sequence 2: Balancer
+
+### Authority Presence
+
+Passive. Enemy players within 32 blocks are outlined for you alone when they are invisible or concealed.
+
+### Strength Equalization
+
+Bring you and the foe you look at within 20 blocks closer together in Sequence for 12 seconds, less if they are far above you. The weaker one goes up and the stronger one goes down by up to 2 Sequences, even if that is you. A stronger mob or Wild Beyonder also gets Weakness.
+
+### Authority Balance
+
+For 20 seconds, pair up the other Beyonder players within 24 blocks who can hurt each other. They take half damage from anyone but their partner. A foe much stronger than their partner drops 1 Sequence for 6 seconds.
+
+## Sequence 1: Hand of Order
+
+### Sense of Order
+
+Passive. Weaker attackers deal 5% less damage to you for each Sequence between you, up to 20%. The nearest foe with full Offences within 30 blocks takes damage, once every 10 seconds per foe.
+
+### Surge of Order
+
+* For 8 seconds, you deal 25% more damage and move 40% faster. Casting an ability damages foes within 6 blocks, at most every 1.5 seconds.
+* **Sneak and cast again:** 60% more damage instead, but it ends after 3 seconds and you lose health and gain 2 madness every second. Below 20% health, it drops back to 25%.
+
+### Edict of Order
+
+Declare two of Prohibition's laws at once within 24 blocks of where you stand for 15 seconds. Enemy players who break one take damage and get an Offence, at most every 2 seconds.
+
+### Judge Madness
+
+Calm the Beyonder player you look at within 30 blocks, or yourself while sneaking. It only works at 90% madness or more. It takes away 18% madness and everything above 90%, but never goes below their madness floor.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

@@ -1,0 +1,12 @@
+build/crude-altar:
+  layers: [[CCC, CCC, CCC], ['   ', ' T ', '   ']]
+  key: {C: cobblestone, T: crafting_table}
+build/crude-sacrificial-altar:
+  layers: [[' S ', SBS, ' S ']]
+  key: {S: soul_sand, B: bone_block}
+build/sacrificial-altar:
+  layers: [[SSS, SSS, SSS], ['F F', ' L ', 'F F']]
+  key: {S: soul_sand, L: lodestone, F: block/soul_fire_floor0}
+build/weaponsmith-table:
+  recipe: [[redstone_block, iron_block, redstone_block], [iron_block, smithing_table, iron_block], [redstone_block, iron_block, redstone_block]]
+  result: 'mysticalweaponry:weaponsmithtable'

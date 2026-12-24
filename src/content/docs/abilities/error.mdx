@@ -1,0 +1,269 @@
+---
+title: "Error Pathway"
+description: "Every ability of the Error Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Error"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/error.webp';
+
+<Figure src={sigil} alt="The emblem of the Error Pathway" width={160} contain eager />
+
+**A thief of everything that can be named: items, abilities, even time. Slippery, parasitic and hard to pin down.**
+
+A thief in a fight. Every strike takes something: the item in their hand, a creature's drop before it dies, later their spell or even an organ.
+
+| At a glance | |
+|--|--|
+| Difficulty | Demanding |
+| Good for | Solo, Control |
+| Mark | Robbed, on creatures |
+| Neighbours | [Fool](/abilities/fool/), [Door](/abilities/door/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Marauder
+
+### Marauder's Grace
+
+* Passive. You have Speed I and Haste I, both II from Sequence 8. You dodge every 4th melee or projectile hit within 6 seconds; the bar counts them. Falls up to 15 blocks do not hurt, 5 more per Sequence.
+* **Sneak and left-click:** pull a dropped item within 15 blocks, and what lies around it, to you.
+
+### Snatch Strike
+
+* Dash to the foe you look at within 6 blocks and strike.
+* **Player:** cannot use, drop or switch items for 2 seconds.
+* **Mob:** forgets you for 2 seconds and is robbed. A robbed mob gives you its ingredient drop early, once per mob, and takes 10% more damage from you for 5 seconds.
+
+### Pick-Pocket
+
+* Rob the foe you look at within 5 blocks, up to 80 at Sequence 4.
+* **Steal:** take an item from a player, up to 3 from Sequence 3. You keep it only where dying would drop it. Elsewhere they just lose it for 20 seconds. A mob is robbed.
+* **Gift:** from Sequence 6, put your own item in a player's pack.
+
+### Superior Observation
+
+* Passive. Within 10 blocks, 5 more per Sequence, your action bar counts players and chests with Beyonder items of your Sequence or stronger. Mobs you can still rob glow.
+* **From Sequence 6:** arrows point to players within 65 blocks who carry diamond, netherite or gold.
+
+### Needle Making
+
+Throw three needles up to 24 blocks. Each damages the first foe it hits. If the first one hit is a mob, it is robbed.
+
+## Sequence 8: Swindler
+
+### Charm
+
+* Charm the foe you look at within 20 blocks.
+* **Pacify:** a player cannot hurt you for 4 seconds. A mob forgets you for 10 seconds.
+* **Drop Item:** a player cannot use, drop or switch items for 3 seconds. A mob is silenced for 3 seconds and robbed.
+* **Immobilize:** root a player for 4 seconds or a mob for 5.
+
+### Mental Disruption
+
+Damage the first foe in line within 16 blocks. A player's controls are inverted for 1.5 seconds. A mob forgets you for as long.
+
+## Sequence 7: Cryptologist
+
+### Decryption
+
+* **Dream Decryption:** go unseen to the nearest player asleep within 1,000 blocks and read their Pathway and acting. Right-click again to leave.
+* **Location Decryption:** type a player's name to find them, unless they are too strong or too far.
+* **Honorific Decryption:** type an honorific name to find its owner. It costs 8 madness per Sequence they are above you, which they can double.
+* **Creature Decryption:** find the nearest mob you can rob; it glows for 10 seconds.
+* A closed box or an unknown name costs nothing.
+
+### Decrypt Flaw
+
+Learn the Sequence of the foe you look at within 30 blocks, or whether a mob can still be robbed. For 8 seconds, your next 3 hits on them deal 30% more damage.
+
+## Sequence 6: Prometheus
+
+### Mental Resistance
+
+Passive. You gain 15% less madness, recover from it 20% faster and are immune to illusions.
+
+### Prometheus' Theft
+
+* Right-click a player or Wild Beyonder within 50 blocks and pick an ability to steal for 10 minutes. A player cannot use it meanwhile. From Sequence 5, you keep it for 30 minutes from your first use, up to 2 hours at Sequence 1.
+* While you hold this spell, abilities used nearby in the last 3 minutes circle their owners as orbs. Right-click one to steal it.
+* **Left-click:** open your stolen abilities. You can store 3, up to 12 at Sequence 1.
+
+### Madness Theft
+
+* **Right-click a player within 50 blocks:** take up to 10 madness. Orbs show you who has some.
+* **Right-click a Beyonder mob:** rob it and calm its frenzy for 10 seconds.
+* **Sneak and right-click:** take your own madness instead.
+* After 15 seconds, stolen madness hits you. Before that, an artifact in your off-hand can absorb it, or from Sequence 4 you can left-click a player to pass it on.
+
+### Stolen Fire
+
+Throw a bolt at the foe you look at within 40 blocks. It deals 50% more damage if they cast an ability or hit you in the last 5 seconds. A mob is also robbed.
+
+## Sequence 5: Dream Stealer
+
+### Disguise
+
+* Pick a church to wear its leader's face and steal the next Honorific Name call or Blessing meant for it. The leader and deacons are warned, and can stop you by saying your player name in chat.
+* **Left-click:** drop the disguise.
+
+### Intent Theft
+
+Damage the first foe in line within 16 blocks and silence them for 2 seconds. It also breaks a cast a player is winding up. A mob forgets you for 2 seconds and is robbed.
+
+### Dream Infiltration
+
+* At night, pull the sleeping player you look at, or the nearest one, within 15 blocks into a dream with you. Neither of you can use items or change blocks there. You both wake unharmed at sunrise, or when either of you sneaks for 7 seconds or dies.
+* **Right-click again:** wake up.
+
+### Life Theft
+
+* Steal the chosen organ of the foe you look at within 50 blocks. Heart and lungs need Sequence 4.
+* **Player:** they lose the organ for 1 minute and you hold it as an item. Right-click it five times to destroy it, and they go without it until they sleep.
+* **Mob:** takes damage, heals you and is robbed.
+
+## Sequence 4: Parasite
+
+### Avatar Creation
+
+Use up a Beyonder Characteristic of the Error, Fool or Door Pathway, weaker than you, to create an avatar, a second body. It stands still until you set its behaviour with Avatar Control. You can have 3 at Sequence 4 and 2 more per Sequence. Only a third of them can be just one Sequence weaker than you.
+
+### Avatar Control
+
+* **Control:** take over the avatar under attack or the only one in reach, else pick from a list. Sneak and right-click always lists them. If it dies, you return with 10 madness.
+* **Tweak:** set how it behaves, or remove it.
+* **Return:** go back to your own body.
+* **Abandon:** for 100 more spirituality, win a minigame to become an avatar for good, with its Pathway, Sequence and items. What you carry drops where your old body stood. If you fail or no avatar is in range, you lose control.
+
+### Parasitism
+
+* Right-click a player within 15 blocks to hide inside them, taking half their health and spirituality regeneration. Inside, or on a host of yours: open what you can do there.
+* **Left-click:** spy, retrieve a parasite or turn on Soul Refuge, which moves your soul into the parasite when you would die.
+* After 1 hour, leaving steals an item, and an ability for 1 hour.
+* After 3 hours, five minigames unlock control of their body; the item Return to Body lets go. Six hours later, a duel can make it your avatar.
+
+### Time-Worm Burrow
+
+For 4 seconds, the foe you look at within 16 blocks takes damage every second and is slowed more and more, up to Slowness III. A mob is also robbed.
+
+### Worms of Time
+
+Give up half your maximum health and 40% of your maximum spirituality to draw out a Worm of Time, used to make chaos amulets. You must have more than half your health.
+
+### Distance Theft
+
+* **Distance Theft:** teleport to where you look within 100 blocks and store that distance, up to 500.
+* **Distance Gift:** throw the foe you look at within 200 blocks away from you by the stored distance, up to 60 blocks at once.
+* **Position Theft:** swap places with the foe you look at within 200 blocks.
+* Gift and Position Theft reach through walls.
+
+### Spirit Body Threat Theft
+
+Passive. You cannot be turned into a marionette. Once every 20 seconds, the next hit on you is cut by 40% and damages the attacker.
+
+## Sequence 3: Mentor of Deceit
+
+### Environmental Theft
+
+* **Right-click in rain or a storm:** end that weather and store it, one charge of rain and one of thunder. You can hold 5. Only the first theft of a life costs spirituality.
+* **Left-click:** release a charge, thunder first. The weather returns and damages every foe within 12 blocks.
+* **Sneak and right-click:** choose the charge to release.
+
+### False Memory
+
+* Look at a foe within 50 blocks. A mob forgets its target for 3 seconds. A player sees the chosen lie for 30 seconds, unless protected from illusions.
+* **Fake Body:** wrong health and hunger bars.
+* **Fake Items:** a wrong hotbar.
+* **Fake Effects:** many potion effects that are not there.
+
+### Presence Theft
+
+* Hide a friendly player you look at within 50 blocks, or else yourself, for 30 seconds. The hidden player cannot attack; their next cast only reveals them. Two hits, or going 50 blocks away from you, ends it.
+* **Sneak and right-click:** always hide yourself.
+* **Left-click:** end it.
+
+### Deceived Judgment
+
+Deceive the foe you look at within 20 blocks. A player's next attack or ability within 15 seconds fails, and a failed ability still costs half its spirituality. A mob is stunned for 1.5 seconds instead.
+
+### Conceal the Obvious
+
+Vanish from enemy players within 20 blocks for 8 seconds while a decoy walks on the way you faced. Hitting a player with a weapon reveals you to them. For 20 seconds, the first hit from each fooled player deals 70% less damage; that player cannot be fooled again for 90 seconds. Mobs lose you.
+
+### Deceive the Rules
+
+* **False Exception:** your next ability within 10 seconds costs no spirituality.
+* **False Destination:** for 45 seconds, 5 enemy player teleports that would land near the block you look at end where you stood.
+* **False Identity:** a player's next hit within 15 seconds strikes someone near them instead.
+* **False Requirement:** for 45 seconds, the first 3 abilities enemy players use within 18 blocks fail.
+
+### Fraudulent Link
+
+* Look at a foe within 25 blocks. For 15 seconds, the next 3 hits (not spells) or harmful effects you take are copied to them. If a player has another foe within 15 blocks, what the player takes is copied to that foe instead.
+* **Sneak and right-click:** always copy what you take.
+
+## Sequence 2: Trojan Horse of Destiny
+
+### Beyonder Characteristic Theft
+
+* Right-click a player within 50 blocks.
+* **Where you can fight them:** after 20 casts, up to 100 for the strongest, they drop one Sequence for an hour.
+* **Elsewhere:** they are asked to give up a Sequence and its Characteristic for good.
+* **Sneak and right-click:** destroy the Sequence potion or Sealed Artifact in your off-hand to take out its Characteristic.
+
+### Spirituality Theft
+
+Steal 10% of the maximum spirituality of a player you look at within 50 blocks, or 10% of your own maximum from a mob. It is stored, up to your maximum, and your abilities use it first.
+
+### Identity Theft
+
+* Wear the face of a player you look at within 50 blocks. After 100 seconds within 32 blocks of them, they die and you keep the face. Farther away, or when you hide, you lose progress or the theft. Each hit from them sets it back 8 seconds.
+* **Sneak and left-click:** let go of the theft or the face.
+
+### Destiny Theft
+
+Link your fate to the foe you look at within 50 blocks for 5 minutes. If you would die while they live, you stay at 1 health and they take damage equal to 25% of your maximum health. Works once and costs 50 Reprieve, a meter that all your death saves share.
+
+### Exploit Loophole
+
+Open a 20-block field for 45 seconds. The first 3 times an enemy player inside gets a good potion effect or heals 1 heart or more, it fails. You get the effect for half as long, or 75% of the healing.
+
+### Stolen Advantage
+
+Take the highest-level good potion effect from the foe you look at within 20 blocks and keep it for half its remaining time. A mob is also robbed.
+
+## Sequence 1: Worm of Time
+
+### Time Theft
+
+Damage the foe you look at within 30 blocks and heal 10% of your maximum health. A player you hide inside with Parasitism takes up to double. A mob is also robbed.
+
+### Time Dilation
+
+* For 30 seconds, foes within 14 blocks of you have Slowness III and lose their good potion effects four times as fast.
+* **Sneak and left-click:** end it early.
+
+### Stolen Moment
+
+For 6 seconds, one hit that would kill you does not. You go back to where you cast this, if it is safe, with half the health you had before the hit. The save costs 50 Reprieve, a meter that all your death saves share.
+
+### Temporal Reversal
+
+* After 2 seconds, the player you look at within 20 blocks goes back to where they stood when you cast.
+* If they are no foe, they also get back the health they had, and a hit that would kill them in those 2 seconds does not. That save costs them 50 Reprieve.
+
+### History Curtain
+
+See the 12 latest blocks broken and items moved in or out of containers within 32 blocks in the past hour, with who did it, when and where.
+
+### Error Family
+
+* Left-click an Error player within 15 blocks to invite them to your family. They join 20 minutes after accepting. Others can only join if your family once took over their body with Parasitism, up to 7 of them.
+* **Right-click:** manage members, chat, share a dream or wear a member's identity.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

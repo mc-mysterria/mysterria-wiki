@@ -1,0 +1,134 @@
+---
+title: "Creatures and the Bestiary"
+description: "Which creatures drop which ingredients on Mysterria, how guaranteed drops work and how to read the Bestiary."
+---
+
+import {Figure} from '~/components/mdx';
+import bestiaryPage from '~/assets/menus/bestiary-page.png';
+import bestiary from '~/assets/menus/bestiary.png';
+import ingredients from '~/assets/items/ingredients.png';
+
+**Beyonder creatures are walking ingredients with teeth. The Bestiary is your notebook about them.**
+
+## What they are
+
+Creatures have Sequences, like you. The name above a creature shows how strong it is. There are three kinds:
+
+* **Common:** the everyday kind.
+* **Elite:** tougher, with a special trait such as poison or calling for help.
+* **Champion:** rare, with two traits. Bring friends. A champion never leaves a Beyonder empty-handed.
+
+The more dangerous the ground, the stronger the creatures. Nothing spawns on safe ground.
+
+## What they give
+
+They carry ingredients for potions. They also give you some acting and, if they dropped nothing you need, a little Inspiration.
+
+<Figure src={ingredients} alt="Fourteen potion ingredient items in two rows: vial, crystal, flower, herb, eye, feather, horn, heart, essence, dust, relic, root, scroll and shell." caption="Ingredients come in many shapes, and the shape tells you what kind of thing it is." gui />
+
+**Everyone who helped gets their own loot.** You roll for yourself, and items go straight to you. There is nothing to steal from the floor, and no reason to fight over the last hit. Just make sure you do a real share of the damage.
+
+Hunting creatures far weaker than you gives much less acting.
+
+## No endless bad luck
+
+Every ingredient has a **guaranteed drop**. Each kill that doesn't give it brings it closer, and the Bestiary shows how many kills are left.
+
+## The Bestiary
+
+Before you have killed a creature, its page only tells you **where it lives**: the biomes and the kind of ground. After the first kill, it opens up and shows:
+
+* where to find it
+* which pathways it belongs to
+* what it drops, and how likely that is
+* how far you are from each guaranteed drop
+
+<Figure src={bestiary} alt="The Bestiary at Sequence 9 with six Sequence tabs, seven known creatures shown as spawn eggs and thirteen padlocks, one of which is hovered and names the biomes where that unknown creature was seen." caption="A padlock is a creature you have not met yet, and it still tells you where to look." gui />
+
+So if you need an ingredient, check the Bestiary first and then go hunting.
+
+## Where to find it
+
+Grimoire → **Bestiary**.
+
+## In depth
+
+### Where to hunt
+
+| Place | Creature Sequences |
+|-------|--------------------|
+| Lands no one has mapped | 9 and 8            |
+| Wilderness (neutral ground) | 9 to 7             |
+| Wild lands, such as Feysac and much of the south | 9 to 6             |
+| Green zones | 8 to 6             |
+| Yellow zones | 7 to 5             |
+| Deep waters | 7 to 5             |
+| The Spirit World (Nether) | 7 to 4             |
+| Red zones | 6 to 4             |
+| Black zones | 5 and 4            |
+| The Astral realm (End) | 4                  |
+| Safe ground | nothing spawns     |
+
+Your next potion needs ingredients of its own Sequence, so use this table to see where you have to go.
+
+**This works down to Sequence 4.** No creature carries ingredients for a potion of Sequence 3, 2 or 1. Those come from chests in structures, Inspiration and a few glowing nodes. For Sequence 3 a strong Wild Beyonder can have them too.
+
+Every ingredient has a real source. Right-click the recipe book and it tells you for each one whether it comes from a creature, a glowing node or chests. The Inspiration window then shows which creatures drop it, or where they live if you haven't met them yet.
+
+### Common, elite, champion
+
+|     | Health | Traits | Drops | Acting |
+|-----|--------|--------|-------|--------|
+| **Common** | normal | none   | normal | a little |
+| **Elite** | 3 times | one    | better | clearly more |
+| **Champion** | 8 times | two    | best  | a lot  |
+
+Only a few creatures in every hundred are champions, and only on dangerous ground.
+
+### Traits
+
+The tag after the name tells you what to expect:
+
+* **Hulking:** more health, slower.
+* **Swift:** faster, a bit less health.
+* **Warded:** takes much less damage from spells. Use weapons.
+* **Frenzied:** hits harder when it is nearly dead. It warns you first.
+* **Venomous:** its hits poison you.
+* **Summoner:** calls helpers at half health. The helpers drop nothing.
+* **Blood-touched:** only under a Crimson Moon. Tougher and faster.
+
+### Getting your share
+
+* You need at least **10%** of its health, dealt within the last 30 seconds. Killing it with one blow counts too.
+* Up to **five** people are rewarded for one creature.
+* Damage from your summons counts as yours.
+* Creatures get tougher when a group of friends is nearby, so a group fight isn't automatically easier.
+
+### Acting from weaker creatures
+
+| The creature is | Acting |
+|-----------------|--------|
+| Your Sequence or stronger | full   |
+| One Sequence weaker | half   |
+| Two weaker      | a quarter |
+| Three or more weaker | almost nothing |
+
+You still get its ingredients, so hunting below your level is fine for a friend's recipe.
+
+### The guarantee
+
+Drops get rarer the deeper you go, but each one has a limit. As a rule of thumb, you never need more than about **twice** the average number of kills. The count is kept separately for every creature and every ingredient, it is saved when you log out, and it starts again once the ingredient drops. Elites and champions shorten the wait because their drop chance is higher.
+
+<Figure src={bestiaryPage} alt="The Bestiary page of the Black-Spotted Frog with three drops, each with a green bar towards its guaranteed drop, and a tooltip that reads 30% per kill and guaranteed within 4 more kills." caption="Each bar shows how close you are to a drop that is certain." gui />
+
+A champion that would have dropped nothing gives you the ingredient you have waited for the longest.
+
+Mortals can hunt too, but have no guarantee yet, and their Bestiary writes nothing down before the first potion.
+
+## Common questions
+
+**I can't find a creature.** Check three things: the right ground, the right biome, and the right time. Most are monsters and only appear in the dark: at night, in caves or in the Nether. A few live only in water.
+
+**My friend got the ingredient and I didn't.** You each rolled for yourselves. Your own count moved one step closer.
+
+**Nothing spawns around me at all.** You may be on safe ground or within about 200 blocks of a city, or there may already be enough creatures near you.

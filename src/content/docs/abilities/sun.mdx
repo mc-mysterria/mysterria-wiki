@@ -1,0 +1,261 @@
+---
+title: "Sun Pathway"
+description: "Every ability of the Sun Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Sun"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/sun.webp';
+
+<Figure src={sigil} alt="The emblem of the Sun Pathway" width={160} contain eager />
+
+**Light, purification and open daylight. A steady frontline that shields allies and burns away the unclean.**
+
+A light caster who protects a group. Your circles of light burn foes where they stand, songs and halos help allies, and undead and unholy pathways suffer most.
+
+| At a glance | |
+|--|--|
+| Difficulty | Easy to learn |
+| Good for | Group, Damage, Support |
+| Mark | Sunlit |
+| Neighbours | [Visionary](/abilities/visionary/), [Tyrant](/abilities/tyrant/), [White Tower](/abilities/tower/), [Hanged Man](/abilities/hanged/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Bard
+
+### Song of the Bard
+
+* Toggle, drains spirituality. Play a tune that gives you and allies within 10 blocks its potion effects. You start with one: Strength I, Speed II and Jump Boost I.
+* **Right-click with a music disc:** learn its tune and keep the disc.
+* **Sneak + scroll:** change the tune, even while you sing.
+* **Sneak + right-click:** list your tunes.
+
+### Physical Enhancement
+
+Passive. You have Speed I. From Sequence 4, Speed II and Strength I.
+
+### Hymn of Dawn
+
+Drop a note of light within 15 blocks. Foes within 3 blocks of it take damage and get 1 Sunlit, or 2 if they are of an unholy Pathway. Sunlit lasts 10 seconds, stacks to 3 and stops them from hiding. Some abilities use it for more damage.
+
+## Sequence 8: Light Suppliant
+
+### Light and Fire
+
+Call a column of sunlight where you aim, within 20 blocks. Foes within 6 blocks of it take damage, burn for 5 seconds and get Sunlit.
+
+### Evil Detection
+
+Passive. Warns you when a player of an unholy Pathway is within 64 blocks. Unholy means Abyss, Chained, Darkness, Death, Hanged Man, Second Law, Demoness from Sequence 7 and Mother from Sequence 3.
+
+### Night Vision
+
+Passive. You always have Night Vision.
+
+### Blessing
+
+Bless yourself and allies within 16 blocks for 30 seconds: Regeneration I, no Darkness effect and 10% more damage to unholy players. From Sequence 4, it lasts 45 seconds and adds Speed II, Strength I, Fire Resistance, Resistance I and 10% less magic damage taken.
+
+## Sequence 7: Solar High Priest
+
+### Holy Light
+
+Call a beam of light where you aim, within 15 blocks. Foes within 8 blocks of it take damage, burn and get Sunlit.
+
+### Cleave of Purification
+
+Toggle, drains spirituality. Your fully charged melee hits also deal holy damage, once every 4 seconds. Only one weapon coating works per swing.
+
+### Holy Oath
+
+* For 30 seconds, you have Strength I and Speed II and deal 5% more damage, plus 10% against unholy players. From Sequence 4: Strength II, Speed III and 10% more damage. It does not work together with Holy Equipment.
+* **Right-click:** swear it on yourself, or from Sequence 4 on the ally you aim at within 20 blocks.
+* **Sneak + right-click:** always on yourself.
+
+### Holy Water Creation
+
+Passive. Sneak and right-click a splash water bottle to bless it for 5% of your spirituality. You need at least half. Thrown, it burns undead and Abyss, Chained and Hanged Man players within 3 blocks and clears harmful potion effects from allies.
+
+### Purification Imbuement
+
+Passive. Your fully charged melee hits deal extra damage to Beyonders of the Abyss, Chained and Hanged Man Pathways, more the higher their maximum health. From Sequence 4, they also burn some of a player's spirituality.
+
+### Horror Resistance
+
+Toggle. You gain 15% less madness from others, up to 36% less at Sequence 0, and Nausea, Blindness and Darkness end sooner. It does nothing while you are mutating.
+
+### Sun Halo
+
+Toggle. Slowly fills a Purification meter for you and allies within 16 blocks, 1% a second. A full meter eases madness, freezing, curses, parasites and other afflictions, but for the next 30 seconds they take 15% more magic damage.
+
+## Sequence 6: Notary
+
+### Notarization
+
+* A contract that you alone judge. Once every 10 minutes.
+* **Right-click:** pick a punishment and two online players. Both sign it from the chat message they get, or with your contract sheet.
+* **Right-click the sheet:** confirm the signed contract. Later, punish the one who broke it, even while they are offline, or withdraw the contract.
+
+### Amplification
+
+* Pick a Symbolism, a group of abilities, of yours or of the player you look at within 10 blocks. After the next cast from it, it deals 10% more damage and costs 5% less for 30 seconds, up to 50% and 25% at Sequence 0. Large groups get less.
+* **Right-click:** amplify the Symbolism you picked last. The first time, you choose it.
+* **Left-click:** pick another Symbolism.
+* **Symbolism, from Sequence 4:** at least 30% and 15%, for twice the cooldown.
+* **Sneak and right-click, from Sequence 4:** a fifth of the normal effect for all abilities, on you and allies within 20 blocks.
+
+### Nullification
+
+* Pick a Symbolism, a group of abilities, of the player you aim at within 10 blocks. After their next cast from it, it deals 10% less damage and costs 5% more for 30 seconds, up to 50% and 25% at Sequence 0. Large groups and players 2 or more Sequences above you are affected less.
+* **Right-click:** nullify the Symbolism you picked last. The first time, you choose it.
+* **Left-click:** pick another Symbolism.
+* **Symbolism, from Sequence 4:** at least 30% and 15%, for twice the cooldown.
+* **Edict, from Sequence 4:** for 15 seconds, 4 casts of a Symbolism within 32 blocks fail, and those abilities are locked for a minute.
+
+## Sequence 5: Priest of Light
+
+### Light of Holiness
+
+Drop a pillar of light on the foe or spot you aim at, within 15 blocks. Foes within 6 blocks of it take damage and burn. For 6 seconds, the ground there fills the Purification meter of you and allies by 3% a second.
+
+### Circle of Purification
+
+* A circle of fire follows you for 10 seconds. Foes inside take damage and get Sunlit every second, plus a burst of damage every 3 seconds.
+* **Standard:** 5 blocks.
+* **Focused:** 3 blocks, 50% more damage.
+* **Wide:** 9 blocks, 40% less damage.
+
+### Purification Halo
+
+Toggle. Replaces Sun Halo. Fills the Purification meter by 1.5% a second for you and allies within 24 blocks and keeps you all from freezing.
+
+## Sequence 4: Unshadowed
+
+### Flaring Sun
+
+* **Right-click:** call a sun on the foe or spot you aim at, within 15 blocks, for 20 seconds. Every second, foes within 10 blocks of it take damage, burn and get Sunlit.
+* **Left-click:** blow it up from anywhere and damage foes within 20 blocks of it.
+
+### Unshadowed Spear
+
+* **Right-click:** throw a spear of light that deals 10% more damage for each Sunlit and uses it up.
+* **Left-click:** charge it first, for up to 5 seconds, for a faster and stronger throw. Hold a full charge for 3 seconds and it burns out, which starts the cooldown.
+* **On a foe:** foes within 7 blocks of them cannot leave for 5 seconds.
+* **On the ground:** blasts a crater that damages foes.
+
+### Unshadowed Domain
+
+For 20 seconds, nobody can hide within 16 blocks of where you cast. Allies fill their Purification meter by 5% a second. Unholy players cannot use shadow, spirit, undead or corruption abilities there. One Sequence above you, they can break through. Two above, they are immune.
+
+### Beyonder Characteristic Purification
+
+* Toggle. Stay within 5 blocks of an enemy player for 5 minutes to drop them one Sequence and take their Characteristic. It holds on to one player until they get away. They are warned, and your progress fades fast while you are apart.
+* **Left-click:** switch to the player you look at. With nobody there, turn the Sealed Artifact or Sequence potion in your off-hand into its Characteristic, once every 10 minutes.
+
+### Purification
+
+* Fill a Purification meter by 50%. From Sequence 2, both clicks reach you and all allies within 12 blocks.
+* **Right-click:** the ally you look at within 16 blocks, or yourself if you look at nobody.
+* **Sneak + right-click:** yourself.
+
+### Holy Equipment
+
+* Toggle. Wear armour of light and hold a holy weapon, with Resistance II, Strength II, Speed II and Regeneration I. Magic damage wears the armour down until it breaks. F: next weapon. Sneak + F: take it all off. Right-click: the weapon's skill.
+* **Mace:** bursting bolt.
+* **Sword:** blinding burst around you.
+* **Axe:** piercing javelin.
+* **Spear:** dash.
+* From Sequence 3, left-click to share it with allies.
+
+### Holy Eye
+
+* Toggle. Undead mobs and unholy players no stronger than you glow red for you within 30 blocks.
+* **Left-click:** aim at one and hold your aim for half a second to fire a beam that damages them and adds Sunlit. This ends the toggle.
+
+### Intuition
+
+Passive. You dodge every 20th physical hit. Magic damage and very weak hits do not count. If you have several dodge abilities, only the best one works at a time.
+
+### Pure White Ray
+
+* Charge for 2.5 seconds, then fire a 40-block beam for 8 seconds that follows your aim. It damages and burns foes, 10% more for each Sunlit, without using it up. You move slowly, and casting anything else ends it.
+* **Left-click:** end it early.
+
+## Sequence 3: Justice Mentor
+
+### Contract & Order Authority
+
+Passive. This meter fills over 48 hours of play time. The fuller it is, the more damage your Sun abilities deal, up to 39%. From 75%, you also regain 1% spirituality every 5 seconds. Your Justice abilities use it up.
+
+### Core Justice Principles
+
+Pick a Principle, up to 4 at Sequence 0, that your Justice Halo enforces. Anyone who breaks it, allies too, deals 10% less damage and takes 10% more for 5 seconds, up to 20% at Sequence 0. Breaking it yourself gives you 10 madness. A change costs 10% Contract & Order Authority, once every 30 minutes.
+
+### Justice Halo
+
+Passive. You and allies within 28 blocks, up to 34 at Sequence 0, deal 1% more damage and enemy players 1% less, up to 10% at Sequence 0. Allies fill their Purification meter by 2% a second. In dim light, the damage change is only a fifth of that.
+
+### Judgement of Justice
+
+* **Principle:** pick the Justice Principle to judge by.
+* **Judgement:** after 1 second, the foe you look at within 10 blocks takes damage unless they moved away. For 15 seconds, a player also deals 20% less damage, takes 20% more, up to 40% at Sequence 0, and cannot use abilities that break that Principle. Uses 5% Contract & Order Authority. It does not work on Wild Beyonders.
+
+## Sequence 2: Lightseeker
+
+### Solar Envoy
+
+Toggle. Become a sun with armour against magic damage. Every second, foes within 8 blocks take damage and burn, and players weaker than Sequence 4 are forced to look down. When it ends, foes within 15 blocks take damage. At Sequence 1, the ranges are 12 and 20 blocks.
+
+### Sun
+
+Passive. You take 20% less magic damage from players of unholy Pathways.
+
+### Praise the Sun
+
+Toggle. Take 10% less magic damage and deal 10% more damage, or 25% more with seven of your abilities, such as Holy Light and Justice Trial.
+
+### Light Authority (Partial)
+
+* **Light Authority:** a toggle. Fly 20% faster than normal with Regeneration II.
+* **Light Shift:** type coordinates to teleport there alone, in the same world, for the normal cost and 1 spirituality per 5 blocks. You can use it while you fly.
+* If a Space-Time Labyrinth holds you, casting either one frees you.
+
+### Sun Authority (Partial)
+
+Passive. Door's Space-Time Labyrinth cannot trap you.
+
+### Justice Trial
+
+Needs full Contract & Order Authority and uses 20% of it. After 1.5 seconds, the player you look at within 10 blocks takes damage unless they moved away. For 15 seconds, they deal 40% less damage, take 40% more and cannot use abilities that break your Principles. The more acting you have, the stronger this is, up to 67%, or 83% at Sequence 1.
+
+## Sequence 1: White Angel
+
+### Incarnation of Order
+
+Heal 50% of your maximum health and get Regeneration II for 15 seconds.
+
+### Holy Kingdom
+
+Toggle. A 25-block domain moves with you. Unholy players take damage every 2 seconds and are weakened as in Unshadowed Domain. Undead mobs die at once, undead bosses take damage instead. Allies fill their Purification meter by 10% a second. It cannot overlap another domain.
+
+### Servant of Faith
+
+* Toggle.
+* **Church:** members of your church, but not you, take less magic damage from unholy players. Novices 33% less, Believers 50%, higher ranks and clergy none at all. Uses 5% of your maximum spirituality a second.
+* **Self:** only you are protected and take none. Uses 1% a second. Without a church, you always get this one.
+
+### Pure White Light
+
+Charge for 3 seconds, then damage every foe within 40 blocks of where you cast and blast a crater 24 blocks out and 16 deep. Everyone in reach is warned when you start.
+
+### Solar Dominion
+
+Toggle. Strength III, Speed II, Haste II, Fire Resistance and 16 absorption hearts, 20 at Sequence 0. Each heart lost costs you 750 spirituality. If a night power is active within 40 blocks, both end and are locked for 5 minutes.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

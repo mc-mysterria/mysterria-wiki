@@ -1,137 +1,179 @@
 ---
 title: "Dungeons"
-description: "Dungeons on Mysterria, the LOTM Minecraft server: the four dungeons, party sizes, power and difficulty tiers, cooldowns, Helping Cards and classes."
-sidebar:
-  order: 36
+description: "The four dungeons of Mysterria: entrances, difficulties, classes, loot runs, card runs, Helping Cards and how seals are opened."
 ---
 
 import {Figure} from '~/components/mdx';
-import subspaceMenu from '../../../assets/dungeons/subspace-menu.webp';
-import chooseDifficulty from '../../../assets/dungeons/choose-difficulty.webp';
-import cardShop from '../../../assets/dungeons/helping-card-shop.webp';
+import dungeonClass from '~/assets/menus/dungeon-class.png';
+import dungeonDifficulty from '~/assets/menus/dungeon-difficulty.png';
+import dungeons from '~/assets/menus/dungeons.png';
 
-![A dungeon boss room](../../../assets/dungeons/dungeons.png)
+**A dungeon is a stage play for a small party.** You hand in your things at the door, borrow a costume, play one role until the boss falls, and get your things back on the way out, however it ended.
 
-Dungeons are instanced worlds that a party enters through a **Rift** in the Overworld. You fight through rooms to a final boss with class equipment and leave with loot, Helping Cards and Acting. Each player has **one life** per run.
+## How it works
 
-## Which dungeons are there?
+1. **Find some people.** `/party invite` and a name, or `/recruit` to tell everyone you are looking. You can also just walk in: strangers who step into the same rift become one party.
+2. **Walk into a rift.** All four stand together in a hall in each starting city. `/subspace` tells you where.
+3. **Pick a difficulty.** The leader decides for everybody.
+4. **Pick a class.** It gives you your weapons and armour for this run.
+5. **Reach the boss** before the clock runs out. Locked doors open with an **Ancient Key**. Some creatures give you one when they die, and in some rooms you get one by right-clicking a block.
+6. **Stay until the end.** About a minute after the boss falls, the dungeon closes and hands out what you found.
 
-| Dungeon | Party size | Dungeon power | Setting |
-|---|---|---|---|
-| **The Shivering Hollow** | 4 | 0 | A frozen underground cavern |
-| **Embers Resurgence** | 5 | 100 | A volcanic stronghold |
-| **Root of the Canopy** | 4 | 240 | A labyrinth of giant roots |
-| **The Dust Citadel** | 3 | 450 | A buried desert fortress |
+You have **one life**. If you fall, don't leave: you watch the others, and if they win, you are paid too.
 
-The Shivering Hollow and Embers Resurgence have two entrances each, the others one. The Shivering Hollow is open to players who are not Beyonders yet.
+## The four dungeons
 
-## How do I find a dungeon?
+| Dungeon | What waits there | Party | Time | Door |
+|---------|------------------|-------|------|------|
+| **The Shivering Hollow** | Frozen caverns, Vikings, the Boreal Druid and his mammoth | up to 4 | 30 min | open |
+| **Embers Resurgence** | A volcanic stronghold, demons, the Solarmancer | up to 5 | 30 min | sealed |
+| **Root of the Canopy** | Giant roots, assassins, the Tower Skeleton | up to 4 | 40 min | sealed |
+| **The Dust Citadel** | A buried fortress, fallen knights, Moon Glow | up to 3 | 40 min | sealed |
 
-Type `/subspace`. The menu lists every dungeon with the coordinates of each entrance Rift, your power compared with the dungeon's, and your cooldowns and card runs left today.
+**Sealed** means that nobody can enter yet. The whole server fills a seal together with [Energy Shards](/guides/energy-shards/). When it is full, it still has to be opened, and that is not possible yet.
 
-<Figure src={subspaceMenu} alt="The Ventures to the Subspace menu with a tooltip for The Dust Citadel, power level 450 and one entrance" caption="The /subspace menu. Hover over a dungeon to see its power level and entrances." contain />
+The rooms are put together anew for every run, so the way is never quite the same.
 
-![A Rift entrance](../../../assets/dungeons/entrance.png)
+## Good to know
 
-A Rift is a pillar of shimmering particles. Walk into it with your party to start.
+* **Your things are safe.** You get everything back, won or lost, dead or alive.
+* **Only the borrowed gear works inside.** Your own sword or gun waits outside.
+* **Your powers do work**, with limits. Nobody can dash or teleport, the Tank can't cast at all, and the Archer can't use attack powers. If you live from your spells, take the **Mage**.
+* **Chests are personal.** Everybody opens every chest and gets their own find. No racing.
+* **Lost the connection?** You have five minutes to come back into the same run.
+* **Stuck in a wall?** `/stuck`. Want out? `/leave`, but then you go without loot.
 
-## How do I enter a dungeon?
+## Where to find it
 
-1. **Make a party** with `/party` and invite your friends. `/ready` and `/leave` manage the queue.
-2. **Go to the Rift** and step into it.
-3. **Choose a difficulty** in the "Choose Difficulty" screen.
-4. **Pick a class** when the dungeon loads. If you do not choose in time, one is assigned to you.
+`/subspace` opens **Ventures To The Subspace**. Left-click a dungeon for its doors, right-click for everything it can drop with the exact chances.
 
-<Figure src={chooseDifficulty} alt="The Choose Difficulty screen with a tooltip for Normal that needs 450 power, with damage dealt and taken at x1" caption="Choose Difficulty. Hover over a tier to see the power it needs." contain />
+<Figure src={dungeons} alt="The Ventures To The Subspace window with four dungeon cards (snowflake for The Shivering Hollow, fire for Embers Resurgence, tree for Root of the Canopy, castle for The Dust Citadel) and the Embers Resurgence tooltip showing 3 of 3 tries left, loot for Sequences 7-6, Sequence 7 needed and a party of up to 5." caption="The /subspace window. A green tick means your loot is ready there, yellow cards mean only card runs are left for now. The tick says nothing about the doors: left-click a dungeon to see whether it is sealed." gui />
 
-If your party is smaller than the dungeon's size, you are asked to **Enter Understaffed?** This is only allowed if your power is no more than 150 above the dungeon's power. Overpowered players must bring a full party.
+The halls are in **Backlund**, **Bayam** and **Raklev**. In each stand a Shard Trader and a Chemist too. It is the same dungeon in every city.
 
-:::note[Empty your hands]
-The dungeon will not start if someone in the party carries certain resources ("Someone in the party is carrying resources!"). Leave valuables at home.
-:::
+## In depth
 
-## What is dungeon power?
+### Who may enter
 
-Your power comes from your Sequence:
+Everyone in the party has to be strong enough, not only the leader. This is the Sequence you need:
 
-| Sequence | 9 | 8 | 7 | 6 | 5 |
-|---|---|---|---|---|---|
-| Power | 30 | 60 | 100 | 150 | 220 |
+| Difficulty | Shivering Hollow | Embers Resurgence | Root of the Canopy | Dust Citadel |
+|------------|------------------|-------------------|--------------------|--------------|
+| Normal | anyone, even a mortal | 7 | 5 | 3 |
+| Advanced | 9 | 6 | 4 | 2 |
+| Master | 6 | 4 | 3 | 2 |
+| Grandmaster | 3 | 3 | 3 | 2 |
 
-| Sequence | 4 | 3 | 2 | 1 | 0 |
-|---|---|---|---|---|---|
-| Power | 320 | 450 | 600 | 800 | 999 |
+<Figure src={dungeonDifficulty} alt="The Choose Difficulty window for The Shivering Hollow: the Normal and Advanced gates are open, Master and Grandmaster are barred with a lock, and the Grandmaster tooltip says Sequence 3 is needed and names the party members who are too weak." caption="The leader picks one difficulty for everyone. A gate stays barred while anyone in the party is too weak for it." gui />
 
-You can enter a dungeon only if your power is **at most 29 below** the dungeon's power. Being under-powered also weakens you. In steps at 10, 20 and 29 below, the damage you deal drops (down to x0.4) and the damage you take rises (up to x1.6). At or above the dungeon's power there is no penalty.
+A well-filled bar can open a door one Sequence early. Hover over a difficulty to see who is still too weak.
 
-## What are the difficulty tiers?
+**Alone, or not enough people?** Possible. The first step into the rift only makes you a party. Wait ten seconds and step in again, and the game asks whether you want to **Enter anyway**. If your party isn't full, the leader has to be the one who walks in. The monsters don't get any weaker.
 
-Every dungeon has four tiers. Harder tiers pay more Acting and better Helping Cards.
+If anybody in the party is far too strong for a dungeon, it only lets you in with a full party. In the Hollow that starts at about Sequence 6. For Grandmaster you practically always need a full party.
 
-| Tier | Power needed | Damage you deal | Damage you take |
-|---|---|---|---|
-| Normal | Dungeon power | x1.0 | x1.0 |
-| Advanced | Dungeon power + 50 | x0.7 | x1.5 |
-| Master | Dungeon power + 150 | x0.5 | x1.8 |
-| Grandmaster | 450 (Sequence 3) or more | x0.3 | x2.5 |
+### What a difficulty changes
 
-On Master and Grandmaster you are also always treated as slightly under-powered.
+| Difficulty | Damage you deal | Damage you take | Helping Cards on a card run |
+|------------|-----------------|-----------------|------------------------------|
+| Normal | 100% | 70% | 1 |
+| Advanced | 90% | 120% | 2 |
+| Master | 60% | 162% | 4 |
+| Grandmaster | 36% | 196% | 6 |
 
-## How often can I run a dungeon?
+On Normal and Advanced it can be harder than that if you have only just reached the Sequence you need. For example, a fresh Sequence 9 in the Hollow on Advanced deals 54% and takes 168%.
 
-| Run type | How often | What you get |
-|---|---|---|
-| **Real loot run** | Once every **72 hours** per dungeon | The loot from chests and the boss |
-| **Card run** | Up to **2 per dungeon per day** while you are on cooldown | Chests are sealed. You get **1 Helping Card** when you finish |
+### The classes
 
-Most loot drops as **shards** ("Shard of ..."). Right-click while holding enough shards to combine them into the real item. A Sequence 9 recipe or potion needs 2 shards, and stronger items need more, up to 9 for Sequence 0.
+Two players may take the same one. You have a minute to choose, then you become the Tank.
 
-### What are dungeon keys?
+<Figure src={dungeonClass} alt="The Choose a Class window with five class cards, shield for Tank, sword for Warrior, bow for Archer, staff for Mage and chalice for Support, and the Archer tooltip listing its gear and the Speed effect." caption="Every class lends you its own gear for the run. Hover over a card to see what you get." gui />
 
-| Key | Effect |
-|---|---|
-| **Simple Key** | Resets your own real-loot cooldown for one dungeon |
-| **Premium Key** | Resets the cooldown for your party (up to the dungeon's party size), makes the run a real-loot run, and doubles Helping Cards |
+| Class | Good at | Weak at | What you get |
+|-------|---------|---------|--------------|
+| **Tank** | Creatures nearby attack you instead of the others, and you take little damage | Hits softly, can't cast | Diamond armour, iron sword, shield, healing potions |
+| **Warrior** | Hits very hard | Takes a lot of damage | Iron armour, a sharp diamond sword, strength potions |
+| **Archer** | The strongest bow | Poor up close, no attack powers | Leather armour, a strong bow that never runs out, speed |
+| **Mage** | Your spells hit more than twice as hard | Weapons hurt a lot, and yours do almost nothing | Leather armour, a wand, fireball potions |
+| **Support** | Keeps the others alive | Nothing stands out | Golden armour, healing and strength to throw, golden apples |
 
-Right-click a key and pick the dungeon. Keys come from the Battle Pass and the store.
+### How often you can go
 
-## What are Helping Cards for?
+This counts for each dungeon separately.
 
-A **Helping Card** belongs to one dungeon and one tier. Right-click it to open the **Helping Card Shop** and trade cards for rewards. For example, at Embers Resurgence on Master:
+* **Loot run:** three tries a day. A lost try costs only the try.
+* **A win starts a wait of three days** before that dungeon gives you loot again.
+* **Card run:** while you wait, you may play it twice a day. The chests stay locked, and you get **Helping Cards** at the end.
+* The day turns at midnight UTC.
 
-<Figure src={cardShop} alt="The Helping Card Shop with a tooltip for the Ingredient Exchange Token at Embers Resurgence on Master, cost 8 Helping Cards" caption="The Helping Card Shop. Hover over a reward to see its cost in cards." contain />
+A party can mix, so one of you may be there for loot and another for cards. But if one member has no run left at all, nobody gets in.
 
-| Reward | Cards |
-|---|---|
-| Ingredient Token | 8 |
-| Recipe Token (Sequence 6) | 12 |
-| Potion Token (Sequence 6) | 16 |
-| Acting Bottle (10,000) | 20 |
-| Anti-Control Charm | 24 |
-| Ritual Book (Tier I) | 32 |
+### What you can find
 
-Root of the Canopy and The Dust Citadel pay their shop rewards as loot shards instead of whole items. Grandmaster shops at Embers Resurgence and Root of the Canopy also sell the [Pathway Transfer Token](/guides/special-items/).
+| Dungeon | Beyonder finds are for | A find for your own next step |
+|---------|------------------------|-------------------------------|
+| Shivering Hollow | Sequence 9 and 8 | about 3 in 10 |
+| Embers Resurgence | Sequence 7 and 6 | about 3 in 10 |
+| Root of the Canopy | Sequence 5 and 4 | about 2 in 10 |
+| Dust Citadel | Sequence 3 and 2 | never |
 
-## How much Acting do dungeons give?
+The last column is about ingredients and recipes: that many of them are turned into one for your own pathway, if the dungeon has your next Sequence.
 
-Finishing a dungeon gives Acting through the World source. Harder tiers give more (Advanced x1.25, Master x1.5, Grandmaster x2). Dungeon Acting is capped at **600 per day** across all dungeons, resetting at midnight UTC.
+Chests hold ingredients, recipes and ordinary treasure such as diamonds, netherite and golden apples. Only the Hollow holds ready potions, and only for Sequence 9.
 
-## Which class should I pick?
+**Beyonder finds come in pieces**, called *Shard of* and the name of the item. Collect enough and right-click them. An **ingredient** from the Shivering Hollow or Embers Resurgence needs only **one** piece. For everything else you need this many:
 
-| Class | Magic damage | Physical damage | Notes |
-|---|---|---|---|
-| **Tank** | x0.3 | x0.6 | High defence, draws mobs to itself |
-| **Mage** | x2.2 | x0.15 | Spells hit hard, bare hands are useless |
-| **Warrior** | x0.7 | x1.8 | Strong melee, dies fast |
-| **Archer** | x0.8 | x0.7 | Bows and crossbows deal x2.2 |
-| **Support** | x1.0 | x0.8 | Strong magic defence, full buff access |
+| For Sequence | 9 and 8 | 7 and 6 | 5 | 4 | 3 | 2 |
+|--|--|--|--|--|--|--|
+| Pieces | 2 | 3 | 4 | 5 | 6 | 7 |
 
-A balanced party has one Tank to hold mobs, damage dealers that suit your Beyonders, and a Support if you have one.
+On Normal a find is one piece or nothing, on Advanced one, on Master one or two, on Grandmaster up to three. These pieces have nothing to do with Energy Shards.
 
-### Which abilities are banned in dungeons?
+A win also gives you some acting, more on the harder ones, and the first win of a day fills stamps of the [Weekly Coffer](/guides/commissions/).
 
-These abilities do not work inside a dungeon: Nightmare, Nightmare World, Traveler's Door, Exile, Thread Hands, Threads, Paper Figurine, Pocket Space, Holy Equipment, Lockpick, Wraith Transformation, Puppet Transformation and puppet possession. Some classes also block certain abilities ("Your class cannot use this ability in the dungeon!").
+### Helping Cards
 
-## What about closed Rifts?
+A card belongs to one dungeon and one difficulty. Hold it and right-click to open the **Helping Card Shop**. Cards of a harder difficulty buy the same things for less. In the Hollow, for example:
 
-A Rift can be closed until players weaken it together. Stand near it, accept "The node is too strong. You can try to weaken it. [Try?]" and survive the defence while it absorbs your shards. Right now every dungeon Rift is open.
+| Reward | Normal cards | Grandmaster cards |
+|--------|--------------|-------------------|
+| Ingredient Exchange Token | 5 | 4 |
+| Spirituality Potion | 12 | 8 |
+| Recipe Exchange Token | 15 | 10 |
+| Acting Bottle | 25 | 17 |
+| Anti-Control Charm | not sold | 21 |
+| Ritual Book | not sold | 28 |
+
+Root of the Canopy and the Dust Citadel sell pieces of an item instead of the whole. The window shows both prices.
+
+### Opening a seal
+
+1. Trade your spare ingredients for Energy Shards, for example at the Shard Trader in the hall.
+2. Stand in front of the sealed door. It pushes you back and offers **[Try?]** in chat. Click it and stay close.
+3. It draws shards out of your bags, ten every second. **Sneak to stop.** You never get them back.
+
+| Dungeon | The seal needs | One player may give |
+|---------|----------------|---------------------|
+| Embers Resurgence | 1,000 | 125 |
+| Root of the Canopy | 1,500 | 150 |
+| The Dust Citadel | 2,000 | 167 |
+
+What you give in one city counts in all three.
+
+### An example
+
+Mira and Tom (Sequence 9), Anna (8) and Leo (7) walk into the Hollow in Backlund. Master is locked, because it needs Sequence 6. Anna picks Normal. They take Tank, Mage, Warrior and Support.
+
+Tom falls to the Vikings, but he stays and watches. The other three beat the druid, and Tom is paid too. Mira gets one piece of a recipe for her own next potion. She needs two, so she comes back in three days for loot, and until then twice a day for cards.
+
+## Common questions
+
+**The chests are locked.** You are on a card run. Your loot is back three days after your last win. If you haven't won and only used up your three tries, it is back at midnight UTC.
+
+**Can we go in with five?** Only into Embers Resurgence. Look at the party size above.
+
+**Can other players attack me inside?** No.
+
+**I'm still a mortal.** The Hollow on Normal lets you in. You get loot, but no acting and no stamps.
+
+**What is the key I keep hearing about?** A dungeon key brings your loot back before the three days are over. Keys are not on sale yet.

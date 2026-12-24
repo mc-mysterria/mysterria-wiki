@@ -1,132 +1,124 @@
 ---
-title: "Money, Wallet and Energy Shards"
-description: "How money works on Mysterria, the LOTM Minecraft server: Coppets, Licks and Verl Dors, the /wallet, selling ores, and earning and spending Energy Shards."
-sidebar:
-    label: Money and Wallet
-    order: 21
+title: "Money"
+description: "Coppets, wallets and vaults on Mysterria: how to earn money, where it goes and how to keep it safe."
 ---
 
-import {Card, CardGrid, Notice, Figure} from '~/components/mdx';
-import shard from '../../../assets/shards/shard.png';
-import walletBalance from '../../../assets/economy/wallet-balance.webp';
-import walletVault from '../../../assets/economy/wallet-vault.webp';
-import walletSell from '../../../assets/economy/wallet-sell-ore.webp';
+import {Figure} from '~/components/mdx';
+import vault from '~/assets/menus/vault.png';
+import wallet from '~/assets/menus/wallet.png';
+import coins from '~/assets/items/coins.png';
 
-Mysterria has two currencies. **Money** (Coppets, Licks and Verl Dors) sits in your `/wallet` and pays for towns, the [Agora](/guides/agora/) and Wild Beyonder trades. **Energy Shards** are an item you get by selling spare Beyonder ingredients to villagers, and they pay for [Secret Order](/guides/orders/) levels and Wild Beyonder trades.
+**Money pays for fees, supplies and favours.** You can't buy your way up a pathway, but you can't climb one without money either.
 
-[Emporium points](/guides/emporium/) are a separate balance that only works in the Brilliant Emporium.
+## The coins
 
-## What are Coppets, Licks and Verl Dors?
+**Coppets** are the small change. A stack of coppets makes a **lick**, and a stack of licks makes a **VerlDor**. (A stack means a full Minecraft stack.)
 
-| Coin | Worth |
-|---|---|
-| **Coppet** | The base unit |
-| **Lick** | 64 Coppets |
-| **Verl Dor** | 64 Licks, or 4,096 Coppets |
+<Figure src={coins} alt="The three coins side by side: a golden VerlDor, a silver lick and a copper coppet." caption="From left to right: VerlDor, lick and coppet. 64 coppets make a lick, and 64 licks make a VerlDor." gui />
 
-Your balance is always counted in Coppets. When a menu shows a price with a `$` sign, such as a town level that asks for `$5000`, it means 5,000 Coppets.
+## Earning
 
-## How do I use my wallet?
+* **Odd jobs:** fishing, harvesting, mining, deliveries. Open to every Beyonder, from the first potion on. Type `/bounty`.
+* **Commissions:** every one you finish pays a little, on top of the acting.
+* **The Coffer:** you can choose money as a reward.
 
-Type `/wallet`. The wallet menu shows your balance and links to the server store and Discord. Click **Balance** to open the vault screen, where you can:
+How much you can earn each day is limited, and the limit grows as you get stronger.
 
-- Click a coin to withdraw it as a physical item.
-- Click a coin item in your inventory to deposit it into your balance.
-- Click a sellable item from your inventory to see its price and confirm the sale.
+## Your wallet
 
-The **Settings** button switches between three looks for the wallet menu.
+`/wallet` shows what you have. Click **Balance** to open the vault: take coins out, put coins in, or sell ore.
 
-<Figure src={walletBalance} alt="The wallet menu with the Balance tooltip showing 1,250.75$" caption="The wallet menu. Hover over Balance to see how much money you hold." contain />
+<Figure src={wallet} alt="The wallet window: your head on the left, and on the right six buttons in two rows, Balance, Rank and Documents above, Server Store, Discord Server and Settings below." caption="The wallet, opened with /wallet. Click the gold coin button, Balance, to open your vault." gui />
 
-<Figure src={walletVault} alt="The vault screen with the Balance tooltip showing 30.00 stored and ores from the bag ready to sell" caption="The vault screen. Click a coin to withdraw it, or a bag item to sell it." contain />
+**Keep your money in the wallet.** Coins are items, so they can be lost or stolen. To pay somebody, type `/pay`, their name and the amount.
 
-<Figure src={walletSell} alt="The sell screen for 8 Diamond Ore with the Sell tooltip showing a price of 16 Coppets" caption="Selling ore. The Sell button shows the price before you confirm." contain />
+## Spending
 
-Physical coins let you pay another player by hand or make trades that ask for a coin. To break a coin into smaller ones, hold **one** coin in your main hand and type `/shatter`. A Verl Dor becomes 64 Licks, and a Lick becomes 64 Coppets.
+* **Brewing.** Every brew has a fee, and you don't get it back if the brew fails.
+* **Rituals.** Replacing a feat in your ritual, once the free replacements are used up.
+* **Wild Beyonders.** Friendly ones trade for coins.
+* **Artifacts.** Crafting one or breaking one open.
+* **The Chemist.**
 
-## How do I make money?
+Stronger potions cost more, so keep some savings before a big brew.
 
-- Sell items anonymously to other players in the [Agora](/guides/agora/), the underground market.
-- Claim [Battle Pass](/guides/battle-pass/) tiers. Free and premium tiers pay from 100 to 1,500 Coppets each.
-- Sell ore in the wallet. It is small but steady.
-- Trade with other players and take part in events.
+## The Chemist
 
-### Which ores can I sell?
+A shopkeeper who sells **supplementary ingredients** for your own pathway, and basic **tonics** for health and spirituality. What you buy is meant for you, not for resale, and each player can only buy so much per week.
 
-Only three ores have a price. Everything else sells for nothing.
+The Chemist never sells main ingredients, recipe books or finished potions. For those you need to hunt, explore, or spend Inspiration.
 
-| Ore | Price per block |
-|---|---|
-| Diamond Ore (and Deepslate Diamond Ore) | 2 Coppets |
-| Emerald Ore (and Deepslate Emerald Ore) | 3 Coppets |
-| Ancient Debris | 5 Coppets |
+## In depth
 
-- Mine diamond and emerald ore with a **Silk Touch** pickaxe, so the ore drops as a block you can sell. Ancient Debris always drops as itself.
-- You can sell up to **512 Coppets' worth per day**. The sell screen shows **Cannot sell** and your remaining daily limit once you reach it.
+### What things cost
 
-## What is money used for?
+In coppets. 64 coppets are 1 lick, and 64 licks are 1 VerlDor.
 
-- Founding and running a [town](/guides/towns/), including extra claims, upkeep and levels.
-- Buying from other players in the [Agora](/guides/agora/) and renting a stall there.
-- [Wild Beyonder](/magic/wild-beyonders/) trades, which cost money, Energy Shards **and** physical Verl Dor coins.
-- Some villager trades (below).
+| For Sequence | Brewing fee | First paid ritual replacement |
+|--------------|-------------|-------------------------------|
+| 9            | 16          |                               |
+| 8            | 28          | 28                            |
+| 7            | 47          | 47                            |
+| 6            | 82          | 82                            |
+| 5            | 140         | 140                           |
+| 4            | 241         | 241                           |
 
-### Do villagers take coins?
+Each further paid replacement for the same ritual costs twice the one before.
 
-Only for some trades. Trades for **enchanted books** and **items with durability** (tools, weapons, armour) cost Coppets instead of emeralds, at 2 Coppets per emerald of the original price. Every other trade still uses emeralds.
+### What you can earn
 
-A villager only trades once its AI is switched off. Trap it in a 2 by 1 space it cannot walk out of.
+* One odd job pays **120**. You get one a day and can save three.
+* The Coffer pays from **200** for beginners to **1000** for the strongest, for each reward you take as money, and there are up to three a week.
+* Every commission you finish pays **30**, up to 60 a day at Sequence 9 and 8, 90 at 7 and 6, and 150 from Sequence 5 on.
 
-### Is there a /shop?
+Compare the two tables: at Sequence 9, one odd job pays for several brews. Money is rarely what holds you back early. Ritual replacements double each time, so a stubborn feat late in the game is worth saving for.
 
-No. Buy building blocks from the **Quartermaster** in the [Agora](/guides/agora/).
+### Selling ore
 
-## Energy Shards
+The wallet buys three kinds of ore, as **whole blocks**. You need Silk Touch for the first two.
 
-<Figure src={shard} alt="A stack of Energy Shards with the item tooltip: a fragment of mystical energy, used as currency for organization upgrades" caption="Energy Shards are a real item in your inventory, not a wallet balance." />
+<Figure src={vault} alt="The vault window: the top row shows the wallet's money as coins, the row below shows the coins and ore blocks from the player's bag, and a gold nugget at the top right is the Tidy coins button." caption="Your vault. Click a coin in the top row to take it out, or a coin or ore from your bag below it to put it in or sell it." gui />
 
-Energy Shards are not stored in `/wallet`. They sit in your inventory or a chest and can be lost or stolen like any other item.
+| Block | Coppets each |
+|-------|--------------|
+| Diamond ore | 2 |
+| Emerald ore | 3 |
+| Ancient debris | 5 |
 
-### How do I get Energy Shards?
+At most 384 coppets a day, and accounts on the same internet connection share that. Your off hand must be empty, and a stack is sold whole.
 
-Sell spare Beyonder ingredients to a **villager with no profession** or a **nitwit**:
+### Paying other players
 
-1. Carry the ingredients you want to sell.
-2. Right-click the villager. A chat message offers to buy them: *"The wandering trader offers to buy N items for X Energy Shards"*.
-3. Click **[Trade All]** in that message, or type `/tradeall`.
-4. A **Trade Preview** menu lists everything it will buy and what each stack is worth. Click a stack to take it out of the deal.
-5. Click **CONFIRM TRADE**. The ingredients are taken and the shards go into your inventory.
+`/pay` works even if they are offline. The fee is 2%, at least 1 coppet, and it comes on top: if you send 100, you pay 102. Above 4,096 coppets you type the command twice.
 
-If you carry nothing it wants, the villager *"finds nothing of interest in your pack"*.
+It is safer than handing over coins. `/shatter` breaks one big coin in your hand into small ones, and **Tidy coins** in the vault joins small ones again.
 
-The villager buys **Pathway ingredients only**, not recipes, potions or other items. Stronger Sequences are worth more:
+### The Chemist in detail
 
-| Ingredient Sequence | Shards each (almost all ingredients) |
-|---|---|
-| Sequence 9 | 10 |
-| Sequence 8 | 15 |
-| Sequence 7 | 20 |
-| Sequence 6 | 25 |
-| Sequence 5 and stronger | 30 |
+* Sells supplementary ingredients of your **main pathway**, from Sequence 9 up to the one you need next, but never stronger than Sequence 5.
+* You can buy **6 ingredients and 6 tonics a week**. The stock resets on Monday.
+* A basic tonic costs 32.
+* It is never a way to make money: the Chemist doesn't buy anything back.
+* One stands in the dungeon hall of each starting city: Backlund, Bayam and Raklev. Only Beyonders can buy.
+* Ingredients cost 12 coppets for Sequence 9, 20 for 8, 34 for 7, 59 for 6 and 101 for 5.
 
-<Notice tone="warn" title="Check the preview">
-The trade takes every matching stack in your inventory. Remove anything you want to keep in the Trade Preview before you confirm, or leave it in a chest first.
-</Notice>
+### What strangers charge
 
-Energy Shards also come from the [Battle Pass](/guides/battle-pass/) (200 to 3,000 shards on many tiers) and from events.
+A lead is cheap, a supplementary ingredient a little cheaper still, a main ingredient about twice as much as a lead, and a recipe book about thirty times: from 288 coppets at Sequence 9 to more than 4,000 at Sequence 4. Strangers from a neighbouring pathway ask a quarter more than your own kind.
 
-### What are Energy Shards used for?
+### Artifact fees
 
-- [Secret Order](/guides/orders/) levels, which cost 50, 200, 1,000 and 5,000 shards for levels 1 to 4, paid into the Order's shared pool.
-- Secret Order extras such as Battle Cry, permanent upgrades, founding a Secret Lair and its teleport crystals.
-- [Wild Beyonder](/magic/wild-beyonders/) trades, together with money and physical Verl Dor coins.
+| Grade | Crafting |
+|-------|----------|
+| 3     | 200      |
+| 2     | 800      |
+| 1     | 3200     |
+| 0     | 12800    |
 
-The Emporium's **Shard of ...** items, such as *Shard of Boon Token*, are not Energy Shards. They are [crafting fragments](/guides/emporium/#what-are-emporium-fragments) for one specific reward.
+Breaking one open costs half of that.
 
-## Related pages
+## Common questions
 
-<CardGrid>
-  <Card title="Brilliant Emporium" text="Spend Emporium points from daily rewards and voting." icon="star" href="/guides/emporium/" />
-  <Card title="Agora" text="The anonymous underground market for player trading." icon="coin" href="/guides/agora/" />
-  <Card title="Battle Pass" text="Quests that pay money, shards, points and Boons." icon="scroll" href="/guides/battle-pass/" />
-</CardGrid>
+**Do prices change?** Brewing fees and ritual replacement prices don't. The Chemist, strangers and artifact fees may be adjusted if the whole server gets much richer or poorer.
+
+**I was owed money and my wallet didn't change.** If the game can't pay you right away, it remembers and pays you later, at the latest when you next join.

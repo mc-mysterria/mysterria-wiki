@@ -1,0 +1,223 @@
+---
+title: "Chained Pathway"
+description: "Every ability of the Chained Pathway on Mysterria in Epoch III, Sequence 9 to 1, in the words of the game."
+sidebar:
+  label: "Chained"
+---
+
+{/* Written by scripts/abilities.py: do not edit by hand */}
+
+import {Figure} from '~/components/mdx';
+import sigil from '~/assets/sigils/chained.webp';
+
+<Figure src={sigil} alt="The emblem of the Chained Pathway" width={160} contain eager />
+
+**Prisoner turned warden. Chains, bindings and a brutal, controlling style of combat.**
+
+A monster on a chain. Bound, you slow and hold foes with chains, ice and curses. Let loose, you become a werewolf at Sequence 7, a zombie at 6 or a wraith at 5 for some seconds.
+
+| At a glance | |
+|--|--|
+| Difficulty | Demanding |
+| Good for | PvP, Control |
+| Mark | Tension, on yourself |
+| Neighbours | [Abyss](/abilities/abyss/) |
+
+Many attacks leave the **mark** above, and stronger abilities use it up for more. You can try any Sequence of this pathway for free. See [Becoming a Beyonder](/magic/becoming-a-beyonder/).
+
+## Sequence 9: Prisoner
+
+### Escapism
+
+End every root, slow and block on flying on yourself, and dash about 6 blocks the way you are moving, or where you look if you stand still, through mobs and players. You cannot use it while stunned or silenced.
+
+### Tension
+
+Passive. From Sequence 8, landing a Chained attack or a fully charged melee hit, or losing 3% health to a hit, adds a Tension link for 8 seconds. You hold 3, up to 5 from Sequence 4. Each makes your forms last 2 seconds longer.
+
+### Lockpick
+
+Face a wall within 4 blocks. After 3 seconds, a door opens in it for 5 seconds that takes you through up to 8 blocks. It does not work in combat, on bedrock or where you are not allowed to build.
+
+### Improvised Weapon
+
+Throw a sharp shiv at the foe you look at within 24 blocks to damage them.
+
+### Explosive Knowledge
+
+Throw a charge up to 12 blocks, at the feet of the foe you look at or onto the ground. One second after it lands, it damages foes within 3.5 blocks and throws them back. It breaks no blocks.
+
+## Sequence 8: Lunatic
+
+### Berserk
+
+For 10 seconds, plus 2 per Tension link, you deal 15% more damage and move 20% faster. Stuns, slows and similar effects on you end 25% sooner. Once a second, a fully charged melee hit strikes twice. Cast again to end it. You can use it again 24 seconds after it ends.
+
+### Chain Lash
+
+Damage every foe within 6 blocks in front of you and slow them for 1.5 seconds. If nobody is in reach, half the cooldown comes back.
+
+## Sequence 7: Werewolf
+
+### Werewolf Transformation
+
+For 10 seconds, plus 2 per Tension link, you deal 20% more damage, move 40% faster and heal 1% health a second. Fully charged melee hits add a claw strike and venom. After it ends, you cannot use any form for 24 seconds.
+
+### Werewolf Claws
+
+Every foe in a 4.5-block cone in front of you takes damage, then venom damage each second for 4 seconds. Another hit starts the venom again. If nobody is in reach, half the cooldown comes back.
+
+### Feral Leap
+
+Leap to the point or foe you look at, up to 12 blocks away. Foes within 3 blocks of where you land take damage and are thrown back.
+
+### Dark Horror
+
+Mark the ground under the foe you look at within 16 blocks. After half a second, a foe still there takes damage and is blinded and slowed for 2 seconds.
+
+### Deviant Body
+
+Passive. Physical hits deal 5% less damage to you, up to 20% less from Sequence 4. Outside combat, you heal 1% health a second. From Sequence 6, fire and drowning cannot hurt you, but lava can. From Sequence 5, you see in the dark.
+
+### Blood Scent
+
+Passive. You deal 15% more damage to foes below 30% health. Within 24 blocks, they glow red for you alone.
+
+### Werewolf Kin
+
+Passive. An ordinary mob that dies with your claw venom in it rises as a wolf that fights for you for 60 seconds. It takes 2 summon control, your limit on summons. You have 3 at Sequence 7.
+
+## Sequence 6: Zombie
+
+### Zombie Transformation
+
+For 10 seconds, plus 2 per Tension link, you take 35% less damage, 40% from Sequence 4, and ignore melee knockback, fire, lava and drowning. Melee hits you take or land also chill the foe. After it ends, you cannot use any form for 24 seconds.
+
+### Ice Control
+
+Throw an icicle at the foe you look at within 30 blocks. It damages them and adds 35 chill. Chill slows from 25, stops them flying from 75 and stuns for 1 second at 100. It fades after 5 seconds.
+
+### Wither Explosion
+
+Black wisps burst out of you. Foes within 6 blocks take damage, then more each second for 4 seconds, and heal 30% less during that time.
+
+### Sludge Creation
+
+Passive. When a hit takes 3% of your health and leaves you below half, sludge spreads under the attacker, or ahead of you if they are far away. For 8 seconds, it slows and damages foes. Once every 30 seconds.
+
+### Undead Manipulation
+
+* Raise an undead where you look within 12 blocks. It fights for you for 2 minutes and takes 3 summon control. If there is no room, your oldest summon leaves.
+* **Zombie:** its hits chill.
+* **Ghost:** from Sequence 5, cast while sneaking. It flies but hits a little weaker.
+
+### Undead Protection
+
+Passive. Undead mobs, even Withers, ignore you unless you attack them. You can also sleep in a bed with monsters nearby.
+
+## Sequence 5: Wraith
+
+### Wraith Transformation
+
+For 10 seconds, plus 2 per Tension link, you can fly, pass through mobs and players, and take half damage from physical hits. For the first 1.5 seconds, you are invisible but cannot attack or cast. After it ends, you cannot use any form for 24 seconds.
+
+### Wraith Shriek
+
+Scream in a 10-block cone in front of you. Every foe in it takes damage. Players are also silenced for 1 second, which breaks a spell they are winding up.
+
+### Vengeful Wraith's Entanglement
+
+Mark the ground under the foe you look at within 20 blocks. A moment later, foes still there take damage, are rooted for 1.5 seconds and cannot fly for 4. Flying foes are pulled down.
+
+### Possession
+
+* Channel at a foe within 8 blocks to take over their body. It drains spirituality, and losing 10% health stops the channel. To leave, type /body.
+* **Player:** must face you and be weaker than you, or equal and at half health or less. Lasts 20 to 90 seconds, longer on weaker ones.
+* **Mob:** ordinary ones only. If its body dies, you return with 1 health.
+
+### Divination
+
+Open a menu of divinations: see danger, find a mob, a player, an ingredient or a Wild Beyonder, or get a clue for your acting.
+
+### Resurrection
+
+Passive. Once every 15 minutes, a killing blow leaves you at 20% health and in Wraith form for 6 seconds instead. From Sequence 2, it works every 10 minutes and leaves you at 35%. It costs 50 Reprieve, a meter that all your death saves share.
+
+## Sequence 4: Puppet
+
+### Poltergeist
+
+Throw five shards, one after another, at the foe you look at within 24 blocks. Each one damages them.
+
+### Clothes Binding
+
+Fire a bolt up to 16 blocks. The first foe it hits is rooted for 1.5 seconds, then takes damage each second for 4 seconds.
+
+### Source of Curses
+
+* Tie yourself to the foe you look at within 16 blocks for 8 seconds, 10 from Sequence 3. They take damage every second, and half the damage you take, up to 20% of their health.
+* **Strike:** cast again once to damage them for 6% of your health.
+* **From Sequence 3:** the tie roots them for 1.5 seconds, and Strike is free, or sneak to pay and hit harder. With an item connected to a player in your off-hand, you curse them anywhere, but only drain them.
+
+### Objectification
+
+Become a doll for 2.5 seconds. Hostile effects on you end and you take half damage, but you cannot move or cast. It uses up all your Tension links, and each takes away 4 madness. You cannot use it while stunned or silenced.
+
+### Madness Binding
+
+* **Place:** put a seal on yourself, or on the player you look at within 15 blocks if they accept. Sneak to always seal yourself. For 2 hours of play, it takes in up to 10% madness, up to 40% for 5 hours at Sequence 1. If it gets too full, all your seals break, and each costs you 5 madness.
+* **Manage:** lift a seal for 5 madness.
+
+## Sequence 3: Disciple of Silence
+
+### Silent Curse Brewing
+
+Passive. After 60 minutes without writing in chat, your next Source of Curses lasts twice as long and shares up to 30% of the foe's health instead of 20%. Any message starts the wait again. Offline time counts a third.
+
+### Object Possession
+
+The player you look at within 16 blocks cannot use the last ability they cast in the past 10 seconds, for 6 seconds. It does not work on abilities without a cooldown. Look at a player while holding it to see which ability it would be.
+
+### Transfiguration Curse
+
+Turn the foe you look at, or the nearest in front of you, within 12 blocks into a small animal, a player for 3 seconds, a mob for 6. They cannot cast or fly and deal 75% less damage. Losing 10% health ends it. Bosses are immune. From Sequence 2, it hits 3 foes within 24 blocks.
+
+## Sequence 2: Ancient Bane
+
+### Bane
+
+Passive. Enemy players within 48 blocks gain Dread, faster when close and three times faster while they look at you. At 30, their spells cost more. At 60, they gain 1 madness a second. At 100, they are silenced for 2 seconds and drop to 50. Look at them to see their Dread.
+
+### Spirit Influence
+
+Every foe within 24 blocks takes damage, is pulled up to 6 blocks toward you, loses invisibility and glows for 6 seconds. Players who left their body are forced back into it. Stronger concealment still hides them. If nobody is hit, half the cooldown comes back.
+
+### Core Understanding
+
+Turn an item connected to a player into a Doll of them. The item is used up. The Doll lasts up to 12 hours and works like any connected item, for example with Source of Curses.
+
+## Sequence 1: Abomination
+
+### True Form
+
+For 10 seconds, plus 2 per Tension link, you reach 3 blocks further, deal 15% more damage and take 25% less. Every 3 seconds, a fully charged melee hit strikes all foes within 3 blocks of it. After it ends, you cannot use any form for 24 seconds.
+
+### Abominable Roar
+
+Every foe within 16 blocks, or 24 in True Form, takes damage and is silenced and slowed for 2 seconds. Players also gain 15 Dread. If nobody is hit, half the cooldown comes back.
+
+### Area Sealing
+
+Seal the area within 24 blocks, 32 in True Form, for 12 seconds. Foes inside cannot walk or teleport out, and enemy players cannot come in. Players who keep trying break through. It drains 1% of your spirituality a second. Cast again to end it.
+
+### Spirituality Deviation
+
+Toggle. Foes within 16 blocks are slowed, and every 6 seconds they cannot fly for up to 2 seconds. Players' teleports and movement spells fail until they have tried several times. It drains 0.5% of your spirituality a second.
+
+### Deviant Authority
+
+Passive. An ordinary mob you kill within 16 blocks rises as a zombie that fights for you for 30 seconds, if you have 3 summon control free.
+
+---
+
+These are the texts of the game itself. Numbers can still change while the epoch is being balanced. If the page and the game disagree, the game is right.

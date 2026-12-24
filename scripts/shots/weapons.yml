@@ -1,0 +1,275 @@
+# Guns, swords and the tables that make them.
+# The Weaponsmith Table paints its state into the title: the glyph lists are the output of BoardArt (mystical-weaponry)
+# for one invented player, Mira, on her way to a Klein's Repeater. If the board changes there, build them again.
+menus/weaponsmith:
+  rows: 6
+  glyphs: [mw_board_main_en, {id: mw_board_draft_short_139, shift: 0}, {id: mw_board_vortex_locked_139, shift: 110}]
+  title: Weaponsmith Table
+  title_color: '#f3ead2'
+  hover: 8
+  tooltip_style: mysticalweaponry:gunsmith
+  tooltip: ['#ffaa00|Ammunition', '#aaaaaa|Press rounds from their materials,', '#aaaaaa|or bind rounds to a Beyonder ingredient', '#aaaaaa|to make Beyonder rounds.']
+menus/weaponsmith-blueprints:
+  rows: 6
+  glyphs: [mw_board_blueprints_en, {id: mw_board_klein_repeater_have_20, shift: 0}, {id: mw_board_tier_1_20, shift: 0}, {id: mw_board_deathknell_plain_20, shift: 55}, {id: mw_board_tier_1_20, shift: 55}, {id: mw_board_mystical_shotgun_have_20, shift: 110}, {id: mw_board_tier_1_20, shift: 110}, {id: mw_board_steam_rifle_plain_55, shift: 0}, {id: mw_board_tier_2_55, shift: 0}, {id: mw_board_lemat_carbine_plain_55, shift: 55}, {id: mw_board_tier_2_55, shift: 55}, {id: mw_board_steam_chatterbox_plain_55, shift: 110}, {id: mw_board_tier_2_55, shift: 110}, {id: mw_board_mondragon_rifle_plain_90, shift: 0}, {id: mw_board_tier_2_90, shift: 0}, {id: mw_board_winter_is_coming_plain_90, shift: 55}, {id: mw_board_tier_3_90, shift: 55}, {id: mw_board_seal_locked_90, shift: 89}, {id: mw_board_cannon_gun_plain_90, shift: 110}, {id: mw_board_tier_3_90, shift: 110}, {id: mw_board_seal_locked_90, shift: 144}, {id: mw_board_inevitable_gun_139, shift: 110}, {id: mw_board_count_2_153, shift: 19}, {id: mw_board_count_3_153, shift: 49}, {id: mw_board_count_0_153, shift: 79}]
+  title: Blueprints
+  title_color: '#f3ead2'
+  hover: 8
+  tooltip_style: mysticalweaponry:gunsmith
+  tooltip:
+    - '#b078ff|Mystical Shotgun'
+    - ''
+    - '#aaaaaa|Parts:'
+    - [['#55ff55', '  ✔ 1× Shotgun Barrel '], ['#555555', '(you have 1)']]
+    - [['#55ff55', '  ✔ 1× Shotgun Pump '], ['#555555', '(you have 1)']]
+    - [['#ff5555', '  ✘ 1× Shotgun Receiver '], ['#555555', '(you have 0)']]
+    - [['#ff5555', '  ✘ 1× Shotgun Stock '], ['#555555', '(you have 0)']]
+    - ''
+    - '#ffff55|Click to forge its parts.'
+menus/weaponsmith-draft:
+  rows: 6
+  glyphs: [mw_board_draft_en, {id: mw_board_klein_repeater_carried_20, shift: 0}, {id: mw_board_tier_1_20, shift: 0}, {id: mw_board_tick_41, shift: 39}, {id: mw_board_deathknell_can_20, shift: 55}, {id: mw_board_tier_1_20, shift: 55}, {id: mw_board_price_can_2_41, shift: 85}, {id: mw_board_digit_1_43, shift: 92}, {id: mw_board_digit_2_43, shift: 98}, {id: mw_board_mystical_shotgun_can_20, shift: 110}, {id: mw_board_tier_1_20, shift: 110}, {id: mw_board_price_can_2_41, shift: 140}, {id: mw_board_digit_1_43, shift: 147}, {id: mw_board_digit_2_43, shift: 153}, {id: mw_board_steam_rifle_poor_55, shift: 0}, {id: mw_board_tier_2_55, shift: 0}, {id: mw_board_price_poor_2_76, shift: 30}, {id: mw_board_digit_2_78, shift: 37}, {id: mw_board_digit_0_78, shift: 43}, {id: mw_board_lemat_carbine_poor_55, shift: 55}, {id: mw_board_tier_2_55, shift: 55}, {id: mw_board_price_poor_2_76, shift: 85}, {id: mw_board_digit_2_78, shift: 92}, {id: mw_board_digit_0_78, shift: 98}, {id: mw_board_steam_chatterbox_poor_55, shift: 110}, {id: mw_board_tier_2_55, shift: 110}, {id: mw_board_price_poor_2_76, shift: 140}, {id: mw_board_digit_2_78, shift: 147}, {id: mw_board_digit_0_78, shift: 153}, {id: mw_board_mondragon_rifle_poor_90, shift: 0}, {id: mw_board_tier_2_90, shift: 0}, {id: mw_board_price_poor_2_111, shift: 30}, {id: mw_board_digit_2_113, shift: 37}, {id: mw_board_digit_0_113, shift: 43}, {id: mw_board_winter_is_coming_poor_90, shift: 55}, {id: mw_board_tier_3_90, shift: 55}, {id: mw_board_seal_locked_90, shift: 89}, {id: mw_board_price_poor_2_111, shift: 85}, {id: mw_board_digit_3_113, shift: 92}, {id: mw_board_digit_0_113, shift: 98}, {id: mw_board_cannon_gun_poor_90, shift: 110}, {id: mw_board_tier_3_90, shift: 110}, {id: mw_board_seal_locked_90, shift: 144}, {id: mw_board_price_poor_2_111, shift: 140}, {id: mw_board_digit_3_113, shift: 147}, {id: mw_board_digit_0_113, shift: 153}, {id: mw_board_count_1_194, shift: 42}, {id: mw_board_count_4_194, shift: 49}, {id: mw_board_count_3_194, shift: 69}, {id: mw_board_count_0_194, shift: 93}]
+  title: Draft a blueprint
+  title_color: '#f3ead2'
+  items: {54: 'mysticalweaponry:gui/board/klein_repeater_1', 55: 'mysticalweaponry:repeaterbarrel', 56: 'mysticalweaponry:repeatergrip'}
+  hover: 8
+  tooltip_style: mysticalweaponry:gunsmith
+  tooltip:
+    - '#55ffff|Mystical Shotgun'
+    - [['#aaaaaa', 'Costs '], ['#ffffff', '12'], ['#aaaaaa', " Gunsmith's Notes I"]]
+    - '#55ff55|You have 17/12'
+    - '#555555|Higher-tier Notes count too.'
+    - ''
+    - '#ffff55|Click to draft it.'
+menus/weaponsmith-parts:
+  rows: 6
+  glyphs: [mw_board_forge, {id: mw_board_tree_4_59, shift: 14}, {id: mw_board_klein_repeater_have_26, shift: 55}, {id: mw_board_tier_1_26, shift: 55}, {id: mw_board_card_30_have_1_79, shift: 0}, {id: mw_board_repeaterbarrel_have_90, shift: 5}, {id: mw_board_tick_107, shift: 19}, {id: mw_board_card_30_have_1_79, shift: 43}, {id: mw_board_repeatercylinder_have_90, shift: 48}, {id: mw_board_tick_107, shift: 62}, {id: mw_board_frame_30_76, shift: 84}, {id: mw_board_card_30_plain_1_79, shift: 87}, {id: mw_board_repeaterframe_plain_91, shift: 92}, {id: mw_board_card_30_plain_1_79, shift: 130}, {id: mw_board_repeatergrip_plain_91, shift: 135}, {id: mw_board_chip_tempered_steel_ok_136, shift: 31}, {id: mw_board_digit_6_142, shift: 53}, {id: mw_board_chip_precision_gear_ok_136, shift: 64}, {id: mw_board_digit_6_142, shift: 86}, {id: mw_board_chip_coiled_spring_ok_136, shift: 97}, {id: mw_board_digit_3_142, shift: 119}, {id: mw_board_chip_gunsmith_oil_ok_156, shift: 31}, {id: mw_board_digit_2_162, shift: 53}, {id: mw_board_chip_brass_ok_156, shift: 64}, {id: mw_board_digit_9_162, shift: 86}, {id: mw_board_chip_breeze_rod_ok_156, shift: 97}, {id: mw_board_digit_1_162, shift: 119}, {id: mw_board_act_forge_on_178, shift: 55}]
+  title: Part forge
+  title_color: '#f3ead2'
+  hover: 80
+  tooltip_style: mysticalweaponry:gunsmith
+  tooltip:
+    - '#ffaa00|Forge: Repeater Frame'
+    - '#aaaaaa|Materials:'
+    - [['#55ff55', '  ✔ 6× Tempered Steel '], ['#555555', '(you have 14)']]
+    - [['#55ff55', '  ✔ 6× Precision Gear '], ['#555555', '(you have 13)']]
+    - [['#55ff55', '  ✔ 3× Coiled Spring '], ['#555555', '(you have 7)']]
+    - [['#55ff55', "  ✔ 2× Gunsmith's Oil "], ['#555555', '(you have 4)']]
+    - [['#55ff55', '  ✔ 9× Brass '], ['#555555', '(you have 21)']]
+    - [['#55ff55', '  ✔ 1× Breeze Rod '], ['#555555', '(you have 2)']]
+    - ''
+    - '#ffff55|Click to forge one.'
+menus/weaponsmith-assembly:
+  rows: 6
+  glyphs: [mw_board_assembly, {id: mw_board_result_have_1_27, shift: 91}, {id: mw_board_gun_klein_repeater_have_41, shift: 93}, {id: mw_board_tick_67, shift: 134}, {id: mw_board_act_assemble_on_93, shift: 55}]
+  title: Assembly bench
+  title_color: '#f3ead2'
+  items:
+    10: 'mysticalweaponry:repeaterbarrel'
+    11: 'mysticalweaponry:repeatercylinder'
+    12: 'mysticalweaponry:repeaterframe'
+    19: 'mysticalweaponry:repeatergrip'
+    54: 'mysticalweaponry:blueprint'
+    55: {item: 'mysticalweaponry:temperedsteel', count: 2}
+    56: {item: 'mysticalweaponry:brass', count: 3}
+    57: 'mysticalweaponry:coiledspring'
+    58: {item: 'mysticalweaponry:gunsmithnotesi', count: 2}
+    59: {item: 'mysticalweaponry:gunsmithnotesii', count: 3}
+    81: iron_sword
+    82: iron_pickaxe
+    83: {item: bread, count: 12}
+    84: {item: torch, count: 31}
+  hover: 44
+  tooltip_style: mysticalweaponry:gunsmith
+  tooltip: [[['#ffaa00', 'Assembly bench', bold]], '#ffff55|Click to assemble']
+menus/weaponsmith-ammunition:
+  rows: 6
+  glyphs: [mw_board_ammo, {id: mw_board_press_have_19, shift: 0}, {id: mw_board_shotgunshells_have_22, shift: 5}, {id: mw_board_digit_6_40, shift: 12}, {id: mw_board_press_plain_19, shift: 33}, {id: mw_board_riflerounds_plain_22, shift: 38}, {id: mw_board_pale_6_40, shift: 45}, {id: mw_board_press_frame_17, shift: 64}, {id: mw_board_press_have_19, shift: 66}, {id: mw_board_pistolrounds_have_22, shift: 71}, {id: mw_board_digit_1_40, shift: 75}, {id: mw_board_digit_2_40, shift: 81}, {id: mw_board_press_plain_19, shift: 99}, {id: mw_board_revolverrounds_plain_22, shift: 104}, {id: mw_board_pale_5_40, shift: 111}, {id: mw_board_press_plain_19, shift: 132}, {id: mw_board_heavyrounds_plain_22, shift: 137}, {id: mw_board_pale_3_40, shift: 144}, {id: mw_board_slip_have_53, shift: 91}, {id: mw_board_pistolrounds_ap_63, shift: 102}, {id: mw_board_digit_1_68, shift: 123}, {id: mw_board_digit_2_68, shift: 129}, {id: mw_board_act_press_on_93, shift: 55}]
+  title: Ammunition
+  title_color: '#f3ead2'
+  items:
+    28: {item: 'mysticalweaponry:pistolrounds', count: 24}
+    30: iron_ingot
+    54: {item: 'mysticalweaponry:kleincartridgecase', count: 8}
+    55: {item: 'mysticalweaponry:kleincartridgecore', count: 8}
+    56: {item: gunpowder, count: 16}
+    57: {item: 'mysticalweaponry:shotgunshellcase', count: 6}
+    58: {item: 'mysticalweaponry:shotgunpellets', count: 6}
+    59: {item: iron_ingot, count: 9}
+    81: 'mysticalweaponry:kleinsrepeater'
+    82: iron_pickaxe
+    83: {item: bread, count: 12}
+    84: {item: torch, count: 31}
+menus/weaponsmith-workshop:
+  rows: 6
+  glyphs: [mw_board_workshop, {id: mw_board_gun_sheet_have_19, shift: 0}, {id: mw_board_gun_klein_repeater_have_27, shift: 45}, {id: mw_board_tally_poor_19, shift: 110}, {id: mw_board_slot_30_plain_58, shift: 0}, {id: mw_board_kind_muzzle_66, shift: 5}, {id: mw_board_slot_30_plain_58, shift: 43}, {id: mw_board_kind_barrel_66, shift: 48}, {id: mw_board_slot_30_plain_58, shift: 87}, {id: mw_board_kind_action_66, shift: 92}, {id: mw_board_slot_30_have_58, shift: 130}, {id: mw_board_att_tube_magazine_have_66, shift: 135}, {id: mw_board_act_fit_off_93, shift: 55}]
+  title: Workshop
+  title_color: '#f3ead2'
+  items:
+    10: 'mysticalweaponry:kleinsrepeater'
+    '10': 'mysticalweaponry:item/kleinsrepeater_att_tube_magazine'  # the fitted magazine, a second model over the gun
+    54: {item: 'mysticalweaponry:temperedsteel', count: 5}
+    55: {item: 'mysticalweaponry:precisiongear', count: 4}
+    56: {item: 'mysticalweaponry:brass', count: 11}
+    57: {item: 'mysticalweaponry:pistolrounds', count: 36}
+    82: iron_pickaxe
+    83: {item: bread, count: 12}
+    84: {item: torch, count: 31}
+  hover: 26
+  tooltip_style: mysticalweaponry:gunsmith
+  tooltip:
+    - '#ffaa00|Feed'
+    - [['#aaaaaa', 'Fitted: '], ['#ffffff', 'Extended Tube Magazine']]
+    - '#ff5555|  Reload time +15%'
+    - '#55ff55|  Magazine +3 rounds'
+    - '#aaaaaa|Unlocked on this gun: 1/2'
+    - ''
+    - '#ffff55|Click to see the parts.'
+
+# Mira's friend Tom at the Bladesmith's Table, with the longsword's Blueprint and Blade
+menus/bladesmith:
+  rows: 3
+  glyphs: [swords_forge_6]
+  title: Bladesmith's Table
+  title_x: 44
+  title_color: '#f6d9a8'
+  items: {10: 'swordsproto:longsword', 11: 'swordsproto:twin_blades', 12: 'swordsproto:greatsword', 14: 'swordsproto:nodachi', 15: 'swordsproto:naginata', 16: 'swordsproto:daggers',
+    27: {item: 'swordsproto:gui/notes_1', count: 9}, 28: {item: 'swordsproto:gui/notes_2', count: 2}, 29: {item: iron_ingot, count: 31}, 30: {item: coal, count: 18}, 54: iron_sword, 55: iron_pickaxe, 56: {item: cooked_beef, count: 7}}
+  hover: 16
+  tooltip_style: swordsproto:forge
+  tooltip: ['Nightwhisper Daggers', '#aaaaaa|Blueprint tier II: 14 Notes', '#555555|  Blade', '#555555|  Guard', '#555555|  Grip', '', '#ffff55|Click to open its page']
+menus/bladesmith-sword:
+  rows: 3
+  glyphs: [swords_page]
+  title: Knight's Longsword
+  title_x: 41
+  title_color: '#f6d9a8'
+  items: {9: 'swordsproto:gui/blueprint', 11: 'swordsproto:gui/part_blade', 13: 'swordsproto:gui/part_guard_missing', 15: 'swordsproto:gui/part_grip_missing', 17: 'swordsproto:gui/assemble_missing',
+    27: 'swordsproto:gui/blueprint', 28: 'swordsproto:gui/part_blade', 29: {item: iron_ingot, count: 19}, 30: {item: coal, count: 10}, 31: {item: gold_ingot, count: 2}, 32: {item: 'swordsproto:gui/notes_2', count: 2}, 54: iron_sword, 55: iron_pickaxe, 56: {item: cooked_beef, count: 6}}
+
+guns/kleins-repeater:
+  grid: [{item: 'mysticalweaponry:kleinsrepeater', fit: true}]
+  size: 96
+  slots: false
+guns/deathknell:
+  grid: [{item: 'mysticalweaponry:deathknell', fit: true}]
+  size: 96
+  slots: false
+guns/mystical-shotgun:
+  grid: [{item: 'mysticalweaponry:mysticalshotgun', fit: true}]
+  size: 96
+  slots: false
+guns/steam-rifle:
+  grid: [{item: 'mysticalweaponry:steamrifle', fit: true}]
+  size: 96
+  slots: false
+guns/le-mat-carbine:
+  grid: [{item: 'mysticalweaponry:lematcarbine', fit: true}]
+  size: 96
+  slots: false
+guns/steam-chatterbox:
+  grid: [{item: 'mysticalweaponry:steamchatterbox', fit: true}]
+  size: 96
+  slots: false
+guns/mondragon-marksman:
+  grid: [{item: 'mysticalweaponry:mondragonrifle', fit: true}]
+  size: 96
+  slots: false
+guns/winter-is-coming:
+  grid: [{item: 'mysticalweaponry:winteriscoming', fit: true}]
+  size: 96
+  slots: false
+guns/cannon-gun:
+  grid: [{item: 'mysticalweaponry:cannongun', fit: true}]
+  size: 96
+  slots: false
+guns/inevitable-gun:
+  grid: [{item: 'mysticalweaponry:inevitablegun', fit: true}]
+  size: 96
+  slots: false
+guns/all:
+  grid: ['mysticalweaponry:kleinsrepeater', 'mysticalweaponry:deathknell', 'mysticalweaponry:mysticalshotgun', 'mysticalweaponry:steamrifle', 'mysticalweaponry:lematcarbine', 'mysticalweaponry:steamchatterbox', 'mysticalweaponry:mondragonrifle', 'mysticalweaponry:winteriscoming', 'mysticalweaponry:cannongun']
+  fit: true
+  size: 48
+  cols: 3
+swords/knights-longsword:
+  grid: [{item: 'swordsproto:longsword', fit: true}]
+  size: 96
+  slots: false
+swords/twin-fangs:
+  grid: [{item: 'swordsproto:twin_blades', fit: true}]
+  size: 96
+  slots: false
+swords/moonlit-nodachi:
+  grid: [{item: 'swordsproto:nodachi', fit: true}]
+  size: 96
+  slots: false
+swords/jade-naginata:
+  grid: [{item: 'swordsproto:naginata', fit: true}]
+  size: 96
+  slots: false
+swords/nightwhisper-daggers:
+  grid: [{item: 'swordsproto:daggers', fit: true}]
+  size: 96
+  slots: false
+swords/cathedral-greatsword:
+  grid: [{item: 'swordsproto:greatsword', fit: true}]
+  size: 96
+  slots: false
+swords/galebound-tachi:
+  grid: [{item: 'swordsproto:gale_tachi', fit: true}]
+  size: 96
+  slots: false
+swords/starless-katana:
+  grid: [{item: 'swordsproto:void_katana', fit: true}]
+  size: 96
+  slots: false
+swords/all:
+  grid: ['swordsproto:longsword', 'swordsproto:twin_blades', 'swordsproto:nodachi', 'swordsproto:naginata', 'swordsproto:daggers', 'swordsproto:greatsword', 'swordsproto:gale_tachi', 'swordsproto:void_katana']
+  fit: true
+  size: 48
+  cols: 4
+items/rounds:
+  grid: ['mysticalweaponry:pistolrounds', 'mysticalweaponry:revolverrounds', 'mysticalweaponry:riflerounds', 'mysticalweaponry:shotgunshells', 'mysticalweaponry:heavyrounds']
+items/special-rounds:
+  # Armor Piercing, Exorcist, Demon Hunter, Implosive / Deprivation, Aging, Deceiving, Spirit Control
+  grid: ['mysticalweaponry:revolverroundsap', 'mysticalweaponry:revolverroundsexorcist', 'mysticalweaponry:revolverroundsdemonhunter', 'mysticalweaponry:revolverroundsimplosive', 'mysticalweaponry:revolverroundsdeprivation', 'mysticalweaponry:revolverroundsaging', 'mysticalweaponry:revolverroundsdeceiving', 'mysticalweaponry:revolverroundsspiritcontrol']
+  cols: 4
+items/gun-materials:
+  # steel, gear, spring, oil / brass, filament, core, essence / the three Notes
+  grid: ['mysticalweaponry:temperedsteel', 'mysticalweaponry:precisiongear', 'mysticalweaponry:coiledspring', 'mysticalweaponry:gunsmithoil', 'mysticalweaponry:brass', 'mysticalweaponry:aetherfilament', 'mysticalweaponry:resonantcore', 'mysticalweaponry:volatileessence', 'mysticalweaponry:gunsmithnotesi', 'mysticalweaponry:gunsmithnotesii', 'mysticalweaponry:gunsmithnotesiii']
+  cols: 4
+
+build/bladesmith-table:
+  recipe: [[null, bricks, null], [blast_furnace, leather, anvil], [smooth_stone, smooth_stone, smooth_stone]]
+  result: 'swordsproto:bladesmith_table'
+build/ammo-pouch:
+  recipe: [[string, leather, string], [leather, null, leather], [leather, leather, leather]]
+  result: 'mysticalweaponry:ammopouch'
+build/bounty-board:
+  recipe: [[paper, paper, paper], [stick, lectern, stick]]
+  result: lectern
+build/practice-dummy:
+  recipe: [[null, hay_block, null], [stick, armor_stand, stick], [null, target, null]]
+  result: target
+build/tempered-steel:
+  recipe: [[iron_ingot, coal_block, iron_ingot], [null, blaze_powder, null], [iron_ingot, coal_block, iron_ingot]]
+  result: {item: 'mysticalweaponry:temperedsteel', count: 2}
+build/precision-gear:
+  recipe: [[null, 'mysticalweaponry:brass', null], ['mysticalweaponry:brass', 'mysticalweaponry:temperedsteel', 'mysticalweaponry:brass'], [null, 'mysticalweaponry:brass', null]]
+  result: {item: 'mysticalweaponry:precisiongear', count: 2}
+build/coiled-spring:
+  recipe: [[null, string, null], [null, 'mysticalweaponry:temperedsteel', null], [null, string, null]]
+  result: {item: 'mysticalweaponry:coiledspring', count: 2}
+build/gunsmith-oil:
+  recipe: [[slime_ball, ink_sac, slime_ball], [null, glass_bottle, null]]
+  result: {item: 'mysticalweaponry:gunsmithoil', count: 2}
+build/brass:
+  recipe: [[copper_ingot, copper_ingot], [copper_ingot, gold_ingot]]
+  result: {item: 'mysticalweaponry:brass', count: 4}
+build/cleaning-kit:
+  recipe: [[null, white_wool, null], [null, 'mysticalweaponry:gunsmithoil', null], [null, stick, null]]
+  result: {item: 'mysticalweaponry:cleaningkit', count: 2}
+build/courier-horn:
+  recipe: [[prismarine_shard], [prismarine_shard, prismarine_shard]]
+  result: goat_horn
