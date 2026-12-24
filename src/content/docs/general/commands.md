@@ -65,7 +65,7 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/pay <player> <amount>` | Send money. A fee of 2% comes on top, at least 1 coppet |
 | `/shatter` | Break one VerlDor or lick into 64 smaller coins. Hold just that one coin in your hand |
 | `/emporium` | The points shop |
-| `/vote` | Vote for the server |
+| `/vote` | Vote for the server and get Emporium points |
 | `/battlepass` | The Battle Pass |
 | `/refer <player>` | Name the friend who invited you |
 
@@ -120,6 +120,9 @@ If you are stuck in a wall, `/stuck` only helps in a dungeon. Anywhere else, ask
 | `/mwskin`, `/swordskin` | Skins        |
 | `/mwsettings`, `/swords hud` | What you see on screen in a fight |
 | `/titles` | Choose a title |
+| `/cosmetics` | Choose what you wear from the store |
+| `/emote` | Your emotes. The Quick Actions key opens them too, G unless you changed it |
+| `/kills` | The players you have killed |
 | `/togglearmor` | Hide your armour. Only for players who bought this in the store |
 | `/skin <name>` | Change your skin |
 | `/advancements` | Every advancement. Your rituals use some of them |
@@ -144,6 +147,8 @@ If you are stuck in a wall, `/stuck` only helps in a dungeon. Anywhere else, ask
 | `/heads` | Decorative heads for a bone each |
 
 ## Only in the lobby
+
+On the Duels server, `/pvp` shows every command for duels. See [Duels and BedWars](/guides/duels-and-bedwars/).
 
 `/verify` links your Discord and the website. `/register` and `/login` are for players without a bought Minecraft account.
 
