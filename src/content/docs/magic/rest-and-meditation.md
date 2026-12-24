@@ -9,10 +9,7 @@ After a fight, meditate. It fills your [spirituality](/magic/spirituality/) from
 
 ## How to meditate
 
-1. Open the grimoire, go to **Abilities** and take the **Cogitation** item.
-2. Right-click with it and stand still. It needs about four seconds to start.
-
-After that you get about 45% of your spirituality every minute and lose about 9 strain, the kind of madness that fades with time. You also become less tired.
+Open the grimoire, go to **Abilities** and take the **Cogitation** item. Right-click with it and stand still. It needs about four seconds to start. After that you get about 45% of your spirituality every minute and lose about 9 strain, the kind of madness that fades with time. You also become less tired.
 
 It stops when you move, even a little, when something hits you, when you attack, or when you enter a fight. There is no cooldown, so you can start again right away. Everybody can see you while you do it.
 
