@@ -29,9 +29,9 @@ Your position in the church matters too. The leader gets the full effect, co-lea
 
 If your pathway lets you form a lasting group, its members can take away up to a fifth of the Burden.
 
-Two habits help as well, and you can do them alone. The first is to sleep at home. Use the bed where you respawn, and sleep until the end. The second is to [meditate](/magic/rest-and-meditation/) within a few blocks of a brewing altar, without being interrupted. Meditation doesn't remove the Burden directly. It is the habit that counts.
+Three habits help as well, and you can do them alone. The first is to sleep at home. Use the bed where you respawn, and sleep until the end. The second is to [meditate](/magic/rest-and-meditation/) within a few blocks of a brewing altar, without being interrupted. Meditation doesn't remove the Burden directly. It is the habit that counts. The third is the weekly [reaffirmation rite](/magic/rest-and-meditation/), which takes away a tenth of the Burden for 14 days.
 
-You have to do a habit on at least 4 days out of the last 14. Each of the two can take away about a seventh of the Burden. At Sequence 4 you will notice that. At the highest Sequences habits alone aren't enough, and you need a church. You can use all of these together.
+You have to sleep or meditate like this on at least 4 days out of the last 14, and each of the two takes away about a seventh of the Burden. At Sequence 4 you will notice that. At the highest Sequences habits alone aren't enough, and you need a church. You can use all of these together.
 
 ## How to be an anchor for your church
 

@@ -1722,14 +1722,13 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     columns: 2 26rem;
     column-gap: clamp(32px, 5vw, 72px);
 }
-:root[data-has-hero] .sl-markdown-content > :is(h2, .sl-heading-wrapper) {
+:root[data-has-hero] .sl-markdown-content > section {
+    margin: 0 0 2.4em;
+    break-inside: avoid;
+}
+:root[data-has-hero] .sl-markdown-content :is(h2, .sl-heading-wrapper) {
     margin-top: 0;
     font-size: 21px;
-    break-after: avoid;
-}
-:root[data-has-hero] .sl-markdown-content > p {
-    margin-bottom: 2.4em;
-    break-inside: avoid;
 }
 
 /* columns, not a grid: the sections are 4 to 22 pages long, and a grid would leave holes beside the long ones */

@@ -10,7 +10,7 @@ export const sidebar = [
     {
         label: 'Start here',
         collapsed: true,
-        items: ['general/start-here', 'general/start', 'general/commands', 'guides/inviting-a-friend'],
+        items: ['general/start-here', 'general/start', 'general/commands', 'guides/small-features-and-limits', 'guides/inviting-a-friend'],
     },
     {
         label: 'Getting Stronger',
@@ -63,6 +63,7 @@ export const sidebar = [
             'guides/cosmos-incursions',
             'magic/crimson-moon',
             'guides/tides',
+            'guides/duels-and-bedwars',
         ],
     },
     {
@@ -97,7 +98,7 @@ export const sidebar = [
     {
         label: 'Towns and Company',
         collapsed: true,
-        items: ['guides/towns', 'guides/orders', 'guides/energy-shards', 'magic/churches', 'guides/titles', 'magic/chronicle'],
+        items: ['guides/towns', 'guides/orders', 'guides/energy-shards', 'magic/churches', 'guides/titles', 'guides/cosmetics', 'magic/chronicle'],
     },
     {
         label: 'Power and Secrets',
