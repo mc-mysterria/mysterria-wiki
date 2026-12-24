@@ -1492,6 +1492,107 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     font-weight: 650;
 }
 
+/* Smart search: the switch in the bar, the row that asks John, and his answer in its place */
+.ws-smart {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 8px;
+    color: var(--arc-muted);
+    font: 600 13px/1 var(--arc-body);
+    cursor: pointer;
+}
+
+.ws-smart:has(:checked) {
+    color: var(--arc-ink);
+}
+
+.ws-smart input {
+    appearance: none;
+    width: 30px;
+    height: 18px;
+    margin: 0;
+    padding: 2px;
+    border-radius: 9px;
+    background: color-mix(in oklab, var(--arc-ink) 22%, transparent);
+    cursor: pointer;
+}
+
+.ws-smart input::before {
+    content: "";
+    display: block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--arc-ink);
+    transition: transform .15s;
+}
+
+.ws-smart input:checked {
+    background: var(--acc-ink);
+}
+
+.ws-smart input:checked::before {
+    background: var(--q-popbg, var(--arc-pop));
+    transform: translateX(12px);
+}
+
+.ws-smart input:focus-visible {
+    outline: 2px solid var(--acc-ink);
+    outline-offset: 2px;
+}
+
+.ws-ask {
+    width: 100%;
+    border: 0;
+    background: none;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.ws-answer {
+    margin-bottom: 8px;
+    padding: 10px 12px 14px;
+    border-bottom: var(--arc-bw, 1px) solid var(--arc-line);
+    font-size: 15px;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.ws-answer :is(p, ul, ol) {
+    margin: 0 0 10px;
+}
+
+.ws-answer :is(ul, ol) {
+    padding-left: 22px;
+}
+
+.ws-answer a {
+    color: var(--acc-ink);
+}
+
+.ws-answer .ws-answer__caution {
+    margin: 0;
+    color: var(--arc-muted);
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .ws-bar {
+        flex-wrap: wrap;
+        padding-bottom: 12px;
+    }
+
+    .ws-input {
+        flex-basis: calc(100% - 32px);
+    }
+
+    .ws-smart {
+        margin-right: auto;
+    }
+}
+
 /* the landing page's search field: the same search, as a wide field beside the Quick Start */
 .landing-search {
     display: inline-flex;

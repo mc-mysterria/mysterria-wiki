@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is an Astro project using the Starlight documentation theme for the Mysterria Minecraft server documentation website. The site is built as a static site and served by a Cloudflare Worker (static assets only), in English only since Epoch III (owner, 2026-12-22). The nginx container on Coolify is the fallback.
+This is an Astro project using the Starlight documentation theme for the Mysterria Minecraft server documentation website. The site is built as a static site and served by a Cloudflare Worker (static assets, plus `/assistant/ask` for Smart search), in English only since Epoch III (owner, 2026-12-22). The nginx container on Coolify is the fallback.
 
 ## Development Commands
 
@@ -74,7 +74,8 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
   ThemeSelect, MobileMenuFooter, Hero, Footer, Search, and TableOfContents and
   MobileTableOfContents wrapped in TocGate), registered in `astro.config.mjs`.
   Search is the wiki's own, with no Pagefind: `src/pages/search/en.json.ts` indexes every section, `src/lib/search.ts` ranks them,
-  and `src/lib/search-words.ts` maps players' words to the wiki's. Add a line there when a search misses
+  and `src/lib/search-words.ts` maps players' words to the wiki's. Add a line there when a search misses.
+  Smart search asks John Mysterria (`src/lib/ask-john.ts`) through `worker/index.ts`, which needs the secret `ASSISTANT_PROXY_KEY`
 - **Footer**: `src/components/SiteFooter.astro`, the main site's footer
 - **MDX components**: `src/components/mdx/` (Card, CardGrid, Notice, SequenceTable, Figure)
 
@@ -85,7 +86,7 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
 - **Sitemap**: Automatic sitemap generation
 
 ### Deployment
-- **Platform**: Cloudflare Worker `mysterria-wiki`, static assets only. `npm run deploy` builds and runs
+- **Platform**: Cloudflare Worker `mysterria-wiki`, static assets plus `worker/index.ts` for `/assistant/ask`. `npm run deploy` builds and runs
   `wrangler deploy`, which also attaches the `wiki.mysterria.net/*` route (live since 2026-11-06)
 - **Redirects and headers**: `public/_redirects` and `public/_headers`. The redirects in it, and `nginx.conf`'s,
   are written by `scripts/redirects.mjs` from `src/lib/moved.mjs`
