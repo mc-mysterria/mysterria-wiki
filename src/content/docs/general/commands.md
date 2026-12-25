@@ -3,7 +3,7 @@ title: "Commands"
 description: "Every command a player can type on the Mysterria Minecraft server, sorted by what you want to do."
 ---
 
-You only need to remember one command, `/menu`. It opens your grimoire, and nearly everything in the game can be reached from there. The grimoire also has a card called **Commands** with the ones for your pathway, your work and events.
+You only need to remember one command, `/menu`. It opens your grimoire, and nearly everything in the game can be reached from there. The grimoire also has a button called **/help** with the ones for your pathway, your work and events. Before your first potion this button is called **Commands**.
 
 Some commands that you may know from other servers don't exist here. There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. You travel with a ship or `/travel`, and you wake up in a bed or an apartment. See [Cities and Travel](/guides/cities-and-travel/).
 
