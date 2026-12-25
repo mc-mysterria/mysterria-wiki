@@ -11,10 +11,13 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/assistant/*"]
+    "run_worker_first": ["/assistant/*", "/search-trial", "/search-trial/winner"]
   },
   // Smart search. Its key is a secret in the dashboard, ASSISTANT_PROXY_KEY, which deploys keep
   "vars": {
     "ASSISTANT_URL": "https://assistant.mysterria.net"
-  }
+  },
+  // the counts of the search comparison (worker/search-trial.ts); the first deploy creates it
+  "durable_objects": {"bindings": [{"name": "SEARCH_TRIAL", "class_name": "SearchTrial"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["SearchTrial"]}]
 }

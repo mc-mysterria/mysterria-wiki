@@ -1608,6 +1608,41 @@ mobile-starlight-toc .isMobile a[aria-current="true"] {
     font-size: 13px;
 }
 
+/* while the two searches are compared: one question under the results */
+.ws-vote {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 20px;
+    border-top: var(--arc-bw, 1px) solid var(--arc-line);
+    color: var(--arc-muted);
+    font-size: 13px;
+}
+
+.ws-vote[hidden] {
+    display: none;
+}
+
+.ws-vote button {
+    padding: 6px 10px;
+    border: 0;
+    border-radius: var(--std-r-ctl);
+    background: none;
+    color: var(--arc-ink);
+    font: 600 13px/1 var(--arc-body);
+    cursor: pointer;
+}
+
+.ws-vote button:is(:hover, :focus-visible, [aria-pressed="true"]) {
+    outline: none;
+    background: color-mix(in oklab, var(--arc-ink) 10%, transparent);
+}
+
+.ws-vote button[aria-pressed="true"] {
+    color: var(--acc-ink);
+}
+
 @media (max-width: 480px) {
     .ws-bar {
         flex-wrap: wrap;

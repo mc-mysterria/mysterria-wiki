@@ -80,7 +80,9 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
   Search is the wiki's own, with no Pagefind: `src/pages/search/en.json.ts` indexes every section, `src/lib/search.ts` ranks them,
   `src/lib/pathways.ts` lists the main site's pathway pages, and `src/lib/search-words.ts` maps players' words to the wiki's.
   Add a line to that last one when a search misses.
-  Smart search asks John Mysterria (`src/lib/ask-john.ts`) through `worker/index.ts`, which needs the secret `ASSISTANT_PROXY_KEY`
+  Smart search asks John Mysterria (`src/lib/ask-john.ts`) through `worker/index.ts`, which needs the secret `ASSISTANT_PROXY_KEY`.
+  In January 2027 the two searches are compared (`src/lib/search-trial.ts`), and the winner
+  becomes the default by itself on 1 February
 - **Footer**: `src/components/SiteFooter.astro`, the main site's footer
 - **MDX components**: `src/components/mdx/` (Card, CardGrid, Notice, SequenceTable, Figure)
 
