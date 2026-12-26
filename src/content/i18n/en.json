@@ -31,6 +31,11 @@
   "wiki.mainSite": "Main site",
   "wiki.search.placeholder": "Search the wiki",
   "wiki.search.empty": "No page matches that.",
+  "wiki.search.smart": "Smart search",
+  "wiki.search.ask": "Ask John",
+  "wiki.search.thinking": "John is reading the wiki…",
+  "wiki.search.caution": "John can get things wrong. Check the linked pages.",
+  "wiki.search.unavailable": "John can't answer right now. Try again in a minute.",
   "wiki.search.popular": "Good places to start",
   "landing.popular": "Good places to start"
 }
