@@ -101,8 +101,7 @@ To claim land you type `/claim`, and to let a friend open your chests there you 
 |---------|--------------|
 | `/boss` | World Rifts: what is open, when the next one comes, your items |
 | `/oga when`, `/oga where`, `/oga rewards` | Outer Gods Anchors and their shop |
-| `/subspace` | Dungeons and their conditions |
-| `/vots loot <dungeon>` | What a dungeon can give |
+| `/subspace` | Dungeons: the way to them, what they can give, your runs and your Spoils |
 | `/party`, `/recruit`, `/ready` | Your dungeon group |
 | `/leave`, `/stuck` | Leave a dungeon, or free yourself in one |
 
