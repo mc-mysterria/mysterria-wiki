@@ -5,7 +5,7 @@ description: "How the Battle Pass of Mysterria works: which quests give points, 
 
 The Battle Pass gives you rewards for small quests. It hasn't started yet. The season begins together with the epoch, and the rewards on this page can still change until then.
 
-When it is open, you do small quests while you play, like chopping, mining, fishing, travelling or fighting. Quests give points, and points bring you to the next tier. There are a hundred tiers, and some of them have a reward.
+When it is open, you do small quests while you play. Some are simple, like chopping, mining, fishing or travelling. Others ask you to hunt Beyonder creatures, finish a dungeon, do jobs for a faction, deliver a commission, act or fight a rift boss. Quests give points, and points bring you to the next tier. There are a hundred tiers. On the free track every second tier has a reward.
 
 ## Doing quests
 
@@ -34,22 +34,44 @@ All four daily quests together give 67 points. There are 26 weeks of weekly ques
 
 You reached a tier and got nothing? Open **Rewards** in the same menu and click the reward, because the game doesn't give it to you by itself. Make space in your bag first. If it is full, you can't take the reward.
 
-Everybody has the free track. It gives you Emporium points, coppets, Acting Bottles, recipe sheets and [dungeon keys](/guides/dungeons/) on the way. At tier 41 you get a [boon](/magic/boons/), at tier 49 an emote, at tier 75 an **Elytra** and at tier 100 a Potion Token.
+Everybody has the free track. It gives you Emporium points, coppets, Acting Bottles, recipe sheets, materials and [dungeon keys](/guides/dungeons/) on the way. At tier 40 you get a [boon](/magic/boons/), at tier 70 an **Elytra** and at tier 100 a Potion Token.
 
-The **Premium Battle Pass** from the store adds a second track. It has tokens, another boon, more Emporium points, and things to show off like an aura and an emote. You also get three more quests a week with it, so you climb faster. [Special Items](/guides/special-items/) explains what the tokens and bottles do.
+The **Premium Battle Pass** from the store adds a second track with its own rewards on 59 tiers, and you keep the free one. It has more Emporium points and coppets, keys, tokens, another boon, and things to show off like an aura, a nameplate and a weapon skin. You also get three more quests a week with it, so you climb faster. [Special Items](/guides/special-items/) explains what the tokens and bottles do.
+
+<details>
+<summary>The big rewards on both tracks</summary>
+
+| Tier | Free | Premium |
+|------|------|---------|
+| 3 | | Emote: The Showman |
+| 10 | Emote: Raise a Mug | Nameplate: Gray Fog |
+| 20 | | Your own join and quit message |
+| 30 | 2 Simple Keys | Chat colours |
+| 40 | Boon of the Second Law | Boon of the Sublunary Eye |
+| 50 | Title: Wayfarer | Weapon skin: Jade Serpent |
+| 60 | | Recipe Token up to Sequence 4 |
+| 70 | Elytra | Arrival: Thunder |
+| 80 | | Rift Sigil |
+| 90 | | Aura: Frost Crown |
+| 100 | Potion Token up to Sequence 4 | Potion Token up to Sequence 4, title: Nightwalker |
+
+Premium also gives an Ingredient Token at tiers 33, 53, 71, 87 and 95.
+
+</details>
 
 ## How long it takes
 
-If you do every quest, you need about 13 weeks for the Elytra at tier 75 and about 18 weeks for tier 100. You don't have to do all of them to get far. With the daily quests on five days a week and all five weekly ones, you get 810 points a week and stand at tier 41 in week eight.
+If you do every quest, you need about 12 weeks for the Elytra at tier 70 and about 18 weeks for tier 100. You don't have to do all of them to get far. With the daily quests on five days a week and all five weekly ones, you get 810 points a week and stand at tier 40 in week eight.
 
 <details>
 <summary>Points and weeks for the big tiers</summary>
 
 | Goal | Points in total | Free | With Premium |
 |------|-----------------|------|--------------|
-| Tier 75 | 11,750 | about 13 weeks | about 10 weeks |
-| Tier 100 | 16,900 | about 18 weeks | about 14 weeks |
+| Tier 40 | 5,850 | about 7 weeks | about 5 weeks |
+| Tier 70 | 10,800 | about 12 weeks | about 9 weeks |
+| Tier 100 | 16,875 | about 18 weeks | about 14 weeks |
 
-An ordinary tier costs 150 points. A tier with a reward costs 200, or 350 from tier 76 on.
+Tiers 2 to 10 cost 100 points each, tiers 11 to 75 cost 165, and tiers 76 to 100 cost 210.
 
 </details>
