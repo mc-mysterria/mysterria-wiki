@@ -53,7 +53,6 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/travel` | Paid travel between cities on one continent |
 | `/apartment` | Rent a place to wake up in a city |
 | `/realms` | Guide to the Spirit World and the Astral World |
-| `/visuals off` | Turns off the screen effects of those worlds |
 | `/mmap guide` | The handbook of ground, death and travel |
 | `/mmap shield` | Your newcomer protection |
 | `/mmap stars` | Your stars in the city |
