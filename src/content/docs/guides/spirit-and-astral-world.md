@@ -30,9 +30,9 @@ The Underworld is a dark hall under all of this. It begins at height 40, and a t
 
 ## Ways down
 
-There is a way down on foot near the ghost of every city. Look for a single thin tower of rock. At its foot a wide path turns down in a spiral to the Underworld, and you can walk back up the same way. Some dark mountains have winding tunnels that lead down too.
+There is a way down on foot near the ghost of every city, never more than about 250 blocks away. Look for a single thin tower of rock. At its foot a wide path turns down in a spiral to the Underworld, and you can walk back up the same way. In some places you also find a hole in the ground with a winding tunnel that leads down.
 
-At the very bottom flows black water, the **Styx**. Get out of it at once, because after 3 seconds it takes you. You wake up somewhere else in the Underworld with 15 more madness. During a fight with a player it doesn't take you, but it burns you for 2 hearts a second. A boat keeps you dry. Only a Death of Sequence 3 or stronger can swim in it safely.
+At the very bottom flows black water, the **Styx**. Get out of it at once, because after 3 seconds it takes you. You wake up somewhere else in the Underworld with 15 more madness. During a fight with a player it doesn't take you, but it burns you for 2 hearts a second. A boat keeps you dry. Only a Death of Sequence 3 or stronger can swim in it safely. A Door of Sequence 5 or stronger isn't taken away either, but the water still burns them.
 
 ## Buildings and city ghosts
 
@@ -99,7 +99,7 @@ Your mind also recovers by itself, so the bar rises a little slower than this.
 
 When you are far from everything that holds you, a bar called **Drift** fills up. You get a warning at 80%. When it is full, the Spirit World throws you up to 600 blocks away and down into the Underworld, and your madness jumps by 15.
 
-After such a landing you have **20 seconds** in which no player and no creature can hurt you. You can't hurt anyone either. Use the time to look around and get away. The bar starts again at zero, and the spot where you landed now holds you like the place where you arrived.
+After such a landing you have **20 seconds** in which no player and no creature can hurt you. You can't hurt anyone either. Use the time to look around and get away. The bar starts again at zero. The spot where you landed now counts as the place where you arrived, so your old portal doesn't hold you any more.
 
 Four things hold you. They are the buildings, the city ghosts, the place where you arrived, and a lodestone in the Spirit World if you carry a **lodestone compass** tied to it. The compass works anywhere in your pack, so you don't have to hold it. Within 32 blocks of any of them the bar empties by itself, and up to 48 blocks it stands still. The city ghosts only hold you in the upper world.
 
@@ -137,7 +137,7 @@ You can't drop the candle, and it disappears when you leave.
 
 ## Blaze rods and nether wart
 
-For blaze rods go to a **Hanging Mausoleum**, which stands where you would look for a fortress. Blazes and wither skeletons live in it. Its chests can hold blaze rods and nether wart too. The nether wart that grows there can't be picked, because nothing in a building can be broken. You also find wart in the chests of the Lost Study.
+For blaze rods go to a **Hanging Mausoleum**. There are no fortresses here any more, and this building takes their place. Blazes and wither skeletons live in it. Its chests can hold blaze rods and nether wart too. The nether wart that grows there can't be picked, because nothing in a building can be broken. You also find wart in the chests of the Lost Study.
 
 Quartz and gold are in the ground as usual.
 
