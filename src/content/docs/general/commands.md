@@ -57,7 +57,8 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/mmap guide` | The handbook of ground, death and travel |
 | `/mmap shield` | Your newcomer protection |
 | `/mmap stars` | Your stars in the city |
-| `/mmap events`, `/mmap shop`, `/mmap balance` | Incursions, the Marks shop, your Marks |
+| `/marks` | The Marks shop. `/cosmos` opens it too |
+| `/marks balance`, `/marks events` | Your Marks, and when the next incursion or Marks field opens |
 
 ## Money and shops
 
