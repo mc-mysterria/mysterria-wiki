@@ -99,7 +99,7 @@ export const sidebar = [
     {
         label: 'Towns and Company',
         collapsed: true,
-        items: ['guides/towns', 'guides/orders', 'guides/energy-shards', 'magic/churches', 'guides/titles', 'guides/cosmetics', 'magic/chronicle'],
+        items: ['guides/factions', 'guides/faction-jobs', 'guides/towns', 'guides/orders', 'guides/energy-shards', 'magic/churches', 'guides/titles', 'guides/cosmetics', 'magic/chronicle'],
     },
     {
         label: 'Power and Secrets',

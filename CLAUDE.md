@@ -45,7 +45,7 @@ This is an Astro project using the Starlight documentation theme for the Mysterr
   endings, "50% more" instead of "half as much again", serious warnings first and in bold. Models: `guides/dungeons.mdx`,
   `magic/acting.mdx`, `firearms/index.mdx`
 - **Pathways, boons and their abilities** are on the main site only (owner, 2026-12-24): link to `https://www.mysterria.net/en/pathways`
-- **Not on the wiki on purpose**: the Factions plugin while its testzone hides it, how the Grand Altar and the Grand
+- **Not on the wiki on purpose**: how the Grand Altar and the Grand
   Sacrificial Altar are built, the exact Defense Score weights, coordinates of market doors, relic riddles and Vortex conditions
 - **Old languages**: the seven translations were removed on 2026-12-24. Every old address (`/uk/...`, `/de/...`) redirects to
   the English page

@@ -70,6 +70,21 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/battlepass` | The Battle Pass |
 | `/refer <player>` | Name the friend who invited you |
 
+## Factions and quests
+
+| Command | What it does |
+|---------|--------------|
+| `/faction` | Your [faction](/guides/factions/): rank, standing and settings |
+| `/faction info <faction>` | Its allies and enemies, and whether you can join |
+| `/quests` | Your quests and your faction job |
+| `/faction courier` | Hand in a job from far away |
+| `/faction mailbox` | Rewards waiting for you |
+| `/faction party invite <player>`, `/faction party accept` | A party for group jobs |
+| `/faction queue` | Find a group. Only for members |
+| `/faction events`, `/faction news` | The next gatherings, and what happened in the cities |
+| `/faction seal` | How far the sealed dungeons are |
+| `/faction leave` | Leave your faction |
+
 ## Orders and shards
 
 | Command | What it does |
