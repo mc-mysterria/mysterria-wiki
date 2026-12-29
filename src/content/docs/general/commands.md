@@ -57,7 +57,7 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/mmap shield` | Your newcomer protection |
 | `/mmap stars` | Your stars in the city |
 | `/marks` | The Marks shop. `/cosmos` opens it too |
-| `/marks balance`, `/marks events` | Your Marks, and when the next incursion or Marks field opens |
+| `/marks balance`, `/marks events` | Your Marks, the next incursion, and which Marks fields are open |
 
 ## Money and shops
 
