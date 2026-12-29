@@ -145,35 +145,58 @@ If you are too weak to enter and need blaze rods, look for Thin Places in the no
 
 ## The Astral World
 
-From Sequence 4 on you can go to the Astral World. You float here, and you get lighter the further out you go. Madness rises much faster than in the Spirit World, 4.8 a minute at Sequence 4.
+From Sequence 4 on you can go to the Astral World through an End portal. Seven kingdoms of the gods float here in a dark sky, and lit roads join them. You are light here and jump far, and you get even lighter at the outer edge.
 
-**Other players can attack you anywhere in the Astral World.** If you die, your things wait in a grave for 15 minutes.
+You arrive at a white gate near the centre. The dragon lives in the centre too. Each kingdom has its own coloured star in the sky, and the star hangs in the direction of its kingdom. So pick a star and follow a road. `/realms` explains the rules again, and `/map` shows you where you are.
 
-How far you may go depends on your Sequence. At Sequence 4 it is 6,000 blocks from the centre, and the sky turns red when you reach your limit.
+### Calm ground and open ground
 
-If you fall into the void, you don't die. You fall into the Spirit World, and the fall costs you 15 madness. If you were in a fight with a player, you land in the Underworld.
+Up to 1,050 blocks from the centre you are on **calm ground**. Players can't attack you there unless you agree to it. Three kingdoms lie on it: the Field of Perpetual Day, Tenebrous Heaven and the Tower of Omniscience.
+
+Further out is **open ground**, and a title on your screen tells you when you cross over. **There any player can attack you, and if one kills you, everything you carry falls on the ground for anyone to take.** Dreadful Heaven, Bountiful Earth, the Land of Perfection and the Land of Twilight lie there. They have the better chests.
+
+Creatures never take your things. If a creature or a fall kills you, you keep everything, but your madness goes up by about 15 on calm ground and about 30 on open ground. After a death on open ground you can't go back there for 10 minutes.
+
+### Rest in the buildings
+
+Your madness rises while you are out in the open. In a kingdom's main building and close around it, it stops. The small places also stop it: the waystations with their lights along the roads, the outbuildings and the ruins. Stand still there and use Cogitation to clear your mind before you go on.
+
+A fight only halves the madness there, it doesn't stop it. If you have killed a player on open ground, no building protects you for 10 minutes.
+
+You can't build or break anything in these places, except ladders.
 
 <details>
 <summary>How much madness you get per minute in the Astral World</summary>
 
-| Your Sequence | Madness per minute |
-|---------------|--------------------|
-| 4 | 4.8 |
-| 3 | 3.6 |
-| 2 | 2.4 |
-| 1 | 1.2 |
+| Your Sequence | Calm ground | Open ground |
+|---------------|-------------|-------------|
+| 4 | 2.4 | 3.6 |
+| 3 | 1.8 | 2.7 |
+| 2 | 1.2 | 1.8 |
+| 1 | 0.6 | 0.9 |
 
 </details>
+
+### What you can find
+
+The chests in the kingdoms, outbuildings and ruins fill again for you **every week**. Every player gets their own loot from them. The chests in the End cities fill only once per epoch.
+
+On open ground you can find main ingredients for your own next potion. They are in the treasure chests of the four kingdoms there, and strong creatures sometimes hold them too. Only your first 20 elites and 6 champions in a week can hold one.
+
+### Leaving the Astral World
+
+The Return Candle works here as well. Near the centre it is free. Anywhere else it costs 15 madness on calm ground and 30 on open ground, and it doesn't light in a fight with a player.
+
+If you fall into the void, you don't die. You fall into the Spirit World, and the fall costs you 15 madness. If you were in a fight with a player, you land in the Underworld. Logging out while you fall doesn't save your things.
 
 <details>
 <summary>How far you may go in the Astral World</summary>
 
 | Your Sequence | Blocks from the centre |
 |---------------|------------------------|
-| 4 and 3 | 6,000 |
-| 2 | 12,000 |
-| 1 | 30,000 |
+| 4 and 3 | 1,850 |
+| 2 and 1 | 2,450 |
 
-A Door of Sequence 3 may go as far as a Sequence 2.
+A Door of Sequence 3 may go as far as a Sequence 2. If you go further, you are put back.
 
 </details>
