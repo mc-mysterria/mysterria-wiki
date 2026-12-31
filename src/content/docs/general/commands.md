@@ -67,7 +67,6 @@ Some commands that you may know from other servers don't exist here. There is no
 | `/pay <player> <amount>` | Send money. A fee of 2% comes on top, at least 1 coppet |
 | `/shatter` | Break one VerlDor or lick into 64 smaller coins. Hold just that one coin in your hand |
 | `/emporium` | The points shop |
-| `/vote` | Vote for the server and get Emporium points |
 | `/battlepass` | The Battle Pass |
 | `/refer <player>` | Name the friend who invited you |
 
