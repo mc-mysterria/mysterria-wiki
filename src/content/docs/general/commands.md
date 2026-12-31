@@ -5,7 +5,7 @@ description: "Every command a player can type on the Mysterria Minecraft server,
 
 You only need to remember one command, `/menu`. It opens your grimoire, and nearly everything in the game can be reached from there. The grimoire also has a button called **/help** with the ones for your pathway, your work and events. Before your first potion this button is called **Commands**.
 
-Some commands that you may know from other servers don't exist here. There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. You travel with a ship or `/travel`, and you wake up in a bed or an apartment. See [Cities and Travel](/guides/cities-and-travel/).
+Some commands that you may know from other servers don't exist here. There is no `/home`, `/sethome`, `/spawn`, `/tpa`, `/warp`, `/rtp` or `/back`. You travel with `/travel`, a ferry or a ship, and you wake up in a bed or an apartment. See [Cities and Travel](/guides/cities-and-travel/).
 
 ## The ones you will use most
 
@@ -51,6 +51,7 @@ Some commands that you may know from other servers don't exist here. There is no
 |---------|--------------|
 | `/where safety` | The way to the nearest ground without PvP |
 | `/travel` | Paid travel between cities on one continent |
+| `/mmap ferry` | The nearest ferry port. In a port it opens the ferryman's list |
 | `/apartment` | Rent a place to wake up in a city |
 | `/realms` | Guide to the Spirit World and the Astral World |
 | `/mmap guide` | The handbook of ground, death and travel |
