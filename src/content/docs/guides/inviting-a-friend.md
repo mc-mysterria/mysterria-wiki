@@ -9,7 +9,7 @@ If you bring a friend to Mysterria, you both get rewards when they reach certain
 
 ## What your friend has to do
 
-When your friend joins for the first time, they type `/refer` and your name. The best moment is during the prologue. They have 72 hours from their very first join, and after that it isn't possible any more.
+When your friend joins for the first time, they type `/refer` and your name. The best moment is during the prologue. They have 72 hours from their very first join, and after that it isn't possible any more. If they first joined on 26 December 2026 or later, before the server opened, their 72 hours start with the opening on 2 January 2027 at 14:00 UTC.
 
 **They can only do this once, and it can't be changed.** So tell them exactly how your name is spelled.
 
@@ -53,6 +53,6 @@ Type `/refer`. It shows who invited you, which friends you invited and how far t
 
 If you still get nothing, check that both of you linked Discord, and that your friend has played on enough different days.
 
-If they named you after the prologue, the first reward is lost, but the later ones still come. It is the same for a friend on Bedrock. Bedrock players skip the prologue, so they never get that first reward.
+If they named you after the prologue, the first reward is lost, but the later ones still come.
 
 Two people can't name each other. If two accounts play from the same home, the first one is fine, and any others have to wait until staff have looked at them.
