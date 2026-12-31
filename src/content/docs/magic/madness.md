@@ -21,7 +21,7 @@ So if your madness stops at some number and won't go lower, the rest isn't strai
 
 Casting is the main source. Light spells cost almost nothing, and your biggest ones cost clearly more. While your potion isn't digested, every cast costs more, so be careful right after you advance.
 
-If you cast without enough [spirituality](/magic/spirituality/), you pay for the missing part with strain. Every death adds 2. You also get strain from unstable potions, Spirit Tonics, advancing too early, some artifacts and your enemies. A charm from a foreign family adds 15 of its own for a day, as [Charms](/magic/charms/) explains.
+If an ability keeps running after your [spirituality](/magic/spirituality/) is empty, you pay for the missing part with strain. Every death adds 2. You also get strain from unstable potions, Spirit Tonics, advancing too early, some artifacts and your enemies. A charm from a foreign family adds 15 of its own for a day, as [Charms](/magic/charms/) explains.
 
 ## Getting rid of it
 

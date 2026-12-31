@@ -17,11 +17,13 @@ The grimoire also has all the numbers on Java. Open it and hover over your head.
 
 ## Casting without enough spirituality
 
-If a spell costs more than you have, it still goes off, and **you pay the rest with madness**. How much depends on how big the missing part is compared to your Sequence.
+If a normal spell costs more than you have, the game refuses it. You lose nothing and get no madness.
 
-Say you are Sequence 7. Your base spirituality there is 500, and the spell costs 60 more than you have. That is 12% of 500, so you get 12 strain, the kind of madness that fades with time.
+It is different with an ability that you switch on and that keeps running, like Spirit Vision. It takes spirituality all the time, and it doesn't stop when you have none left. **Then you pay the missing part with madness.** So switch these abilities off when you don't need them.
 
-The game stops you before it gets out of hand. If the spell would bring you to 90 madness, it is refused, and the abilities that are still running are switched off.
+How much madness you get depends on how big the missing part is compared to your Sequence. Say you are Sequence 7. Your base spirituality there is 500, and the ability has taken 60 more than you had. That is 12% of 500, so you get 12 strain, the kind of madness that fades with time.
+
+The game stops this before it gets out of hand. At Sequence 9, 8 and 7 the limit is 25 madness, and from Sequence 6 on it is 90. When the next payment would bring you there, all your running abilities are switched off.
 
 ## Refilling your spirituality
 
